@@ -1795,3 +1795,708 @@ me-county-york,budget,pass,https://www.yorkcountymaine.gov/_files/ugd/4237e6_bae
 me-county-york,audit_online,pass,https://www.yorkcountymaine.gov/finance,,2026-11-28,NH,"Finance page posts FY25, FY24 and FY23 audit reports"
 me-county-york,minutes,pass,https://www.yorkcountymaine.gov/_files/ugd/4237e6_bae837075f954ebd84fde33264a6a13c.pdf,,2026-11-28,NH,Budget committee minutes dated 2026-05-06
 me-county-york,records_contact,fail,https://www.yorkcountymaine.gov/finance,,2026-11-28,NH,No public records request contact or form found
+me-town-boothbay-harbor,website,pass,https://boothbayharbor.org/,,2026-11-29,NH,Town of Boothbay Harbor official site (listed bootlbaxhorbot.org is a misspelling that doesn't resolve; override added)
+me-town-boothbay-harbor,budget,fail,https://boothbayharbor.org/forms,,2026-11-29,NH,"No 2026 town meeting warrant, results or adopted FY2026-27 budget found"
+me-town-boothbay-harbor,audit_online,fail,https://boothbayharbor.org/departments/finance-and-human-resources,,2026-11-29,NH,Finance page's newest audit is the 2020 audit report; FY2025 (latest due) missing
+me-town-boothbay-harbor,minutes,pass,https://boothbayharbor.org/file/1578,,2026-11-29,NH,Board of Selectmen agenda dated 2026-11-23; minutes 2026-10-26
+me-town-boothbay-harbor,records_contact,fail,https://boothbayharbor.org/departments/town-clerk,,2026-11-29,NH,Clerk page has vital records request forms only; no public records contact
+me-town-damariscotta,website,pass,https://www.damariscotta.maine.gov/,,2026-11-29,NH,Town of Damariscotta official site (listed townofdamariscottame.com no longer resolves; override added)
+me-town-damariscotta,budget,pass,https://www.damariscotta.maine.gov/DocumentCenter/View/1025/FY-27-Approved-Budget-PDF,,2026-11-29,NH,Approved FY 27 budget posted on the Fiscal Year 2026 to 2027 Budget page
+me-town-damariscotta,audit_online,fail,https://www.damariscotta.maine.gov/340/Annual-Town-Reports,,2026-11-29,NH,Annual town reports stop at FY2022; FY2025 (latest due) missing
+me-town-damariscotta,minutes,pass,https://www.damariscotta.maine.gov/AgendaCenter/ViewFile/Agenda/_11182026-209,,2026-11-29,NH,Select board agenda dated 2026-11-18
+me-town-damariscotta,records_contact,pass,https://www.damariscotta.maine.gov/337/FOAA-Request,,2026-11-29,NH,Submit FOAA Request page
+me-town-east-millinocket,website,pass,https://www.eastmillinocket.org/,,2026-11-29,NH,Town of East Millinocket official site (listed eastmillionrocket.org is a misspelling that doesn't resolve; override added)
+me-town-east-millinocket,budget,fail,http://admin.phdcon.com/news/userfiles/140/file/119th%20Annual%20Town%20Report.pdf,,2026-11-29,NH,119th annual town report (2026) is a scan that can't be read; no FY2026-27 results or adopted budget found (waiting on a person to look)
+me-town-east-millinocket,audit_online,fail,https://www.eastmillinocket.org/PDF/town-reports/2025.pdf,,2026-11-29,NH,118th and 119th town reports are mostly scans; no audit found as text; FY2025 (latest due) not confirmed (waiting on a person to look)
+me-town-east-millinocket,minutes,pass,http://admin.phdcon.com/news/userfiles/140/file/Meeting%20Minutes%2002032026.pdf,,2026-11-29,NH,Select board minutes dated 2026-02-03
+me-town-east-millinocket,records_contact,fail,https://www.eastmillinocket.org/,,2026-11-29,NH,No records request contact or form found
+me-town-edgecomb,website,pass,https://www.edgecomb.org/,,2026-11-29,NH,"Town of Edgecomb official site (Munibit; override added, no site was listed)"
+me-town-edgecomb,budget,fail,https://www.edgecomb.org/agendasandminutes,,2026-11-29,NH,Town meeting documents load by script and could not be opened; no adopted FY2026-27 budget confirmed (waiting on a person to look)
+me-town-edgecomb,audit_online,fail,https://www.edgecomb.org/annualtownreports,,2026-11-29,NH,Annual reports FY2023 to FY2025 listed but load by script; Clerk page sends audits to the state site; state shows FY2025 overdue (waiting on a person to look)
+me-town-edgecomb,minutes,pass,https://www.edgecomb.org/agendasandminutes,,2026-11-29,NH,"Select board minutes dated October 13, 2026 (2026 minutes folder)"
+me-town-edgecomb,records_contact,fail,https://www.edgecomb.org/townclerktreasurer,,2026-11-29,NH,Clerk page covers vital records only; no public records contact
+me-city-hallowell,website,pass,https://hallowell.govoffice.com/,,2026-11-29,NH,"City of Hallowell official site (override added, no site was listed)"
+me-city-hallowell,budget,fail,https://hallowell.govoffice.com/vertical/sites/%7B9B342949-3E79-4064-B52A-92C27ED57113%7D/uploads/CC_2026.07.13.pdf,,2026-11-29,NH,"July 13, 2026 council minutes approve Order 26-04 FY2026-27 expense budget as amended, with no amounts; adopted budget not posted"
+me-city-hallowell,audit_online,fail,https://hallowell.govoffice.com/index.asp?SEC=C8830DE1-2141-482D-9F86-F333D953AA3C,,2026-11-29,NH,Annual reports through FY2025 hold no audit; no audits on the site; FY2025 (latest due) missing
+me-city-hallowell,minutes,pass,https://hallowell.govoffice.com/vertical/sites/%7B9B342949-3E79-4064-B52A-92C27ED57113%7D/uploads/CC_2026.08.10.pdf,,2026-11-29,NH,City council minutes dated 2026-08-10
+me-city-hallowell,records_contact,fail,https://hallowell.govoffice.com/,,2026-11-29,NH,Vital records link only; no public records request contact or form
+me-town-garland,website,pass,https://www.garlandmaine.net/,,2026-11-29,NH,"Town of Garland official site (override added, no site was listed)"
+me-town-garland,budget,fail,https://www.garlandmaine.net/townwarrant,,2026-11-29,NH,Signed 2026 town warrant only; no results or adopted budget
+me-town-garland,audit_online,fail,https://www.garlandmaine.net/,,2026-11-29,NH,No audits or town reports on the site; FY2024 (latest due) missing
+me-town-garland,minutes,fail,https://www.garlandmaine.net/agendasandminutes,,2026-11-29,NH,Agendas and minutes page is empty
+me-town-garland,records_contact,fail,https://www.garlandmaine.net/contactus,,2026-11-29,NH,No records request contact or form found
+me-town-hudson,website,pass,https://townofhudson.me/,,2026-11-29,NH,Town of Hudson official site (the old hudsonmaine.wordpress.com page points here; override added)
+me-town-hudson,budget,pass,https://townofhudson.me/wp-content/uploads/2026-Town-Meeting-Minutes.odt,,2026-11-29,NH,March 2026 annual town meeting minutes with amounts raised by article and votes
+me-town-hudson,audit_online,fail,https://townofhudson.me/,,2026-11-29,NH,No audits or town reports on the site; FY2024 (latest due) missing
+me-town-hudson,minutes,pass,https://townofhudson.me/wp-content/uploads/Revised-Minutes-September-9-2026.pdf,,2026-11-29,NH,Select board minutes dated 2026-09-09
+me-town-hudson,records_contact,fail,https://townofhudson.me/,,2026-11-29,NH,No records request contact or form found
+me-town-industry,website,pass,https://townofindustry.com/,,2026-11-29,NH,"Town of Industry official site (override added, no site was listed)"
+me-town-industry,budget,fail,https://townofindustry.com/download/25/annual-town-reports/653/2025-town-report.pdf,,2026-11-29,NH,2025 town report holds the 2026 annual town meeting warrant only; no results posted
+me-town-industry,audit_online,fail,https://townofindustry.com/government/annual-town-reports/,,2026-11-29,NH,"Only the 2025 town report, with no audit; FY2024 (latest due) missing"
+me-town-industry,minutes,pass,https://townofindustry.com/government/selectboard/,,2026-11-29,NH,"Select board agendas posted for 2026 (2026 folder, loads by script)"
+me-town-industry,records_contact,fail,https://townofindustry.com/departments/townclerk/,,2026-11-29,NH,Clerk page covers vital records requests only
+me-town-island-falls,website,pass,https://www.islandfallsme.us/,,2026-11-29,NH,"Town of Island Falls official site (override added, no site was listed)"
+me-town-island-falls,budget,fail,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/ANNUAL_TOWN_MEETING_3.26.26.pdf,,2026-11-29,NH,"March 26, 2026 annual town meeting minutes are a scan that can't be read (waiting on a person to look)"
+me-town-island-falls,audit_online,partial,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/2025_Town_of_Island_Falls_town_report.pdf,,2026-11-29,NH,"2025 town report carries audited statements for the year ended Dec 31, 2025 (newer than the latest due FY2024); no earlier reports on the site, so FY2023 and FY2022 missing"
+me-town-island-falls,minutes,pass,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/11.4.2026.pdf,,2026-11-29,NH,Select board minutes dated 2026-11-04
+me-town-island-falls,records_contact,fail,https://www.islandfallsme.us/,,2026-11-29,NH,No records request contact or form found
+me-town-jackman,website,pass,https://jackmanme.net/,,2026-11-29,NH,"Town of Jackman official site (override added, no site was listed)"
+me-town-jackman,budget,fail,https://jackmanme.net/vertical/sites/%7B51EB72E9-3442-4EDF-AC20-00E0B0D413C3%7D/uploads/2026_Town_Meeting_Minutes-Signed.pdf,,2026-11-29,NH,2026 town meeting minutes are a scan that can't be read (waiting on a person to look)
+me-town-jackman,audit_online,fail,https://jackmanme.net/,,2026-11-29,NH,No audits on the site; FY2024 (latest due) missing
+me-town-jackman,minutes,pass,https://jackmanme.net/vertical/sites/%7B51EB72E9-3442-4EDF-AC20-00E0B0D413C3%7D/uploads/10-19-2026_SELECT_BOARD__MEETING__MINUTES-SIGNED.pdf,,2026-11-29,NH,Select board minutes dated 2026-10-19
+me-town-jackman,records_contact,fail,https://jackmanme.net/,,2026-11-29,NH,No records request contact or form found
+me-town-monroe,website,pass,https://townofmonroe.me/,,2026-11-29,NH,Town of Monroe official site (listed monroeme.com is a domain for sale; override added)
+me-town-monroe,budget,fail,https://townofmonroe.me/,,2026-11-29,NH,No budget or town meeting documents found
+me-town-monroe,audit_online,fail,https://townofmonroe.me/,,2026-11-29,NH,No audits on the site; FY2025 (latest due) missing
+me-town-monroe,minutes,pass,https://townofmonroe.me/minutes/,,2026-11-29,NH,"Committee agendas and minutes listed through September 27, 2026"
+me-town-monroe,records_contact,fail,https://townofmonroe.me/,,2026-11-29,NH,No records request contact or form found
+me-town-orrington,website,pass,https://orrington.org/,,2026-11-29,NH,Town of Orrington official site (listed orrington.govoffice.com has a broken certificate; override added)
+me-town-orrington,budget,fail,https://orrington.org/,,2026-11-29,NH,"No 2026 town meeting warrant, results or adopted budget found"
+me-town-orrington,audit_online,pass,https://orrington.org/index.asp?SEC=F3C97E8B-B836-4929-AC0F-2DEFF3610FFF&DE=D5510A67-7D17-472D-9871-AAB4F41D6AF4,,2026-11-29,NH,"Audited financial statements for June 30, 2025, 2024 and FY2023 posted"
+me-town-orrington,minutes,pass,https://orrington.org/vertical/sites/%7B66869F6F-0C7F-4D86-A31D-781DC0391C4D%7D/uploads/AGENDA__-_NOVEMBER_23.pdf,,2026-11-29,NH,Select board agenda dated 2026-11-23
+me-town-orrington,records_contact,fail,https://orrington.org/index.asp?SEC=157AF8AA-912F-4F6D-B29F-86A9A660F3B3,,2026-11-29,NH,Certificates & Records page covers vital records only
+me-town-portage-lake,website,pass,https://townofportage.org/,,2026-11-29,NH,Town of Portage Lake official site (listed portagelakemaine.org no longer resolves; override added)
+me-town-portage-lake,budget,pass,https://townofportage.org/wp-content/uploads/2026/04/Annual-Town-Meeting-Minutes-2026.pdf,,2026-11-29,NH,2026 annual town meeting minutes with amounts appropriated by article
+me-town-portage-lake,audit_online,fail,https://townofportage.org/wp-content/uploads/2026/03/2025-Annual-Town-Report.pdf,,2026-11-29,NH,2025 town report and 2023 audit file are scans that can't be read; FY2024 (latest due) not confirmed (waiting on a person to look)
+me-town-portage-lake,minutes,pass,https://townofportage.org/wp-content/uploads/2026/11/10-21-2026-SB-Minutes.pdf,,2026-11-29,NH,Select board minutes dated 2026-10-21
+me-town-portage-lake,records_contact,pass,https://townofportage.org/town-government/office-personnel/,,2026-11-29,NH,"Staff page names the Town Manager as FOAA Officer, with email"
+me-town-sangerville,website,pass,https://sangervilleme.com/,,2026-11-29,NH,Town of Sangerville official site (listed sangervillemaine.org no longer resolves; override added)
+me-town-sangerville,budget,fail,https://sangervilleme.com/documents,,2026-11-29,NH,Newest town meeting document is the 2025 warrant; no 2026 results or adopted budget
+me-town-sangerville,audit_online,fail,https://sangervilleme.com/uploads/town-of-sangerville-2025-town-report.pdf,,2026-11-29,NH,2025 town report carries only the auditor's compliance letter for FY2023; FY2024 (latest due) missing
+me-town-sangerville,minutes,pass,https://sangervilleme.com/agendas,,2026-11-29,NH,Select board agenda dated 2026-11-18
+me-town-sangerville,records_contact,pass,https://sangervilleme.com/uploads/freedom-of-access-act-request-form.pdf,,2026-11-29,NH,Freedom of Access Act request form on the Documents page
+me-town-solon,website,pass,https://solon.maine.gov/,,2026-11-29,NH,Town of Solon official site (listed solon.govoffice.com has a broken certificate; override added)
+me-town-solon,budget,pass,https://solon.maine.gov/uploads/3.a.-2026-warrant-for-annual-town-meeting-with-results.pdf,,2026-11-29,NH,2026 annual town meeting warrant with results and amounts
+me-town-solon,audit_online,pass,https://solon.maine.gov/documents,,2026-11-29,NH,"2025, 2024 and 2023 town reports each carry an auditor's report (FY2024, FY2023, FY2022; auditor pages are images)"
+me-town-solon,minutes,pass,https://solon.maine.gov/uploads/2026.04.22_special-town-meeting_warrant-with-results.pdf,,2026-11-29,NH,Special town meeting warrant with results dated 2026-04-22
+me-town-solon,records_contact,fail,https://solon.maine.gov/documents,,2026-11-29,NH,Birth and death record applications only; no public records contact
+me-town-danforth,website,pass,https://townofdanforthmaine.com/,,2026-11-29,NH,Town of Danforth official site (listed townofdanforth.com no longer resolves; override added)
+me-town-danforth,budget,fail,https://townofdanforthmaine.com/government/,,2026-11-29,NH,No budget or town meeting documents on the site
+me-town-danforth,audit_online,fail,https://townofdanforthmaine.com/government/,,2026-11-29,NH,No audits or town reports on the site; FY2025 (latest due) missing
+me-town-danforth,minutes,fail,https://townofdanforthmaine.com/news/,,2026-11-29,NH,No agendas or minutes posted
+me-town-danforth,records_contact,fail,https://townofdanforthmaine.com/65-2/,,2026-11-29,NH,No records request contact or form found
+me-town-south-thomaston,website,pass,https://souththomaston.me/,,2026-11-29,NH,Town of South Thomaston official site (listed town.souththomaston.me.us no longer resolves; override added)
+me-town-south-thomaston,budget,fail,https://souththomaston.me/boards-and-committees/annual-town-meeting/,,2026-11-29,NH,Newest annual town meeting warrant with minutes is June 2025 (FY2026); no 2026 results posted
+me-town-south-thomaston,audit_online,fail,https://souththomaston.me/,,2026-11-29,NH,Newest audit posted is FY2022-23; FY2025 (latest due) missing
+me-town-south-thomaston,minutes,pass,https://souththomaston.me/wp-content/uploads/2026/11/CemeteryCom-2026-nov-19.pdf,,2026-11-29,NH,Cemetery committee agenda dated 2026-11-19
+me-town-south-thomaston,records_contact,fail,https://souththomaston.me/,,2026-11-29,NH,No records request contact or form found
+me-town-sumner,website,pass,https://www.townofsumner.me/,,2026-11-29,NH,Town of Sumner official site (Munibit; listed sumnermaine.us no longer resolves; override added)
+me-town-sumner,budget,fail,https://www.townofsumner.me/resourcelibrary,,2026-11-29,NH,Resource library and other document pages are empty; no budget posted
+me-town-sumner,audit_online,fail,https://www.townofsumner.me/resourcelibrary,,2026-11-29,NH,No audits posted; FY2025 (latest due) missing
+me-town-sumner,minutes,fail,https://www.townofsumner.me/agendasandminutes,,2026-11-29,NH,Agendas and minutes page is empty
+me-town-sumner,records_contact,fail,https://www.townofsumner.me/contactus,,2026-11-29,NH,Vital records page only; no public records contact
+me-town-union,website,pass,https://www.union.maine.gov/,,2026-11-29,NH,Town of Union official site (listed union.govoffice2.com has a broken certificate; override added)
+me-town-union,budget,fail,https://www.union.maine.gov/vertical/sites/%7B45C83186-1E71-4F7C-A6A6-4C9EBBC99C05%7D/uploads/Local_results_-_Union_ME.pdf,,2026-11-29,NH,"June 9, 2026 local results and annual town meeting warrant are scans that can't be read (waiting on a person to look)"
+me-town-union,audit_online,pass,https://www.union.maine.gov/,,2026-11-29,NH,"Annual town reports 2025-26, 2024-25 and 2023-24 carry audited statements for June 30, 2025, 2024 and 2023"
+me-town-union,minutes,pass,https://www.union.maine.gov/vertical/sites/%7B45C83186-1E71-4F7C-A6A6-4C9EBBC99C05%7D/uploads/November_17_2026_Select_Board_PUBLIC_Packet.pdf,,2026-11-29,NH,Select board packet dated 2026-11-17
+me-town-union,records_contact,fail,https://www.union.maine.gov/,,2026-11-29,NH,No records request contact or form found
+me-town-washington,website,pass,https://www.washington.maine.gov/,,2026-11-29,NH,Town of Washington official site (listed washingtonme.govoffice.com has a broken certificate; override added)
+me-town-washington,budget,pass,https://www.washington.maine.gov/WARRANT%20TOWN%20MEETING%20w%20VOTES.pdf,,2026-11-29,NH,Warrant for the March 2026 annual town meeting with votes
+me-town-washington,audit_online,partial,https://www.washington.maine.gov/2024%20Financial%20Audit.pdf,,2026-11-29,NH,"2024 financial audit posted (FY2024, latest due; a scan); town reports hold no audit, so FY2023 and FY2022 missing"
+me-town-washington,minutes,pass,https://www.washington.maine.gov/select_board_agenda.php,,2026-11-29,NH,"Select board agenda for November 18, 2026"
+me-town-washington,records_contact,pass,https://www.washington.maine.gov/how_do_i/where_to/request_information_via_freedom_of_access_act.php,,2026-11-29,NH,FOAA request page with a PDF request form
+me-town-easton,website,pass,https://www.eastonme.com/,,2026-11-29,NH,Town of Easton official site (listed easton.me.us no longer loads; override added)
+me-town-easton,budget,fail,https://www.eastonme.com/wp-content/uploads/2026/04/Easton-Online-TR-2026.pdf,,2026-11-29,NH,2026 town report holds the town warrant only; no 2026 town meeting results or adopted budget found
+me-town-easton,audit_online,pass,https://www.eastonme.com/,,2026-11-29,NH,"2025-26, 2024-25 and 2023-24 town reports each list a Municipal Audit Report section (image pages; years assumed FY2025 to FY2023)"
+me-town-easton,minutes,pass,https://www.eastonme.com/wp-content/uploads/2026/11/1-Agenda-11-16-26.pdf,,2026-11-29,NH,Agenda dated 2026-11-16; minutes 2026-09-14
+me-town-easton,records_contact,fail,https://www.eastonme.com/,,2026-11-29,NH,No records request contact or form found
+me-plantation-kingsbury,website,pass,https://kingsburyplantation.com/,,2026-11-29,NH,"Kingsbury Plantation official site (override added, no site was listed)"
+me-plantation-kingsbury,budget,fail,https://kingsburyplantation.com/wp-content/uploads/2026/04/Kingsbury-Plantation-2026-Meeting-Warrant.pdf,,2026-11-29,NH,2026 meeting warrant only; no results or adopted budget
+me-plantation-kingsbury,audit_online,fail,https://kingsburyplantation.com/wp-content/uploads/2026/04/2025-Kingsbury-Plantation-Town-Report.pdf,,2026-11-29,NH,Town reports hold no audit (the 2022-23 report says the audit was in progress); FY2025 (latest due) missing
+me-plantation-kingsbury,minutes,fail,https://kingsburyplantation.com/,,2026-11-29,NH,Newest meeting document is the May 2024 warrant; no agendas or minutes within 12 months
+me-plantation-kingsbury,records_contact,fail,https://kingsburyplantation.com/,,2026-11-29,NH,No records request contact or form found
+me-plantation-monhegan,website,pass,https://monheganplantation.gov/,,2026-11-29,NH,"Monhegan Plantation official site (override added, no site was listed)"
+me-plantation-monhegan,budget,pass,https://cdn.townweb.com/monheganplantation.gov/wp-content/uploads/2026/04/2026-WARRANT-ARTICLES-as-approved.pdf,,2026-11-29,NH,"2026 warrant articles as approved April 11, 2026, with amounts"
+me-plantation-monhegan,audit_online,fail,https://monheganplantation.gov/,,2026-11-29,NH,Annual reports carry financial statements but no audit; newest audit posted is 2020; FY2024 (latest due) missing
+me-plantation-monhegan,minutes,pass,https://cdn.townweb.com/monheganplantation.gov/wp-content/uploads/2026/04/2026-WARRANT-ARTICLES-as-approved.pdf,,2026-11-29,NH,Annual meeting record dated 2026-04-11
+me-plantation-monhegan,records_contact,fail,https://monheganplantation.gov/,,2026-11-29,NH,No records request contact or form found
+me-plantation-the-forks,website,pass,https://theforksplt.org/,,2026-11-29,NH,"The Forks Plantation official site (override added, no site was listed)"
+me-plantation-the-forks,budget,pass,https://theforksplt.org/vertical/sites/%7B85FCBDEF-53B6-4C01-92AD-D9A187560FFA%7D/uploads/2026-2027_FY_June_182026Town_Meeting_Minutes.pdf,,2026-11-29,NH,"June 18, 2026 annual town meeting minutes with amounts accepted by article for FY2026-27"
+me-plantation-the-forks,audit_online,fail,https://theforksplt.org/vertical/sites/%7B85FCBDEF-53B6-4C01-92AD-D9A187560FFA%7D/uploads/296270_The_Forks_Plantation_annual_report.pdf,,2026-11-29,NH,Annual reports hold no audit; FY2025 (latest due) missing
+me-plantation-the-forks,minutes,pass,https://theforksplt.org/vertical/sites/%7B85FCBDEF-53B6-4C01-92AD-D9A187560FFA%7D/uploads/BOA_MINUTES_11172026.pdf,,2026-11-29,NH,Board of assessors minutes dated 2026-11-17
+me-plantation-the-forks,records_contact,fail,https://theforksplt.org/,,2026-11-29,NH,No records request contact or form found
+me-town-winslow,website,pass,https://winslow-me.gov/,,2026-11-29,NH,Town of Winslow official site (listed winslowmaine.org is an old site; override added)
+me-town-winslow,budget,pass,https://winslow-me.gov/FY%2027-%20Approved%20Budget.pdf,,2026-11-29,NH,FY 2027 approved budget
+me-town-winslow,audit_online,pass,https://winslow-me.gov/departments/administration/municipal_budget/index.php,,2026-11-29,NH,"Financial statements FY2025 (final), FY2024 (labeled draft, with auditor's report) and FY2023 single audit package posted"
+me-town-winslow,minutes,pass,https://towncloud.io/go/winslow-me,,2026-11-29,NH,TownCloud meeting portal linked from the town site: council agenda 2026-11-19
+me-town-winslow,records_contact,fail,https://winslow-me.gov/,,2026-11-29,NH,No records request contact or form found
+me-plantation-moro,website,pass,https://www.pattenmaine.org/moro-plantation,,2026-11-29,NH,"Moro Plantation section of the Town of Patten site (override added, no site was listed)"
+me-plantation-moro,budget,fail,https://www.pattenmaine.org/_files/ugd/6a5fb0_f1cee89a61f54e0baa7c71aceed0c219.pdf,,2026-11-29,NH,2026 annual meeting document is a scan that can't be read; no results with amounts confirmed (waiting on a person to look)
+me-plantation-moro,audit_online,fail,https://www.pattenmaine.org/_files/ugd/6a5fb0_ae7efe8525734019adc2d9832bffcfd5.pdf,,2026-11-29,NH,"Moro town reports (FYE 2025, 2024) hold no audit; FY2025 (latest due) missing"
+me-plantation-moro,minutes,pass,https://www.pattenmaine.org/moro-meeting-agendas-and-minutes,,2026-11-29,NH,Board of assessors agendas through 2026-11-23
+me-plantation-moro,records_contact,fail,https://www.pattenmaine.org/moro-plantation,,2026-11-29,NH,No records request contact or form found
+me-town-wade,website,pass,https://www.washburnmaine.org/town-of-wade/,,2026-11-29,NH,"Town of Wade page on the Town of Washburn site (override added, no site was listed)"
+me-town-wade,budget,fail,https://www.washburnmaine.org/wp-content/uploads/2026/03/Town-of-Wade-Annual-Report.pdf,,2026-11-29,NH,"Annual report for FYE Jan 31, 2026 holds the warrant only; newest budget posted is 2024"
+me-town-wade,audit_online,fail,https://www.washburnmaine.org/wp-content/uploads/2025/03/Wade-Annual-Report-FYE-01.31.2025.pdf,,2026-11-29,NH,Only the FYE Jan 2024 audit is posted (in the 2024 annual report); FY2025 (latest due) missing
+me-town-wade,minutes,fail,https://www.washburnmaine.org/town-of-wade/,,2026-11-29,NH,No agendas or minutes posted
+me-town-wade,records_contact,fail,https://www.washburnmaine.org/town-of-wade/,,2026-11-29,NH,No records request contact or form found
+me-town-wesley,website,pass,https://sites.google.com/site/wesleyevents/wesley-community-events,,2026-11-29,NH,"Wesley town information site kept by the town clerk (override added, no site was listed)"
+me-town-wesley,budget,fail,https://sites.google.com/site/wesleyevents/wesley-community-events,,2026-11-29,NH,Tax commitment books only; no budget posted
+me-town-wesley,audit_online,fail,https://sites.google.com/site/wesleyevents/wesley-community-events,,2026-11-29,NH,No audits posted; FY2025 (latest due) missing
+me-town-wesley,minutes,fail,https://sites.google.com/site/wesleyevents/wesley-community-events,,2026-11-29,NH,Meeting schedule only; no agendas or minutes posted
+me-town-wesley,records_contact,fail,https://sites.google.com/site/wesleyevents/wesley-community-events,,2026-11-29,NH,Clerk contact listed for general business only; no records request contact or form
+me-town-whitneyville,website,pass,https://sites.google.com/site/whitneyvilleinfo/home,,2026-11-29,NH,"Whitneyville town information site (override added, no site was listed)"
+me-town-whitneyville,budget,fail,https://sites.google.com/site/whitneyvilleinfo/home,,2026-11-29,NH,No budget or town meeting documents posted
+me-town-whitneyville,audit_online,fail,https://sites.google.com/site/whitneyvilleinfo/home,,2026-11-29,NH,No audits posted; FY2025 (latest due) missing
+me-town-whitneyville,minutes,fail,https://sites.google.com/site/whitneyvilleinfo/home,,2026-11-29,NH,No agendas or minutes posted
+me-town-whitneyville,records_contact,fail,https://sites.google.com/site/whitneyvilleinfo/home,,2026-11-29,NH,No records request contact or form found
+me-town-stetson,website,pass,http://www.stetsonmaine.net/,,2026-11-29,NH,Town of Stetson official site (frames)
+me-town-stetson,budget,fail,http://www.stetsonmaine.net/townoff.html,,2026-11-29,NH,No budget or town meeting documents posted
+me-town-stetson,audit_online,fail,http://www.stetsonmaine.net/,,2026-11-29,NH,No audits or town reports posted; FY2025 (latest due) missing
+me-town-stetson,minutes,pass,http://www.stetsonmaine.net/selectmen.html,,2026-11-29,NH,"Select board agenda for November 18, 2026; minutes through February 11, 2026"
+me-town-stetson,records_contact,fail,http://www.stetsonmaine.net/forms.html,,2026-11-29,NH,No records request contact or form found
+me-town-gorham,website,pass,https://www.gorhammaine.gov/,,2026-11-29,NH,Town of Gorham official site (behind a Cloudflare check that a normal browser passes; graded in the browser)
+me-town-gorham,budget,pass,https://www.gorhammaine.gov/town-manager/files/final-approved-fy-2026-27-municipal-budget,,2026-11-29,NH,Final approved FY 2026-27 municipal budget
+me-town-gorham,audit_online,pass,https://www.gorhammaine.gov/finance-department/pages/annual-comprehensive-financial-reports,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+me-town-gorham,minutes,pass,https://www.gorhammaine.gov/sites/g/files/vyhlif4456/f/agendas/2026-10-05_planning_board_minutes_-_draft.pdf,,2026-11-29,NH,Planning board minutes dated 2026-10-05; agendas through November 2026
+me-town-gorham,records_contact,pass,https://www.gorham-me.org/home/webforms/freedom-access-act-request,,2026-11-29,NH,Freedom of Access Act request web form
+me-town-readfield,website,pass,https://www.readfieldmaine.gov/,,2026-11-29,NH,Town of Readfield official site (behind a Cloudflare check; graded in the browser)
+me-town-readfield,budget,pass,https://www.readfieldmaine.gov/sites/g/files/vyhlif3716/f/pages/2026-06-09_town_meeting_clerk_attested_copy_of_results.pdf,,2026-11-29,NH,"June 9, 2026 town meeting clerk-attested results, with the attested 2026 warrant and attachments (amounts) on the same page"
+me-town-readfield,audit_online,pass,https://www.readfieldmaine.gov/finance-budget/pages/annual-audit-reports,,2026-11-29,NH,"Annual Audit Reports page: FY2025, FY2024 and FY2023"
+me-town-readfield,minutes,pass,https://www.readfieldmaine.gov/select-board/agenda/november-16-2026-select-board-meeting,,2026-11-29,NH,Select board agenda dated 2026-11-16
+me-town-readfield,records_contact,pass,https://www.readfieldmaine.gov/freedom-access,,2026-11-29,NH,Freedom of Access page with the FOAA policy; requests go to the Clerk/Registrar/FOAA office
+me-town-lebanon,website,pass,https://www.lebanon-me.org/,,2026-11-29,NH,Town of Lebanon official site (behind a Cloudflare check; graded in the browser)
+me-town-lebanon,budget,fail,https://www.lebanon-me.org/annual-town-meeting-information,,2026-11-29,NH,"Annual Town Meeting Information page requires a login (""Access denied""); no FY2026-27 budget or results posted publicly"
+me-town-lebanon,audit_online,fail,https://www.lebanon-me.org/treasurer/pages/auditor,,2026-11-29,NH,Auditor page gives contact info only; newest town report posted is 2016/2017; FY2025 (latest due) missing
+me-town-lebanon,minutes,pass,https://www.lebanon-me.org/planning-board/minutes/planning-board-meetingpublic-hearing-minutes-10192026,,2026-11-29,NH,Planning board minutes dated 2026-10-19
+me-town-lebanon,records_contact,pass,https://www.lebanon-me.org/right-know-requests/files/right-know-request-form,,2026-11-29,NH,Right to Know request form
+me-town-machias,website,pass,https://www.machiasme.gov/,,2026-11-29,NH,Town of Machias official site (behind a Cloudflare check; graded in the browser)
+me-town-machias,budget,fail,https://www.machiasme.gov/wp-content/uploads/AnnualTwnMtg0609and062326-07072026152704.pdf,,2026-11-29,NH,June 2026 annual town meeting minutes are a scan that can't be read (waiting on a person to look)
+me-town-machias,audit_online,fail,https://www.machiasme.gov/wp-content/uploads/2026-2027-Town-of-Machias-Town-Report-2.pdf,,2026-11-29,NH,Town reports say the auditor's report is available on request from the Finance Director; no audit posted; FY2025 (latest due) missing
+me-town-machias,minutes,pass,https://www.machiasme.gov/boards-committees/boards-selectmen/2026-meetings-agenda-minutes/,,2026-11-29,NH,Select board agenda dated 2026-12-02; minutes through 2026-09-21
+me-town-machias,records_contact,fail,https://www.machiasme.gov/,,2026-11-29,NH,No records request contact or form found
+me-town-pittsfield,website,pass,https://www.pittsfieldmaine.gov/,,2026-11-29,NH,Town of Pittsfield official site (behind a Cloudflare check; graded in the browser)
+me-town-pittsfield,budget,fail,https://www.pittsfieldmaine.gov/media/5506,,2026-11-29,NH,"Finance page posts an FY 2027 budget summary, expense and revenue budget, not marked adopted (FY25-26 has a ""Final"" summary); adoption not confirmed (waiting on a person to look)"
+me-town-pittsfield,audit_online,fail,https://www.pittsfieldmaine.gov/finance,,2026-11-29,NH,No audits on the site; FY2024 (latest due) missing
+me-town-pittsfield,minutes,pass,https://www.pittsfieldmaine.gov/meetings/recent,,2026-11-29,NH,"Recent meetings list through November 18, 2026"
+me-town-pittsfield,records_contact,fail,https://www.pittsfieldmaine.gov/town-clerk/page/vital-records-request-form,,2026-11-29,NH,Vital records request form only; no public records contact
+me-town-belgrade,website,pass,https://www.belgrademaine.gov/,,2026-11-29,NH,Town of Belgrade official site (listed townofbelgrade.com redirects here; behind a Cloudflare check; graded in the browser)
+me-town-belgrade,budget,fail,https://www.belgrademaine.gov/town-clerk/files/06-13-2026-town-meeting-minutes,,2026-11-29,NH,"June 13, 2026 town meeting minutes are posted but could not be opened by script to confirm amounts (waiting on a person to look)"
+me-town-belgrade,audit_online,pass,https://www.belgrademaine.gov/sites/g/files/vyhlif2791/f/uploads/2024_audit.pdf,,2026-11-29,NH,"Audits for 2025, 2024 and 2023 posted"
+me-town-belgrade,minutes,pass,https://www.belgrademaine.gov/sites/g/files/vyhlif2791/f/events/2026.11.24_-_budget_committee_meeting_agenda_for_meeting_on_11.24.26.pdf,,2026-11-29,NH,Budget committee agenda dated 2026-11-24
+me-town-belgrade,records_contact,fail,https://www.belgrademaine.gov/,,2026-11-29,NH,No records request contact or form found
+me-town-bowdoinham,website,pass,https://www.bowdoinham.com/,,2026-11-29,NH,Town of Bowdoinham official site (behind a Cloudflare check; graded in the browser)
+me-town-bowdoinham,budget,fail,https://www.bowdoinham.com/sites/default/files/meeting/Town%20of%20Bowdoinham_20260526_154029.pdf,,2026-11-29,NH,FY26-27 municipal budget message (proposed) only; 2026 town meeting page has no results
+me-town-bowdoinham,audit_online,fail,https://www.bowdoinham.com/sites/default/files/town-document/2026%20Bowdoinham%20Annual%20Report.pdf,,2026-11-29,NH,Newest standalone audit posted is FY2019; annual reports 2024 to 2026 could not be opened by script to check for audits (waiting on a person to look)
+me-town-bowdoinham,minutes,pass,https://www.bowdoinham.com/sites/default/files/meeting/03-25-2026_THC_Meeting-Minutes.pdf,,2026-11-29,NH,Town hall committee minutes dated 2026-03-25
+me-town-bowdoinham,records_contact,fail,https://www.bowdoinham.com/,,2026-11-29,NH,No records request contact or form found
+me-town-crystal,website,pass,https://www.islandfallsme.us/crystal-town-reports,,2026-11-29,NH,Town of Crystal pages on the Town of Island Falls site (listed crystalme.com is unrelated; override added)
+me-town-crystal,budget,fail,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/ANNUAL_TOWN_MEETING_3.23.2026.pdf,,2026-11-29,NH,"March 23, 2026 annual town meeting minutes are a scan that can't be read (waiting on a person to look)"
+me-town-crystal,audit_online,partial,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/2025_Town_of_Crystal_Annual_Report.pdf,,2026-11-29,NH,"2025 annual report carries audited statements for the year ended Dec 31, 2025 (newer than the latest due FY2024); no earlier reports posted, so FY2023 and FY2022 missing"
+me-town-crystal,minutes,pass,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/9.24.26.pdf,,2026-11-29,NH,Crystal board minutes dated 2026-09-24
+me-town-crystal,records_contact,fail,https://www.islandfallsme.us/crystal-town-reports,,2026-11-29,NH,No records request contact or form found
+me-town-hersey,website,pass,https://www.pattenmaine.org/hersey,,2026-11-29,NH,"Town of Hersey section of the Town of Patten site (override added, no site was listed)"
+me-town-hersey,budget,fail,https://www.pattenmaine.org/hersey-meeting-agendas-and-mi,,2026-11-29,NH,Town meeting document is a scan that can't be read; no adopted FY2026-27 budget confirmed (waiting on a person to look)
+me-town-hersey,audit_online,fail,https://www.pattenmaine.org/_files/ugd/6a5fb0_509252ef0b01443989e11fab1d7590b0.pdf,,2026-11-29,NH,Newest Hersey audited financial statements posted are older (2023); FY2025 (latest due) missing
+me-town-hersey,minutes,pass,https://www.pattenmaine.org/hersey-meeting-agendas-and-mi,,2026-11-29,NH,Select board minutes dated 2026-08-05; agendas through 2026-06-24
+me-town-hersey,records_contact,fail,https://www.pattenmaine.org/hersey,,2026-11-29,NH,No records request contact or form found
+me-town-corinth,website,pass,https://www.townofcorinth.com/,,2026-11-29,NH,Town of Corinth official site (behind a Cloudflare check; graded in the browser)
+me-town-corinth,budget,fail,https://www.townofcorinth.com/media/3106,,2026-11-29,NH,Newest town report is 2024-2025; no 2026 town meeting results or adopted 2026 budget found
+me-town-corinth,audit_online,pass,https://www.townofcorinth.com/media/3666,,2026-11-29,NH,"FY2024, FY2023 and FY2022 audit reports posted"
+me-town-corinth,minutes,pass,https://www.townofcorinth.com/meetings/recent,,2026-11-29,NH,"Recent meetings list through November 24, 2026"
+me-town-corinth,records_contact,fail,https://www.townofcorinth.com/,,2026-11-29,NH,No records request contact or form found
+me-town-milo,website,pass,https://www.milomaine.org/,,2026-11-29,NH,Town of Milo official site (behind a Cloudflare check; graded in the browser)
+me-town-milo,budget,fail,https://www.milomaine.org/budget-committee,,2026-11-29,NH,No budget or town meeting documents found on the site
+me-town-milo,audit_online,fail,https://www.milomaine.org/,,2026-11-29,NH,No audits or town reports found on the site; FY2024 (latest due) missing
+me-town-milo,minutes,pass,https://www.milomaine.org/meetings/recent,,2026-11-29,NH,"Recent meetings list through November 18, 2026"
+me-town-milo,records_contact,fail,https://www.milomaine.org/town-clerk-tax-collector,,2026-11-29,NH,No records request contact or form found
+me-town-sebago,website,pass,https://www.townofsebago.org/,,2026-11-29,NH,Town of Sebago official site (behind a Cloudflare check; graded in the browser)
+me-town-sebago,budget,fail,https://www.townofsebago.org/board-selectmen-assessors-overseer-poor/pages/annual-reports,,2026-11-29,NH,Newest annual report is 2022-2023; no 2026 town meeting results or adopted FY2026-27 budget found
+me-town-sebago,audit_online,fail,https://www.townofsebago.org/board-selectmen-assessors-overseer-poor/pages/audits,,2026-11-29,NH,Audits page stops at 2021; FY2025 (latest due) missing
+me-town-sebago,minutes,pass,https://www.townofsebago.org/node/10/minutes/2026,,2026-11-29,NH,"Select board minutes dated October 20, 2026"
+me-town-sebago,records_contact,fail,https://www.townofsebago.org/town-clerk-tax-collector,,2026-11-29,NH,No records request contact or form found
+me-town-poland,website,pass,https://www.polandtownoffice.org/,,2026-11-29,NH,"Town of Poland official site (listed townofpoland.com no longer resolves; override added; behind a Cloudflare check, graded in the browser)"
+me-town-poland,budget,fail,https://www.polandtownoffice.org/budget-committee,,2026-11-29,NH,Budget Committee page links only the FY 25 municipal budget; no 2026 town meeting results or adopted FY2026-27 budget found
+me-town-poland,audit_online,pass,https://www.polandtownoffice.org/finance/pages/audited-financial-statements,,2026-11-29,NH,"Audited financial statements for 2025, 2024 and 2023 posted"
+me-town-poland,minutes,pass,https://www.polandtownoffice.org/board-selectpersons/agenda/board-selectpersons-meeting-agenda-11172026,,2026-11-29,NH,Board of Selectpersons agenda dated 2026-11-17
+me-town-poland,records_contact,fail,https://www.polandtownoffice.org/town-clerk,,2026-11-29,NH,No records request contact or form found
+me-town-frye-island,website,pass,https://www.fryeislandtown.org/,,2026-11-29,NH,Town of Frye Island official site (behind a Cloudflare check; graded in the browser; documents in linked Google Drive folders)
+me-town-frye-island,budget,pass,https://drive.google.com/file/d/1z2fVRTxp6u5NIuDlHrEhtADx090CsiHy/view,,2026-11-29,NH,"2026 budget final approved (Oct 2025), with the Oct 11, 2025 town meeting minutes, in the 2025-10-11 Town Meeting folder linked from Public Documents"
+me-town-frye-island,audit_online,fail,https://www.fryeislandtown.org/public-documents,,2026-11-29,NH,Financial Reports folders hold monthly financial reports only; no audit found; FY2024 (latest due) missing
+me-town-frye-island,minutes,pass,https://www.fryeislandtown.org/meetings/recent,,2026-11-29,NH,"Recent meetings list through November 18, 2026"
+me-town-frye-island,records_contact,fail,https://www.fryeislandtown.org/town-office-clerk,,2026-11-29,NH,No records request contact or form found
+me-town-manchester,website,pass,https://www.manchesterme.org/,,2026-11-29,NH,"Town of Manchester official site (listed manchester.govoffice2.com has a broken certificate; behind a Cloudflare check, graded in the browser)"
+me-town-manchester,budget,fail,https://www.manchesterme.org/node/1526,,2026-11-29,NH,No 2026 town meeting results or adopted FY2026-27 budget found
+me-town-manchester,audit_online,fail,https://www.manchesterme.org/media/4556,,2026-11-29,NH,Town reports 2023 to 2025 posted but could not be opened by script to check for audits; no standalone audits (waiting on a person to look)
+me-town-manchester,minutes,pass,https://www.manchesterme.org/meetings/recent,,2026-11-29,NH,"Recent meetings list through November 24, 2026"
+me-town-manchester,records_contact,fail,https://www.manchesterme.org/Town-Clerk,,2026-11-29,NH,No records request contact or form found
+me-city-bath,website,pass,https://www.cityofbathmaine.gov/,,2026-11-29,NH,City of Bath official site (listed cityofbath.com is now a domain for sale; override added)
+me-city-bath,budget,pass,https://city-bath-me-cleardoc.cleargov.com/24554/966858/d,,2026-11-29,NH,FY2027 Approved Budget (ClearGov document linked from the City Budgets page)
+me-city-bath,audit_online,pass,https://www.cityofbathmaine.gov/Departments/Finance/Financial-Statements,,2026-11-29,NH,"Financial statements for 2025, 2024 and 2023 posted"
+me-city-bath,minutes,pass,https://www.cityofbathmaine.gov/files/assets/bath/v/1/council-boards/documents/bpt/bpt-meeting-agenda-11-18-26-2.pdf,,2026-11-29,NH,Board agenda dated 2026-11-18
+me-city-bath,records_contact,pass,https://www.cityofbathmaine.gov/Departments/City-Manager/Freedom-of-Access-Act,,2026-11-29,NH,"Freedom of Access Act page names the Executive Assistant to the City Manager for records requests, with phone and email"
+me-county-kennebec,website,pass,https://kennebec.gov/,,2026-11-29,NH,Kennebec County official site (listed kennebeccounty-me.gov no longer resolves; override added)
+me-county-kennebec,budget,pass,https://www.kennebec.gov/documents/financial/budget-reports/FY2027Budget.pdf,,2026-11-29,NH,Fiscal Year 2027 adopted budget
+me-county-kennebec,audit_online,pass,https://kennebec.gov/documents/financial/audits/kennebec/FY25-KennebecCounty-Audit.pdf,,2026-11-29,NH,"County audits FY2025, FY2024 and FY2023 posted"
+me-county-kennebec,minutes,pass,https://kennebec.gov/documents/commissioners/minutes/2026-11-03-Minutes.pdf,,2026-11-29,NH,Commissioners minutes dated 2026-11-03; agenda 2026-11-17
+me-county-kennebec,records_contact,pass,https://kennebec.gov/,,2026-11-29,NH,Homepage links an email address for Freedom of Information (FOAA) requests
+me-county-lincoln,website,pass,https://www.lincolncountymaine.me/,,2026-11-29,NH,Lincoln County official site (listed co.lincoln.me.us no longer loads; override added)
+me-county-lincoln,budget,pass,https://www.lincolncountymaine.me/_files/ugd/5ad6c7_c1d3b027d7704debba993305d5376f8f.pdf,,2026-11-29,NH,2026 county budget posted on the Finance page
+me-county-lincoln,audit_online,pass,https://www.lincolncountymaine.me/finance,,2026-11-29,NH,"Finance page posts audits labeled 2025, 2024 and 2023"
+me-county-lincoln,minutes,pass,https://www.lincolncountymaine.me/_files/ugd/5ad6c7_169986a4b7cc4a0899ece8ef11e43edd.pdf,,2026-11-29,NH,Commissioners minutes dated 2026-11-03; agenda 2026-11-17
+me-county-lincoln,records_contact,fail,https://www.lincolncountymaine.me/,,2026-11-29,NH,No records request contact or form found
+me-county-washington,website,pass,https://washingtoncountymaine.com/,,2026-11-29,NH,Washington County official site (now loads; override added)
+me-county-washington,budget,pass,https://washingtoncountymaine.com/images/2026-budget-final/,,2026-11-29,NH,2026 budget final
+me-county-washington,audit_online,fail,https://washingtoncountymaine.com/wp-content/uploads/2021-Audit-Washington-County.pdf,,2026-11-29,NH,Newest county audit posted is 2021; FY2024 (latest due) missing
+me-county-washington,minutes,pass,https://washingtoncountymaine.com/images/bac-meeting-minutes-10-20-2026/,,2026-11-29,NH,Budget advisory committee minutes dated 2026-10-20; special meeting agenda 2026-11-23
+me-county-washington,records_contact,fail,https://washingtoncountymaine.com/,,2026-11-29,NH,No records request contact or form found
+me-town-sabattus,website,pass,https://sabattus.org/,,2026-11-29,NH,Town of Sabattus official site (listed www.sabattus.org no longer resolves; override added)
+me-town-sabattus,budget,fail,https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,,2026-11-29,NH,"June 4, 2026 town meeting minutes are a scan that can't be read; FY27 budget sheets are the proposed version (waiting on a person to look)"
+me-town-sabattus,audit_online,pass,https://sabattus.org/financial-audits/,,2026-11-29,NH,"Financial audits FY25, FY24 and FY23 posted"
+me-town-sabattus,minutes,pass,https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,,2026-11-29,NH,Town meeting minutes dated 2026-06-04
+me-town-sabattus,records_contact,fail,https://sabattus.org/,,2026-11-29,NH,No records request contact or form found
+me-town-mechanic-falls,website,pass,https://mechanicfalls.org/,,2026-11-29,NH,Town of Mechanic Falls official site (listed mechanicfalls.govoffice.com has a broken certificate; override added)
+me-town-mechanic-falls,budget,fail,https://mechanicfalls.org/government/boards___committees/budget_committee.php,,2026-11-29,NH,Newest budget vote record posted is FY '25; no adopted FY2026-27 budget found
+me-town-mechanic-falls,audit_online,pass,https://mechanicfalls.org/residents/town_audits.php,,2026-11-29,NH,"Town audits FY '25, FY '24 and FY '23 posted"
+me-town-mechanic-falls,minutes,pass,https://mechanicfalls.org/PB%20Packet%2011-4-2026%201.pdf,,2026-11-29,NH,Planning board agenda dated 2026-11-04
+me-town-mechanic-falls,records_contact,pass,https://mechanicfalls.org/FOAA%20Request%20Form%205%2014%2026.pdf,,2026-11-29,NH,FOAA request form linked from the homepage
+me-town-norridgewock,website,pass,https://www.norridgewock.gov/,,2026-11-29,NH,Town of Norridgewock official site (listed townofnorridgewock.com no longer resolves; override added)
+me-town-norridgewock,budget,fail,https://www.norridgewock.gov/1264/Elections-Voting,,2026-11-29,NH,No 2026 annual town meeting results or adopted 2026 budget found (only the October 2026 special town meeting and a 2027 town meeting page)
+me-town-norridgewock,audit_online,pass,https://www.norridgewock.gov/DocumentCenter/View/1565/Annual-Town-Report-for-Year-Ending-December-31-2025,,2026-11-29,NH,"Annual town reports for 2025, 2024 and 2023 carry the auditor's report and statements"
+me-town-norridgewock,minutes,pass,https://www.norridgewock.gov/AgendaCenter/ViewFile/Agenda/_11182026-178,,2026-11-29,NH,Select board agenda dated 2026-11-18
+me-town-norridgewock,records_contact,fail,https://www.norridgewock.gov/1261/Vital-Records,,2026-11-29,NH,Vital records page only; no public records contact
+me-town-amherst,website,pass,https://www.amherstme.com/,,2026-11-29,NH,Town of Amherst official site (listed amherstmaine.org no longer resolves; override added)
+me-town-amherst,budget,fail,https://www.amherstme.com/documents,,2026-11-29,NH,Newest annual meeting results posted are 2024; no FY2026-27 budget
+me-town-amherst,audit_online,fail,https://www.amherstme.com/_files/ugd/55e677_5b1a23ff58934cbfb17269aea3464f4a.pdf,,2026-11-29,NH,Town reports list audit fees but hold no audit; FY2025 (latest due) missing
+me-town-amherst,minutes,fail,https://www.amherstme.com/general-5,,2026-11-29,NH,"Newest minutes file is FY 2025 (ending June 2025), over 12 months old"
+me-town-amherst,records_contact,fail,https://www.amherstme.com/town-of-amherst-foaa-policy,,2026-11-29,NH,"FOAA policy explains how requests are handled but names no officer, request email or form"
+me-town-newburgh,website,pass,https://www.townofnewburghmaine.com/,,2026-11-29,NH,Town of Newburgh official site (listed newburghmaine.com redirects to a domain seller; override added)
+me-town-newburgh,budget,fail,https://www.townofnewburghmaine.com/_files/ugd/28245a_23886b7983924a4b8a55a77a018ccf00.pdf,,2026-11-29,NH,2026-2027 town report is a scan that can't be read; no results found (waiting on a person to look)
+me-town-newburgh,audit_online,fail,https://www.townofnewburghmaine.com/town-reports,,2026-11-29,NH,Town reports are scans that can't be read; FY2025 (latest due) not confirmed (waiting on a person to look)
+me-town-newburgh,minutes,pass,https://www.townofnewburghmaine.com/news/2026-select-board-meeting-minutes,,2026-11-29,NH,2026 select board meeting minutes page
+me-town-newburgh,records_contact,fail,https://www.townofnewburghmaine.com/,,2026-11-29,NH,No records request contact or form found
+me-town-stoneham,website,pass,https://stoneham-maine.com/default.html,,2026-11-29,NH,Town of Stoneham official site (listed stonehammaine.com is empty; override added)
+me-town-stoneham,budget,fail,https://stoneham-maine.com/default.html,,2026-11-29,NH,No budget or town meeting documents found
+me-town-stoneham,audit_online,fail,https://stoneham-maine.com/default.html,,2026-11-29,NH,No audits found; FY2024 (latest due) missing
+me-town-stoneham,minutes,pass,https://stoneham-maine.com/Board%20Minutes%20-%207-8-2026.pdf,,2026-11-29,NH,Board minutes dated 2026-07-08
+me-town-stoneham,records_contact,fail,https://stoneham-maine.com/default.html,,2026-11-29,NH,No records request contact or form found
+me-town-strong,website,pass,https://strong-maine.com/,,2026-11-29,NH,Town of Strong official site (listed strongme.org is an unrelated business; override added)
+me-town-strong,budget,fail,https://strong-maine.com/read-the-2026-town-meeting-minutes-below/,,2026-11-29,NH,2026 town meeting minutes page shows no readable text and the 2026 warrant file is a scan (waiting on a person to look)
+me-town-strong,audit_online,fail,https://strong-maine.com/wp-content/uploads/2026/04/Strong-Town-Report-2025.pdf,,2026-11-29,NH,2025 town report lists audit costs but holds no audit; FY2024 (latest due) missing
+me-town-strong,minutes,pass,https://strong-maine.com/wp-content/uploads/2026/11/Select-Board-Meeting-Minutes-10.27.2026.docx,,2026-11-29,NH,Select board minutes dated 2026-10-27; agenda 2026-11-10
+me-town-strong,records_contact,fail,https://strong-maine.com/,,2026-11-29,NH,No records request contact or form found
+me-town-great-pond,website,pass,https://townofgreatpond.wixsite.com/gpredesign,,2026-11-29,NH,Town of Great Pond site (Wix; listed townofgreatpond.org no longer resolves; override added)
+me-town-great-pond,budget,fail,https://townofgreatpond.wixsite.com/gpredesign,,2026-11-29,NH,No budget or town meeting documents posted
+me-town-great-pond,audit_online,fail,https://06d2f410-a101-41f3-b800-b17e94a892ce.filesusr.com/ugd/50253a_8da466d1085b4dc4ae9eb7510d8ab3c6.pdf,,2026-11-29,NH,Only the 2024-2025 town report is posted and it could not be read as text; no audit confirmed; FY2025 (latest due) not confirmed (waiting on a person to look)
+me-town-great-pond,minutes,fail,https://townofgreatpond.wixsite.com/gpredesign,,2026-11-29,NH,No agendas or minutes posted
+me-town-great-pond,records_contact,fail,https://townofgreatpond.wixsite.com/gpredesign,,2026-11-29,NH,No records request contact or form found
+me-town-orient,website,pass,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,Town of Orient information page on the Town of Weston site (listed orientmaine.org is empty; override added)
+me-town-orient,budget,fail,https://townofwestonnet.ipower.com/wp-content/uploads/2025/06/Orient-Town-Report-2025-pt1-.pdf,,2026-11-29,NH,Orient 2025 town report files are scans that can't be read; no 2026 results found (waiting on a person to look)
+me-town-orient,audit_online,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No Orient audit found as text; 2025 town report is a scan; FY2025 (latest due) not confirmed (waiting on a person to look)
+me-town-orient,minutes,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No agendas or minutes posted for Orient
+me-town-orient,records_contact,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No records request contact or form found
+me-town-isle-au-haut,website,pass,https://www.isleauhautmaine.us/,,2026-11-29,NH,"Town of Isle au Haut official site (override added, no site was listed)"
+me-town-isle-au-haut,budget,fail,https://www.isleauhautmaine.us/wp-content/uploads/2026/04/Town-Report.pdf,,2026-11-29,NH,2025 town report (April 2026) holds the town meeting warrant only; no results or adopted budget posted
+me-town-isle-au-haut,audit_online,fail,https://www.isleauhautmaine.us/public-records-and-documents/,,2026-11-29,NH,Town reports hold no audit; no audits on the site; FY2025 (latest due) missing
+me-town-isle-au-haut,minutes,pass,https://www.isleauhautmaine.us/wp-content/uploads/2026/11/Minutes-10.28.26.pdf,,2026-11-29,NH,Select board minutes dated 2026-10-28
+me-town-isle-au-haut,records_contact,fail,https://www.isleauhautmaine.us/public-records-and-documents/,,2026-11-29,NH,Public records page lists town reports only; no records request contact or form
+me-town-talmadge,website,pass,https://talmadge.me/,,2026-11-29,NH,"Town of Talmadge site (contact page only; override added, no site was listed)"
+me-town-talmadge,budget,fail,https://talmadge.me/,,2026-11-29,NH,Site has contact details only; no budget posted
+me-town-talmadge,audit_online,fail,https://talmadge.me/,,2026-11-29,NH,No audits posted; FY2025 (latest due) missing
+me-town-talmadge,minutes,fail,https://talmadge.me/,,2026-11-29,NH,No agendas or minutes posted
+me-town-talmadge,records_contact,fail,https://talmadge.me/,,2026-11-29,NH,General town email only; no records request contact or form
+me-town-abbot,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-abbot,budget,fail,,,2026-11-29,NH,No town website
+me-town-abbot,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-abbot,minutes,fail,,,2026-11-29,NH,No town website
+me-town-abbot,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-allagash,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-allagash,budget,fail,,,2026-11-29,NH,No town website
+me-town-allagash,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-allagash,minutes,fail,,,2026-11-29,NH,No town website
+me-town-allagash,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-aurora,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-aurora,budget,fail,,,2026-11-29,NH,No town website
+me-town-aurora,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-aurora,minutes,fail,,,2026-11-29,NH,No town website
+me-town-aurora,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-avon,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-avon,budget,fail,,,2026-11-29,NH,No town website
+me-town-avon,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-avon,minutes,fail,,,2026-11-29,NH,No town website
+me-town-avon,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-beals,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-beals,budget,fail,,,2026-11-29,NH,No town website
+me-town-beals,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-beals,minutes,fail,,,2026-11-29,NH,No town website
+me-town-beals,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-blaine,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-blaine,budget,fail,,,2026-11-29,NH,No town website
+me-town-blaine,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-blaine,minutes,fail,,,2026-11-29,NH,No town website
+me-town-blaine,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-bridgewater,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-bridgewater,budget,fail,,,2026-11-29,NH,No town website
+me-town-bridgewater,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-bridgewater,minutes,fail,,,2026-11-29,NH,No town website
+me-town-bridgewater,records_contact,fail,,,2026-11-29,NH,No town website
+me-village-bustins-island-village-corporation,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-village-bustins-island-village-corporation,budget,fail,,,2026-11-29,NH,No town website
+me-village-bustins-island-village-corporation,audit_online,fail,,,2026-11-29,NH,No town website
+me-village-bustins-island-village-corporation,minutes,fail,,,2026-11-29,NH,No town website
+me-village-bustins-island-village-corporation,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-byron,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-byron,budget,fail,,,2026-11-29,NH,No town website
+me-town-byron,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-byron,minutes,fail,,,2026-11-29,NH,No town website
+me-town-byron,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-carroll,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-carroll,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-carroll,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-carroll,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-carroll,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-caswell,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-caswell,budget,fail,,,2026-11-29,NH,No town website
+me-town-caswell,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-caswell,minutes,fail,,,2026-11-29,NH,No town website
+me-town-caswell,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-columbia,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-columbia,budget,fail,,,2026-11-29,NH,No town website
+me-town-columbia,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-columbia,minutes,fail,,,2026-11-29,NH,No town website
+me-town-columbia,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-coplin,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-coplin,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-coplin,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-coplin,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-coplin,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-cornville,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-cornville,budget,fail,,,2026-11-29,NH,No town website
+me-town-cornville,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-cornville,minutes,fail,,,2026-11-29,NH,No town website
+me-town-cornville,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-crawford,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-crawford,budget,fail,,,2026-11-29,NH,No town website
+me-town-crawford,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-crawford,minutes,fail,,,2026-11-29,NH,No town website
+me-town-crawford,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-cyr,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-cyr,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-cyr,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-cyr,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-cyr,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-deblois,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-deblois,budget,fail,,,2026-11-29,NH,No town website
+me-town-deblois,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-deblois,minutes,fail,,,2026-11-29,NH,No town website
+me-town-deblois,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-dennistown,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-dennistown,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-dennistown,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-dennistown,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-dennistown,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-dennysville,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-dennysville,budget,fail,,,2026-11-29,NH,No town website
+me-town-dennysville,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-dennysville,minutes,fail,,,2026-11-29,NH,No town website
+me-town-dennysville,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-dyer-brook,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-dyer-brook,budget,fail,,,2026-11-29,NH,No town website
+me-town-dyer-brook,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-dyer-brook,minutes,fail,,,2026-11-29,NH,No town website
+me-town-dyer-brook,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-east-machias,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-east-machias,budget,fail,,,2026-11-29,NH,No town website
+me-town-east-machias,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-east-machias,minutes,fail,,,2026-11-29,NH,No town website
+me-town-east-machias,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-garfield,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-garfield,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-garfield,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-garfield,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-garfield,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-gilead,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-gilead,budget,fail,,,2026-11-29,NH,No town website
+me-town-gilead,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-gilead,minutes,fail,,,2026-11-29,NH,No town website
+me-town-gilead,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-glenwood,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-glenwood,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-glenwood,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-glenwood,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-glenwood,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-grand-lake-stream,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-grand-lake-stream,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-grand-lake-stream,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-grand-lake-stream,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-grand-lake-stream,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-hamlin,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-hamlin,budget,fail,,,2026-11-29,NH,No town website
+me-town-hamlin,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-hamlin,minutes,fail,,,2026-11-29,NH,No town website
+me-town-hamlin,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-hammond,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-hammond,budget,fail,,,2026-11-29,NH,No town website
+me-town-hammond,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-hammond,minutes,fail,,,2026-11-29,NH,No town website
+me-town-hammond,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-harmony,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-harmony,budget,fail,,,2026-11-29,NH,No town website
+me-town-harmony,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-harmony,minutes,fail,,,2026-11-29,NH,No town website
+me-town-harmony,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-hodgdon,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-hodgdon,budget,fail,,,2026-11-29,NH,No town website
+me-town-hodgdon,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-hodgdon,minutes,fail,,,2026-11-29,NH,No town website
+me-town-hodgdon,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-jonesboro,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-jonesboro,budget,fail,,,2026-11-29,NH,No town website
+me-town-jonesboro,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-jonesboro,minutes,fail,,,2026-11-29,NH,No town website
+me-town-jonesboro,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-lake-view,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-lake-view,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-lake-view,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-lake-view,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-lake-view,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-lakeville,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-lakeville,budget,fail,,,2026-11-29,NH,No town website
+me-town-lakeville,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-lakeville,minutes,fail,,,2026-11-29,NH,No town website
+me-town-lakeville,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-lee,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-lee,budget,fail,,,2026-11-29,NH,No town website
+me-town-lee,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-lee,minutes,fail,,,2026-11-29,NH,No town website
+me-town-lee,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-lincoln,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-lincoln,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-lincoln,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-lincoln,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-lincoln,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-littleton,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-littleton,budget,fail,,,2026-11-29,NH,No town website
+me-town-littleton,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-littleton,minutes,fail,,,2026-11-29,NH,No town website
+me-town-littleton,records_contact,fail,,,2026-11-29,NH,No town website
+me-village-lucerne-in-maine-village-corporation,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-village-lucerne-in-maine-village-corporation,budget,fail,,,2026-11-29,NH,No town website
+me-village-lucerne-in-maine-village-corporation,audit_online,fail,,,2026-11-29,NH,No town website
+me-village-lucerne-in-maine-village-corporation,minutes,fail,,,2026-11-29,NH,No town website
+me-village-lucerne-in-maine-village-corporation,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-ludlow,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-ludlow,budget,fail,,,2026-11-29,NH,No town website
+me-town-ludlow,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-ludlow,minutes,fail,,,2026-11-29,NH,No town website
+me-town-ludlow,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-macwahoc,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-macwahoc,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-macwahoc,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-macwahoc,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-macwahoc,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-masardis,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-masardis,budget,fail,,,2026-11-29,NH,No town website
+me-town-masardis,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-masardis,minutes,fail,,,2026-11-29,NH,No town website
+me-town-masardis,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-matinicus-isle,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-matinicus-isle,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-matinicus-isle,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-matinicus-isle,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-matinicus-isle,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-mattawamkeag,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-mattawamkeag,budget,fail,,,2026-11-29,NH,No town website
+me-town-mattawamkeag,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-mattawamkeag,minutes,fail,,,2026-11-29,NH,No town website
+me-town-mattawamkeag,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-maxfield,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-maxfield,budget,fail,,,2026-11-29,NH,No town website
+me-town-maxfield,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-maxfield,minutes,fail,,,2026-11-29,NH,No town website
+me-town-maxfield,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-meddybemps,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-meddybemps,budget,fail,,,2026-11-29,NH,No town website
+me-town-meddybemps,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-meddybemps,minutes,fail,,,2026-11-29,NH,No town website
+me-town-meddybemps,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-medford,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-medford,budget,fail,,,2026-11-29,NH,No town website
+me-town-medford,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-medford,minutes,fail,,,2026-11-29,NH,No town website
+me-town-medford,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-monticello,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-monticello,budget,fail,,,2026-11-29,NH,No town website
+me-town-monticello,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-monticello,minutes,fail,,,2026-11-29,NH,No town website
+me-town-monticello,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-moose-river,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-moose-river,budget,fail,,,2026-11-29,NH,No town website
+me-town-moose-river,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-moose-river,minutes,fail,,,2026-11-29,NH,No town website
+me-town-moose-river,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-mount-chase,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-mount-chase,budget,fail,,,2026-11-29,NH,No town website
+me-town-mount-chase,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-mount-chase,minutes,fail,,,2026-11-29,NH,No town website
+me-town-mount-chase,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-nashville,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-nashville,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-nashville,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-nashville,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-nashville,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-new-canada,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-new-canada,budget,fail,,,2026-11-29,NH,No town website
+me-town-new-canada,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-new-canada,minutes,fail,,,2026-11-29,NH,No town website
+me-town-new-canada,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-new-limerick,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-new-limerick,budget,fail,,,2026-11-29,NH,No town website
+me-town-new-limerick,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-new-limerick,minutes,fail,,,2026-11-29,NH,No town website
+me-town-new-limerick,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-new-sweden,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-new-sweden,budget,fail,,,2026-11-29,NH,No town website
+me-town-new-sweden,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-new-sweden,minutes,fail,,,2026-11-29,NH,No town website
+me-town-new-sweden,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-perham,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-perham,budget,fail,,,2026-11-29,NH,No town website
+me-town-perham,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-perham,minutes,fail,,,2026-11-29,NH,No town website
+me-town-perham,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-pleasant-ridge,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-pleasant-ridge,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-pleasant-ridge,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-pleasant-ridge,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-pleasant-ridge,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-princeton,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-princeton,budget,fail,,,2026-11-29,NH,No town website
+me-town-princeton,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-princeton,minutes,fail,,,2026-11-29,NH,No town website
+me-town-princeton,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-rangeley,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-rangeley,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-rangeley,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-rangeley,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-rangeley,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-reed,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-reed,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-reed,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-reed,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-reed,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-sandy-river,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-sandy-river,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-sandy-river,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-sandy-river,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-sandy-river,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-seboeis,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-seboeis,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-seboeis,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-seboeis,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-seboeis,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-sherman,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-sherman,budget,fail,,,2026-11-29,NH,No town website
+me-town-sherman,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-sherman,minutes,fail,,,2026-11-29,NH,No town website
+me-town-sherman,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-springfield,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-springfield,budget,fail,,,2026-11-29,NH,No town website
+me-town-springfield,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-springfield,minutes,fail,,,2026-11-29,NH,No town website
+me-town-springfield,records_contact,fail,,,2026-11-29,NH,No town website
+me-village-squirrel-island-village,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-village-squirrel-island-village,budget,fail,,,2026-11-29,NH,No town website
+me-village-squirrel-island-village,audit_online,fail,,,2026-11-29,NH,No town website
+me-village-squirrel-island-village,minutes,fail,,,2026-11-29,NH,No town website
+me-village-squirrel-island-village,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-st-john,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-st-john,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-st-john,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-st-john,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-st-john,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-stacyville,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-stacyville,budget,fail,,,2026-11-29,NH,No town website
+me-town-stacyville,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-stacyville,minutes,fail,,,2026-11-29,NH,No town website
+me-town-stacyville,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-stockholm,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-stockholm,budget,fail,,,2026-11-29,NH,No town website
+me-town-stockholm,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-stockholm,minutes,fail,,,2026-11-29,NH,No town website
+me-town-stockholm,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-topsfield,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-topsfield,budget,fail,,,2026-11-29,NH,No town website
+me-town-topsfield,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-topsfield,minutes,fail,,,2026-11-29,NH,No town website
+me-town-topsfield,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-upton,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-upton,budget,fail,,,2026-11-29,NH,No town website
+me-town-upton,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-upton,minutes,fail,,,2026-11-29,NH,No town website
+me-town-upton,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-vanceboro,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-vanceboro,budget,fail,,,2026-11-29,NH,No town website
+me-town-vanceboro,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-vanceboro,minutes,fail,,,2026-11-29,NH,No town website
+me-town-vanceboro,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-waite,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-waite,budget,fail,,,2026-11-29,NH,No town website
+me-town-waite,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-waite,minutes,fail,,,2026-11-29,NH,No town website
+me-town-waite,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-waldo,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-waldo,budget,fail,,,2026-11-29,NH,No town website
+me-town-waldo,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-waldo,minutes,fail,,,2026-11-29,NH,No town website
+me-town-waldo,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-wallagrass,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-wallagrass,budget,fail,,,2026-11-29,NH,No town website
+me-town-wallagrass,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-wallagrass,minutes,fail,,,2026-11-29,NH,No town website
+me-town-wallagrass,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-webster,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-webster,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-webster,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-webster,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-webster,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-west-forks,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-west-forks,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-west-forks,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-west-forks,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-west-forks,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-westmanland,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-westmanland,budget,fail,,,2026-11-29,NH,No town website
+me-town-westmanland,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-westmanland,minutes,fail,,,2026-11-29,NH,No town website
+me-town-westmanland,records_contact,fail,,,2026-11-29,NH,No town website
+me-plantation-winterville,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-plantation-winterville,budget,fail,,,2026-11-29,NH,No town website
+me-plantation-winterville,audit_online,fail,,,2026-11-29,NH,No town website
+me-plantation-winterville,minutes,fail,,,2026-11-29,NH,No town website
+me-plantation-winterville,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-woodville,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
+me-town-woodville,budget,fail,,,2026-11-29,NH,No town website
+me-town-woodville,audit_online,fail,,,2026-11-29,NH,No town website
+me-town-woodville,minutes,fail,,,2026-11-29,NH,No town website
+me-town-woodville,records_contact,fail,,,2026-11-29,NH,No town website
+me-town-palmyra,website,fail,http://www.palmyra.govoffice.com,,2026-11-29,NH,Listed palmyra.govoffice.com no longer loads (certificate for another site); no current town website found
+me-town-palmyra,budget,fail,http://www.palmyra.govoffice.com,,2026-11-29,NH,No town website
+me-town-palmyra,audit_online,fail,http://www.palmyra.govoffice.com,,2026-11-29,NH,No town website
+me-town-palmyra,minutes,fail,http://www.palmyra.govoffice.com,,2026-11-29,NH,No town website
+me-town-palmyra,records_contact,fail,http://www.palmyra.govoffice.com,,2026-11-29,NH,No town website
+fl-200001,website,pass,http://www.cityofalachua.com/,,2026-11-29,NH,City of Alachua official site
+fl-200001,budget,pass,https://www.cityofalachua.com/DocumentCenter/View/2463/FY-2026-2027-Final-Budget-PDF,,2026-11-29,NH,FY 2026-2027 final budget posted (current fiscal year)
+fl-200001,audit_online,pass,https://www.cityofalachua.com/DocumentCenter/View/1369,,2026-11-29,NH,"ACFRs for FY2025 (latest due), FY2024 and FY2023 posted, each with auditor's report"
+fl-200001,minutes,pass,https://alachuafl.portal.civicclerk.com/,,2026-11-29,NH,CivicClerk portal has City Commission agendas through November 2026
+fl-200001,records_contact,pass,https://cityofalachuafl.nextrequest.com/,,2026-11-29,NH,Public Record Request link on the home page goes to an online request portal (NextRequest)
+fl-100001,website,pass,http://www.alachuacounty.us,,2026-11-29,NH,Alachua County official site
+fl-100001,budget,pass,https://www.alachuacounty.us/Depts/OMB/Budgets/FY27_Alachua_Budget_ADA_Repaired.pdf,,2026-11-29,NH,FY27 adopted budget posted (current fiscal year)
+fl-100001,audit_online,pass,https://www.alachuacounty.us/Depts/Clerk/Pages/FinancialReports.aspx,,2026-11-29,NH,"Clerk's Financial Reports page has the county ACFR for 2025 (latest due), 2024 and 2023"
+fl-100001,minutes,pass,https://public.govinity.com/portal/alachuacounty/meetings,,2026-11-29,NH,Agenda and minutes portal lists meetings with agendas in November 2026
+fl-100001,records_contact,pass,https://www.alachuacounty.us/Depts/Communications/Pages/PublicRecordsRequest.aspx,,2026-11-29,NH,Public Records Request page names the designated records custodian and links an online request portal
+fl-200003,website,pass,http://www.altamonte.org/,,2026-11-29,NH,City of Altamonte Springs official site
+fl-200003,budget,pass,https://www.altamonte.org/DocumentCenter/View/11499/2027-Annual-Budget,,2026-11-29,NH,Fiscal Year 2027 Commission Adopted Annual Budget posted
+fl-200003,audit_online,pass,https://www.altamonte.org/604/Financial-Reports,,2026-11-29,NH,"ACFRs for 2025 (latest due), 2024 and 2023 posted on Financial Reports page"
+fl-200003,minutes,pass,https://www.altamonte.org/AgendaCenter,,2026-11-29,NH,"Agenda Center has agendas through November 17, 2026"
+fl-200003,records_contact,pass,https://www.altamonte.org/401/Public-Records-Requests,,2026-11-29,NH,"Public Records Requests page: City Clerk Department handles requests by mail, email, phone or in person"
+fl-200005,website,pass,http://www.cityofannamaria.com/,,2026-11-29,NH,City of Anna Maria official site
+fl-200005,budget,pass,https://www.cityofannamaria.com/DocumentCenter/View/1069/Final-Budget-2026--2027,,2026-11-29,NH,Final Budget 2026-2027 posted on City Treasurer page
+fl-200005,audit_online,fail,https://www.cityofannamaria.com/187/City-Treasurer,,2026-11-29,NH,No audit or financial report found on the site (City Treasurer page lists budgets only); FY2025 (latest due) missing
+fl-200005,minutes,pass,https://www.cityofannamaria.com/AgendaCenter,,2026-11-29,NH,"Agenda Center has agendas through November 19, 2026"
+fl-200005,records_contact,pass,https://annamariafl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Public Records Request page links an online request portal (JustFOIA)
+fl-200006,website,pass,http://www.cityofapalachicola.com,,2026-11-29,NH,City of Apalachicola official site
+fl-200006,budget,fail,https://www.cityofapalachicola.com/wp-content/uploads/2024/05/26-27-Final-Budget.pdf,,2026-11-29,NH,FY 26-27 final budget and public hearing files are scans (waiting on a person to look)
+fl-200006,audit_online,pass,https://www.cityofapalachicola.com/wp-content/uploads/2024/05/FY-24-25-Audit.pdf,,2026-11-29,NH,"Audits for FY2025 (latest due), FY2024 and FY2023 posted, each with independent auditor's report"
+fl-200006,minutes,pass,https://www.cityofapalachicola.com/wp-content/uploads/2026/11/CC-WS-SM-EM-11242026.pdf,,2026-11-29,NH,"City Commission agendas posted through November 24, 2026"
+fl-200006,records_contact,pass,https://www.cityofapalachicola.com/records-request/,,2026-11-29,NH,Public Records page names a records contact with phone and email
