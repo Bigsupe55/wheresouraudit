@@ -2500,3 +2500,603 @@ fl-200006,budget,fail,https://www.cityofapalachicola.com/wp-content/uploads/2024
 fl-200006,audit_online,pass,https://www.cityofapalachicola.com/wp-content/uploads/2024/05/FY-24-25-Audit.pdf,,2026-11-29,NH,"Audits for FY2025 (latest due), FY2024 and FY2023 posted, each with independent auditor's report"
 fl-200006,minutes,pass,https://www.cityofapalachicola.com/wp-content/uploads/2026/11/CC-WS-SM-EM-11242026.pdf,,2026-11-29,NH,"City Commission agendas posted through November 24, 2026"
 fl-200006,records_contact,pass,https://www.cityofapalachicola.com/records-request/,,2026-11-29,NH,Public Records page names a records contact with phone and email
+fl-200007,website,pass,https://apopka.gov/,,2026-11-29,NH,City of Apopka official site
+fl-200007,budget,pass,https://apopka.gov/DocumentCenter/View/7640,,2026-11-29,NH,Fiscal Year 2027 adopted budget posted on City Budgets page
+fl-200007,audit_online,fail,https://apopka.gov/documentcenter/view/6619,,2026-11-29,NH,ACFRs for 2024 and 2023 posted; FY2025 (latest due) not found on the site
+fl-200007,minutes,pass,https://apopka.gov/129/Agendas-Minutes,,2026-11-29,NH,"CivicClerk portal has City Commission agendas through November 18, 2026"
+fl-200007,records_contact,pass,https://apopka.gov/987/Apopka-Public-Records-Request,,2026-11-29,NH,Public Records Request page links an online request portal (NextRequest)
+fl-200008,website,pass,https://arcadia-fl.gov/,,2026-11-29,NH,City of Arcadia official site
+fl-200008,budget,pass,https://arcadia-fl.gov/download/financial/budgets/2026-27/2026-27-Budget-Adopted-Budget-Final-for-website.pdf,,2026-11-29,NH,2026-27 adopted budget posted on Budgets page
+fl-200008,audit_online,pass,https://arcadia-fl.gov/departments/finance/audits/,,2026-11-29,NH,"Audited financial reports for years ended Sep 30, 2025 (latest due), 2024 and 2023 posted"
+fl-200008,minutes,pass,https://arcadia-fl.gov/city-council/agendas-minutes/,,2026-11-29,NH,"Council agenda packets posted through December 1, 2026"
+fl-200008,records_contact,pass,https://arcadia-fl.gov/departments/city-clerk/,,2026-11-29,NH,City Clerk page names the City Clerk as official custodian of public records; Audits page gives the clerk's phone and email
+fl-200009,website,pass,http://www.cityofarcher.com,,2026-11-29,NH,City of Archer official site
+fl-200009,budget,fail,https://www.cityofarcher.com/media/6946,,2026-11-29,NH,Resolution 2026-47 FY 2026-2027 budget exhibit is a scan (waiting on a person to look)
+fl-200009,audit_online,fail,https://www.cityofarcher.com/administration/page/annual-reports-postings,,2026-11-29,NH,Newest audit posted is FY2023; FY2025 (latest due) and FY2024 missing
+fl-200009,minutes,pass,https://www.cityofarcher.com/meetings/recent,,2026-11-29,NH,"Recent Meetings page lists meetings through November 19, 2026"
+fl-200009,records_contact,fail,https://www.cityofarcher.com/administration/page/public-records-policy,,2026-11-29,NH,"Public Records Policy explains fees but names no records officer, email or request form"
+fl-200010,website,pass,https://townofastatula.com/docs/,,2026-11-29,NH,Town of Astatula official site
+fl-200010,budget,pass,https://townofastatula.com/docs/wp-content/uploads/2026/09/Astatula-FY-2027-Adopted-Budget-9.24.26-For-web-site.pdf,,2026-11-29,NH,FY 2027 adopted budget posted
+fl-200010,audit_online,fail,https://townofastatula.com/docs/wp-content/uploads/2024/05/Astatula-FY2023-Financial-Statements.pdf,,2026-11-29,NH,Newest financial statements posted are FY2023; FY2025 (latest due) and FY2024 missing
+fl-200010,minutes,pass,https://townofastatula.com/docs/wp-content/uploads/2026/10/10222026_Regular-Council-Meeting-Agenda-Tuesday-October-27-202_001.pdf,,2026-11-29,NH,"Council agendas posted through October 27, 2026"
+fl-200010,records_contact,pass,https://townofastatula.com/docs/clerk/,,2026-11-29,NH,Clerk's Office page names the Custodian of Public Records
+fl-200011,website,pass,http://www.coab.us,,2026-11-29,NH,City of Atlantic Beach official site
+fl-200011,budget,pass,https://www.coab.us/DocumentCenter/View/19932/FY-2026-27-Adopted-Budget,,2026-11-29,NH,FY 2026-27 adopted budget posted
+fl-200011,audit_online,fail,https://weblink.coab.us/WebLink8/Browse.aspx?startid=402,,2026-11-29,NH,"Annual Financial Report page points to the city's Laserfiche WebLink archive, which did not load on 2026-11-29 (waiting on a person to look)"
+fl-200011,minutes,pass,https://atlanticbeachfl.new.swagit.com/videos/408562/agenda,,2026-11-29,NH,"Meeting agendas linked from the site through November 12, 2026 (Swagit)"
+fl-200011,records_contact,pass,https://www.coab.us/21/Public-Records,,2026-11-29,NH,Public Records page posts the notice naming the City Clerk as custodian of public records
+fl-200012,website,pass,http://www.atlantisfl.gov,,2026-11-29,NH,City of Atlantis official site
+fl-200012,budget,fail,https://www.atlantisfl.gov/DocumentCenter/View/581/Proposed-Budget-FY-2026-2027,,2026-11-29,NH,FY 2026-2027 budget posted only as proposed; Budgets page stops at FY 2024-2025 and the final hearing agenda shows no amounts
+fl-200012,audit_online,fail,https://www.atlantisfl.gov/189/Finance-Audit-Committee,,2026-11-29,NH,No audit or ACFR found on the site (site search and Finance & Audit Committee page); FY2025 (latest due) missing
+fl-200012,minutes,pass,https://www.atlantisfl.gov/AgendaCenter,,2026-11-29,NH,"Agenda Center has agendas through November 23, 2026"
+fl-200012,records_contact,pass,https://www.atlantisfl.gov/276/Records-Requests,,2026-11-29,NH,Records Requests page names the Records Custodian with an email address
+fl-200013,website,pass,http://www.auburndalefl.com,,2026-11-29,NH,City of Auburndale official site
+fl-200013,budget,pass,https://auburndalefl.com/wp-content/uploads/2026/10/1-FINAL-APPROVED-COA-FY2027-BUDGET-BOOK.pdf,,2026-11-29,NH,Approved FY 2027 budget book (adopted September 2026) posted
+fl-200013,audit_online,pass,https://auburndalefl.com/wp-content/uploads/2026/05/2025-auburndale-audit.pdf,,2026-11-29,NH,"Audits for FY2025 (latest due), FY2024 and FY2023 posted"
+fl-200013,minutes,pass,https://auburndalefl.com/wp-content/uploads/2026/11/City-of-Auburndale-City-Commission-Meeting-Agenda-11-16-2026.pdf,,2026-11-29,NH,"City Commission agendas posted through November 16, 2026"
+fl-200013,records_contact,pass,https://auburndalefl.com/wp-content/uploads/2023/07/Requesting-Inspection-or-Copying-of-Public-Records-7-31-23.pdf,,2026-11-29,NH,Public Records Request guide names the City Clerk as custodian with phone and email
+fl-200014,website,pass,http://www.cityofaventura.com/,,2026-11-29,NH,City of Aventura official site
+fl-200014,budget,pass,https://www.cityofaventura.com/Archive.aspx?ADID=539,,2026-11-29,NH,Adopted and Tentative Operating and Capital Budget for Fiscal Year 2026-27 posted (Financial Transparency archive)
+fl-200014,audit_online,partial,https://www.cityofaventura.com/Archive.aspx?ADID=532,,2026-11-29,NH,"Only the current ACFR (2025) is posted; the Finance page says older ACFRs are available on request, so FY2024 and FY2023 are missing"
+fl-200014,minutes,pass,https://www.cityofaventura.com/AgendaCenter,,2026-11-29,NH,"Agenda Center has agendas through November 20, 2026"
+fl-200014,records_contact,pass,https://aventurafl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Site links an online public records request portal (JustFOIA)
+fl-200016,website,pass,https://balharbourfl.gov/,,2026-11-29,NH,Bal Harbour Village official site
+fl-200016,budget,pass,https://balharbourfl.gov/wp-content/uploads/2026/09/Budget-Book-FYE-2027-ADA.pdf,,2026-11-29,NH,Proposed and Adopted Operating and Capital Plan FYE 2027 posted on Financial Reports page
+fl-200016,audit_online,pass,https://balharbourfl.gov/departments/finance/financial-reports/,,2026-11-29,NH,"ACFRs for FYE 2025 (latest due), 2024 and 2023 posted"
+fl-200016,minutes,pass,https://balharbourfl.gov/government/village-clerk/minutes-and-agendas/,,2026-11-29,NH,"Meetings page embeds the Granicus agenda list, with meetings through November 17, 2026"
+fl-200016,records_contact,pass,https://balharbourfl.gov/government/village-clerk/request-public-records/,,2026-11-29,NH,Request Public Records page gives a records request email
+fl-200018,website,pass,http://www.cityofbartow.net,,2026-11-29,NH,City of Bartow official site
+fl-200018,budget,pass,https://www.cityofbartow.net/DocumentCenter/View/1910,,2026-11-29,NH,"FY27 annual budget summary posted, with adopted budget amounts by fund"
+fl-200018,audit_online,pass,https://www.cityofbartow.net/199/Audited-Financial-Statements,,2026-11-29,NH,"Audited financial statements for 9-30-25 (latest due), 9-30-24 and 9-30-23 posted"
+fl-200018,minutes,pass,https://bartowfl.portal.civicclerk.com/,,2026-11-29,NH,"CivicClerk portal has a City Commission meeting agenda from June 15, 2026"
+fl-200018,records_contact,pass,https://www.cityofbartow.net/187/Custodian-of-Public-Records,,2026-11-29,NH,"Custodian of Public Records page: requests to the City Clerk's Office by email, mail, phone or in person"
+fl-100003,website,pass,https://www.baycountyfl.gov/,,2026-11-29,NH,"Bay County official site (listed http address errors; https works, override added)"
+fl-100003,budget,pass,https://www.baycountyfl.gov/DocumentCenter/View/21091/FY-2027-Final-Budget-Detailed-Revenues-and-Expenditures,,2026-11-29,NH,FY 2027 final budget detail and final hearing presentation posted
+fl-100003,audit_online,fail,https://baycoclerk.com/comptroller-services/annual-comprehensive-financial-reports/,,2026-11-29,NH,"County site links the Clerk's ACFR page, which has 2024, 2023 and 2022; FY2025 (latest due) missing"
+fl-100003,records_contact,pass,https://baycountyfl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Site links an online public records request portal (JustFOIA)
+fl-200020,website,pass,https://www.bayharborislands-fl.gov/,,2026-11-29,NH,Town of Bay Harbor Islands official site
+fl-200020,budget,pass,https://www.bayharborislands-fl.gov/DocumentCenter/View/4897,,2026-11-29,NH,"Resolution 2619 adopts the final FY 2026-2027 budget ($54,857,568) with exhibit"
+fl-200020,audit_online,pass,https://www.bayharborislands-fl.gov/DocumentCenter/View/4771,,2026-11-29,NH,"ACFRs for FY ended Sep 30, 2025 (latest due), 2024 and 2023 posted"
+fl-200020,minutes,pass,https://bayharborislandsfl.civicclerk.com/web/ADA/ADALanding.aspx,,2026-11-29,NH,"CivicClerk portal has a Regular Town Council Meeting agenda from November 12, 2026"
+fl-200020,records_contact,pass,https://www.bayharborislands-fl.gov/236/Records-Requests,,2026-11-29,NH,Records Requests page names the Town Clerk as custodian with email and an online request link
+fl-200021,website,pass,https://cityofbaylakefl.gov/,,2026-11-29,NH,City of Bay Lake official site
+fl-200021,budget,fail,https://cityofbaylakefl.gov/documents/,,2026-11-29,NH,FY27 budget posted only as the first public hearing version (Sept 1); no adopted FY27 budget found
+fl-200021,audit_online,fail,https://cityofbaylakefl.gov/documents/,,2026-11-29,NH,Newest annual financial report posted is 2023; FY2025 (latest due) and FY2024 missing
+fl-200021,minutes,pass,https://cityofbaylakefl.gov/documents/,,2026-11-29,NH,"Agenda packets posted through November 9, 2026"
+fl-200021,records_contact,pass,https://cityofbaylakefl.gov/public-records/,,2026-11-29,NH,Public Records page lists the Custodian of Public Records contact information
+fl-200024,website,pass,https://www.belleislefl.gov/,,2026-11-29,NH,City of Belle Isle official site
+fl-200024,budget,pass,https://www.belleislefl.gov/sites/default/files/fileattachments/finance/page/10831/fy_26-27_adopted_budget_-_budget_in_brief.pdf,,2026-11-29,NH,FY 2026-2027 adopted budget posted
+fl-200024,audit_online,pass,https://www.belleislefl.gov/finance/page/annual-comprehensive-financial-report,,2026-11-29,NH,"ACFRs for 2025 (latest due), 2024 and 2023 posted"
+fl-200024,minutes,pass,https://www.belleislefl.gov/meetings,,2026-11-29,NH,"Meetings page lists meetings with agendas through November 5, 2026"
+fl-200024,records_contact,pass,https://www.belleislefl.gov/administration/page/public-records-request,,2026-11-29,NH,Public Records Request page has a request form returned to the City Clerk
+fl-200029,website,pass,http://www.belleviewfl.org,,2026-11-29,NH,City of Belleview official site
+fl-200029,budget,pass,https://www.belleviewfl.org/DocumentCenter/View/5025/2027-Budget-Amended-R-26-15,,2026-11-29,NH,2026-2027 fiscal year adopted budget posted
+fl-200029,audit_online,pass,https://www.belleviewfl.org/162/Annual-Comprehensive-Financial-Report,,2026-11-29,NH,"ACFRs for FY ending 9/30/2025 (latest due), 2024 and 2023 posted"
+fl-200029,minutes,pass,https://www.belleviewfl.org/200/Agendas-Minutes,,2026-11-29,NH,"Agendas page embeds the Granicus meeting list, with meetings through November 3, 2026"
+fl-200029,records_contact,pass,https://www.belleviewfl.org/FormCenter/City-Clerk-6/Public-Records-Request-Form-53,,2026-11-29,NH,City Clerk online public records request form
+fl-100003,minutes,pass,https://www.baycountyfl.gov/311/Agendas,,2026-11-29,NH,"Agendas page embeds the PrimeGov portal, with 2026 BOCC meeting agendas (archived 2026 meetings and an upcoming December 1, 2026 meeting)"
+fl-200030,website,pass,http://www.mybeverlybeach.org,,2026-11-29,NH,Town of Beverly Beach official site
+fl-200030,budget,fail,https://img1.wsimg.com/blobby/go/a7ca3da5-6e84-4cea-9b1f-074dca1f6a5c/2027%20Fiscal%20Year%20Budget.pdf,,2026-11-29,NH,FY2027 budget page has only the proposed budget summary notice; no adopted FY2027 budget
+fl-200030,audit_online,fail,http://www.mybeverlybeach.org,,2026-11-29,NH,No audit or financial report anywhere on the site; FY2025 (latest due) missing
+fl-200030,minutes,fail,http://www.mybeverlybeach.org/news-%26-announcements,,2026-11-29,NH,Only a notice of the next meeting date; no agendas or minutes posted
+fl-200030,records_contact,fail,http://www.mybeverlybeach.org/meet-the-town-officials,,2026-11-29,NH,"Officials' personal emails listed, but no records officer, records email or request form"
+fl-200031,website,pass,http://www.biscayneparkfl.gov,,2026-11-29,NH,Village of Biscayne Park official site
+fl-200031,budget,pass,https://biscayneparkfl.gov/vertical/sites/%7BC4179EE4-3062-4442-8583-B704F0600806%7D/uploads/Biscayne_Park_Budget_FY27_-_Adopted.pdf,,2026-11-29,NH,FY 2026-27 adopted budget posted on Finance & Budget page
+fl-200031,audit_online,fail,http://www.biscayneparkfl.gov/index.asp?SEC=A2D7FDD2-E196-4868-A487-871D3186B9A8,,2026-11-29,NH,Finance pages hold budgets and monthly unaudited statements only; no audit found; FY2025 (latest due) missing
+fl-200031,minutes,pass,http://www.biscayneparkfl.gov/agendas,,2026-11-29,NH,2026 Commission approved minutes posted
+fl-200031,records_contact,pass,http://www.biscayneparkfl.gov/index.asp?SEC=49D3995F-BCF2-49ED-B3D7-B60DE8DA7824,,2026-11-29,NH,Village Clerk page names the Clerk as official Records Custodian
+fl-200032,website,pass,https://blountstownfl.govoffice3.com/,,2026-11-29,NH,City of Blountstown site (listed blountstown.org is a parked domain; override added)
+fl-200032,budget,fail,https://blountstownfl.govoffice3.com/,,2026-11-29,NH,No budget found on the site
+fl-200032,audit_online,fail,https://blountstownfl.govoffice3.com/,,2026-11-29,NH,No audit found on the site; FY2025 (latest due) missing
+fl-200032,minutes,fail,https://blountstownfl.govoffice3.com/index.asp?SEC=CFDC32ED-C3C1-4983-8E09-4BAC5594CB96&Type=B_BASIC,,2026-11-29,NH,"Newest minutes posted are from May 13, 2025 (more than 12 months old)"
+fl-200032,records_contact,fail,https://blountstownfl.govoffice3.com/,,2026-11-29,NH,"No records officer, email or request form found"
+fl-200033,website,pass,http://www.myboca.us,,2026-11-29,NH,City of Boca Raton official site
+fl-200033,budget,pass,https://www.myboca.us/2978/Fiscal-Year-2026-2027,,2026-11-29,NH,"Budgeted revenues and expenditures for the fiscal year ending Sep 30, 2027 posted (separate from the proposed budget); not labeled adopted, close call"
+fl-200033,audit_online,pass,https://www.myboca.us/DocumentCenter/View/42820,,2026-11-29,NH,"ACFRs for FY ended Sep 30, 2025 (latest due), 2024 and 2023 posted (titled Annual Report)"
+fl-200033,minutes,pass,https://bocaraton.granicus.com/ViewPublisher.php?view_id=9,,2026-11-29,NH,"Granicus meeting list with agendas and minutes, through a December 3, 2026 agenda"
+fl-200033,records_contact,pass,https://www.myboca.us/647/Public-Records-Request,,2026-11-29,NH,Public Records Request page links an online request portal (JustFOIA)
+fl-200402,website,pass,http://www.cityofbonitasprings.org,,2026-11-29,NH,City of Bonita Springs official site
+fl-200402,budget,pass,https://www.cityofbonitasprings.org/services___departments/finance_department/financial_reports,,2026-11-29,NH,FY 2026-2027 annual budget posted in the Annual Budgets folder
+fl-200402,audit_online,pass,https://www.cityofbonitasprings.org/services___departments/finance_department/financial_reports,,2026-11-29,NH,"ACFRs for 2025 (latest due), 2024 and 2023 posted"
+fl-200402,minutes,pass,https://www.cityofbonitasprings.org/government/agendas___packets,,2026-11-29,NH,City Council agendas and packets folder for 2026 (27 items)
+fl-200402,records_contact,pass,https://www.cityofbonitasprings.org/government/public_records_requests,,2026-11-29,NH,Public Records Requests page names the City Clerk for city records requests
+fl-200036,website,pass,https://www.boynton-beach.org/,,2026-11-29,NH,City of Boynton Beach official site
+fl-200036,budget,pass,https://www.boynton-beach.org/DocumentCenter/View/4340,,2026-11-29,NH,FY 2026-2027 adopted budget posted
+fl-200036,audit_online,partial,https://www.boynton-beach.org/DocumentCenter/View/4151/FY2025---City-of-Boynton-Beach---AUD-FS-093025,,2026-11-29,NH,"Only the FY2025 ACFR is posted; ACFR page says older reports are available from the City Clerk on request, so FY2024 and FY2023 are missing"
+fl-200036,minutes,pass,https://boynton-beach.granicus.com/ViewPublisher.php?view_id=1,,2026-11-29,NH,"Granicus meeting list with City Commission agendas through December 1, 2026"
+fl-200036,records_contact,pass,https://www.boynton-beach.org/212/Public-Records,,2026-11-29,NH,Public Records page names the City Clerk as Custodian of Public Records with phone and email
+fl-200037,website,pass,http://www.cityofbradenton.com/,,2026-11-29,NH,City of Bradenton official site
+fl-200037,budget,pass,http://www.cityofbradenton.com/,,2026-11-29,NH,FY 2026-2027 adopted budget summary posted
+fl-200037,audit_online,pass,https://cityofbradenton.com/index.asp?SEC=BA78CDDC-003E-44D7-BEAA-D2F4FAD46D74,,2026-11-29,NH,"ACFRs for FY2025 (latest due), FY2024 and FY2023 posted"
+fl-200037,minutes,pass,https://cityofbradenton.com/index.asp?SEC=77455304-B9F0-4B7F-86D2-D1685F854A9C&DE=A0D715B4-6078-4C12-AA90-897EDF2D3E8B,,2026-11-29,NH,"City Council meeting of November 18, 2026 posted with agenda"
+fl-200037,records_contact,pass,https://cityofbradenton.com/publicrecords,,2026-11-29,NH,Public Records page links an online public records request portal
+fl-200038,website,pass,http://www.cityofbradentonbeach.com,,2026-11-29,NH,City of Bradenton Beach official site
+fl-200038,budget,pass,https://www.cityofbradentonbeach.com/Archive.aspx?ADID=74,,2026-11-29,NH,Fiscal Year 2027 final budget posted (final budget worksheet by fund)
+fl-200038,audit_online,fail,https://www.cityofbradentonbeach.com/Search?searchPhrase=audit,,2026-11-29,NH,"Newest audit on the site is 2019; ""Annual City Audits"" links to the Auditor General's site, which does not count"
+fl-200038,minutes,pass,https://www.cityofbradentonbeach.com/DocumentCenter/Index/65,,2026-11-29,NH,"City Commission agendas posted through the September 17, 2026 meeting"
+fl-200038,records_contact,pass,https://www.cityofbradentonbeach.com/274/Public-Records-Request,,2026-11-29,NH,Online public records request forms (general and by department)
+fl-100004,website,pass,http://www.bradfordcountyfl.gov,,2026-11-29,NH,Bradford County official site
+fl-100004,budget,pass,https://bradfordcountyfl.gov/government/county-budgets-reports/,,2026-11-29,NH,2026-2027 final budget posted under Approved Budgets
+fl-100004,audit_online,fail,https://bradfordcountyfl.gov/government/county-budgets-reports/,,2026-11-29,NH,"Independent auditors' reports posted for 2024, 2023 and 2022; FY2025 (latest due) missing"
+fl-100004,minutes,pass,https://bradfordcountyfl.gov/meetings-agendas/,,2026-11-29,NH,"Board meeting agendas posted through October 6, 2026"
+fl-100004,records_contact,pass,https://bradfordcountyfl.gov/government/county-budgets-reports/,,2026-11-29,NH,Site gives a public records request email and mailing address (Clerk to the Board)
+fl-200039,website,pass,http://www.townofbranford.net,,2026-11-29,NH,Town of Branford official site
+fl-200039,budget,fail,https://www.townofbranford.net/DocumentCenter/View/246/Town-Budget-Fiscal-Year-2021-2022,,2026-11-29,NH,Newest budget posted is FY 2021-2022; FY2027 missing
+fl-200039,audit_online,fail,https://www.townofbranford.net/1199/Town-Auditor,,2026-11-29,NH,"Audited financial statements link goes to the Auditor General's site, which does not count; none on the town site"
+fl-200039,minutes,fail,https://www.townofbranford.net/AgendaCenter,,2026-11-29,NH,Agenda Center is empty; no agendas or minutes posted
+fl-200039,records_contact,pass,https://www.townofbranford.net/1205/Town-Clerk,,2026-11-29,NH,Town Clerk page says the Clerk keeps the town's records and gives an email link; close call (no records request wording)
+fl-200041,website,pass,https://cityofbristolfl.gov/,,2026-11-29,NH,City of Bristol official site
+fl-200041,budget,fail,https://cityofbristolfl.gov/uploads/final-budget-fy2026-2027.pdf,,2026-11-29,NH,FY 2026-2027 final budget is a scan (waiting on a person to look)
+fl-200041,audit_online,fail,https://cityofbristolfl.gov/documents,,2026-11-29,NH,No audit found on the Documents page or elsewhere on the site; FY2025 (latest due) missing
+fl-200041,minutes,pass,https://cityofbristolfl.gov/agendas,,2026-11-29,NH,Agendas (TownCloud) posted through October 2026
+fl-200041,records_contact,fail,https://cityofbristolfl.gov/pages/city-info,,2026-11-29,NH,"City Clerk listed with an email, but nothing says where to send records requests; no request form"
+fl-200042,website,pass,https://bronsonfl.gov/,,2026-11-29,NH,Town of Bronson official site
+fl-200042,budget,fail,https://bronsonfl.gov/wp-content/uploads/GF-2026-2027-Proposed-Budget.pdf,,2026-11-29,NH,2026-2027 budgets posted only as proposed; no adopted FY2027 budget
+fl-200042,audit_online,fail,https://library.municode.com/fl/bronson/munidocs/munidocs?nodeId=audits,,2026-11-29,NH,Audits linked in the town's Municode document library stop at 2022-2023; FY2025 (latest due) and FY2024 missing
+fl-200042,minutes,pass,https://library.municode.com/fl/bronson/munidocs/munidocs?nodeId=agendas,,2026-11-29,NH,Town Council agendas folder for 2026 in the town's Municode document library
+fl-200042,records_contact,pass,https://bronsonfl.gov/wp-content/uploads/Records-Request-Fillable-Form.pdf,,2026-11-29,NH,Records request form posted
+fl-200043,website,pass,https://townofbrooker.com/,,2026-11-29,NH,Town of Brooker official site
+fl-200043,budget,fail,https://townofbrooker.com/wp-content/uploads/Budget-2026-2027.pdf,,2026-11-29,NH,FY 2026/2027 budget is a scan (waiting on a person to look)
+fl-200043,audit_online,fail,https://townofbrooker.com/finance/,,2026-11-29,NH,Finance page lists budgets only; no audit found; FY2025 (latest due) missing
+fl-200043,minutes,pass,https://townofbrooker.com/agendas-minutes/,,2026-11-29,NH,Minutes posted through August 2026
+fl-200043,records_contact,fail,https://townofbrooker.com/town-clerk/,,2026-11-29,NH,"Town Clerk contact listed, but nothing says where to send records requests; no request form"
+fl-200044,website,pass,http://www.cityofbrooksville.us,,2026-11-29,NH,City of Brooksville official site
+fl-200044,budget,pass,https://www.cityofbrooksville.us/Archive.aspx?ADID=505,,2026-11-29,NH,"FY 26-27 budget summary with amounts posted with the city's annual budgets; not labeled adopted, close call"
+fl-200044,audit_online,pass,https://www.cityofbrooksville.us/Archive.aspx?ADID=499,,2026-11-29,NH,"Audits for FY2025 (latest due), FY2024 and FY2023 posted"
+fl-200044,minutes,pass,https://destinyhosted.com/agenda_publish.cfm?id=27665,,2026-11-29,NH,"Agendas and minutes portal (Destiny) with meetings through November 18, 2026"
+fl-200044,records_contact,pass,https://cityofbrooksvillefl.nextrequest.com/,,2026-11-29,NH,Site links an online public records request portal (NextRequest)
+fl-200045,website,pass,http://www.bunnellcity.us,,2026-11-29,NH,City of Bunnell official site
+fl-200045,budget,fail,https://www.bunnellcity.us/DocumentCenter/View/2399,,2026-11-29,NH,Resolution 2026-15 final budget FY26-27 is a scan (waiting on a person to look)
+fl-200045,audit_online,pass,https://www.bunnellcity.us/1240/Annual-Financial-Statements,,2026-11-29,NH,"Annual financial statements for FY2025 (latest due), FY2024 and FY2023 posted"
+fl-200045,minutes,pass,https://www.bunnellcity.us/AgendaCenter,,2026-11-29,NH,Agenda Center has agendas and minutes from 2026
+fl-200045,records_contact,pass,https://www.bunnellcity.us/1201/Public-Records-Request,,2026-11-29,NH,Public Records Request page on the site
+fl-200046,website,pass,http://www.cityofbushnellfl.com,,2026-11-29,NH,City of Bushnell official site
+fl-200046,budget,fail,https://www.cityofbushnellfl.com/departments/finance_department/adopted_budgets.php,,2026-11-29,NH,"Adopted Budgets page stops at 2025-2026; the September 28, 2026 final budget hearing packet is a scan (waiting on a person to look)"
+fl-200046,audit_online,pass,https://www.cityofbushnellfl.com/departments/finance_department/comprehensive_financial_reports.php,,2026-11-29,NH,"ACFRs for 2025 (latest due), 2024 and 2023 posted"
+fl-200046,minutes,pass,https://www.cityofbushnellfl.com/,,2026-11-29,NH,"City Council agendas and packets posted through November 2, 2026"
+fl-200046,records_contact,pass,https://www.cityofbushnellfl.com/government/city_clerk/public_records.php,,2026-11-29,NH,Public Records page names the City Clerk as public records custodian with phone and email
+fl-100007,website,pass,https://www.calhouncountyfl.gov/,,2026-11-29,NH,Calhoun County official site
+fl-100007,budget,pass,https://www.calhouncountyfl.gov/uploads/2026/09/calhoun-co-final-budget-fy-26-27_9-21-26.pdf,,2026-11-29,NH,Adopted budget for fiscal year 2026-2027 posted on Budgets & Financial Statements page
+fl-100007,audit_online,fail,https://www.calhouncountyfl.gov/about/links-information/,,2026-11-29,NH,"No audit on the county site; the Clerk's ""Audited Financial Statements"" link goes to the Auditor General's site, which does not count"
+fl-100007,minutes,pass,https://towncloud.io/go/calhoun-county-fl,,2026-11-29,NH,"County agenda portal (TownCloud, linked from the site) lists meetings with agendas and minutes through November 2026"
+fl-100007,records_contact,pass,https://www.calhouncountyfl.gov/county-information/,,2026-11-29,NH,County Information page says Board public records requests go to the Board's custodian of public records
+fl-200047,website,pass,https://www.townofcallahan-fl.gov/,,2026-11-29,NH,Town of Callahan official site
+fl-200047,budget,fail,https://www.townofcallahan-fl.gov/wp-content/uploads/SKM_C450i26101516170.pdf,,2026-11-29,NH,2026-2027 final approved budget is a scan (waiting on a person to look)
+fl-200047,audit_online,fail,https://flauditor.gov/pages/mun_efile%20pages/callahan%20town%20of.htm,,2026-11-29,NH,"Annual financial reports link goes to the Auditor General's site, which does not count; none on the town site"
+fl-200047,minutes,pass,https://www.townofcallahan-fl.gov/wp-content/uploads/Agenda-November-16-2026-1.pdf,,2026-11-29,NH,"Town Council agendas posted through November 16, 2026"
+fl-200047,records_contact,pass,https://www.townofcallahan-fl.gov/contact-us/,,2026-11-29,NH,Contact page names the Town Clerk as public records custodian with a records request email
+fl-200048,website,pass,http://www.cityofcallaway.com,,2026-11-29,NH,City of Callaway official site
+fl-200048,budget,pass,https://www.cityofcallaway.com/DocumentCenter/View/5704/Final-Budget-2627,,2026-11-29,NH,Final adopted FY2026/27 budget posted
+fl-200048,audit_online,pass,https://www.cityofcallaway.com/97/Financial-Reports,,2026-11-29,NH,"Annual financial reports for 2025 (latest due), 2024 and 2023 posted"
+fl-200048,minutes,pass,https://www.cityofcallaway.com/AgendaCenter,,2026-11-29,NH,"Agenda Center has agendas through November 17, 2026"
+fl-200048,records_contact,pass,https://www.cityofcallaway.com/DocumentCenter/View/5302/Public-Records-Request-Form,,2026-11-29,NH,Public records request form posted
+fl-200050,website,pass,https://www.capecanaveral.gov/,,2026-11-29,NH,City of Cape Canaveral official site
+fl-200050,budget,pass,https://www.capecanaveral.gov/community_/city_departments/budget_reports.php,,2026-11-29,NH,FY27 adopted budget posted on Budgets + Reports page
+fl-200050,audit_online,pass,https://www.capecanaveral.gov/community_/city_departments/budget_reports.php,,2026-11-29,NH,"ACFRs for 2025 (latest due), 2024 and 2023 posted"
+fl-200050,minutes,pass,https://www.capecanaveral.gov/community_/city_departments/council_agenda.php,,2026-11-29,NH,"Meeting Agendas page and Laserfiche agenda portal; City Council agenda from June 16, 2026"
+fl-200050,records_contact,pass,https://www.capecanaveral.gov/community_/city_departments/public_records.php,,2026-11-29,NH,Public Records page links an online records portal and gives the City Clerk's email and request form
+fl-200051,website,pass,https://www.capecoral.gov/,,2026-11-29,NH,City of Cape Coral official site
+fl-200051,budget,pass,https://www.capecoral.gov/departments/financial_services/office_of_management_and_budget/index.php,,2026-11-29,NH,FY2027 Budget Ordinance 48-26 (adopted budget) posted on the Office of Management and Budget page
+fl-200051,audit_online,pass,https://www.capecoral.gov/departments/financial_services/accounting_document_center.php,,2026-11-29,NH,"ACFRs for FY ended Sep 30, 2025 (latest due), 2024 and 2023 posted in the Accounting Document Center"
+fl-200051,minutes,pass,https://capecoral.novusagenda.com/agendapublic/,,2026-11-29,NH,NovusAgenda portal has meeting agendas from 2026
+fl-200051,records_contact,pass,https://www.capecoral.gov/departments/city_clerk/records_management.php,,2026-11-29,NH,Records page links an online public records request portal
+fl-200052,website,pass,https://www.mycarrabelle.com/,,2026-11-29,NH,City of Carrabelle official site
+fl-200052,budget,fail,https://www.mycarrabelle.com/wp-content/uploads/2024/12/2024-2025-General-Fund-Budget-Worksheet.pdf,,2026-11-29,NH,Newest budget posted is the 2024-2025 general fund worksheet; FY2027 missing
+fl-200052,audit_online,fail,https://www.mycarrabelle.com/wp-content/uploads/2020/06/2018-City-of-Carrabelle-Florida.pdf,,2026-11-29,NH,Newest audit posted is FY2018; FY2025 (latest due) missing
+fl-200052,minutes,fail,https://www.mycarrabelle.com/wp-content/uploads/2025/09/June-6-2024-Minutes.pdf,,2026-11-29,NH,"Newest minutes posted are from June 6, 2024; no agendas since 2020 (more than 12 months old)"
+fl-200052,records_contact,fail,https://www.mycarrabelle.com/,,2026-11-29,NH,"No records officer, records email or request form found"
+fl-200053,website,pass,https://www.townofcaryville.com/,,2026-11-29,NH,Town of Caryville official site
+fl-200053,budget,fail,https://www.townofcaryville.com/,,2026-11-29,NH,No budget posted
+fl-200053,audit_online,fail,https://www.townofcaryville.com/,,2026-11-29,NH,No audit posted; FY2025 (latest due) missing
+fl-200053,minutes,fail,https://www.townofcaryville.com/council,,2026-11-29,NH,No agendas or minutes posted
+fl-200053,records_contact,fail,https://www.townofcaryville.com/contact,,2026-11-29,NH,"Only a general town email and phone; no records officer, records email or request form"
+fl-200054,website,pass,http://www.casselberry.org/,,2026-11-29,NH,City of Casselberry official site
+fl-200054,budget,pass,https://portal.laserfiche.com/Portal/DocView.aspx?id=435956&repo=r-f8dedfba,,2026-11-29,NH,Fiscal Year 2026 to 2027 adopted budget linked from the Annual Budgets page (city's Laserfiche portal)
+fl-200054,audit_online,pass,https://portal.laserfiche.com/Portal/DocView.aspx?id=437903&repo=r-f8dedfba,,2026-11-29,NH,"ACFRs for years ended Sep 30, 2025 (latest due), 2024 and 2023 linked from the site (city's Laserfiche portal)"
+fl-200054,minutes,pass,https://portal.laserfiche.com/Portal/Browse.aspx?id=550&repo=r-f8dedfba,,2026-11-29,NH,City Commission agendas folder for 2026 in the city's Laserfiche portal
+fl-200054,records_contact,pass,https://www.casselberry.org/841/Notice-of-Custodian-of-Public-Records,,2026-11-29,NH,Notice of Custodian of Public Records page and a Public Records Request page
+fl-200056,website,pass,https://www.cityofcedarkey.org/,,2026-11-29,NH,City of Cedar Key official site
+fl-200056,budget,fail,https://www.cityofcedarkey.org/DocumentCenter/View/818/Resolution-511-FY2027-Budget-Adoption-with-Attachment-Signed,,2026-11-29,NH,Resolution 511 FY2027 budget adoption with attachment is a scan (waiting on a person to look)
+fl-200056,audit_online,fail,https://www.cityofcedarkey.org/Search?searchPhrase=audit,,2026-11-29,NH,No audit found on the site; FY2025 (latest due) missing
+fl-200056,minutes,pass,https://www.cityofcedarkey.org/AgendaCenter,,2026-11-29,NH,"Agenda Center has agendas through November 19, 2026"
+fl-200056,records_contact,pass,https://www.cityofcedarkey.org/202/Public-Records-Requests,,2026-11-29,NH,Public Records Requests page names the City Clerk as custodian of public records
+fl-200057,website,pass,https://cityofcenterhill.gov/,,2026-11-29,NH,City of Center Hill official site
+fl-200057,budget,fail,https://cityofcenterhill.gov/,,2026-11-29,NH,No budget posted on the site
+fl-200057,audit_online,fail,https://cityofcenterhill.gov/,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
+fl-200057,minutes,pass,https://cityofcenterhill.gov/wp-content/uploads/2026/11/Agenda-12-1-26.pdf,,2026-11-29,NH,"Meeting agenda for December 1, 2026 posted"
+fl-200057,records_contact,fail,https://cityofcenterhill.gov/,,2026-11-29,NH,"No records officer, records email or request form found"
+fl-200059,website,pass,https://www.chattahoocheefl.gov/,,2026-11-29,NH,City of Chattahoochee official site
+fl-200059,budget,fail,https://www.chattahoocheefl.gov/city/city_budget.php,,2026-11-29,NH,Newest budget posted is the FY 2024-2025 summary; FY2027 missing
+fl-200059,audit_online,fail,https://www.chattahoocheefl.gov/2023%20-%20City%20of%20Chattahoochee.pdf,,2026-11-29,NH,Newest audited financial statements posted are FY2023; FY2025 (latest due) and FY2024 missing
+fl-200059,minutes,pass,https://towncloud.io/go/chattahoochee-fl,,2026-11-29,NH,"Agendas and minutes portal (TownCloud, linked from the site) has meetings through November 2026"
+fl-200059,records_contact,pass,https://www.chattahoocheefl.gov/resources.php,,2026-11-29,NH,Resources page: public records are requested from the City Clerk (Records Management Liaison)
+fl-200060,website,pass,https://cityofchiefland.com/,,2026-11-29,NH,City of Chiefland official site
+fl-200060,budget,fail,https://cityofchiefland.com/finance-department/,,2026-11-29,NH,Finance page has budgets only through FY 2020-2021; FY2027 missing
+fl-200060,audit_online,fail,https://cityofchiefland.com/finance-department/,,2026-11-29,NH,No audit found on the site; FY2025 (latest due) missing
+fl-200060,minutes,fail,https://cityofchiefland.com/meetings/,,2026-11-29,NH,Meetings page gives the meeting schedule only; no agendas or minutes posted
+fl-200060,records_contact,pass,https://cityofchiefland.com/disclaimer/,,2026-11-29,NH,Site names the City Clerk as the designated custodian of public records for all requests
+fl-200061,website,pass,http://www.cityofchipley.com/,,2026-11-29,NH,City of Chipley official site
+fl-200061,budget,fail,https://cityofchipley.com/DocumentCenter/View/3336,,2026-11-29,NH,Fiscal Year 2026-2027 budget posted only as proposed; no adopted FY2027 budget
+fl-200061,audit_online,fail,https://cityofchipley.com/DocumentCenter/View/3204/Fiscal-Year-2023-2024-Annual-Financial-ReportPDF,,2026-11-29,NH,Newest annual financial report posted is FY 2023-2024; FY2025 (latest due) missing
+fl-200061,minutes,pass,https://chipley-fl.municodemeetings.com/,,2026-11-29,NH,"Agenda Center points to the Municode Meetings hub, with meetings through November 24, 2026"
+fl-200061,records_contact,pass,https://cityofchipley.com/157/Public-Records,,2026-11-29,NH,Public Records page names the city's records custodians for requests
+fl-200062,website,pass,http://www.cincobayou.com/,,2026-11-29,NH,Town of Cinco Bayou official site
+fl-200062,budget,pass,https://cincobayou.com/documents/download-info/general-fund-budget-fy2026_2027/,,2026-11-29,NH,"General fund budget FY2026/2027 posted with minutes of the second (final) public hearing of September 24, 2026"
+fl-200062,audit_online,fail,http://www.cincobayou.com/,,2026-11-29,NH,Monthly financial reports only; no audit found on the site; FY2025 (latest due) missing
+fl-200062,minutes,pass,https://cincobayou.com/agenda/regular-council-meeting-public-hearing-november-12-2026/,,2026-11-29,NH,"Council meeting agendas posted through November 12, 2026"
+fl-200062,records_contact,fail,http://www.cincobayou.com/,,2026-11-29,NH,"No records officer, records email or request form found"
+fl-100009,website,pass,https://www.citruscounty.gov/,,2026-11-29,NH,Citrus County official site
+fl-100009,budget,fail,https://www.citruscounty.gov/departments/management_budget/annual_budgets.php,,2026-11-29,NH,FY 2026-27 budget posted only as a draft; no adopted FY27 budget found
+fl-100009,audit_online,pass,https://www.citrusclerk.org/163/Annual-Comprehensive-Financial-Reports,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 on the Clerk and Comptroller's site"
+fl-100009,minutes,pass,https://citrusclerk.portal.civicclerk.com/,,2026-11-29,NH,"County agendas on the Clerk's CivicClerk portal, newest Nov 19-20, 2026"
+fl-100009,records_contact,pass,https://www.citruscounty.gov/services/public_records_requests.php,,2026-11-29,NH,Public records requests page
+fl-200063,website,pass,https://www.myclearwater.com/Home,,2026-11-29,NH,City of Clearwater official site
+fl-200063,budget,pass,https://www.myclearwater.com/files/d87e2b63-ebb2-4993-99e1-743fc7014537/ClearwaterFinalOpCIP_FY2026-27PDF_all.pdf,,2026-11-29,NH,Final FY 2026/27 operating and capital improvement budget posted
+fl-200063,audit_online,pass,https://www.myclearwater.com/My-Government/0-City-Departments/Finance-Budget-Utility-Customer-Service/Finance-Documents-Publications,,2026-11-29,NH,"ACFRs for FY2025, FY2024 and FY2023 posted"
+fl-200063,minutes,pass,https://clearwater.legistar.com/,,2026-11-29,NH,"City Council agenda for Nov 19, 2026 on Legistar"
+fl-200063,records_contact,pass,https://www.myclearwater.com/My-Government/Meeting-Agendas-Records-and-Documents/Submit-a-Public-Records-Request,,2026-11-29,NH,Public records request page
+fl-200064,website,pass,https://www.clermontfl.gov/,,2026-11-29,NH,City of Clermont official site
+fl-200064,budget,pass,https://www.clermontfl.gov/DocumentCenter/View/4799/City-of-Clermont-Adopted-Budget-for-FIscal-Year-2027-PDF,,2026-11-29,NH,FY 2026-27 adopted budget posted
+fl-200064,audit_online,pass,https://www.clermontfl.gov/491/Annual-Comprehensive-Financial-Reports,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200064,minutes,pass,https://clermontfl.portal.civicclerk.com/,,2026-11-29,NH,"City Council agenda for Nov 10, 2026 on CivicClerk"
+fl-200064,records_contact,pass,https://clermontfl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Public records request portal linked from the site
+fl-200065,website,pass,https://www.clewiston-fl.gov/,,2026-11-29,NH,City of Clewiston official site
+fl-200065,budget,pass,https://www.clewiston-fl.gov/DocumentCenter/View/2250/FY-2026-2027-Final-Budget,,2026-11-29,NH,FY 2026-2027 final budget posted
+fl-200065,audit_online,fail,https://www.clewiston-fl.gov/DocumentCenter/View/2163/2025-Annual-Financial-Report,,2026-11-29,NH,"2025 annual financial report is a scan (waiting on a person to look); city 2024 report missing, 2023 present"
+fl-200065,minutes,pass,https://clewistonfl.civicpluswebopen.com/meetings/recent,,2026-11-29,NH,"City Commission agenda and packet for Nov 16, 2026"
+fl-200065,records_contact,pass,https://www.clewiston-fl.gov/191/Public-Record-Requests,,2026-11-29,NH,Public record requests page
+fl-200067,website,pass,https://www.cocoafl.gov/,,2026-11-29,NH,City of Cocoa official site
+fl-200067,budget,pass,https://www.cocoafl.gov/DocumentCenter/View/17292/FY27-Adopted-Budget,,2026-11-29,NH,FY 2027 adopted budget posted
+fl-200067,audit_online,pass,https://www.cocoafl.gov/1882/Annual-Comprehensive-Financial-Report,,2026-11-29,NH,"ACFRs for FY2025, FY2024 and FY2023 posted"
+fl-200067,minutes,pass,https://cocoafl.portal.civicclerk.com/,,2026-11-29,NH,"City Council agenda packet for Nov 19, 2026 on CivicClerk"
+fl-200067,records_contact,pass,https://city-of-cocoa-fl.nextrequest.com/,,2026-11-29,NH,Public records request portal linked from the site
+fl-200068,website,pass,http://www.cityofcocoabeach.com/,,2026-11-29,NH,City of Cocoa Beach official site
+fl-200068,budget,pass,https://www.cityofcocoabeach.com/DocumentCenter/View/10319/Adopted-Annual-Budget-FY2027,,2026-11-29,NH,Adopted annual budget FY2027 posted
+fl-200068,audit_online,pass,https://www.cityofcocoabeach.com/499/Annual-Comprehensive-Financial-Report,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200068,minutes,pass,https://cocoabeachfl.portal.civicclerk.com/,,2026-11-29,NH,"City Commission agenda for Nov 19, 2026 on CivicClerk"
+fl-200068,records_contact,pass,https://www.cityofcocoabeach.com/533/Records-Request,,2026-11-29,NH,Records request page
+fl-200069,website,pass,https://www.coconutcreek.gov/,,2026-11-29,NH,City of Coconut Creek official site
+fl-200069,budget,pass,https://www.coconutcreek.gov/docs/default-source/findocs/finance-2027/fy27-adopted-budget-city-of-coconut-creek.pdf,,2026-11-29,NH,FY 2027 adopted budget and Ordinance 2026-034 posted
+fl-200069,audit_online,pass,https://www.coconutcreek.gov/government/city-directory/finance-and-administrative-services/taxes-and-finances-in-the-city,,2026-11-29,NH,"ACFRs for FY25, FY24 and FY23 posted"
+fl-200069,minutes,pass,https://coconutcreek.legistar1.com/coconutcreek/meetings/2026/11/4987_A_City_Commission_26-11-12_Meeting_Agenda.pdf,,2026-11-29,NH,"City Commission agenda for Nov 12, 2026 (Legistar, linked from the site)"
+fl-200069,records_contact,pass,https://www.coconutcreek.gov/government/city-directory/city-clerk/public-records,,2026-11-29,NH,City Clerk public records page
+fl-200070,website,pass,https://www.cityofcolemanfl.com/,,2026-11-29,NH,City of Coleman official site
+fl-200070,budget,fail,https://www.cityofcolemanfl.com/,,2026-11-29,NH,No budget posted on the site
+fl-200070,audit_online,fail,https://www.cityofcolemanfl.com/,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
+fl-200070,minutes,fail,https://www.cityofcolemanfl.com/,,2026-11-29,NH,Only the meeting schedule; no agendas or minutes posted
+fl-200070,records_contact,fail,https://www.cityofcolemanfl.com/contact-us.html,,2026-11-29,NH,"No records officer, records email or request form found"
+fl-100011,website,pass,https://www.collier.gov/Home,,2026-11-29,NH,Collier County official site
+fl-100011,budget,pass,https://www.collier.gov/files/assets/county/v/1/budget/documents/adopted-budgets/fy27-adopted-budget-summary-by-fund.pdf,,2026-11-29,NH,FY 27 adopted budget summary and certified final budget resolution posted
+fl-100011,audit_online,pass,https://www.collierclerk.com/finance/reports/acfr/,,2026-11-29,NH,"ACFR 2025 and archive 2024, 2023 on the Clerk and Comptroller's site"
+fl-100011,minutes,pass,https://colliercofl.portal.civicclerk.com/,,2026-11-29,NH,"County meetings on CivicClerk, newest Nov 26, 2026"
+fl-100011,records_contact,pass,https://www.collier.gov/Collier-County/Communications-Government-Public-Affairs/Public-Record-Requests,,2026-11-29,NH,Public record requests page
+fl-200071,website,pass,https://www.coopercity.gov/,,2026-11-29,NH,City of Cooper City official site
+fl-200071,budget,fail,https://www.coopercity.gov/documents/departments/finance/city-of-cooper-city-annual-budgets/823923,,2026-11-29,NH,Newest budget is FY 2025-2026 adopted; no FY27 budget found
+fl-200071,audit_online,pass,https://www.coopercity.gov/documents/departments/finance/financial-reporting/824041,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200071,minutes,pass,https://meetings.municode.com/PublishPage/index?cid=COOPERCITY&ppid=39c9b04d-c98b-4fde-837f-6ec043ed0dd2&p=1,,2026-11-29,NH,"City Commission meetings on Municode Meetings, newest Nov 16, 2026"
+fl-200071,records_contact,pass,https://www.coopercity.gov/page/city-clerk/,,2026-11-29,NH,City Clerk page lists public records requests with clerk email
+fl-200072,website,pass,http://www.coralgables.com/,,2026-11-29,NH,City of Coral Gables official site
+fl-200072,budget,pass,https://www.coralgables.com/sites/default/files/2026-10/O-2026-42%20-%20Signed%20%20Annual%20Budget.pdf,,2026-11-29,NH,2026-2027 adopted budget ordinance 2026-42 (signed) posted
+fl-200072,audit_online,pass,https://www.coralgables.com/department/finance/financial-reporting-and-operations,,2026-11-29,NH,"ACFRs for FY2025, FY2024 and FY2023 posted"
+fl-200072,minutes,pass,https://coralgables.legistar.com/,,2026-11-29,NH,"Meeting agendas on Legistar, newest Nov 20, 2026"
+fl-200072,records_contact,pass,https://coralgablesfl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Request a public record portal linked from the home page
+fl-200073,website,pass,https://www.coralsprings.gov/,,2026-11-29,NH,City of Coral Springs official site
+fl-200073,budget,pass,https://www.coralsprings.gov/Government/Departments/Budget-Sustainability/Budget-Documents,,2026-11-29,NH,FY 2027 adopted budget (ClearGov) posted
+fl-200073,audit_online,partial,https://issuu.com/coralsprings/docs/city_of_coral_springs_fy25_acfr,,2026-11-29,NH,FY2025 ACFR posted (city's issuu account); FY2024 and FY2023 missing
+fl-200073,minutes,pass,https://coralsprings.granicus.com/ViewPublisher.php?view_id=3,,2026-11-29,NH,"City Commission minutes for Nov 16, 2026 on Granicus"
+fl-200073,records_contact,pass,https://www.coralsprings.gov/Government/City-Clerks-Office/Public-Records-Request,,2026-11-29,NH,Public records request page
+fl-200074,website,pass,https://www.cityofcottondale.net/,,2026-11-29,NH,City of Cottondale official site
+fl-200074,budget,pass,https://www.cityofcottondale.net/wp-content/uploads/2026/10/Resolution-2026-13-FY2026-27-Budget-Only.pdf,,2026-11-29,NH,Resolution 2026-13 FY 2026-27 budget with amounts posted (close call: not labeled adopted)
+fl-200074,audit_online,fail,https://www.cityofcottondale.net/,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
+fl-200074,minutes,fail,https://www.cityofcottondale.net/wp-content/uploads/2025/09/Meeting-Packet-09222025-Final-Budget-Hearing.pdf,,2026-11-29,NH,"Newest agenda is the Sep 22, 2025 meeting packet (over 12 months)"
+fl-200074,records_contact,fail,https://www.cityofcottondale.net/,,2026-11-29,NH,"A 2023 records request form is in the site's uploads, but no page links it"
+fl-200075,website,pass,http://www.crescentcity-fl.com,,2026-11-29,NH,City of Crescent City official site
+fl-200075,budget,fail,https://crescentcity-fl.com/wp-content/uploads/2026/11/Amended-Budget-FY-25-26-1.pdf,,2026-11-29,NH,Newest budget is FY 25-26 (amended); no FY27 budget found
+fl-200075,audit_online,fail,https://crescentcity-fl.com/wp-content/uploads/2026/02/FY2024_Crescent_City_Audit.pdf,,2026-11-29,NH,Newest audit FY2024; FY2025 (latest due) missing
+fl-200075,minutes,pass,https://crescentcity-fl.com/wp-content/uploads/2026/11/AGENDA-for-November-23-2026-Special-Meeting-Budget-Amendment-FY-25-26.pdf,,2026-11-29,NH,"Agenda for Nov 23, 2026 special meeting posted"
+fl-200075,records_contact,fail,https://crescentcity-fl.com/,,2026-11-29,NH,"No records officer, records email or request form found"
+fl-200076,website,pass,https://www.cityofcrestview.org/,,2026-11-29,NH,City of Crestview official site
+fl-200076,budget,pass,https://city-crestview-fl-cleardoc.cleargov.com/27622/1153265/d,,2026-11-29,NH,"FY 2027 budget adopted 10-01-2026 (ClearGov, linked as current budget manual)"
+fl-200076,audit_online,fail,https://www.cityofcrestview.org/Archive.aspx?AMID=37,,2026-11-29,NH,Newest audit 2023-2024; FY2025 (latest due) missing
+fl-200076,minutes,pass,https://www.cityofcrestview.org/546/Agendas-Minutes,,2026-11-29,NH,"City Council agenda packet for Nov 9, 2026"
+fl-200076,records_contact,pass,https://city-of-crestview-fl.nextrequest.com/,,2026-11-29,NH,Public records request portal linked from the site
+fl-200077,website,pass,https://www.townofcrosscity.com/,,2026-11-29,NH,Town of Cross City official site
+fl-200077,budget,fail,https://www.townofcrosscity.com/,,2026-11-29,NH,No budget posted on the site
+fl-200077,audit_online,fail,https://www.townofcrosscity.com/,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
+fl-200077,minutes,fail,https://www.townofcrosscity.com/meetings-and-events/,,2026-11-29,NH,Calendar only; no agendas or minutes posted
+fl-200077,records_contact,pass,https://www.townofcrosscity.com/city-clerk/,,2026-11-29,NH,City Clerk named custodian of public records with mailing address and email
+fl-200078,website,pass,http://www.crystalriverfl.org,,2026-11-29,NH,City of Crystal River official site
+fl-200078,budget,fail,https://www.crystalriverfl.org/1332/Annual-Budgets,,2026-11-29,NH,FY2027 budget posted only as recommended; newest final budget FY 2026
+fl-200078,audit_online,pass,https://www.crystalriverfl.org/DocumentCenter/View/732/2025-Audit-Report,,2026-11-29,NH,"Audit reports for 2025, 2024 and 2023 posted"
+fl-200078,minutes,pass,https://www.crystalriverfl.org/DocumentCenter/View/388/August-6-2026-Planning-Commission-Agenda-and-Packet,,2026-11-29,NH,"Planning Commission agenda for Aug 6, 2026 posted"
+fl-200078,records_contact,pass,https://www.crystalriverfl.org/1273/Public-Records-Request,,2026-11-29,NH,Public records request page
+fl-200411,website,pass,http://www.cutlerbay-fl.gov/,,2026-11-29,NH,Town of Cutler Bay official site
+fl-200411,budget,pass,https://www.cutlerbay-fl.gov/sites/default/files/fileattachments/finance/page/2471/adopted_budget.pdf,,2026-11-29,NH,Adopted budget book FY 2026-27 posted
+fl-200411,audit_online,pass,https://www.cutlerbay-fl.gov/sites/default/files/fileattachments/finance/page/92/annual_comprehensive_financial_report_acfr_2025_pdf.pdf,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200411,minutes,pass,https://pub-cutlerbay-fl.escribemeetings.com/,,2026-11-29,NH,Town Council minutes for Sep 2026 on eSCRIBE
+fl-200411,records_contact,pass,https://www.cutlerbay-fl.gov/townclerk/webform/public-records-request,,2026-11-29,NH,Public records request form
+fl-200079,website,pass,http://WWW.DADECITYFL.COM,,2026-11-29,NH,City of Dade City official site
+fl-200079,budget,pass,https://www.dadecityfl.com/FY26-27%20Budget.pdf,,2026-11-29,NH,FY 2026-2027 adopted operating and capital budget posted
+fl-200079,audit_online,fail,https://www.dadecityfl.com/government/departments/finance.php,,2026-11-29,NH,Newest audit FY2023-2024; FY2025 (latest due) missing
+fl-200079,minutes,pass,https://dadecityfl.civicweb.net/Portal/MeetingTypeList.aspx,,2026-11-29,NH,"City Commission meeting Nov 10, 2026 on CivicWeb"
+fl-200079,records_contact,pass,https://dadecityfl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Public records request portal linked from the site
+fl-200080,website,pass,http://www.daniabeachfl.gov/,,2026-11-29,NH,City of Dania Beach official site
+fl-200080,budget,pass,https://www.daniabeachfl.gov/budget-financial-reports,,2026-11-29,NH,Fiscal Year 2027 adopted budget posted
+fl-200080,audit_online,pass,https://www.daniabeachfl.gov/budget-financial-reports,,2026-11-29,NH,"ACFRs for FY2025, FY2024 and FY2023 posted"
+fl-200080,minutes,pass,https://daniabeachfl.portal.civicclerk.com/,,2026-11-29,NH,"City Commission agenda packet for Nov 17, 2026 on CivicClerk"
+fl-200080,records_contact,pass,https://www.daniabeachfl.gov/94/Public-Records-Requests,,2026-11-29,NH,Public records requests page
+fl-200081,website,pass,http://www.mydavenport.org,,2026-11-29,NH,City of Davenport official site
+fl-200081,budget,pass,https://davenportfl.govoffice3.com/vertical/Sites/%7B96FA7459-A704-43EF-A44D-7BFA732F5D2E%7D/uploads/FY_2027_Budget_Book_-_Online_Version_9.2.26_(9-23-26).pdf,,2026-11-29,NH,FY 2027 adopted budget posted
+fl-200081,audit_online,fail,https://www.mydavenport.org/finance,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
+fl-200081,minutes,pass,https://www.mydavenport.org/commissionminutes,,2026-11-29,NH,2026 City Commission minutes posted
+fl-200081,records_contact,pass,https://www.mydavenport.org/index.asp?SEC=7A797ED1-D093-4AF6-9D00-F9FD402D7F4E,,2026-11-29,NH,Public records requests page
+fl-200083,website,pass,https://www.daytonabeach.gov/,,2026-11-29,NH,City of Daytona Beach official site
+fl-200083,budget,pass,https://www.daytonabeach.gov/Archive.aspx?ADID=8023,,2026-11-29,NH,Adopted annual budget summary FY 2026-2027 posted
+fl-200083,audit_online,pass,https://www.daytonabeach.gov/Archive.aspx?AMID=68,,2026-11-29,NH,"ACFRs for FY2025, FY2024 and FY2023 posted"
+fl-200083,minutes,pass,https://codb.civicweb.net/Portal/,,2026-11-29,NH,"City Commission agendas and minutes on CivicWeb, newest Nov 2026"
+fl-200083,records_contact,pass,https://daytonabeachfl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Public records request portal linked from the site
+fl-200084,website,pass,http://WWW.DBSHORES.ORG,,2026-11-29,NH,City of Daytona Beach Shores official site
+fl-200084,budget,fail,https://www.dbshores.org/DocumentCenter/View/1270/-FY-26-27-Proposed-Budget-072326,,2026-11-29,NH,FY 26-27 budget posted only as proposed
+fl-200084,audit_online,pass,https://www.dbshores.org/DocumentCenter/Index/96,,2026-11-29,NH,"Annual financial reports for 2025, 2024 and 2023 posted"
+fl-200084,minutes,pass,https://daytonabeachshoresfl.portal.civicclerk.com/,,2026-11-29,NH,"City Commission agenda packet for Nov 10, 2026 on CivicClerk"
+fl-200084,records_contact,pass,https://cityofdbs.justfoia.com/publicportal/home/track,,2026-11-29,NH,Public records request portal linked from the site
+fl-200085,website,pass,https://www.debary.org/,,2026-11-29,NH,City of DeBary official site
+fl-200085,budget,pass,https://www.debary.org/DocumentCenter/View/1648,,2026-11-29,NH,FY 2027 adopted budget posted
+fl-200085,audit_online,partial,https://www.debary.org/DocumentCenter/View/1457/Annual-Comprehensive-Financial-Report--FY-2025,,2026-11-29,NH,ACFRs for FY2025 and FY2024 posted; FY2023 missing
+fl-200085,minutes,pass,https://meetings.municode.com/PublishPage/index?cid=DEBARYFL&ppid=d636eda4-6fa7-44e4-9826-b09a40dd7912&p=-1,,2026-11-29,NH,"Meetings on Municode Meetings, newest Nov 19, 2026"
+fl-200085,records_contact,pass,https://www.debary.org/306/Make-a-Public-Records-Request,,2026-11-29,NH,Make a public records request page
+fl-200087,website,pass,https://www.deerfield-beach.com/,,2026-11-29,NH,City of Deerfield Beach official site (listed deerfieldbeach.com has a bad certificate)
+fl-200087,budget,fail,https://www.deerfield-beach.com/DocumentCenter/View/21624/FY27-Budget-in-Brief,,2026-11-29,NH,FY 2027 budget posted only as proposed; newest adopted budget FY24
+fl-200087,audit_online,pass,https://www.deerfield-beach.com/1691/Monthly-Financial-Reports,,2026-11-29,NH,"ACFRs for FY2025, FY2024 and FY2023 posted"
+fl-200087,minutes,pass,https://deerfieldbeachfl.portal.civicclerk.com/,,2026-11-29,NH,"City Commission agenda packet for Nov 17, 2026 on CivicClerk"
+fl-200087,records_contact,pass,https://www.deerfield-beach.com/1617/Public-Records-Requests,,2026-11-29,NH,Public records requests page
+fl-200086,website,pass,http://www.defuniaksprings.net,,2026-11-29,NH,City of DeFuniak Springs official site
+fl-200086,budget,pass,https://www.defuniaksprings.net/DocumentCenter/View/26858/City-of-DeFuniak-Springs-FY27-Budget---FINAL,,2026-11-29,NH,FY 2026/2027 final budget posted
+fl-200086,audit_online,pass,https://www.defuniaksprings.net/894/Audits,,2026-11-29,NH,"Audits for 2025, 2024 and 2023 posted"
+fl-200086,minutes,pass,https://www.defuniaksprings.net/DocumentCenter/View/25519/01122026-CC-Meeting-Minutes,,2026-11-29,NH,"City Council agenda and minutes for Jan 12, 2026 posted"
+fl-200086,records_contact,pass,https://www.defuniaksprings.net/1205/Public-Records-Request,,2026-11-29,NH,Public records request page
+fl-200088,website,pass,http://www.deland.org/,,2026-11-29,NH,City of DeLand official site
+fl-200088,budget,pass,https://www.deland.org/DocumentCenter/View/3452/Final-Budget---Fiscal-Year-2026-2027-PDF,,2026-11-29,NH,Final budget fiscal year 2026-2027 posted
+fl-200088,audit_online,pass,https://www.deland.org/DocumentCenter/View/3316/2025-DeLand-Annual-Comprehensive-Financial-Report-PDF,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200088,minutes,pass,https://delandfl.portal.civicclerk.com/,,2026-11-29,NH,"City Commission agenda packet for Nov 16, 2026 on CivicClerk"
+fl-200088,records_contact,pass,https://www.deland.org/200/Public-Records-Request,,2026-11-29,NH,Public records request page
+fl-200090,website,pass,http://www.deltonafl.gov,,2026-11-29,NH,City of Deltona official site
+fl-200090,budget,fail,https://www.deltonafl.gov/785/FY26-27-Budget,,2026-11-29,NH,"FY26-27 budget page posts only the proposed budget book (Aug 14, 2026); no adopted FY27 budget found"
+fl-200090,audit_online,pass,https://www.deltonafl.gov/Archive.aspx?AMID=40,,2026-11-29,NH,"ACFRs for years ending Sep 2025, 2024 and 2023 posted"
+fl-200090,minutes,pass,https://deltona.legistar.com/Calendar.aspx,,2026-11-29,NH,"City Commission agenda for Nov 24, 2026 on Legistar"
+fl-200090,records_contact,pass,https://www.deltonafl.gov/199/Public-Records-Information-Instructions,,2026-11-29,NH,Public records information and request instructions page
+fl-100014,website,pass,http://www.desotobocc.com,,2026-11-29,NH,DeSoto County official site
+fl-100014,budget,pass,https://www.desotobocc.com/DocumentCenter/View/2613/2026-2027-Budget-Bookpdf,,2026-11-29,NH,2026-2027 budget book on the Adopted Budget page
+fl-100014,audit_online,fail,https://www.desotobocc.com/Archive.aspx?AMID=37,,2026-11-29,NH,Newest county audit 2023; the Clerk's site posts only the Clerk's own statements; FY2025 (latest due) missing
+fl-100014,minutes,pass,https://desotobocc.legistar.com/Calendar.aspx,,2026-11-29,NH,"Board of County Commissioners agenda for Nov 10, 2026 on Legistar"
+fl-100014,records_contact,pass,https://www.desotobocc.com/321/Public-Records-Request,,2026-11-29,NH,Public records request page
+fl-200091,website,pass,http://www.cityofdestin.com/,,2026-11-29,NH,City of Destin official site
+fl-200091,budget,pass,https://www.cityofdestin.com/DocumentCenter/View/17813/FY-2027-ADOPTED-BUDGET,,2026-11-29,NH,FY 2027 adopted budget posted
+fl-200091,audit_online,pass,https://www.cityofdestin.com/DocumentCenter/Index/67,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200091,minutes,pass,https://destinfl.portal.civicclerk.com/,,2026-11-29,NH,"Meeting agendas on CivicClerk, newest Nov 24, 2026"
+fl-200091,records_contact,pass,https://www.cityofdestin.com/361/Public-Records,,2026-11-29,NH,Public records page
+fl-100015,website,pass,https://www.dixiecounty.us/,,2026-11-29,NH,Dixie County official site
+fl-100015,budget,pass,https://dixie-clerk.s3.amazonaws.com/uploads/2026/11/23114156/FY-2026-2027-Budget-Book.pdf,,2026-11-29,NH,2026-2027 final budget on the Clerk's finance page
+fl-100015,audit_online,fail,https://dixieclerk.com/departments-services/clerk-services/finance-department/,,2026-11-29,NH,Newest audited financial statements 2023 (Clerk's site); FY2025 (latest due) missing
+fl-100015,minutes,pass,https://dixie-clerk.s3.amazonaws.com/uploads/2026/11/19130519/11-19-2026-RM-Agenda.pdf,,2026-11-29,NH,"Board agenda for Nov 19, 2026 on the Clerk's agendas page"
+fl-100015,records_contact,pass,https://www.dixiecounty.us/public-records/,,2026-11-29,NH,Public records request page
+fl-200407,website,pass,http://www.cityofdoral.com,,2026-11-29,NH,City of Doral official site
+fl-200407,budget,pass,https://www.cityofdoral.com/files/assets/city/v/1/departments/finance/budget-docs/adopted-budget-fiscal-year-2026-2027.pdf,,2026-11-29,NH,Adopted budget fiscal year 2026-2027 posted
+fl-200407,audit_online,pass,https://www.cityofdoral.com/Departments/Finance-Department/Annual-Financial-Reports,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200407,minutes,pass,https://doral.legistar.com/Calendar.aspx,,2026-11-29,NH,"Council meeting agenda for Nov 18, 2026 on Legistar"
+fl-200407,records_contact,pass,https://www.cityofdoral.com/Online-Services/Submit-Public-Records-Request,,2026-11-29,NH,Submit a public records request page
+fl-200092,website,pass,https://townofdundee.com/,,2026-11-29,NH,Town of Dundee official site
+fl-200092,budget,pass,https://townofdundee.com/wp-content/uploads/Budget-FY27-Adopted-9-22-26.pdf,,2026-11-29,NH,Budget FY26/27 adopted 9-22-26 posted
+fl-200092,audit_online,fail,https://townofdundee.com/departments/finance-department/fy-2023-2024-audit-report/,,2026-11-29,NH,Newest audit FY 2023-2024; FY2025 (latest due) missing
+fl-200092,minutes,pass,https://dundee-fl.municodemeetings.com/,,2026-11-29,NH,"Meetings on Municode Meetings, newest Nov 19, 2026"
+fl-200092,records_contact,pass,https://townofdundee.com/departments/town-clerk/,,2026-11-29,NH,Town Clerk page names the clerk as official public records custodian
+fl-200093,website,pass,https://www.dunedin.gov/,,2026-11-29,NH,City of Dunedin official site
+fl-200093,budget,pass,https://www.dunedin.gov/files/assets/city/v/1/finance/documents/budget/2027-budget-documents/fy-2027-adopted-operating-capital-budget-pdf-compressed.pdf,,2026-11-29,NH,FY 2027 adopted operating and capital budget posted
+fl-200093,audit_online,pass,https://www.dunedin.gov/Your-Government/Departments/Finance,,2026-11-29,NH,"ACFRs for fiscal years ending Sep 2025, 2024 and 2023 posted"
+fl-200093,minutes,pass,https://dunedin.granicus.com/ViewPublisher.php?view_id=6,,2026-11-29,NH,"City Commission agendas on Granicus, posted Nov 2026"
+fl-200093,records_contact,pass,https://www.dunedin.gov/Home/Site-Footer/Footer-Widgets/Quick-Links/Public-Records-Requests,,2026-11-29,NH,Public records requests page
+fl-200096,website,pass,https://www.townofeatonville.org/,,2026-11-29,NH,Town of Eatonville official site
+fl-200096,budget,fail,https://www.townofeatonville.org/1289/Proposed-Budget-FY2026FY2027-PDF,,2026-11-29,NH,FY2026/FY2027 budget posted only as proposed
+fl-200096,audit_online,fail,https://www.townofeatonville.org/1216/Financial-Reports,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
+fl-200096,minutes,pass,https://eatonville-fl.municodemeetings.com/,,2026-11-29,NH,"Regular Council Meeting agenda for Nov 17, 2026 on Municode Meetings"
+fl-200096,records_contact,pass,https://townofeatonvillefl.nextrequest.com/,,2026-11-29,NH,Public records request portal linked from the site
+fl-200098,website,pass,https://www.cityofedgewater.org/,,2026-11-29,NH,City of Edgewater official site (listed cityofedgewater.com has a bad certificate)
+fl-200098,budget,pass,https://www.cityofedgewater.org/DocumentCenter/View/1425/FY-2027-Adopted-Budget,,2026-11-29,NH,FY 2027 adopted budget posted
+fl-200098,audit_online,pass,https://www.cityofedgewater.org/371/Financial-Reports,,2026-11-29,NH,"ACFRs for FY2025, FY2024 and FY2023 posted"
+fl-200098,minutes,pass,https://cityofedgewater.granicus.com/ViewPublisher.php?view_id=2,,2026-11-29,NH,"City Council minutes for Nov 9, 2026 on Granicus"
+fl-200098,records_contact,pass,https://www.cityofedgewater.org/260/Public-Records-Requests,,2026-11-29,NH,Public records requests page
+fl-200099,website,pass,https://edgewood-fl.gov/,,2026-11-29,NH,City of Edgewood official site
+fl-200099,budget,pass,https://edgewood-fl.gov/sites/default/files/fileattachments/city_hall/page/3985/res_2026-08_fy_2026-27_final_budget_adoption.pdf,,2026-11-29,NH,FY 2026/2027 final budget and adoption resolution posted
+fl-200099,audit_online,fail,https://edgewood-fl.gov/cityhall/page/financial-transparency-budget-finance,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
+fl-200099,minutes,pass,https://edgewood-fl.gov/sites/default/files/fileattachments/city_council/meeting/packets/3894/12-16-25_council_agenda_packet.pdf,,2026-11-29,NH,"City Council agenda packet for Dec 16, 2025 posted"
+fl-200099,records_contact,pass,https://edgewood-fl.gov/cityhall/page/public-records-request,,2026-11-29,NH,Public records request page
+fl-200100,website,pass,http://www.elportalvillage.com,,2026-11-29,NH,Village of El Portal official site
+fl-200100,budget,pass,https://elportalvillage.com/wp-content/uploads/2026/11/FY2027-APPROVED-BUDGET.pdf,,2026-11-29,NH,FY2027 approved budget posted
+fl-200100,audit_online,partial,https://elportalvillage.com/wp-content/uploads/2026/08/Village-of-El-Portal-FY25-Issued-Financial-Statements.pdf,,2026-11-29,NH,FY25 and FY 2023-24 audits posted; FY2023 missing
+fl-200100,minutes,pass,https://elportalvillage.com/wp-content/uploads/2026/09/2ndBudgetHearing-Agenda-20260922.pdf,,2026-11-29,NH,"Second budget hearing agenda for Sep 22, 2026 posted"
+fl-200100,records_contact,pass,https://elportalvillage.com/wp-content/uploads/2020/09/ElPortal-PublicRecordsFORM.pdf,,2026-11-29,NH,Public records request form linked from the site
+fl-100017,website,pass,https://myescambia.com/,,2026-11-29,NH,Escambia County official site
+fl-100017,budget,pass,https://stories.opengov.com/escambiacountyfl/published/4CBPzz80P1O,,2026-11-29,NH,Adopted 2026-2027 budget posted (OpenGov and PDF)
+fl-100017,audit_online,pass,https://escambiaclerk.com/Archive.aspx?AMID=36,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 on the Clerk and Comptroller's site"
+fl-100017,minutes,pass,https://escambiacofl.portal.civicclerk.com/,,2026-11-29,NH,"County meetings on CivicClerk, newest Nov 25, 2026"
+fl-100017,records_contact,pass,https://myescambia.com/ask,,2026-11-29,NH,Public records request page
+fl-200102,website,pass,http://www.eustis.org/,,2026-11-29,NH,City of Eustis official site
+fl-200102,budget,pass,https://www.eustis.org/files/assets/public/v/1/finance/docs/fy-2027-adopted-budget-book-final-9-30-2026.pdf,,2026-11-29,NH,Adopted budget book fiscal year 2026-2027 posted
+fl-200102,audit_online,pass,https://www.eustis.org/files/assets/public/v/1/finance/docs/audit-2025updated.pdf,,2026-11-29,NH,"ACFRs for FY2025, FY2024 and FY2023 posted"
+fl-200102,minutes,pass,https://eustisfl.portal.civicclerk.com/,,2026-11-29,NH,"City Commission agenda packet for Nov 19, 2026 on CivicClerk"
+fl-200102,records_contact,pass,https://www.eustis.org/Services/Public-Records-Requests,,2026-11-29,NH,Public records requests page
+fl-200104,website,pass,https://www.fanningsprings.org/,,2026-11-29,NH,City of Fanning Springs official site (listed fanningspringsflorida.org is not the city's site)
+fl-200104,budget,fail,https://www.fanningsprings.org/finance/,,2026-11-29,NH,Finance page has no budget posted
+fl-200104,audit_online,fail,https://www.fanningsprings.org/finance/,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
+fl-200104,minutes,fail,https://www.fanningsprings.org/notices/,,2026-11-29,NH,No agendas or minutes posted; notices page has one resolution addendum
+fl-200104,records_contact,pass,https://www.fanningsprings.org/city-clerk/,,2026-11-29,NH,City Clerk page lists a records request email
+fl-200106,website,pass,http://www.fbfl.us,,2026-11-29,NH,City of Fernandina Beach official site
+fl-200106,budget,pass,https://www.fbfl.us/DocumentCenter/View/26168/FY2026-2027-Adopted-Budget,,2026-11-29,NH,FY 2026-2027 adopted budget posted
+fl-200106,audit_online,partial,https://www.fbfl.us/1196/2025-Annual-Comprehensive-Financial-Repo,,2026-11-29,NH,2025 ACFR posted; FY2024 and FY2023 missing
+fl-200106,minutes,pass,https://fernandinabeachfl.portal.civicclerk.com/,,2026-11-29,NH,"Meeting agendas on CivicClerk, newest Nov 19-23, 2026"
+fl-200106,records_contact,pass,https://www.fbfl.us/70/City-Clerk,,2026-11-29,NH,City Clerk page for public records
+fl-200107,website,pass,http://www.cityofflaglerbeach.com/,,2026-11-29,NH,City of Flagler Beach official site
+fl-200107,budget,pass,https://www.cityofflaglerbeach.com/DocumentCenter/View/7771/FY27-Adopted-Budget-posted-102126,,2026-11-29,NH,FY27 adopted budget posted
+fl-200107,audit_online,pass,https://www.cityofflaglerbeach.com/123/Finance,,2026-11-29,NH,"Audits for FY25, FY24 and FY23 posted"
+fl-200107,minutes,pass,https://flaglerbeachfl.portal.civicclerk.com/,,2026-11-29,NH,"City Commission meeting Nov 12, 2026 on CivicClerk (embedded on the agendas page)"
+fl-200107,records_contact,pass,https://www.cityofflaglerbeach.com/119/City-Clerk,,2026-11-29,NH,"City Clerk page: custodian of city documents, responds to public records requests"
+fl-100018,website,pass,https://www.flaglercounty.gov/Home,,2026-11-29,NH,Flagler County official site
+fl-100018,budget,pass,https://www.flaglercounty.gov/files/assets/county/v/1/financial-services/documents/current-budget/fy-2026-27-adopted-budget.pdf,,2026-11-29,NH,FY 2026-27 adopted budget posted
+fl-100018,audit_online,pass,https://flaglerclerk.gov/finance/,,2026-11-29,NH,"ACFRs for FY2025, FY2024 and FY2023 on the Clerk and Comptroller's site"
+fl-100018,minutes,pass,https://flaglercofl.portal.civicclerk.com/,,2026-11-29,NH,"Commission regular meeting agenda packet for Nov 16, 2026 on CivicClerk"
+fl-100018,records_contact,pass,https://www.flaglercounty.gov/County-Services/Public-Records-Request,,2026-11-29,NH,Public records request page
+fl-200108,website,pass,http://www.floridacityfl.gov,,2026-11-29,NH,City of Florida City official site
+fl-200108,budget,fail,https://www.floridacityfl.gov/218/Annual-Budget,,2026-11-29,NH,"Annual Budget page is empty; FY 2026-27 budget only inside the Sep 29, 2026 final budget meeting agenda packet"
+fl-200108,audit_online,fail,https://www.floridacityfl.gov/,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
+fl-200108,minutes,pass,https://www.floridacityfl.gov/AgendaCenter/ViewFile/Agenda/_11102026-27,,2026-11-29,NH,"City Commission regular meeting agenda for Nov 10, 2026"
+fl-200108,records_contact,pass,https://www.floridacityfl.gov/DocumentCenter/View/215/Public-Records---Lien-Request-Form-PDF,,2026-11-29,NH,Public records request form
+fl-200109,website,pass,https://www.fortlauderdale.gov/,,2026-11-29,NH,City of Fort Lauderdale official site
+fl-200109,budget,pass,https://www.fortlauderdale.gov/Government/Departments/Office-of-Management-and-Budget/Budget-CIP-and-Grants-Division/Annual-Budgets,,2026-11-29,NH,FY 2027 adopted budget summary posted
+fl-200109,audit_online,pass,https://www.fortlauderdale.gov/Government/Departments/Finance/Financial-Information-and-Reports,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200109,minutes,pass,https://fortlauderdale.legistar.com/Calendar.aspx,,2026-11-29,NH,"City Commission agenda and minutes for Nov 17, 2026 on Legistar"
+fl-200109,records_contact,pass,https://www.fortlauderdale.gov/Residents/Public-Records-Request,,2026-11-29,NH,Public records request page
+fl-200110,website,pass,https://www.cityoffortmeade.org/,,2026-11-29,NH,City of Fort Meade official site
+fl-200110,budget,fail,https://www.cityoffortmeade.org/,,2026-11-29,NH,FY 2027 budget posted only as the proposed first-hearing agenda; newest approved budget 2026
+fl-200110,audit_online,fail,https://www.cityoffortmeade.org/2024%20fort%20meade.pdf,,2026-11-29,NH,Newest audit 2024; FY2025 (latest due) missing
+fl-200110,minutes,fail,https://www.cityoffortmeade.org/departments/minutes___agendas.php,,2026-11-29,NH,Minutes and agendas page is empty; the archive stops in 2020
+fl-200110,records_contact,pass,https://www.cityoffortmeade.org/departments/deputy_city_clerk/index.php,,2026-11-29,NH,Deputy City Clerk page handles public records requests
+fl-200111,website,pass,https://fortmyers.gov/,,2026-11-29,NH,City of Fort Myers official site
+fl-200111,budget,pass,https://fortmyers.gov/DocumentCenter/View/26530,,2026-11-29,NH,FY2027 adopted budget summary and Resolution 2026-86 fixing the budget posted
+fl-200111,audit_online,pass,https://fortmyers.gov/1530/Annual-Comprehensive-Financial-Report,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200111,minutes,pass,https://fortmyers.gov/agendacenter,,2026-11-29,NH,"Board agendas in the Agenda Center, newest Oct 2026"
+fl-200111,records_contact,pass,https://fortmyers.gov/1211/Transparency-Portal,,2026-11-29,NH,Public records request system linked from the site
+fl-200112,website,pass,http://www.fortmyersbeachfl.gov/,,2026-11-29,NH,Town of Fort Myers Beach official site
+fl-200112,budget,pass,https://www.fortmyersbeachfl.gov/DocumentCenter/View/25582/Fiscal-Year-2027-Budget---Fiscal-Year-2027-Fee-Schedule,,2026-11-29,NH,Fiscal Year 2027 budget with amounts posted after the final hearing (close call: not labeled adopted)
+fl-200112,audit_online,fail,https://www.fortmyersbeachfl.gov/1136/Annual-Reports,,2026-11-29,NH,Newest audited financial statements 2024; FY2025 (latest due) missing
+fl-200112,minutes,pass,https://www.fortmyersbeachfl.gov/DocumentCenter/View/25537/AAC-Minutes-Approved---June-30-2026,,2026-11-29,NH,"Board minutes for June 30, 2026 posted"
+fl-200112,records_contact,pass,https://www.fortmyersbeachfl.gov/1155/Public-Record-Request,,2026-11-29,NH,Public record request page
+fl-200113,website,pass,http://www.cityoffortpierce.com,,2026-11-29,NH,City of Fort Pierce official site
+fl-200113,budget,pass,https://www.cityoffortpierce.com/DocumentCenter/View/92130/FY-2027-Approved-Budget,,2026-11-29,NH,FY 2027 approved budget posted
+fl-200113,audit_online,pass,https://www.cityoffortpierce.com/359/Annual-Comprehensive-Financial-Report,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200113,minutes,pass,https://public.destinyhosted.com/36787/agenda/,,2026-11-29,NH,"City Commission agendas on Destiny (embedded on the agendas page), Nov 2026"
+fl-200113,records_contact,pass,https://www.cityoffortpierce.com/988/Public-Records-Request,,2026-11-29,NH,Public records request page
+fl-200114,website,pass,http://www.fwb.org,,2026-11-29,NH,City of Fort Walton Beach official site
+fl-200114,budget,pass,https://www.fwb.org/DocumentCenter/View/5206/Fiscal-Year-2026-27-Adopted-Budget-PDF,,2026-11-29,NH,Fiscal Year 2026-27 adopted budget posted
+fl-200114,audit_online,pass,https://www.fwb.org/Archive.aspx?AMID=38,,2026-11-29,NH,"ACFRs for Sep 30, 2025, 2024 and 2023 posted"
+fl-200114,minutes,pass,https://fortwaltonbeachcityfl.iqm2.com/Citizens/Default.aspx,,2026-11-29,NH,"Meeting portal (iQM2) with meetings through Nov 17-18, 2026"
+fl-200114,records_contact,pass,https://www.fwb.org/191/Public-Records,,2026-11-29,NH,Public records page
+fl-100019,website,pass,http://www.franklincountyflorida.com,,2026-11-29,NH,Franklin County official site
+fl-100019,budget,pass,https://www.franklincountyflorida.com/wp-content/uploads/2026/09/2627-BOCC-Adopted-Annual-Budget.pdf,,2026-11-29,NH,2026-27 BOCC adopted annual budget posted
+fl-100019,audit_online,pass,https://www.franklincountyflorida.com/wp-content/uploads/2026/09/2025-Franklin-County-Combined-Financial-Statement.pdf,,2026-11-29,NH,"Audit reports for FY 2024/2025, 2023/2024 and 2022/2023 posted"
+fl-100019,minutes,pass,https://www.franklincountyflorida.com/wp-content/uploads/2026/11/FCBCC-Regular-Meeting-10.21.2026.pdf,,2026-11-29,NH,"BCC regular meeting minutes for Oct 21, 2026 posted"
+fl-100019,records_contact,fail,https://www.franklincountyflorida.com/resources/search-public-records/,,2026-11-29,NH,"Only a link to the official records search; no records officer, records email or request form found"
+fl-200116,website,pass,http://www.freeportflorida.gov,,2026-11-29,NH,City of Freeport official site
+fl-200116,budget,pass,https://www.freeportflorida.gov/Budget/Adopted FY 26-27 Budget.pdf,,2026-11-29,NH,Adopted 2026-2027 budget posted
+fl-200116,audit_online,pass,https://www.freeportflorida.gov/government/department/finance/financial_audits.php,,2026-11-29,NH,"Audits for FY2025, 2024 and 2023 posted"
+fl-200116,minutes,pass,https://www.freeportflorida.gov/2026%20Agendas/0.%20Agenda%2011102026.pdf,,2026-11-29,NH,"City Council agenda for Nov 10, 2026 posted"
+fl-200116,records_contact,pass,https://www.freeportflorida.gov/government/department/city_clerk/public_records_request.php,,2026-11-29,NH,Make a public records request page
+fl-200117,website,pass,http://www.cityoffrostproof.com,,2026-11-29,NH,City of Frostproof official site
+fl-200117,budget,fail,https://cityoffrostproof.com/wp-content/uploads/2026/09/2026-2027-Budget-Summary-and-Proposed-Budget-Rev-and-Exp.pdf,,2026-11-29,NH,FY 2026-2027 budget posted only as the summary and proposed budget
+fl-200117,audit_online,fail,https://cityoffrostproof.com/,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
+fl-200117,minutes,fail,https://cityoffrostproof.com/government/meeting-agendas-minutes/,,2026-11-29,NH,Agendas and minutes page holds only older files (2013 to 2019)
+fl-200117,records_contact,pass,https://cityoffrostproof.com/departments/city-clerk/,,2026-11-29,NH,"City Clerk page: replies to all public records requests, clerk email listed"
+fl-200118,website,pass,http://FRUITLANDPARK.ORG,,2026-11-29,NH,City of Fruitland Park official site
+fl-200118,budget,fail,https://www.fruitlandpark.org/media/qzxjiaml/fy-2026-27-budget.pdf,,2026-11-29,NH,FY 2026-27 budget file is titled Proposed Budget
+fl-200118,audit_online,fail,https://www.fruitlandpark.org/our-government/budget-and-finance/annual-audit/,,2026-11-29,NH,Newest audit FY 2024; FY2025 (latest due) missing
+fl-200118,minutes,pass,https://www.fruitlandpark.org/media/czlc4g1u/11122026-cc-agenda.pdf,,2026-11-29,NH,"City Commission agenda for Nov 12, 2026 posted"
+fl-200118,records_contact,pass,https://www.fruitlandpark.org/our-government/records-request/,,2026-11-29,NH,Records request page
+fl-200119,website,pass,https://www.gainesvillefl.gov/,,2026-11-29,NH,City of Gainesville official site
+fl-200119,budget,pass,https://www.gainesvillefl.gov/files/assets/public/v/2/budget-amp-finance/budget-documents/2026-573-fy27-final-fop-budget-resolution.pdf,,2026-11-29,NH,FY27 final adopted budget resolution (executed) posted
+fl-200119,audit_online,pass,https://www.gainesvillefl.gov/Government-Pages/Government/Departments/Financial-Services/Annual-Comprehensive-Financial-Report,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200119,minutes,pass,https://gainesvillefl.portal.civicclerk.com/,,2026-11-29,NH,"City Commission agenda packet for Nov 19, 2026 on CivicClerk"
+fl-200119,records_contact,pass,https://www.gainesvillefl.gov/Government-Pages/Government/Requesting-a-Public-Record,,2026-11-29,NH,Public records request page and portal
+fl-100021,website,pass,https://gilchrist.fl.us/,,2026-11-29,NH,Gilchrist County official site
+fl-100021,budget,pass,https://gilchrist.fl.us/wp-content/uploads/2027-GILCHRIST-COUNTY-FINAL-ADOPTED-BUDGET-With-Cover.pdf,,2026-11-29,NH,2026-2027 final adopted budget posted
+fl-100021,audit_online,pass,https://gilchrist.fl.us/wp-content/uploads/Gilchrist-County-Countywide-Final-FS.pdf,,2026-11-29,NH,"Financial statements for 2025, 2024 and 2023 posted"
+fl-100021,minutes,pass,https://towncloud.io/go/gilchrist-county-fl/,,2026-11-29,NH,"BOCC agendas on TownCloud, newest Nov 16, 2026"
+fl-100021,records_contact,pass,https://gilchrist.fl.us/contact-us/,,2026-11-29,NH,Contact page names the County Administrator as custodian of public records with email
+fl-100022,website,pass,http://www.myglades.com/,,2026-11-29,NH,Glades County official site
+fl-100022,budget,pass,https://library.municode.com/fl/glades_county_florida_clerk_of_court/munidocs/munidocs?nodeId=45adff30e90c6,,2026-11-29,NH,2026-2027 county budget in the Clerk's MuniDocs library (close call: not labeled adopted)
+fl-100022,audit_online,pass,https://library.municode.com/fl/glades_county_florida_clerk_of_court/munidocs/munidocs?nodeId=audits,,2026-11-29,NH,"County audits for 2025, 2024 and 2023 in the Clerk's MuniDocs library"
+fl-100022,minutes,pass,https://library.municode.com/FL/glades_county_florida_clerk_of_court/munidocs/munidocs?nodeId=8cd7cb53b27a2,,2026-11-29,NH,"2026 board agendas in the Clerk's MuniDocs library, newest Nov 23, 2026"
+fl-100022,records_contact,fail,http://www.myglades.com/contact_us/index.php,,2026-11-29,NH,"No records officer, records email or request form found"
+fl-200122,website,pass,http://www.goldenbeach.us,,2026-11-29,NH,Town of Golden Beach official site
+fl-200122,budget,pass,https://goldenbeach.us/wp-content/uploads/2026/07/GOLD813-BudgetBook-2026-Digital-11.pdf,,2026-11-29,NH,2026-2027 budget book plus Resolution 3096.26 adopting the final budgets posted
+fl-200122,audit_online,partial,https://goldenbeach.us/wp-content/uploads/2026/07/Town-of-Golden-Beach-Issued-Financial-Statements-9-30-2025-1.pdf,,2026-11-29,NH,Audited statements for FY2025 and FY2024 posted; FY2023 missing
+fl-200122,minutes,pass,https://goldenbeach.us/wp-content/uploads/2026/11/Official-Agenda-RTCM-11.17.26.pdf,,2026-11-29,NH,"Regular Town Council agenda for Nov 17, 2026 posted"
+fl-200122,records_contact,pass,https://goldenbeach.us/town-clerk/public-record-request/,,2026-11-29,NH,Public record request form
+fl-200125,website,pass,https://www.cityofgraceville.com/,,2026-11-29,NH,City of Graceville official site
+fl-200125,budget,fail,https://www.cityofgraceville.com/,,2026-11-29,NH,No budget posted on the site
+fl-200125,audit_online,fail,https://www.cityofgraceville.com/DocumentCenter/View/207,,2026-11-29,NH,Newest audit FY2021; FY2025 (latest due) missing
+fl-200125,minutes,fail,https://www.cityofgraceville.com/AgendaCenter/ViewFile/Agenda/_02132024-99,,2026-11-29,NH,"Newest agenda Feb 13, 2024 (over 12 months)"
+fl-200125,records_contact,pass,https://www.cityofgraceville.com/153/City-Clerk,,2026-11-29,NH,City Clerk page: office handles public records
+fl-200127,website,pass,http://www.greencovesprings.com/,,2026-11-29,NH,City of Green Cove Springs official site
+fl-200127,budget,pass,https://www.greencovesprings.com/DocumentCenter/View/2924/FY-2027-Approved-Budget-Snapshot-PDF,,2026-11-29,NH,FY 2027 approved budget posted
+fl-200127,audit_online,pass,https://www.greencovesprings.com/Archive.aspx?AMID=36,,2026-11-29,NH,"Financial audit reports for 2025, 2024 and 2023 posted"
+fl-200127,minutes,pass,https://www.greencovesprings.com/m/newsflash/Home/Detail/393,,2026-11-29,NH,"City Council agenda and packet for Dec 1, 2026 posted (news item, Nov 25, 2026)"
+fl-200127,records_contact,pass,https://greencovespringsfl.govqa.us/,,2026-11-29,NH,Public records request portal linked from the site
+fl-200128,website,pass,https://www.greenacresfl.gov/,,2026-11-29,NH,City of Greenacres official site
+fl-200128,budget,pass,https://www.greenacresfl.gov/DocumentCenter/View/3509/Fiscal-Year-2027-Adopted-Budget-,,2026-11-29,NH,Fiscal Year 2027 adopted budget posted
+fl-200128,audit_online,pass,https://www.greenacresfl.gov/491/Annual-Financial-Reports---FY-2024,,2026-11-29,NH,"Annual financial reports for FY2025, FY2024 and FY2023 posted"
+fl-200128,minutes,pass,https://greenacresfl.portal.civicclerk.com/,,2026-11-29,NH,"City Council agenda packet for Nov 16, 2026 on CivicClerk"
+fl-200128,records_contact,pass,https://www.greenacresfl.gov/248/Public-Records,,2026-11-29,NH,Public records page
+fl-200130,website,pass,http://www.mygreenvillefl.com,,2026-11-29,NH,Town of Greenville official site
+fl-200130,budget,pass,https://mygreenvillefl.com/wp-content/uploads/Final-Budget-FY-2026-27.pdf,,2026-11-29,NH,Final 2026-27 budget posted
+fl-200130,audit_online,fail,https://mygreenvillefl.com/,,2026-11-29,NH,No annual audit on the site (links go to the Auditor General and DFS); FY2025 (latest due) missing
+fl-200130,minutes,pass,https://mygreenvillefl.com/wp-content/uploads/Greenville-Agenda-11.05.2026-1.pdf,,2026-11-29,NH,"Council meeting agenda for Nov 5, 2026 posted"
+fl-200130,records_contact,pass,https://mygreenvillefl.com/town-clerk/,,2026-11-29,NH,Town Clerk named custodian of records; requests go to the clerk
+fl-200133,website,pass,http://groveland-fl.gov/,,2026-11-29,NH,City of Groveland official site
+fl-200133,budget,pass,https://groveland-fl.gov/DocumentCenter/View/10819/Fiscal-Year-2026-to-2027-Adopted-Budget,,2026-11-29,NH,Fiscal Year 2026 to 2027 adopted budget posted
+fl-200133,audit_online,pass,https://groveland-fl.gov/666/Audits,,2026-11-29,NH,"Audits for FY 2024-25, 2023-24 and 2022-23 posted"
+fl-200133,minutes,pass,https://groveland-fl.gov/AgendaCenter/ViewFile/Agenda/_11192026-1488,,2026-11-29,NH,"City Council workshop agenda packet for Nov 19, 2026"
+fl-200133,records_contact,pass,https://groveland-fl.gov/660/Public-Record-Requests,,2026-11-29,NH,Public record requests page
+fl-200134,website,pass,https://cityofgulfbreeze.us/,,2026-11-29,NH,City of Gulf Breeze official site
+fl-200134,budget,pass,https://cityofgulfbreeze.us/wp-content/uploads/2026/09/Resolution-No.-34-2026-Adopting-the-Final-Budget-for-FY2027.pdf,,2026-11-29,NH,"Resolution 34-2026 adopting the final FY2027 budget, with fund summary"
+fl-200134,audit_online,fail,https://cityofgulfbreeze.us/wp-content/uploads/2025/10/Gulf-Breeze-Published-2023-Audit-Report.pdf,,2026-11-29,NH,Newest audit 2023; FY2025 (latest due) missing
+fl-200134,minutes,pass,https://cityofgulfbreeze.civicweb.net/Portal/,,2026-11-29,NH,"Agendas on CivicWeb, Nov 2026 and Dec 7, 2026 posted"
+fl-200134,records_contact,pass,https://cityofgulfbreeze.us/public-records/,,2026-11-29,NH,Request a public record page
+fl-200136,website,pass,http://www.mygulfport.us,,2026-11-29,NH,City of Gulfport official site
+fl-200136,budget,pass,https://city-gulfport-fl-cleardoc.cleargov.com/28673/1204154/d,,2026-11-29,NH,FY27 approved operating budget (ClearGov)
+fl-200136,audit_online,fail,https://mygulfport.us/finance-department/,,2026-11-29,NH,ACFRs only via the Auditor General's site; FY2025 (latest due) not on the city's site
+fl-200136,minutes,pass,https://gulfport.granicus.com/ViewPublisher.php?view_id=18,,2026-11-29,NH,"City Council meeting agenda for Nov 17, 2026 on Granicus"
+fl-200136,records_contact,pass,https://gulfportflorida.govqa.us/,,2026-11-29,NH,Public records request portal linked from the site
+fl-200137,website,pass,https://www.hainescity.com/,,2026-11-29,NH,City of Haines City official site
+fl-200137,budget,fail,https://www.hainescity.com/163/Financial-Reports,,2026-11-29,NH,FY27 budget posted only as tentative
+fl-200137,audit_online,pass,https://www.hainescity.com/163/Financial-Reports,,2026-11-29,NH,"ACFRs for FY25, FY24 and FY23 posted"
+fl-200137,minutes,pass,https://pub-hainescity.escribemeetings.com/,,2026-11-29,NH,"Agendas on eSCRIBE, newest Nov 19, 2026"
+fl-200137,records_contact,pass,https://www.hainescity.com/194/Public-Records,,2026-11-29,NH,Public records page
+fl-200138,website,pass,http://www.hallandalebeachfl.gov,,2026-11-29,NH,City of Hallandale Beach official site
+fl-200138,budget,pass,https://www.hallandalebeachfl.gov/DocumentCenter/View/40316,,2026-11-29,NH,FY27 adopted expenditure and revenue budgets posted (found by site search; budget page shows only the recommended budget)
+fl-200138,audit_online,pass,https://www.hallandalebeachfl.gov/530/Financial-Reports,,2026-11-29,NH,"ACFRs for 2024-2025, 2023-2024 and 2022-2023 posted"
+fl-200138,minutes,pass,https://hallandalebeach.legistar.com/Calendar.aspx,,2026-11-29,NH,"City Commission agenda for Nov 18, 2026 on Legistar"
+fl-200138,records_contact,pass,https://www.hallandalebeachfl.gov/1023/Public-Records-Requests,,2026-11-29,NH,Public records requests page
+fl-100024,website,pass,https://hamiltoncountyfl.com/,,2026-11-29,NH,Hamilton County official site
+fl-100024,budget,pass,https://hamiltoncountyfl.com/wp-content/uploads/FY2027-FINAL-BUDGET.pdf,,2026-11-29,NH,FY 2027 final budget posted
+fl-100024,audit_online,fail,https://hamiltoncountyfl.com/,,2026-11-29,NH,Audited statements only via the Auditor General link; FY2025 (latest due) not on the county's site
+fl-100024,minutes,pass,https://hamiltoncountyfl.com/wp-content/uploads/11172026-BCC-Minutes.pdf,,2026-11-29,NH,"BCC minutes for Nov 17, 2026 posted"
+fl-100024,records_contact,pass,https://hamiltoncountyfl.com/contact-us/,,2026-11-29,NH,Contact page names the custodian of public records with contact details
+fl-100025,website,pass,https://www.hardeecountyfl.gov/,,2026-11-29,NH,Hardee County official site
+fl-100025,budget,pass,https://hardee-bocc.s3.amazonaws.com/uploads/2026/10/01134546/Final-Budet-26-27-Adopted.pdf,,2026-11-29,NH,Final budget 26-27 adopted posted
+fl-100025,audit_online,pass,https://hardee-bocc.s3.amazonaws.com/uploads/2026/11/05104941/Signed-Final-Report-and-FS-combined-UPLOAD-ONLY_ada.pdf,,2026-11-29,NH,"County audits for 2024-2025, 2023-2024 and 2022-2023 posted"
+fl-100025,minutes,pass,https://hardee-bocc.s3.amazonaws.com/uploads/2026/09/21135241/Magistrate-Hearing-Agenda-09.24.2026.pdf,,2026-11-29,NH,"Magistrate hearing agenda for Sep 24, 2026 posted"
+fl-100025,records_contact,pass,https://www.hardeecountyfl.gov/government/public-records-request/,,2026-11-29,NH,Public records request page
+fl-200141,website,pass,http://www.townofhavana.com,,2026-11-29,NH,Town of Havana official site
+fl-200141,budget,pass,https://www.townofhavana.com/documents/589/FY2027_ADOPTED_BUDGET.pdf,,2026-11-29,NH,FY2027 adopted budget posted
+fl-200141,audit_online,pass,https://www.townofhavana.com/documents/589/FY25_Final_Audit.pdf,,2026-11-29,NH,"Audits for FY2025, FY2024 and FY2023 posted"
+fl-200141,minutes,pass,https://www.townofhavana.com/documents/589/November_17_2026__Council_Meeting_Agenda.pdf,,2026-11-29,NH,"Council meeting agenda for Nov 17, 2026 posted"
+fl-200141,records_contact,pass,https://www.townofhavana.com/public-records,,2026-11-29,NH,Public records page
+fl-200142,website,pass,https://www.townofhaverhill-fl.gov/,,2026-11-29,NH,Town of Haverhill official site
+fl-200142,budget,pass,https://www.townofhaverhill-fl.gov/DocumentCenter/View/2604,,2026-11-29,NH,Final budget FY26-27 posted
+fl-200142,audit_online,pass,https://www.townofhaverhill-fl.gov/DocumentCenter/View/2257,,2026-11-29,NH,"Final audits for Sep 30, 2025, 2024 and 2023 posted"
+fl-200142,minutes,pass,https://www.townofhaverhill-fl.gov/AgendaCenter/ViewFile/Agenda/_11122026-60,,2026-11-29,NH,"Regular Town Council agenda for Nov 12, 2026"
+fl-200142,records_contact,pass,https://www.townofhaverhill-fl.gov/1209/Town-Clerk,,2026-11-29,NH,"Town Clerk page: Deputy Town Clerk is primary records custodian, request form available"
+fl-200143,website,pass,http://www.cityofhawthorne.net,,2026-11-29,NH,City of Hawthorne official site
+fl-200143,budget,fail,https://www.cityofhawthorne.net/budgetsummary,,2026-11-29,NH,Budget Summary page is empty
+fl-200143,audit_online,fail,https://www.cityofhawthorne.net/auditreports,,2026-11-29,NH,Audit Reports page is empty; FY2025 (latest due) missing
+fl-200143,minutes,fail,https://www.cityofhawthorne.net/agendasandminutes,,2026-11-29,NH,Agendas and Minutes page is empty
+fl-200143,records_contact,pass,https://www.cityofhawthorne.net/cityclerk,,2026-11-29,NH,City Clerk page: maintains all official records
+fl-100026,website,pass,http://www.hendryfla.net/,,2026-11-29,NH,Hendry County official site
+fl-100026,budget,pass,https://www.hendryfla.net/FY2026-27 Budget - FINAL.pdf,,2026-11-29,NH,FY2026-27 final budget posted
+fl-100026,audit_online,pass,https://library.municode.com/FL/hendry_clerk_of_courts/munidocs/munidocs?nodeId=2866c749e72b8,,2026-11-29,NH,"County audits for 2025, 2024 and 2023 in the Clerk's MuniDocs library"
+fl-100026,minutes,pass,https://hendryfla.civicweb.net/filepro/documents/1021/,,2026-11-29,NH,"Meeting agendas on CivicWeb, 2026 folder"
+fl-100026,records_contact,pass,https://www.hendryfla.net/public_information/public_records_request.php,,2026-11-29,NH,Public records requests page
+fl-100027,website,pass,http://www.hernandocounty.us,,2026-11-29,NH,Hernando County official site
+fl-100027,budget,fail,https://media-002-us.cdn.govstack.com/hernandocounty-us/media/4hal2ikd/hernando-county-fy-27-budget-book.pdf,,2026-11-29,NH,FY27 budget book pages still say Tentative Budget; no adopted FY27 budget found (close call)
+fl-100027,audit_online,pass,https://hernandoclerk.com/finance-reports/,,2026-11-29,NH,"ACFRs for Sep 30, 2025, 2024 and 2023 on the Clerk and Comptroller's site"
+fl-100027,minutes,pass,https://media-002-us.cdn.govstack.com/hernandocounty-us/media/pynf001j/land-use-meeting-october-6.pdf,,2026-11-29,NH,"BOCC land use meeting agenda for Oct 6, 2026 posted"
+fl-100027,records_contact,pass,https://hernandocounty.us/county-government/public-records-requests/,,2026-11-29,NH,Public records requests page
