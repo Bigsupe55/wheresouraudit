@@ -1,1 +1,16 @@
 date,entity_id,fiscal_year,from,to
+2026-11-30,me-city-auburn,2025,overdue,late
+2026-11-30,me-plantation-baring,2023,overdue,late
+2026-11-30,me-town-casco,2025,overdue,late
+2026-11-30,me-town-passadumkeag,2025,overdue,late
+2026-11-30,me-town-pittston,2022,on_time,late
+2026-11-30,me-town-pittston,2023,on_time,late
+2026-11-30,me-town-pittston,2025,not_due,overdue
+2026-11-30,me-town-pittston,2026,not_due,on_time
+2026-11-30,me-town-waterford,2022,overdue,late
+2026-11-30,fl-300026,2025,overdue,late
+2026-11-30,fl-200415,2025,overdue,late
+2026-11-30,fl-301285,2025,overdue,late
+2026-11-30,fl-301600,2025,overdue,late
+2026-11-30,fl-302261,2025,overdue,late
+2026-11-30,fl-302365,2025,overdue,late
