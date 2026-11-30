@@ -618,13 +618,13 @@ me-town-frenchville,records_contact,fail,http://www.frenchville.org,https://web.
 me-town-friendship,website,pass,https://friendship.maine.gov/,https://web.archive.org/web/20261130051410/https://friendship.maine.gov/,2026-11-26,NH,Town of Friendship official site
 me-town-friendship,budget,fail,https://friendship.maine.gov/documents,,2026-11-26,NH,No budget or town meeting results posted
 me-town-friendship,audit_online,pass,https://friendship.maine.gov/uploads/frnd-town-report_proof-2.pdf,https://web.archive.org/web/20261130051745/https://friendship.maine.gov/uploads/frnd-town-report_proof-2.pdf,2026-11-26,NH,"Town reports carry financial statements for years ended December 31, 2025, 2024 and 2023"
-me-town-friendship,minutes,pass,https://towncloud.io/go/friendship-me/agendas/185,,2026-11-26,NH,"TownCloud agenda November 23, 2026, linked from the town site"
+me-town-friendship,minutes,pass,https://towncloud.io/go/friendship-me/agendas/185,https://web.archive.org/web/20261130052108/https://towncloud.io/go/friendship-me/agendas/185,2026-11-26,NH,"TownCloud agenda November 23, 2026, linked from the town site"
 me-town-friendship,records_contact,fail,https://friendship.maine.gov/,https://web.archive.org/web/20261130051410/https://friendship.maine.gov/,2026-11-26,NH,No records or FOAA contact
-me-town-fryeburg,website,pass,http://www.fryeburgmaine.org/,,2026-11-26,NH,Town of Fryeburg official site
-me-town-fryeburg,budget,fail,https://www.fryeburgmaine.org/DocumentCenter/View/1575/154th-Annual-Town-Report,,2026-11-26,NH,Only the town meeting warrant in the annual report; no 2026 results posted
-me-town-fryeburg,audit_online,pass,https://www.fryeburgmaine.org/DocumentCenter/View/1575/154th-Annual-Town-Report,,2026-11-26,NH,"154th annual town report holds the June 30, 2025 audit; FY2024 and FY2023 in the prior reports"
+me-town-fryeburg,website,pass,http://www.fryeburgmaine.org/,https://web.archive.org/web/20261130063625/https://www.fryeburgmaine.org/,2026-11-26,NH,Town of Fryeburg official site
+me-town-fryeburg,budget,fail,https://www.fryeburgmaine.org/DocumentCenter/View/1575/154th-Annual-Town-Report,https://web.archive.org/web/20261130064048/https://www.fryeburgmaine.org/DocumentCenter/View/1575/154th-Annual-Town-Report,2026-11-26,NH,Only the town meeting warrant in the annual report; no 2026 results posted
+me-town-fryeburg,audit_online,pass,https://www.fryeburgmaine.org/DocumentCenter/View/1575/154th-Annual-Town-Report,https://web.archive.org/web/20261130064048/https://www.fryeburgmaine.org/DocumentCenter/View/1575/154th-Annual-Town-Report,2026-11-26,NH,"154th annual town report holds the June 30, 2025 audit; FY2024 and FY2023 in the prior reports"
 me-town-fryeburg,minutes,pass,https://www.fryeburgmaine.org/AgendaCenter/ViewFile/Agenda/_11192026-128,,2026-11-26,NH,Select Board agenda 11/19/2026
-me-town-fryeburg,records_contact,fail,http://www.fryeburgmaine.org/,,2026-11-26,NH,No records or FOAA contact
+me-town-fryeburg,records_contact,fail,http://www.fryeburgmaine.org/,https://web.archive.org/web/20261130063625/https://www.fryeburgmaine.org/,2026-11-26,NH,No records or FOAA contact
 me-city-gardiner,website,pass,https://www.gardinermaine.gov/Home,,2026-11-26,NH,City of Gardiner official site
 me-city-gardiner,budget,pass,https://www.gardinermaine.gov/files/assets/public/v/2/finance/documents/fy27-adopted-budget.pdf,,2026-11-26,NH,FY27 Approved Budget
 me-city-gardiner,audit_online,pass,https://www.gardinermaine.gov/files/assets/public/v/1/finance/documents/gardiner-fs25-final.pdf,,2026-11-26,NH,FY25 financial report; FY24 and FY23 also posted
@@ -4510,3 +4510,143 @@ fl-302475,budget,fail,https://bellavivaatwhisperinghillscdd.net/_assets/document
 fl-302475,audit_online,fail,https://bellavivaatwhisperinghillscdd.net,,2026-11-30,NH,No audit on the site
 fl-302475,minutes,pass,https://bellavivaatwhisperinghillscdd.net,,2026-11-30,NH,"Public hearings and regular meeting agenda for Nov 16, 2026 posted"
 fl-302475,records_contact,fail,https://bellavivaatwhisperinghillscdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-301557,website,pass,https://www.belmontcdd.com,,2026-11-30,NH,Belmont CDD official site
+fl-301557,budget,pass,https://belmontcdd.com/documents/17107/download,,2026-11-30,NH,FY 2026-2027 Adopted Budget posted
+fl-301557,audit_online,pass,https://belmontcdd.com/documents/16923/download,,2026-11-30,NH,"Audits for FY 2025, 2024 and 2023 posted"
+fl-301557,minutes,pass,https://belmontcdd.com/documents/23193/download,,2026-11-30,NH,"Agenda package for Nov 18, 2026 posted"
+fl-301557,records_contact,fail,https://www.belmontcdd.com,,2026-11-30,NH,"No records request page, form or custodian"
+fl-302247,website,pass,https://BentCreekCDD.com,,2026-11-30,NH,Bent Creek CDD official site
+fl-302247,budget,pass,https://bentcreekcdd.com/_files/ugd/f2bee9_b7663099054c43849a75849a13f82ec9.pdf,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-302247,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/bent%20creek%20community%20development%20district.htm,,2026-11-30,NH,Audit link goes only to the Auditor General (does not count)
+fl-302247,minutes,pass,https://bentcreekcdd.com/_files/ugd/f2bee9_5b41c651dac34dbb9e0ba8a336d6778f.rtf?dn=11-5-26BentCreekAgenda.rtf,,2026-11-30,NH,"Agenda for Nov 5, 2026 posted"
+fl-302247,records_contact,fail,https://BentCreekCDD.com,,2026-11-30,NH,"Agendas page says older records are available by public records request, with no contact for it"
+fl-302374,website,pass,https://bentonhillscdd.net,,2026-11-30,NH,Benton Hills CDD official site
+fl-302374,budget,pass,https://bentonhillscdd.net/_assets/documents/fy-2027/2027-BHCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302374,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Benton%20Hills%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-302374,minutes,pass,https://bentonhillscdd.net/_assets/documents/fy-2027/2026-11-03-BHCDD-agenda-lo.pdf,,2026-11-30,NH,"Landowners' meeting agenda for Nov 3, 2026 posted"
+fl-302374,records_contact,fail,https://bentonhillscdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-301356,website,pass,https://www.bigcypressstewardship.com,,2026-11-30,NH,Big Cypress Stewardship District official site
+fl-301356,budget,pass,https://bigcypressstewardship.com/wp-content/uploads/2026/09/fy2027-adopted-budget-3.pdf,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-301356,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/big%20cypress%20stewardship%20district.htm,,2026-11-30,NH,Audits linked only to the Auditor General (does not count)
+fl-301356,minutes,pass,https://bigcypressstewardship.com/wp-content/uploads/2026/11/big-cypress-agenda-11.17.26-website-1.pdf,,2026-11-30,NH,"Agenda for Nov 17, 2026 posted"
+fl-301356,records_contact,pass,https://www.bigcypressstewardship.com/#PUBLICRECORDS,,2026-11-30,NH,Public Records section names the district records custodian with address and phone
+fl-302330,website,pass,https://BiscayneDriveEstatesCDD.com,,2026-11-30,NH,Biscayne Drive Estates CDD official site
+fl-302330,budget,pass,https://biscaynedriveestatescdd.com/_files/ugd/f2bee9_bf4995a0d5b44ef6b14bca6cebad4af7.pdf,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-302330,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/biscayne%20drive%20estates%20community%20development%20district.htm,,2026-11-30,NH,Audit link goes only to the Auditor General (does not count)
+fl-302330,minutes,pass,https://biscaynedriveestatescdd.com/_files/ugd/f2bee9_dcff0741b7094562b7f4d3d5cd86259f.rtf?dn=10-28-26%20Revised%20Biscayne%20Drive%20Estates%20Agenda.rtf,,2026-11-30,NH,"Agenda for Oct 28, 2026 posted"
+fl-302330,records_contact,fail,https://BiscayneDriveEstatesCDD.com,,2026-11-30,NH,"Agendas page says older records are available by public records request, with no contact for it"
+fl-301915,website,pass,https://blackburncreekcdd.com,,2026-11-30,NH,Blackburn Creek CDD official site
+fl-301915,budget,pass,https://blackburncreekcdd.com/wp-content/uploads/2026/08/bc-fy-2027-adopted-om-budget-1.pdf,,2026-11-30,NH,FY 2027 Adopted O&M and DS budgets posted
+fl-301915,audit_online,fail,https://blackburncreekcdd.com/wp-content/uploads/2021/09/blackburn-creek-2020-audit-report.pdf,,2026-11-30,NH,Newest audit posted is 2020
+fl-301915,minutes,pass,https://blackburncreekcdd.com/wp-content/uploads/2026/11/bbc-agenda-packet-11.10.26-1.pdf,,2026-11-30,NH,"Agenda packet for Nov 10, 2026 posted"
+fl-301915,records_contact,fail,https://blackburncreekcdd.com/public-records/,,2026-11-30,NH,"Public Records page only lists district documents; no request instructions, form or custodian"
+fl-301627,website,pass,https://www.blueprintia.org,,2026-11-30,NH,Blueprint Intergovernmental Agency official site
+fl-301627,budget,fail,https://blueprintia.org/wp-content/uploads/FY-2026-Operating-Budget-Resolution-No.-2025-01.pdf,,2026-11-30,NH,Newest budget posted is Fiscal Year 2026
+fl-301627,audit_online,fail,https://blueprintia.org/wp-content/uploads/ACFR-FY2024-2025-05-28.pdf,,2026-11-30,NH,Newest ACFR posted is FY 2024; no FY2025 ACFR
+fl-301627,minutes,pass,https://blueprintia.org/wp-content/uploads/10_26_2026_TCC_Agenda.pdf,,2026-11-30,NH,"TCC agenda for Oct 26, 2026 posted"
+fl-301627,records_contact,fail,https://www.blueprintia.org,,2026-11-30,NH,"No records request page, form or records contact found"
+fl-300378,website,pass,https://www.bocaairport.com,,2026-11-30,NH,Boca Raton Airport Authority official site
+fl-300378,budget,pass,https://bocaairport.com/wp-content/uploads/2026/08/BRAA-2027-Budget-Report.pdf,,2026-11-30,NH,BRAA Budget FY 2026-2027 approved 8/19/26
+fl-300378,audit_online,partial,https://bocaairport.com/documents/,,2026-11-30,NH,Documents page links only the FY 2025 audit; 2024 and 2023 reports sit in uploads with no page linking them
+fl-300378,minutes,pass,https://bocaairport.com/wp-content/uploads/2026/11/November-18-2026-BRAA-Board-Meeting-Agenda-1.pdf,,2026-11-30,NH,"Board meeting agenda for Nov 18, 2026 posted"
+fl-300378,records_contact,pass,https://bocaairport.com/airport-authority/public-records-request/,,2026-11-30,NH,Public Records Request page
+fl-302201,website,pass,https://boggybranchcdd.net,,2026-11-30,NH,Boggy Branch CDD official site
+fl-302201,budget,pass,https://boggybranchcdd.net/wp-content/uploads/2026/07/boggy-branch-fy27-om-adopted-budget-package-website-1.pdf,,2026-11-30,NH,FY27 O&M and DS adopted budget packages posted
+fl-302201,audit_online,fail,https://boggybranchcdd.net,,2026-11-30,NH,No audit on the site
+fl-302201,minutes,pass,https://boggybranchcdd.net/wp-content/uploads/2026/11/boggy-branch-11.12.26-loe-agenda.pdf,,2026-11-30,NH,"Agenda for Nov 12, 2026 posted"
+fl-302201,records_contact,fail,https://boggybranchcdd.net,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301228,website,pass,https://www.boggycreekid.org,,2026-11-30,NH,Boggy Creek Improvement District official site
+fl-301228,budget,pass,https://boggycreekid.org/wp-content/uploads/2026/08/bcid-fy-2027-adopted-om-budget-for-website-1.pdf,,2026-11-30,NH,FY 2027 Adopted O&M and DS budgets posted
+fl-301228,audit_online,fail,https://boggycreekid.org/wp-content/uploads/2025/05/bcid-2024-final-audit-1.pdf,,2026-11-30,NH,Newest audit posted is 2024; no FY2025 audit
+fl-301228,minutes,pass,https://boggycreekid.org/wp-content/uploads/2026/11/bcid-agenda-11.17.26-1.pdf,,2026-11-30,NH,"Agenda for Nov 17, 2026 posted"
+fl-301228,records_contact,fail,https://www.boggycreekid.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-300267,website,pass,https://www.Bonitafire.org,,2026-11-30,NH,Bonita Springs Fire Control and Rescue District official site
+fl-300267,budget,pass,https://bonitafire.org/files/625779e7b/Final+Budget+2026-2027.pdf,,2026-11-30,NH,Final Budget 2026-2027 posted
+fl-300267,audit_online,partial,https://bonitafire.org/files/b3fd61282/2025+bonita+springs+fire+control+and+rescue+district.pdf,,2026-11-30,NH,2025 audit posted; older audits only via the Auditor General link
+fl-300267,minutes,pass,https://bonitafire.org/files/4256d6d75/Board+Meeting+11-9-26-FINAL.pdf,,2026-11-30,NH,"Board meeting agenda for Nov 9, 2026 posted"
+fl-300267,records_contact,fail,https://www.Bonitafire.org,,2026-11-30,NH,"No records request page, form or records contact"
+fl-301455,website,pass,https://www.bonitavillagecdd.com,,2026-11-30,NH,Bonita Village CDD official site
+fl-301455,budget,pass,https://bonitavillagecdd.com/_files/ugd/f2bee9_2270fed5f09a4eab9563e4d37110c6b1.rtf?dn=Bonita%20Village%20-%20Adopted%20Budget%20FY2027.rtf,,2026-11-30,NH,File named Adopted Budget FY2027 posted (link mislabeled FY2026; close call)
+fl-301455,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/bonita%20village%20community%20development%20district.htm,,2026-11-30,NH,Audit link goes only to the Auditor General (does not count)
+fl-301455,minutes,pass,https://bonitavillagecdd.com/_files/ugd/f2bee9_a9e94e6b4eda4b3eaca4317a56fec87b.rtf?dn=9-15-26%20Bonita%20Village%20Agenda.rtf,,2026-11-30,NH,"Agenda for Sep 15, 2026 posted"
+fl-301455,records_contact,fail,https://www.bonitavillagecdd.com,,2026-11-30,NH,"Agendas page says older records are available by public records request, with no contact for it"
+fl-302209,website,pass,https://BotanikoCDD.com,,2026-11-30,NH,Botaniko CDD official site
+fl-302209,budget,pass,https://botanikocdd.com/_files/ugd/f2bee9_2d8f7faf1947470f8296d16f0b9a51bc.pdf,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-302209,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/botaniko%20community%20development%20district.htm,,2026-11-30,NH,Audit link goes only to the Auditor General (does not count)
+fl-302209,minutes,pass,https://botanikocdd.com/_files/ugd/f2bee9_88e38cf462ac4d0190312bd7fd5a04f7.rtf?dn=10-26-26%20Revised%20Botaniko%20Agenda.rtf,,2026-11-30,NH,"Agenda for Oct 26, 2026 posted"
+fl-302209,records_contact,fail,https://BotanikoCDD.com,,2026-11-30,NH,"Agendas page says older records are available by public records request, with no contact for it"
+fl-302124,website,pass,https://www.boyetteparkcdd.net,,2026-11-30,NH,Boyette Park CDD official site
+fl-302124,budget,fail,https://boyetteparkcdd.net/_assets/documents/fy-2027/2027-BPCDD-budget-proposed.pdf,,2026-11-30,NH,FY 2027 budget posted only as proposed
+fl-302124,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Boyette%20Park%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-302124,minutes,pass,https://boyetteparkcdd.net/_assets/documents/fy-2027/2026-11-23-BPCDD-agenda.pdf,,2026-11-30,NH,"Regular meeting agenda for Nov 23, 2026 posted"
+fl-302124,records_contact,fail,https://www.boyetteparkcdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-300592,website,pass,https://www.boyettespringssdd.com,,2026-11-30,NH,Boyette Springs Special Dependent District official site
+fl-300592,budget,fail,https://boyettespringssdd.com/_files/ugd/8bd47b_348f5403bb87490fa936cb08967798b0.pdf,,2026-11-30,NH,"FY 27 budget posted only as tentative, and the file is a scan (waiting on a person to look)"
+fl-300592,audit_online,fail,https://boyettespringssdd.com/_files/ugd/8bd47b_0831ce53790e482696cab5bef0ba41fe.pdf,,2026-11-30,NH,"Newest audit posted is FY ended Sept 30, 2024; no FY2025 audit"
+fl-300592,minutes,pass,https://boyettespringssdd.com/_files/ugd/8bd47b_93bd28ce0d194881b184ab2af8822ccf.pdf,,2026-11-30,NH,"Agenda for Oct 14, 2026 posted"
+fl-300592,records_contact,fail,https://www.boyettespringssdd.com,,2026-11-30,NH,"No records request page, form or records contact"
+fl-301651,website,pass,https://www.boyntonvillagecdd.net,,2026-11-30,NH,Boynton Village CDD official site
+fl-301651,budget,pass,https://boyntonvillagecdd.net/_assets/documents/fy-2027/2027-BVCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-301651,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Boynton%20Village%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-301651,minutes,pass,https://www.boyntonvillagecdd.net,,2026-11-30,NH,"Public hearing and regular meeting agenda for Aug 12, 2026 posted"
+fl-301651,records_contact,fail,https://www.boyntonvillagecdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-302394,website,pass,https://www.bradburycdd.com,,2026-11-30,NH,Bradbury CDD official site
+fl-302394,budget,pass,https://bradburycdd.com/wp-content/uploads/2026/07/BB-FY2027-Adopted-Budget.pdf,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-302394,audit_online,fail,https://bradburycdd.com/documents/,,2026-11-30,NH,No audit on the documents page
+fl-302394,minutes,pass,https://bradburycdd.com/wp-content/uploads/2026/10/BBY_102226_AgendaPkg-2.pdf,,2026-11-30,NH,"Agenda package for Oct 22, 2026 posted"
+fl-302394,records_contact,pass,https://bradburycdd.com/documents/,,2026-11-30,NH,Notice of public record request on the documents page names the custodian
+fl-301296,website,pass,https://www.brandycreekcdd.org/,,2026-11-30,NH,Brandy Creek CDD official site
+fl-301296,budget,pass,https://www.brandycreekcdd.org/wp-content/uploads/2026/08/brandy-creek-fy-27-adopted-budget.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301296,audit_online,pass,https://brandycreekcdd.org/wp-content/uploads/2026/08/2025brandycreekspecialdistrict.pdf,,2026-11-30,NH,"Financial reports for 2025, 2024 and 2023 posted"
+fl-301296,minutes,pass,https://brandycreekcdd.org/wp-content/uploads/2026/11/11.04.26-brandy-creek-agenda-package-2.pdf,,2026-11-30,NH,"Agenda package for Nov 4, 2026 posted"
+fl-301296,records_contact,pass,https://www.brandycreekcdd.org/#publicrecords,,2026-11-30,NH,"Notice of public record request names the custodian with address, phone and email"
+fl-302318,website,pass,https://www.bridgewalkcdd.com,,2026-11-30,NH,Bridgewalk CDD official site
+fl-302318,budget,pass,https://bridgewalkcdd.com/wp-content/uploads/2026/08/BW-FY27-ADOPTED-BUDGET.pdf,,2026-11-30,NH,FY27 Adopted Budget posted
+fl-302318,audit_online,pass,https://bridgewalkcdd.com/wp-content/uploads/2026/04/2025-FINAL-REPORT-BRIDGEWALK-CDD.pdf,,2026-11-30,NH,"Audit reports for 2025, 2024 and 2023 posted"
+fl-302318,minutes,pass,https://bridgewalkcdd.com/wp-content/uploads/2026/11/BW_111626_agenda.pdf,,2026-11-30,NH,"Agenda for Nov 16, 2026 posted"
+fl-302318,records_contact,pass,https://bridgewalkcdd.com/documents/,,2026-11-30,NH,Notice of public record request on the documents page names the custodian
+fl-301229,website,pass,https://bridgewatercdd.org,,2026-11-30,NH,Bridgewater CDD official site
+fl-301229,budget,pass,https://bridgewatercdd.org/documents/18757/download,,2026-11-30,NH,Fiscal Year 2027 Adopted Budget posted
+fl-301229,audit_online,pass,https://bridgewatercdd.org/documents/18237/download,,2026-11-30,NH,"Audited financial reports for FY 2025, 2024 and 2023 posted"
+fl-301229,minutes,pass,https://bridgewatercdd.org/documents/21780/download,,2026-11-30,NH,"Agenda package for Oct 28, 2026 posted"
+fl-301229,records_contact,fail,https://bridgewatercdd.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301443,website,pass,https://www.bridgewaterofwesleychapelcdd.org,,2026-11-30,NH,Bridgewater of Wesley Chapel CDD official site
+fl-301443,budget,pass,https://bridgewaterofwesleychapelcdd.org/documents/19841/download,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301443,audit_online,partial,https://bridgewaterofwesleychapelcdd.org/documents/20864/download,,2026-11-30,NH,2024-2025 audit posted; older audits only via the Auditor General link
+fl-301443,minutes,pass,https://bridgewaterofwesleychapelcdd.org/documents/23413/download,,2026-11-30,NH,"Minutes for Oct 12, 2026 posted"
+fl-301443,records_contact,fail,https://www.bridgewaterofwesleychapelcdd.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-302476,website,pass,https://www.brightshorecdd.com,,2026-11-30,NH,Brightshore CDD official site
+fl-302476,budget,pass,https://brightshorecdd.com/wp-content/uploads/2026/08/brightshore-fy-2027-adopted-om-budget-for-website.pdf,,2026-11-30,NH,FY 2027 Adopted O&M and DS budgets posted
+fl-302476,audit_online,fail,https://brightshorecdd.com/wp-content/uploads/2026/07/2024-final-report-brightshore-cdd.pdf,,2026-11-30,NH,Newest audit posted is 2024; no FY2025 audit
+fl-302476,minutes,pass,https://brightshorecdd.com/wp-content/uploads/2026/11/brightshore-loe-agenda-11.16.26-1.pdf,,2026-11-30,NH,"Agenda for Nov 16, 2026 posted"
+fl-302476,records_contact,fail,https://www.brightshorecdd.com,,2026-11-30,NH,"Public Records section has no custodian, form or request contact"
+fl-302115,website,pass,https://www.brightwatercdd.org,,2026-11-30,NH,Brightwater CDD official site
+fl-302115,budget,pass,https://www.brightwatercdd.org/files/documents/Financial%20Documents/Budget%20Documents/Brightwater%20CDD%20-%20FY%202027%20-%20Adopted%20Budget.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-302115,audit_online,fail,https://brightwatercdd.org/files/documents/Financial%20Documents/Financial%20Reports/FY%202024%20Audited%20Financial%20Statements.pdf,,2026-11-30,NH,Newest audit posted is FY 2024; no FY2025 audit
+fl-302115,minutes,pass,https://brightwatercdd.org/files/documents/Meeting%20Documents/Agendas/FY%202027/BRWT_AGEND_LOEBoardMeeting_2026-11-24.pdf,,2026-11-30,NH,"Board meeting agenda for Nov 24, 2026 posted"
+fl-302115,records_contact,pass,https://www.brightwatercdd.org/request-records,,2026-11-30,NH,Request Records page with public records request form
+fl-300268,website,pass,https://www.brookscdds.net,,2026-11-30,NH,Brooks of Bonita Springs CDD official site (shared Brooks CDDs site)
+fl-300268,budget,pass,https://brookscdds.net/_assets/documents/fy-2027/2027-BOBSCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-300268,audit_online,fail,https://www.brookscdds.net,,2026-11-30,NH,Audited Financial Reports links go only to the Auditor General (do not count)
+fl-300268,minutes,pass,https://brookscdds.net/_assets/documents/fy-2027/2026-10-28-BOBSCDD-agenda.pdf,,2026-11-30,NH,"Regular meeting agenda for Oct 28, 2026 posted"
+fl-300268,records_contact,fail,https://www.brookscdds.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-301158,website,pass,https://www.brookscdds.net,,2026-11-30,NH,Brooks of Bonita Springs II CDD official site (shared Brooks CDDs site)
+fl-301158,budget,pass,https://brookscdds.net/_assets/documents/fy-2027/2027-BOBSCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-301158,audit_online,fail,https://www.brookscdds.net,,2026-11-30,NH,Audited Financial Reports links go only to the Auditor General (do not count)
+fl-301158,minutes,pass,https://brookscdds.net/_assets/documents/fy-2027/2026-10-28-BOBSCDD-agenda.pdf,,2026-11-30,NH,"Regular meeting agenda for Oct 28, 2026 posted"
+fl-301158,records_contact,fail,https://www.brookscdds.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-302091,website,pass,https://brookstonecdd.com,,2026-11-30,NH,Brookstone CDD official site
+fl-302091,budget,fail,https://brookstonecdd.com/_assets/documents/fy-2027/2027-BCDD-budget-proposed.pdf,,2026-11-30,NH,FY 2027 budget posted only as proposed
+fl-302091,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Brookstone%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-302091,minutes,pass,https://brookstonecdd.com/_assets/documents/fy-2026/2026-08-07-BCDD-agenda.pdf,,2026-11-30,NH,"Public hearing and regular meeting agenda for Aug 7, 2026 posted"
+fl-302091,records_contact,fail,https://brookstonecdd.com,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-301652,website,pass,https://buckeyeparkcdd.org,,2026-11-30,NH,Buckeye Park CDD official site
+fl-301652,budget,fail,https://buckeyeparkcdd.org/Links.php?FYS=2026-10-01&FYE=2027-09-31,,2026-11-30,NH,No FY 2026-27 budget on the 2026-2027 documents page
+fl-301652,audit_online,fail,https://buckeyeparkcdd.org/Links.php,,2026-11-30,NH,Audits linked only to the DFS and Auditor General sites (do not count)
+fl-301652,minutes,pass,https://jimwardcdd.com/Files/BP_-_LOE_Agenda_11_05_2026_Complete.pdf,,2026-11-30,NH,"Landowners' meeting agenda for Nov 5, 2026 posted"
+fl-301652,records_contact,fail,https://buckeyeparkcdd.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-302359,website,pass,https://buenalagocdd.net,,2026-11-30,NH,Buena Lago CDD official site
+fl-302359,budget,pass,https://buenalagocdd.net/_assets/documents/fy-2027/2027-BLCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302359,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Buena%20Lago%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-302359,minutes,pass,https://buenalagocdd.net/_assets/documents/fy-2027/2026-11-03-BLCDD-agenda-lo.pdf,,2026-11-30,NH,"Landowners' meeting agenda for Nov 3, 2026 posted"
+fl-302359,records_contact,fail,https://buenalagocdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
