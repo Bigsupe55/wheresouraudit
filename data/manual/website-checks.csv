@@ -573,37 +573,37 @@ me-town-fayette,records_contact,fail,https://fayettemaine.org/,https://web.archi
 me-town-fort-fairfield,website,pass,http://www.fortfairfield.org/,https://web.archive.org/web/20261130013604/https://www.fortfairfield.org/,2026-11-26,NH,Town of Fort Fairfield official site
 me-town-fort-fairfield,budget,pass,https://www.fortfairfield.org/wp-content/uploads/2026/06/FY2026-2027-Approved-Budget-Web2-06-17-26.pdf,https://web.archive.org/web/20261130013714/https://www.fortfairfield.org/wp-content/uploads/2026/06/FY2026-2027-Approved-Budget-Web2-06-17-26.pdf,2026-11-26,NH,Fort Fairfield FY27 Approved Budget
 me-town-fort-fairfield,audit_online,pass,https://www.fortfairfield.org/wp-content/uploads/2026/01/Fort-Fairfield-Financial-Audit-06-30-25.pdf,https://web.archive.org/web/20261130013942/https://www.fortfairfield.org/wp-content/uploads/2026/01/Fort-Fairfield-Financial-Audit-06-30-25.pdf,2026-11-26,NH,"Financial audit for the fiscal year ending June 30, 2025; FY23-24 and FY22-23 audits also posted"
-me-town-fort-fairfield,minutes,pass,https://www.fortfairfield.org/wp-content/uploads/2026/11/APPROVED-October-21-2026-Regular-Council-Meeting-Minutes.pdf,,2026-11-26,NH,"Council minutes October 21, 2026"
-me-town-fort-fairfield,records_contact,pass,https://www.fortfairfield.org/town-services/town-office/staff/,,2026-11-26,NH,Staff page names the Town Clerk as FOAA Official with email
-me-town-fort-kent,website,pass,http://www.fortkent.org/,,2026-11-26,NH,Town of Fort Kent official site
-me-town-fort-kent,budget,fail,http://www.fortkent.org/,,2026-11-26,NH,No budget on the site
+me-town-fort-fairfield,minutes,pass,https://www.fortfairfield.org/wp-content/uploads/2026/11/APPROVED-October-21-2026-Regular-Council-Meeting-Minutes.pdf,https://web.archive.org/web/20261130014029/https://www.fortfairfield.org/wp-content/uploads/2026/11/APPROVED-October-21-2026-Regular-Council-Meeting-Minutes.pdf,2026-11-26,NH,"Council minutes October 21, 2026"
+me-town-fort-fairfield,records_contact,pass,https://www.fortfairfield.org/town-services/town-office/staff/,https://web.archive.org/web/20261130015902/https://www.fortfairfield.org/town-services/town-office/staff/,2026-11-26,NH,Staff page names the Town Clerk as FOAA Official with email
+me-town-fort-kent,website,pass,http://www.fortkent.org/,https://web.archive.org/web/20261130015922/https://www.fortkent.org/,2026-11-26,NH,Town of Fort Kent official site
+me-town-fort-kent,budget,fail,http://www.fortkent.org/,https://web.archive.org/web/20261130015922/https://www.fortkent.org/,2026-11-26,NH,No budget on the site
 me-town-fort-kent,audit_online,fail,https://www.fortkent.org/_files/ugd/e92145_75eaee37e2bd446ebd2c764c7e184780.pdf,,2026-11-26,NH,Only annual report posted is an image scan of unknown year (waiting on a person to look)
 me-town-fort-kent,minutes,fail,https://www.fortkent.org/,,2026-11-26,NH,"Newest agenda is June 12, 2023"
-me-town-fort-kent,records_contact,fail,http://www.fortkent.org/,,2026-11-26,NH,No records or FOAA contact
-me-town-frankfort,website,pass,https://frankfortme.com/,,2026-11-26,NH,Town of Frankfort official site
-me-town-frankfort,budget,fail,https://frankfortme.com/,,2026-11-26,NH,No budget or town meeting results found
+me-town-fort-kent,records_contact,fail,http://www.fortkent.org/,https://web.archive.org/web/20261130015922/https://www.fortkent.org/,2026-11-26,NH,No records or FOAA contact
+me-town-frankfort,website,pass,https://frankfortme.com/,https://web.archive.org/web/20261130020303/https://frankfortme.com/,2026-11-26,NH,Town of Frankfort official site
+me-town-frankfort,budget,fail,https://frankfortme.com/,https://web.archive.org/web/20261130020303/https://frankfortme.com/,2026-11-26,NH,No budget or town meeting results found
 me-town-frankfort,audit_online,fail,https://frankfortme.com/app/uploads/2026/03/2025-Annual-Town-Report.pdf,,2026-11-26,NH,2022 to 2025 annual town reports are image scans that could not be read (waiting on a person to look)
-me-town-frankfort,minutes,pass,https://frankfortme.com/app/uploads/2026/11/selectmen-meeting-minutes-11-16-26.docx,,2026-11-26,NH,Selectmen minutes 11-16-26
-me-town-frankfort,records_contact,fail,https://frankfortme.com/,,2026-11-26,NH,No records or FOAA contact
-me-town-franklin,website,pass,https://www.franklinmaine.com/,,2026-11-26,NH,Town of Franklin official site
+me-town-frankfort,minutes,pass,https://frankfortme.com/app/uploads/2026/11/selectmen-meeting-minutes-11-16-26.docx,https://web.archive.org/web/20261130020422/https://frankfortme.com/app/uploads/2026/11/selectmen-meeting-minutes-11-16-26.docx,2026-11-26,NH,Selectmen minutes 11-16-26
+me-town-frankfort,records_contact,fail,https://frankfortme.com/,https://web.archive.org/web/20261130020303/https://frankfortme.com/,2026-11-26,NH,No records or FOAA contact
+me-town-franklin,website,pass,https://www.franklinmaine.com/,https://web.archive.org/web/20261130020655/https://www.franklinmaine.com/,2026-11-26,NH,Town of Franklin official site
 me-town-franklin,budget,fail,https://www.franklinmaine.com/town-warrants/,,2026-11-26,NH,Newest warrant is 2025; no 2026 budget or results
 me-town-franklin,audit_online,fail,https://www.franklinmaine.com/wp-content/uploads/2025/05/2024-Town-Report-Complete-4.pdf,,2026-11-26,NH,Newest audit is in the 2024 town report (FY2024); no FY2025
-me-town-franklin,minutes,pass,https://www.franklinmaine.com/wp-content/uploads/2026/01/BOS-Agenda-Posting-11-9-2026.jpg,,2026-11-26,NH,"Board of Selectmen agenda November 9, 2026"
-me-town-franklin,records_contact,fail,https://www.franklinmaine.com/,,2026-11-26,NH,No records or FOAA contact
-me-county-franklin,website,pass,https://www.franklincountymaine.gov/,,2026-11-26,NH,Franklin County official site
+me-town-franklin,minutes,pass,https://www.franklinmaine.com/wp-content/uploads/2026/01/BOS-Agenda-Posting-11-9-2026.jpg,https://web.archive.org/web/20261130020739/https://www.franklinmaine.com/wp-content/uploads/2026/01/BOS-Agenda-Posting-11-9-2026.jpg,2026-11-26,NH,"Board of Selectmen agenda November 9, 2026"
+me-town-franklin,records_contact,fail,https://www.franklinmaine.com/,https://web.archive.org/web/20261130020655/https://www.franklinmaine.com/,2026-11-26,NH,No records or FOAA contact
+me-county-franklin,website,pass,https://www.franklincountymaine.gov/,https://web.archive.org/web/20261130021042/https://www.franklincountymaine.gov/,2026-11-26,NH,Franklin County official site
 me-county-franklin,budget,fail,https://www.franklincountymaine.gov/wp-content/uploads/2026/06/Copy-of-Franklin-County-FY27-Budget-Workbook-Protected.pdf,,2026-11-26,NH,FY27 budget posted only as committee workbooks (labeled proposed)
-me-county-franklin,audit_online,fail,https://www.franklincountymaine.gov/,,2026-11-26,NH,No audit on the site
-me-county-franklin,minutes,pass,https://www.franklincountymaine.gov/wp-content/uploads/2026/11/Agenda-for-11-17-2026-CC-Meeting.pdf,,2026-11-26,NH,Commissioners agenda 11-17-2026
-me-county-franklin,records_contact,fail,https://www.franklincountymaine.gov/,,2026-11-26,NH,No records or FOAA contact
-me-town-freedom,website,pass,https://www.freedomme.org/,,2026-11-26,NH,Town of Freedom official site
+me-county-franklin,audit_online,fail,https://www.franklincountymaine.gov/,https://web.archive.org/web/20261130021042/https://www.franklincountymaine.gov/,2026-11-26,NH,No audit on the site
+me-county-franklin,minutes,pass,https://www.franklincountymaine.gov/wp-content/uploads/2026/11/Agenda-for-11-17-2026-CC-Meeting.pdf,https://web.archive.org/web/20261130021059/https://www.franklincountymaine.gov/wp-content/uploads/2026/11/Agenda-for-11-17-2026-CC-Meeting.pdf,2026-11-26,NH,Commissioners agenda 11-17-2026
+me-county-franklin,records_contact,fail,https://www.franklincountymaine.gov/,https://web.archive.org/web/20261130021042/https://www.franklincountymaine.gov/,2026-11-26,NH,No records or FOAA contact
+me-town-freedom,website,pass,https://www.freedomme.org/,https://web.archive.org/web/20261130021409/https://www.freedomme.org/,2026-11-26,NH,Town of Freedom official site
 me-town-freedom,budget,fail,https://www.freedomme.org/about-3,,2026-11-26,NH,Only undated warrants and a 2020 warrant; no current budget or results
-me-town-freedom,audit_online,fail,https://www.freedomme.org/,,2026-11-26,NH,Newest annual report is 2021 (2 pages); no audit
+me-town-freedom,audit_online,fail,https://www.freedomme.org/,https://web.archive.org/web/20261130021409/https://www.freedomme.org/,2026-11-26,NH,Newest annual report is 2021 (2 pages); no audit
 me-town-freedom,minutes,fail,https://www.freedomme.org/_files/ugd/8d8f5c_a820e8ebaa444985a698e3d0bc01ad82.pdf,,2026-11-26,NH,"Newest minutes are 8-19-2025, more than 12 months old"
-me-town-freedom,records_contact,fail,https://www.freedomme.org/,,2026-11-26,NH,No records or FOAA contact
-me-town-freeport,website,pass,http://www.freeportmaine.com/,,2026-11-26,NH,Town of Freeport official site
-me-town-freeport,budget,pass,https://www.freeportmaine.com/DocumentCenter/View/4121/Budget-Document_FY-2027_FINAL1,,2026-11-26,NH,FY27 Adopted Budget
-me-town-freeport,audit_online,pass,https://www.freeportmaine.com/DocumentCenter/View/4419/Town-of-Freeport-FY2025-Financial-Statements,,2026-11-26,NH,FY2025 financial statements (and FY2026); FY2024 and FY2023 also posted
-me-town-freeport,minutes,pass,https://www.freeportmaine.com/AgendaCenter/ViewFile/Agenda/_11232026-975,,2026-11-26,NH,Agendas to 11/23/2026
+me-town-freedom,records_contact,fail,https://www.freedomme.org/,https://web.archive.org/web/20261130021409/https://www.freedomme.org/,2026-11-26,NH,No records or FOAA contact
+me-town-freeport,website,pass,http://www.freeportmaine.com/,https://web.archive.org/web/20261130021523/https://www.freeportmaine.com/,2026-11-26,NH,Town of Freeport official site
+me-town-freeport,budget,pass,https://www.freeportmaine.com/DocumentCenter/View/4121/Budget-Document_FY-2027_FINAL1,https://web.archive.org/web/20261130021539/https://www.freeportmaine.com/DocumentCenter/View/4121/Budget-Document_FY-2027_FINAL1,2026-11-26,NH,FY27 Adopted Budget
+me-town-freeport,audit_online,pass,https://www.freeportmaine.com/DocumentCenter/View/4419/Town-of-Freeport-FY2025-Financial-Statements,https://web.archive.org/web/20261130021829/https://www.freeportmaine.com/DocumentCenter/View/4419/Town-of-Freeport-FY2025-Financial-Statements,2026-11-26,NH,FY2025 financial statements (and FY2026); FY2024 and FY2023 also posted
+me-town-freeport,minutes,pass,https://www.freeportmaine.com/AgendaCenter/ViewFile/Agenda/_11232026-975,https://web.archive.org/web/20261130022112/https://www.freeportmaine.com/AgendaCenter/ViewFile/Agenda/_11232026-975,2026-11-26,NH,Agendas to 11/23/2026
 me-town-freeport,records_contact,pass,https://www.freeportmaine.com/505/Freedom-of-Access-Act-Requests,,2026-11-26,NH,Freedom of Access Act Requests page
 me-town-frenchboro,website,pass,http://www.frenchboro.maine.gov,,2026-11-26,NH,Town of Frenchboro official site
 me-town-frenchboro,budget,fail,https://frenchboro.maine.gov/wp-content/uploads/2026/06/2026-Town-of-Frenchboro-Report.pdf,,2026-11-26,NH,No 2026 town meeting results or adopted budget posted
@@ -4125,3 +4125,118 @@ fl-200379,budget,fail,https://websterfl-my.sharepoint.com/:b:/p/mbaisden/IQA55sd
 fl-200379,audit_online,fail,https://websterfl.com/,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
 fl-200379,minutes,pass,https://websterfl-my.sharepoint.com/:b:/p/mbaisden/IQCkYIpeUu3sQJHdkG_qhsTjAbgZI6u_CcJlEJp0bdNd3ic?e=qR02tS,,2026-11-29,NH,"Council agenda for Nov 19, 2026 linked from the site"
 fl-200379,records_contact,pass,https://websterfl.com/public-records/,,2026-11-29,NH,Public Records page
+fl-100055,website,pass,https://www.sjcfl.us/,,2026-11-29,NH,St. Johns County official site
+fl-100055,budget,pass,https://county-st---johns-fl-cleardoc.cleargov.com/28844,,2026-11-29,NH,Fiscal Year 2027 Adopted Budget linked from the FY27 Budget page
+fl-100055,audit_online,pass,https://stjohnsclerk.com/comprehensive_annual_financial_report/,,2026-11-29,NH,"Clerk's ACFR page has FY2025, FY2024 and FY2023 reports (Clerk site counted)"
+fl-100055,minutes,pass,https://www.sjcfl.us/wp-content/uploads/2026/11/12.03.26-PZA-Agenda-with-Staff-Packets.pdf,,2026-11-29,NH,"PZA agenda for Dec 3, 2026 posted"
+fl-100055,records_contact,pass,https://www.sjcfl.us/your-government/open-records/,,2026-11-29,NH,Public Records page with request form
+fl-200332,website,pass,https://www.stpete.org/,,2026-11-29,NH,City of St. Petersburg official site
+fl-200332,budget,pass,https://www.stpete.org/FY27%2030-Day%20Budget%20Final%20WEB.pdf?t=202610150959310,,2026-11-29,NH,FY27 Adopted Budget posted
+fl-200332,audit_online,pass,https://www.stpete.org/Departments/Finance/Yearly%20Reports/2025%20CSP%20Annual%20Comprehensive%20Financial%20Report_Accessibility.pdf,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200332,minutes,pass,https://www.stpete.org/government/mayor___city_council/city_council/agendas.php,,2026-11-29,NH,"City Council agenda packet for Dec 10, 2026 posted"
+fl-200332,records_contact,pass,https://www.stpete.org/government/transparency/public_records.php,,2026-11-29,NH,Public Records page with Make a Records Request
+fl-200353,website,pass,http://www.cityofstarke.org,,2026-11-29,NH,City of Starke official site
+fl-200353,budget,pass,https://cityofstarke.org/DocumentCenter/View/447/FY27-Final-Budget,,2026-11-29,NH,FY27 Final Budget summary with amounts posted
+fl-200353,audit_online,fail,https://flauditor.gov/pages/mun_efile%20pages/starke%20city%20of.htm,,2026-11-29,NH,Annual Financial Reports link goes only to the Auditor General and LOGERx (do not count)
+fl-200353,minutes,pass,https://library.municode.com/fl/starke/munidocs/munidocs?nodeId=agendas,,2026-11-29,NH,"Commission agenda for Nov 3, 2026 in the city's MuniDocs library"
+fl-200353,records_contact,pass,https://www.cityofstarke.org/1224/City-Clerk,,2026-11-29,NH,City Clerk page names the clerk custodian of all city records; records portal link not set up yet
+fl-200357,website,pass,http://www.townofsurfsidefl.gov/,,2026-11-29,NH,Town of Surfside official site
+fl-200357,budget,pass,https://www.townofsurfsidefl.gov/departments-services/finance/financial-reports,,2026-11-29,NH,2027 Adopted Budget posted
+fl-200357,audit_online,fail,https://www.townofsurfsidefl.gov/departments-services/finance/financial-reports,,2026-11-29,NH,Newest ACFR posted is FY 2023-2024; no FY2025 audit
+fl-200357,minutes,pass,https://townofsurfsidefl.granicus.com/ViewPublisher.php?view_id=3,,2026-11-29,NH,"Town Commission agenda for Nov 10, 2026 on Granicus"
+fl-200357,records_contact,pass,https://www.townofsurfsidefl.gov/departments-services/town-clerk/public-records,,2026-11-29,NH,Public Records page with online request link
+fl-200361,website,pass,https://www.tampa.gov/,,2026-11-29,NH,City of Tampa official site
+fl-200361,budget,fail,https://www.tampa.gov/budget,,2026-11-29,NH,Only the Recommended FY2027 budget posted; a link labeled adopted opens the recommended budget (close call)
+fl-200361,audit_online,partial,https://www.tampa.gov/accounting/annual-comprehensive-financial-report,,2026-11-29,NH,ACFR page lists FY2025 and FY2024 only; FY2023 missing
+fl-200361,minutes,pass,https://www.tampa.gov/document/notice-public-meeting-12-03-2026-city-council-regular-agenda-198426,,2026-11-29,NH,"City Council regular agenda notice for Dec 3, 2026 posted"
+fl-200361,records_contact,pass,https://cityoftampa.govqa.us/WEBAPP/_rs/SupportHome.aspx,,2026-11-29,NH,Public records request portal
+fl-200362,website,pass,http://www.ctsfl.us,,2026-11-29,NH,City of Tarpon Springs official site
+fl-200362,budget,fail,https://www.ctsfl.us/Archive.aspx?ADID=118,,2026-11-29,NH,FY27 Annual Budget 090326 is a scan (waiting on a person to look); found by site search
+fl-200362,audit_online,fail,https://www.ctsfl.us/238/Finance,,2026-11-29,NH,No city audit on the site; site search finds only CRA audits through 2022
+fl-200362,minutes,pass,https://tarponspringsfl.portal.civicclerk.com/,,2026-11-29,NH,"Sustainability meeting Nov 19, 2026 on CivicClerk"
+fl-200362,records_contact,pass,https://www.ctsfl.us/DocumentCenter/View/633/Request-Public-Records-PDF,,2026-11-29,NH,Request Public Records form
+fl-200363,website,pass,https://www.tavaresfl.gov/,,2026-11-29,NH,City of Tavares official site
+fl-200363,budget,pass,https://www.tavaresfl.gov/DocumentCenter/View/9480/FY-2027-Adopted-Budget-FINAL,,2026-11-29,NH,Fiscal Year 2027 Adopted Budget posted
+fl-200363,audit_online,fail,https://www.tavaresfl.gov/403/Finance,,2026-11-29,NH,No audit or ACFR on the Finance page or by site search
+fl-200363,minutes,pass,https://tavaresfl.portal.civicclerk.com/,,2026-11-29,NH,"City Council meeting Nov 18, 2026 on CivicClerk"
+fl-200363,records_contact,pass,https://www.tavaresfl.gov/Faq.aspx?QID=68,,2026-11-29,NH,FAQ on requesting public records names the custodian and the City Clerk's office
+fl-200364,website,pass,https://www.templeterrace.gov/,,2026-11-29,NH,City of Temple Terrace official site
+fl-200364,budget,pass,https://www.templeterrace.gov/DocumentCenter/View/8295/FY-2027-ADOPTED-BUDGET-SUMMARYpdf,,2026-11-29,NH,FY 2027 Adopted Budget Summary posted
+fl-200364,audit_online,pass,https://www.templeterrace.gov/DocumentCenter/View/7985/FYE-2025-ANNUAL-COMPREHENSIVE-FINANCIAL-REPORT---TEMPLE-TERRACE-FLpdf,,2026-11-29,NH,"ACFRs for FYE 2025, 2024 and 2023 posted"
+fl-200364,minutes,pass,https://templeterracefl.portal.civicclerk.com/,,2026-11-29,NH,"City Council meeting Nov 17, 2026 on CivicClerk"
+fl-200364,records_contact,pass,https://www.templeterrace.gov/107/Public-Records-Requesting-Information,,2026-11-29,NH,Public Records and Requesting Information page
+fl-200367,website,pass,http://www.mytreasureisland.org,,2026-11-29,NH,City of Treasure Island official site
+fl-200367,budget,fail,https://www.mytreasureisland.org/finance/budget/index.php,,2026-11-29,NH,Newest adopted budget posted is FY26; FY27 only a budget calendar
+fl-200367,audit_online,fail,https://www.mytreasureisland.org/finance/Accounting/index.php,,2026-11-29,NH,Newest ACFR posted is FY24; no FY2025 audit
+fl-200367,minutes,pass,https://treasureislandfl.granicus.com/ViewPublisher.php?view_id=1,,2026-11-29,NH,"Board of Commissioners agenda for Dec 1, 2026 on Granicus"
+fl-200367,records_contact,pass,https://www.mytreasureisland.org/residents/public_records.php,,2026-11-29,NH,Public Records page with records email
+fl-100064,website,pass,http://volusia.org/,,2026-11-29,NH,Volusia County official site
+fl-100064,budget,pass,https://www.volusia.org/file/5892/Adopted-Budget-Book-FY-2026-27-ASCAPw.pdf,,2026-11-29,NH,FY2026-27 Adopted Budget posted
+fl-100064,audit_online,pass,https://www.volusia.org/services/financial-and-administrative-services/accounting/annual-comprehensive-financial-reports.stml,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-100064,minutes,pass,https://vcservices.vcgov.org/agenda/agenda-minutes.asp,,2026-11-29,NH,"County Council agenda for Nov 12, 2026 posted"
+fl-100064,records_contact,pass,https://www.volusia.org/government/public-records-requests.stml,,2026-11-29,NH,Public Records Requests page
+fl-100065,website,pass,https://www.mywakulla.com/,,2026-11-29,NH,Wakulla County official site
+fl-100065,budget,pass,https://www.mywakulla.com/departments/finance_and_budget/fy2026_2027.php,,2026-11-29,NH,"FY2026/2027 Final Budget (adopted Sept. 21, 2026) posted"
+fl-100065,audit_online,fail,https://wakullaclerk.org/comptroller/county_financial_reports.php,,2026-11-29,NH,Clerk's County Financial Reports page links audits only to the Auditor General (does not count)
+fl-100065,minutes,pass,https://www.mywakulla.com/board_meetings/2026_board_meetings.php,,2026-11-29,NH,2026 BOCC agendas and minutes posted
+fl-100065,records_contact,pass,https://www.mywakulla.com/departments/public_services/public_records_request/index.php,,2026-11-29,NH,Public Records Request page
+fl-200376,website,pass,https://waldo-fl.com/,,2026-11-29,NH,City of Waldo official site
+fl-200376,budget,fail,https://waldo-fl.com/wp-content/uploads/Budget-for-Web-Site-FY-2025-2026.pdf,,2026-11-29,NH,Newest budget posted is FY 2025-2026
+fl-200376,audit_online,fail,https://waldo-fl.com/,,2026-11-29,NH,No audit on the site
+fl-200376,minutes,fail,https://waldo-fl.com/minutes-agendas/,,2026-11-29,NH,Minutes and agendas page lists meeting dates and times only; no agendas or minutes
+fl-200376,records_contact,fail,https://waldo-fl.com/,,2026-11-29,NH,"No records request page, form or records contact"
+fl-100066,website,pass,https://www.mywaltonfl.gov/,,2026-11-29,NH,Walton County official site
+fl-100066,budget,pass,https://final2027.budget-waltoncountyfl.com/,,2026-11-29,NH,2027 Final Budget linked from Budget Publications
+fl-100066,audit_online,pass,https://waltonclerkfl.gov/annual,,2026-11-29,NH,"Clerk's ACFR page has 2025, 2024 and 2023 (Clerk site counted)"
+fl-100066,minutes,pass,https://walton.civicweb.net/Portal/,,2026-11-29,NH,"Affordable Housing Advisory Committee Nov 17, 2026 on CivicWeb"
+fl-100066,records_contact,pass,https://www.mywaltonfl.gov/documentcenter/view/40319,,2026-11-29,NH,"Public Records Request Form in the Document Center, found by site search; directory lists a Public Records Technician and Records Management Liaison Officer (close call)"
+fl-100067,website,pass,http://www.washingtonfl.com/,,2026-11-29,NH,Washington County official site
+fl-100067,budget,fail,https://washingtonfl.com/,,2026-11-29,NH,No FY27 budget on the county or Clerk site (only older budgets and hearing notices)
+fl-100067,audit_online,pass,https://www.washingtonclerk.com/clerk-services/financial-statements/,,2026-11-29,NH,"Clerk posts 2025, 2024 and 2023 financial reports (Clerk site counted)"
+fl-100067,minutes,pass,https://washingtonfl.gov/uploads/2026/09/9_2_2026_msbu_agenda.pdf,,2026-11-29,NH,"MSBU agenda for Sep 2, 2026 posted; BOCC minutes on the Clerk site"
+fl-100067,records_contact,pass,https://washingtonfl.com/departments/administration/public-records-request/,,2026-11-29,NH,Public Records Request page
+fl-200377,website,pass,https://www.cityofwauchula.gov/,,2026-11-29,NH,City of Wauchula official site
+fl-200377,budget,pass,https://www.cityofwauchula.gov/DocumentCenter/View/987/Budget-Summary-Fiscal-Year-2026-2027,,2026-11-29,NH,Budget Summary Fiscal Year 2026-2027 with amounts; not labeled adopted (close call)
+fl-200377,audit_online,fail,https://www.cityofwauchula.gov/248/Financial-Reports,,2026-11-29,NH,Financial Reports page links audits only to the Auditor General; Annual Reports are not audits
+fl-200377,minutes,pass,https://wauchula-fl.municodemeetings.com/,,2026-11-29,NH,"Agendas on Municode Meetings, with Dec 2026 meetings posted"
+fl-200377,records_contact,pass,https://www.cityofwauchula.gov/269/Records-Request,,2026-11-29,NH,Records Request page
+fl-200382,website,pass,http://www.wellingtonfl.gov,,2026-11-29,NH,Village of Wellington official site
+fl-200382,budget,pass,https://www.wellingtonfl.gov/DocumentCenter/View/6243/Fiscal-Year-2027-Adopted-Budget-Overview,,2026-11-29,NH,Fiscal Year 2027 Adopted Budget Overview and budget adoption resolution posted
+fl-200382,audit_online,pass,https://www.wellingtonfl.gov/1002/Annual-Reports,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
+fl-200382,minutes,pass,https://wellington.legistar.com/Calendar.aspx,,2026-11-29,NH,"Special Magistrate Hearing Nov 19, 2026 on Legistar"
+fl-200382,records_contact,pass,https://wellingtonfl.govqa.us/WEBAPP/_rs/supporthome.aspx,,2026-11-29,NH,Public Records Center portal
+fl-200383,website,pass,https://www.westmelbourne.gov/,,2026-11-29,NH,City of West Melbourne official site
+fl-200383,budget,pass,https://www.westmelbourne.gov/902/FY-2027-Adopted-Budget-Book,,2026-11-29,NH,FY 2027 Adopted Budget Book posted
+fl-200383,audit_online,pass,https://www.westmelbourne.gov/26/Finance,,2026-11-29,NH,"ACFRs for FY 2025, 2024 and 2023 posted"
+fl-200383,minutes,pass,https://www.westmelbourne.gov/AgendaCenter/ViewFile/Agenda/_11192026-735,,2026-11-29,NH,"Code Enforcement Board agenda for Nov 19, 2026 posted"
+fl-200383,records_contact,pass,https://www.westmelbourne.gov/819/Public-Records-Requests,,2026-11-29,NH,Public Records Requests page
+fl-200384,website,pass,https://cityofwestmiami.gov/,,2026-11-29,NH,City of West Miami official site
+fl-200384,budget,fail,https://cityofwestmiami.gov/index.asp?SEC=8023DD7C-B476-4D4D-847B-19C67449FAC8,,2026-11-29,NH,"FY 2026-27 budget book is labeled proposed, with tentative adoption resolutions; newest adopted is FY 2025-26"
+fl-200384,audit_online,pass,https://cityofwestmiami.gov/vertical/sites/%7B43D8A331-4B65-45FE-843C-E0F6FE3CD0E8%7D/uploads/2025_West_Miami.pdf,,2026-11-29,NH,"Audits for 2025, 2024 and 2023 posted"
+fl-200384,minutes,pass,https://cityofwestmiamifl.granicus.com/ViewPublisher.php?view_id=1,,2026-11-29,NH,"City Commission agenda for Dec 2, 2026 on Granicus"
+fl-200384,records_contact,pass,https://cityofwestmiami.gov/index.asp?SEC=8804D468-D922-461F-B470-A0ABBA3872A7,,2026-11-29,NH,Public Records Requests page
+fl-200385,website,pass,https://www.wpb.org/,,2026-11-29,NH,City of West Palm Beach official site
+fl-200385,budget,pass,https://www.wpb.org/files/assets/city/v/1/finance/documents/budget-planning-documents/fy27-adopted-budget.pdf,,2026-11-29,NH,Fiscal Year 2027 Approved Budget (fy27-adopted-budget) posted
+fl-200385,audit_online,fail,https://www.wpb.org/Departments/Finance/Accounting-Division,,2026-11-29,NH,Accounting Division says ACFRs are posted with the Auditor General and links there (does not count)
+fl-200385,minutes,pass,https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/November-2026,,2026-11-29,NH,"City Commission final agenda for Nov 9, 2026 posted"
+fl-200385,records_contact,pass,https://www.wpb.org/Our-City/City-Clerk/Public-Records-Requests,,2026-11-29,NH,Public Records Requests page
+fl-200415,website,pass,http://westlakegov.com/,,2026-11-29,NH,City of Westlake official site
+fl-200415,budget,pass,https://westlakegov.com/finance/page/2026-2027-final-adopted-budget,,2026-11-29,NH,2026-2027 Final Adopted Budget posted
+fl-200415,audit_online,fail,https://www.westlakegov.com/finance/page/financial-audits,,2026-11-29,NH,Audits page links only to the Auditor General (does not count)
+fl-200415,minutes,pass,https://www.westlakegov.com/meetings,,2026-11-29,NH,"Meeting agendas and minutes posted, including Nov 10, 2026"
+fl-200415,records_contact,pass,https://westlakegov.com/cityclerk/webform/public-records-request,,2026-11-29,NH,Public records request form
+fl-200388,website,pass,http://www.cityofwewahitchka.com/,,2026-11-29,NH,City of Wewahitchka official site
+fl-200388,budget,pass,https://cityofwewahitchka.com/pdf/financial/8580101526064702.pdf,,2026-11-29,NH,"Budget Summary 2026-2027 with amounts plus Sep 29, 2026 final budget hearing; not labeled adopted (close call)"
+fl-200388,audit_online,pass,https://cityofwewahitchka.com/pdf/financial/55529926073208.pdf,,2026-11-29,NH,"Audited financial statements for 2024-2025, 2023-2024 and 2022-2023 posted"
+fl-200388,minutes,pass,https://cityofwewahitchka.com/pdf/agendas/11.19.26-agenda.pdf,,2026-11-29,NH,"Regular Commission agenda for Nov 19, 2026 posted"
+fl-200388,records_contact,pass,http://www.cityofwewahitchka.com/,,2026-11-29,NH,Home page names the City Clerk as records custodian for public records requests
+fl-200389,website,pass,http://WWW.WHITESPRINGS.ORG,,2026-11-29,NH,Town of White Springs official site
+fl-200389,budget,fail,https://whitesprings.org/finance/page/2024-2025-tenative-budgets,,2026-11-29,NH,Newest budget posted is the 2024-2025 tentative budget
+fl-200389,audit_online,fail,https://www.whitesprings.org/community/page/town-white-springs-2025-audit,,2026-11-29,NH,2025 audit files are scans (waiting on a person to look); no separate FY2024 audit found; 2023 report posted
+fl-200389,minutes,pass,https://whitesprings.org/sites/default/files/fileattachments/town_council/meeting/2707/tows_agenda_9.8.2026_.pdf,,2026-11-29,NH,"Town Council agenda for Sep 8, 2026 posted"
+fl-200389,records_contact,pass,https://www.whitesprings.org/contact,,2026-11-29,NH,Records Request (119) link opens the contact form for public records requests
+fl-200390,website,pass,https://www.wildwood-fl.gov/,,2026-11-29,NH,City of Wildwood official site
+fl-200390,budget,pass,https://city-wildwood-fl-cleardoc.cleargov.com/27303/1130454/d,,2026-11-29,NH,"FY27 Approved Budget posted; news item says the Commission adopted it Sep 29, 2026"
+fl-200390,audit_online,pass,https://www.wildwood-fl.gov/252/Financial-Reports,,2026-11-29,NH,"Annual financial reports for 2024-2025, 2023-2024 and 2022-2023 posted"
+fl-200390,minutes,pass,https://wildwoodfl.portal.civicclerk.com/,,2026-11-29,NH,"City Commission meeting Nov 23, 2026 on CivicClerk"
+fl-200390,records_contact,pass,https://wildwoodfl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Online public records request portal
