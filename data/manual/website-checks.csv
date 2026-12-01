@@ -6563,3 +6563,98 @@ fl-300450,budget,pass,https://lakeluciecdd.org/wp-content/uploads/2026/08/LKLC-A
 fl-300450,audit_online,pass,https://lakeluciecdd.org/financials/,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-300450,minutes,pass,https://lakeluciecdd.org/meetings-agendas/meeting-agenda-october-16-2026/,,2026-11-30,NH,"Agenda for Oct 16, 2026 posted"
 fl-300450,records_contact,pass,https://lakeluciecdd.org,,2026-11-30,NH,District Records Requests section names the District Custodian of Public Records
+fl-300613,website,pass,https://www.lakemagdaleneestates.org,,2026-11-30,NH,Lake Magdalene Estates West district's own site
+fl-300613,budget,fail,https://www.lakemagdaleneestates.org/budget-information.html,,2026-11-30,NH,Newest budget posted is FY2024; no FY2027 budget
+fl-300613,audit_online,fail,https://www.lakemagdaleneestates.org/financial-statements.html,,2026-11-30,NH,Newest financial statement posted is 2018 (plus an FY20 unaudited template); no FY2025 audit
+fl-300613,minutes,fail,https://www.lakemagdaleneestates.org/meeting-information.html,,2026-11-30,NH,No agendas or minutes posted; page lists only meeting schedule
+fl-300613,records_contact,fail,https://www.lakemagdaleneestates.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301384,website,pass,https://www.lakemagishome.com,,2026-11-30,NH,Lake Magdalene Special Dependent District official site
+fl-301384,budget,fail,https://www.lakemagishome.com/about,,2026-11-30,NH,Newest budget posted is FY25 Approved; no FY2027 budget
+fl-301384,audit_online,partial,https://www.lakemagishome.com/about,,2026-11-30,NH,FY2025 and FY2023 audits posted; FY2024 audit missing
+fl-301384,minutes,fail,https://www.lakemagishome.com/calendar,,2026-11-30,NH,No agendas or minutes posted
+fl-301384,records_contact,fail,https://www.lakemagishome.com/contact,,2026-11-30,NH,Only a general message form and board emails; no records request page or custodian
+fl-302418,website,pass,https://lakemattiepreservecdd.com,,2026-11-30,NH,Lake Mattie Preserve CDD official site
+fl-302418,budget,pass,https://lakemattiepreservecdd.com/wp-content/uploads/2026/08/LMP_FY27_Adopted_Budget.pdf,,2026-11-30,NH,FY27 Adopted Budget posted
+fl-302418,audit_online,pass,https://lakemattiepreservecdd.com/documents/,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302418,minutes,pass,https://lakemattiepreservecdd.com/wp-content/uploads/2026/10/LMP_LOE_110326_AgendaPkg.pdf,,2026-11-30,NH,"Agenda package for Nov 3, 2026 meeting posted"
+fl-302418,records_contact,fail,https://lakemattiepreservecdd.com/information/,,2026-11-30,NH,Only district manager contact and generic Public Records Notice; no records request page or custodian
+fl-301206,website,pass,https://lakepowellcdd.net,,2026-11-30,NH,Lake Powell Residential Golf CDD official site
+fl-301206,budget,pass,https://lakepowellcdd.net/_assets/documents/fy-2027/2027-LPRGCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-301206,audit_online,fail,https://lakepowellcdd.net/documents,,2026-11-30,NH,No audits posted on district site; only a link to Auditor General
+fl-301206,minutes,pass,https://lakepowellcdd.net/_assets/documents/fy-2027/2026-12-02-LPRGCDD-agenda.pdf,,2026-11-30,NH,"Agenda for Dec 2, 2026 meeting posted"
+fl-301206,records_contact,fail,https://lakepowellcdd.net/contact,,2026-11-30,NH,"Only general email, phone and generic Public Records Notice; no request page or custodian"
+fl-300432,website,pass,https://lakesmgmtdist.com,,2026-11-30,NH,Lake Region Lakes Management District official site
+fl-300432,budget,fail,https://lakesmgmtdist.com/wp-content/uploads/2026/10/2026-2027-Final-Budget.pdf,,2026-11-30,NH,FY2027 final budget PDF is a scan with no readable text (waiting on a person to look)
+fl-300432,audit_online,fail,https://lakesmgmtdist.com/meeting-dates-and-budget/,,2026-11-30,NH,No audited financial statements posted on the site
+fl-300432,minutes,pass,https://lakesmgmtdist.com/wp-content/uploads/2026/11/Agenda-November-18-2026.doc,,2026-11-30,NH,"Agenda for Nov 18, 2026 posted"
+fl-300432,records_contact,fail,https://lakesmgmtdist.com/contact-us/,,2026-11-30,NH,"Only phone, general email and generic public records email notice; no request page or custodian"
+fl-300152,website,pass,https://lakeshoreha.org,,2026-11-30,NH,Lake Shore Hospital Authority official site
+fl-300152,budget,pass,http://lakeshoreha.org/wp-content/uploads/2026/09/9-28-26-docs.pdf,,2026-11-30,NH,Final budget hearing packet adopting 2026-2027 budget posted; minutes confirm adoption (close call: no standalone budget document)
+fl-300152,audit_online,partial,http://lakeshoreha.org/wp-content/uploads/2026/07/2025-LSHA-Financial-Report.pdf,,2026-11-30,NH,FY 2025 audited report posted; FY 2024 and FY 2023 not found on site
+fl-300152,minutes,pass,http://lakeshoreha.org/wp-content/uploads/2026/11/11-23-26-SM-agenda.pdf,,2026-11-30,NH,"Agenda for Nov 23, 2026 posted"
+fl-300152,records_contact,pass,http://lakeshoreha.org/wp-content/uploads/2015/10/public-records-request.pdf,,2026-11-30,NH,Public Records Requests Policy posted and linked from home page (close call: policy PDF is a scan)
+fl-301317,website,pass,https://lakestrawberry.mydistrictwebsite.com,,2026-11-30,NH,"Lake Strawberry Special Dependent District official site (loads in browser pane, not plain fetch)"
+fl-301317,budget,pass,https://lakestrawberry.mydistrictwebsite.com/wp-content/uploads/sites/20/2026/05/FY27-Budget-and-Estimating-Fund-Balance-Forms.pdf,,2026-11-30,NH,"FY 27 budget posted, not labeled adopted or proposed (close call)"
+fl-301317,audit_online,fail,https://lakestrawberry.mydistrictwebsite.com,,2026-11-30,NH,No audits posted; newest financials are FY21 unaudited statements
+fl-301317,minutes,fail,https://lakestrawberry.mydistrictwebsite.com/wp-content/uploads/sites/20/2025/11/FY-26-Schedule-of-Regular-Meetings.pdf,,2026-11-30,NH,Only a meeting schedule posted; no agendas or minutes found
+fl-301317,records_contact,fail,https://lakestrawberry.mydistrictwebsite.com,,2026-11-30,NH,No records request page or custodian; only trustee emails listed
+fl-300956,website,pass,https://lakewalescra.com,,2026-11-30,NH,Lake Wales CRA official site
+fl-300956,budget,fail,https://lakewalescra.com/165/Annual-ReportBudget,,2026-11-30,NH,Newest adopted budget posted is FY 2025-2026; no FY2027 budget
+fl-300956,audit_online,fail,https://lakewalescra.com/195/Audits,,2026-11-30,NH,Newest audit posted is FY 2024; no FY2025 audit
+fl-300956,minutes,fail,https://lakewalescra.com/agendacenter,,2026-11-30,NH,"Newest agenda on site is Sep 10, 2024"
+fl-300956,records_contact,fail,https://lakewalescra.com/m/directory,,2026-11-30,NH,"No records request page, form or custodian"
+fl-300921,website,pass,https://www.lakeworthbeachcra.org/,,2026-11-30,NH,Lake Worth Beach CRA official site
+fl-300921,budget,pass,https://www.lakeworthbeachcra.org/about/fiscal_year_2026_-_2027_cra_budget/index.php,,2026-11-30,NH,"FY 2026/2027 Final Operating Budget, approved Oct 1, 2026"
+fl-300921,audit_online,pass,https://www.lakeworthbeachcra.org/about/budgets.php,,2026-11-30,NH,"FY 2025, 2024 and 2023 annual comprehensive financial reports posted"
+fl-300921,minutes,pass,https://www.lakeworthbeachcra.org/agendas_minutes___calendar/board_meeting_agendas___minutes.php,,2026-11-30,NH,"Agenda for Oct 13, 2026 and minutes for Sep 8, 2026 posted"
+fl-300921,records_contact,fail,https://www.lakeworthbeachcra.org/contact/cra_general_contact.php,,2026-11-30,NH,Only a general info email and phone; no records request page or custodian
+fl-300389,website,pass,https://www.lwdd.net,,2026-11-30,NH,Lake Worth Drainage District official site
+fl-300389,budget,fail,https://www.lwdd.net/wp-content/uploads/2026/08/FinalBoardMaterials_20260812_Resolution_2026-03.pdf,,2026-11-30,NH,FY 2027 approved budget link is a scan with no readable text (waiting on a person to look)
+fl-300389,audit_online,pass,https://www.lwdd.net/about-us/financial-information,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial reports posted"
+fl-300389,minutes,pass,https://www.lwdd.net/board-of-supervisors/meeting-agendas-minutes,,2026-11-30,NH,"Agenda for Nov 2026 board meeting and minutes for Sep 16, 2026 posted"
+fl-300389,records_contact,pass,https://www.lwdd.net/contact/public-records-request,,2026-11-30,NH,Public records request page
+fl-302480,website,pass,https://lakefrontestatescdd.org,,2026-11-30,NH,Lakefront Estates CDD official site
+fl-302480,budget,pass,https://lakefrontestatescdd.org/wp-content/uploads/2026/04/LFE-Final-Budget-2026-2027.pdf,,2026-11-30,NH,Final Budget Fiscal Year 2026/2027 posted
+fl-302480,audit_online,pass,https://lakefrontestatescdd.org/financial/,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302480,minutes,pass,https://lakefrontestatescdd.org/wp-content/uploads/2026/10/LFE-2026-11-03-LO-Mtg.-Regular-Board-Meeting-Book.pdf,,2026-11-30,NH,"Board meeting book for Nov 3, 2026 posted"
+fl-302480,records_contact,pass,https://lakefrontestatescdd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-300433,website,pass,https://ridecitrus.com/,,2026-11-30,NH,Lakeland Area Mass Transit District (Citrus Connection) official site
+fl-300433,budget,fail,https://ridecitrus.com/about-us/lamtd-budgets/,,2026-11-30,NH,Newest budget on budget page is FY 2025; FY 2027 only proposed in hearing packets
+fl-300433,audit_online,fail,https://ridecitrus.com/about-us/lamtd-budgets/,,2026-11-30,NH,No audits posted; newest financial statements found are FY 2018
+fl-300433,minutes,pass,https://ridecitrus.com/about-us/agendas-and-meeting-minutes/,,2026-11-30,NH,"Agendas for Sep 9, 2026 and Sep 17, 2026 hearing posted"
+fl-300433,records_contact,pass,https://ridecitrus.com/about-us/chapter-119-requests-info/,,2026-11-30,NH,Chapter 119 requests page with Public Records Request Form
+fl-300959,website,pass,https://www.lakelandcra.net,,2026-11-30,NH,Lakeland CRA own site (LCRA)
+fl-300959,budget,fail,https://www.lakelandcra.net/meetings-reports,,2026-11-30,NH,Newest budget posted is FY26 Final Budget and CIP; no FY2027 budget
+fl-300959,audit_online,pass,https://www.lakelandcra.net/meetings-reports,,2026-11-30,NH,"FY 2025, 2024 and 2023 audit reports posted on district site"
+fl-300959,minutes,pass,https://www.lakelandcra.net/s/September-2026-Meeting-Minutes-Signed.pdf,,2026-11-30,NH,Minutes for Sep 2026 posted
+fl-300959,records_contact,fail,https://www.lakelandcra.net/contact,,2026-11-30,NH,No records request page or custodian; only a general email
+fl-300434,website,pass,https://downtownlkld.com/,,2026-11-30,NH,Lakeland Downtown Development Authority official site
+fl-300434,budget,pass,https://downtownlkld.com/wp-content/uploads/2026/08/FINAL-HEARING-PACKET-FY2027.pdf,,2026-11-30,NH,Final budget hearing packet with FY2027 adopting resolutions (close call; no standalone adopted budget file)
+fl-300434,audit_online,fail,https://downtownlkld.com/board-meetings/,,2026-11-30,NH,No audited financial statements posted on district site; no FY2025 audit
+fl-300434,minutes,pass,https://downtownlkld.com/documents/ldda-board-agenda-packet-2026-11-19.pdf,,2026-11-30,NH,"Agenda packet for Nov 19, 2026 posted"
+fl-300434,records_contact,pass,https://downtownlkld.com/public-records/,,2026-11-30,NH,"Public records request page with named custodian, email and mailing address"
+fl-302466,website,pass,https://lakesatbellalagocdd.net,,2026-11-30,NH,Lakes at Bella Lago CDD official site
+fl-302466,budget,pass,https://lakesatbellalagocdd.net/_assets/documents/fy-2027/2027-LABLCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302466,audit_online,fail,https://lakesatbellalagocdd.net/documents,,2026-11-30,NH,Only link to Auditor General site; no audits posted on district site
+fl-302466,minutes,pass,https://lakesatbellalagocdd.net/_assets/documents/fy-2027/2026-11-03-LABLCDD-agenda-lo.pdf,,2026-11-30,NH,"Agenda for Nov 3, 2026 landowners meeting posted"
+fl-302466,records_contact,fail,https://lakesatbellalagocdd.net/contact,,2026-11-30,NH,Only generic email and Florida Public Records Notice boilerplate; no request page or custodian
+fl-301385,website,pass,https://www.lakesbythebaycdd.com,,2026-11-30,NH,Lakes by the Bay South CDD official site
+fl-301385,budget,pass,https://www.lakesbythebaycdd.com/_files/ugd/f2bee9_e2202f5fb00649eda46aba9658afc2ee.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301385,audit_online,fail,https://www.lakesbythebaycdd.com/copy-of-agendas,,2026-11-30,NH,Audit/Budgets page has budgets only; no audited financial statements posted
+fl-301385,minutes,pass,https://www.lakesbythebaycdd.com/_files/ugd/f2bee9_5c0eb65c90b24e9b8ff40b7992d9125d.pdf,,2026-11-30,NH,"Minutes for Aug 25, 2026 posted"
+fl-301385,records_contact,pass,https://www.lakesbythebaycdd.com/contact-us,,2026-11-30,NH,Records Custodian named with address and records email
+fl-301479,website,pass,https://www.lakeshoreranch.net,,2026-11-30,NH,Lakeshore Ranch CDD official site
+fl-301479,budget,pass,https://www.lakeshoreranch.net/documents/18292/download,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301479,audit_online,pass,https://www.lakeshoreranch.net/p/1107,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-301479,minutes,pass,https://www.lakeshoreranch.net/documents/23383/download,,2026-11-30,NH,"Agenda for Dec 8, 2026 and minutes for Oct 13, 2026 posted"
+fl-301479,records_contact,pass,https://www.lakeshoreranch.net/documents/18295/download,,2026-11-30,NH,Public Records Request Form posted
+fl-301698,website,pass,https://lakesidelandingscdd.com,,2026-11-30,NH,Lakeside Landings CDD official site
+fl-301698,budget,pass,http://lakesidelandingscdd.com/wp-content/uploads/2026/08/ll-fy-2027-adopted-budget-1.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301698,audit_online,fail,https://lakesidelandingscdd.com,,2026-11-30,NH,Audit link goes only to Auditor General; no audits posted on district site
+fl-301698,minutes,pass,http://lakesidelandingscdd.com/wp-content/uploads/2026/11/lakeside-landings-agenda-11.18.26-website-1.pdf,,2026-11-30,NH,"Agenda for Nov 18, 2026 posted"
+fl-301698,records_contact,pass,https://lakesidelandingscdd.com,,2026-11-30,NH,District Records Custodian and records request email listed
+fl-301989,website,pass,https://lakesidepreservecdd.org,,2026-11-30,NH,Lakeside Preserve CDD official site
+fl-301989,budget,pass,http://lakesidepreservecdd.org/wp-content/uploads/2026/08/lakeside-preserve-om-1.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301989,audit_online,fail,https://lakesidepreservecdd.org,,2026-11-30,NH,Audit link goes only to Auditor General; no audits posted on district site
+fl-301989,minutes,pass,http://lakesidepreservecdd.org/wp-content/uploads/2026/11/lakeside-preserve-cdd-agenda-packet-11.17.26.pdf,,2026-11-30,NH,"Agenda packet for Nov 17, 2026 posted"
+fl-301989,records_contact,pass,https://lakesidepreservecdd.org,,2026-11-30,NH,Records District Custodian listed with address
