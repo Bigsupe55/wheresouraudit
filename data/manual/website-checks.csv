@@ -2075,26 +2075,26 @@ me-town-strong,budget,fail,https://strong-maine.com/read-the-2026-town-meeting-m
 me-town-strong,audit_online,fail,https://strong-maine.com/wp-content/uploads/2026/04/Strong-Town-Report-2025.pdf,,2026-11-29,NH,2025 town report lists audit costs but holds no audit; FY2024 (latest due) missing
 me-town-strong,minutes,pass,https://strong-maine.com/wp-content/uploads/2026/11/Select-Board-Meeting-Minutes-10.27.2026.docx,https://web.archive.org/web/20261201004703/https://strong-maine.com/wp-content/uploads/2026/11/Select-Board-Meeting-Minutes-10.27.2026.docx,2026-11-29,NH,Select board minutes dated 2026-10-27; agenda 2026-11-10
 me-town-strong,records_contact,fail,https://strong-maine.com/,https://web.archive.org/web/20261201004637/https://strong-maine.com/,2026-11-29,NH,No records request contact or form found
-me-town-great-pond,website,pass,https://townofgreatpond.wixsite.com/gpredesign,,2026-11-29,NH,Town of Great Pond site (Wix; listed townofgreatpond.org no longer resolves; override added)
-me-town-great-pond,budget,fail,https://townofgreatpond.wixsite.com/gpredesign,,2026-11-29,NH,No budget or town meeting documents posted
+me-town-great-pond,website,pass,https://townofgreatpond.wixsite.com/gpredesign,https://web.archive.org/web/20261201004745/https://townofgreatpond.wixsite.com/gpredesign,2026-11-29,NH,Town of Great Pond site (Wix; listed townofgreatpond.org no longer resolves; override added)
+me-town-great-pond,budget,fail,https://townofgreatpond.wixsite.com/gpredesign,https://web.archive.org/web/20261201004745/https://townofgreatpond.wixsite.com/gpredesign,2026-11-29,NH,No budget or town meeting documents posted
 me-town-great-pond,audit_online,fail,https://06d2f410-a101-41f3-b800-b17e94a892ce.filesusr.com/ugd/50253a_8da466d1085b4dc4ae9eb7510d8ab3c6.pdf,,2026-11-29,NH,Only the 2024-2025 town report is posted and it could not be read as text; no audit confirmed; FY2025 (latest due) not confirmed (waiting on a person to look)
-me-town-great-pond,minutes,fail,https://townofgreatpond.wixsite.com/gpredesign,,2026-11-29,NH,No agendas or minutes posted
-me-town-great-pond,records_contact,fail,https://townofgreatpond.wixsite.com/gpredesign,,2026-11-29,NH,No records request contact or form found
+me-town-great-pond,minutes,fail,https://townofgreatpond.wixsite.com/gpredesign,https://web.archive.org/web/20261201004745/https://townofgreatpond.wixsite.com/gpredesign,2026-11-29,NH,No agendas or minutes posted
+me-town-great-pond,records_contact,fail,https://townofgreatpond.wixsite.com/gpredesign,https://web.archive.org/web/20261201004745/https://townofgreatpond.wixsite.com/gpredesign,2026-11-29,NH,No records request contact or form found
 me-town-orient,website,pass,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,Town of Orient information page on the Town of Weston site (listed orientmaine.org is empty; override added)
 me-town-orient,budget,fail,https://townofwestonnet.ipower.com/wp-content/uploads/2025/06/Orient-Town-Report-2025-pt1-.pdf,,2026-11-29,NH,Orient 2025 town report files are scans that can't be read; no 2026 results found (waiting on a person to look)
 me-town-orient,audit_online,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No Orient audit found as text; 2025 town report is a scan; FY2025 (latest due) not confirmed (waiting on a person to look)
 me-town-orient,minutes,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No agendas or minutes posted for Orient
 me-town-orient,records_contact,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No records request contact or form found
-me-town-isle-au-haut,website,pass,https://www.isleauhautmaine.us/,,2026-11-29,NH,"Town of Isle au Haut official site (override added, no site was listed)"
+me-town-isle-au-haut,website,pass,https://www.isleauhautmaine.us/,https://web.archive.org/web/20261201004924/https://www.isleauhautmaine.us/,2026-11-29,NH,"Town of Isle au Haut official site (override added, no site was listed)"
 me-town-isle-au-haut,budget,fail,https://www.isleauhautmaine.us/wp-content/uploads/2026/04/Town-Report.pdf,,2026-11-29,NH,2025 town report (April 2026) holds the town meeting warrant only; no results or adopted budget posted
 me-town-isle-au-haut,audit_online,fail,https://www.isleauhautmaine.us/public-records-and-documents/,,2026-11-29,NH,Town reports hold no audit; no audits on the site; FY2025 (latest due) missing
-me-town-isle-au-haut,minutes,pass,https://www.isleauhautmaine.us/wp-content/uploads/2026/11/Minutes-10.28.26.pdf,,2026-11-29,NH,Select board minutes dated 2026-10-28
+me-town-isle-au-haut,minutes,pass,https://www.isleauhautmaine.us/wp-content/uploads/2026/11/Minutes-10.28.26.pdf,https://web.archive.org/web/20261201005004/https://www.isleauhautmaine.us/wp-content/uploads/2026/11/Minutes-10.28.26.pdf,2026-11-29,NH,Select board minutes dated 2026-10-28
 me-town-isle-au-haut,records_contact,fail,https://www.isleauhautmaine.us/public-records-and-documents/,,2026-11-29,NH,Public records page lists town reports only; no records request contact or form
-me-town-talmadge,website,pass,https://talmadge.me/,,2026-11-29,NH,"Town of Talmadge site (contact page only; override added, no site was listed)"
-me-town-talmadge,budget,fail,https://talmadge.me/,,2026-11-29,NH,Site has contact details only; no budget posted
-me-town-talmadge,audit_online,fail,https://talmadge.me/,,2026-11-29,NH,No audits posted; FY2025 (latest due) missing
-me-town-talmadge,minutes,fail,https://talmadge.me/,,2026-11-29,NH,No agendas or minutes posted
-me-town-talmadge,records_contact,fail,https://talmadge.me/,,2026-11-29,NH,General town email only; no records request contact or form
+me-town-talmadge,website,pass,https://talmadge.me/,https://web.archive.org/web/20261201005037/https://talmadge.me/,2026-11-29,NH,"Town of Talmadge site (contact page only; override added, no site was listed)"
+me-town-talmadge,budget,fail,https://talmadge.me/,https://web.archive.org/web/20261201005037/https://talmadge.me/,2026-11-29,NH,Site has contact details only; no budget posted
+me-town-talmadge,audit_online,fail,https://talmadge.me/,https://web.archive.org/web/20261201005037/https://talmadge.me/,2026-11-29,NH,No audits posted; FY2025 (latest due) missing
+me-town-talmadge,minutes,fail,https://talmadge.me/,https://web.archive.org/web/20261201005037/https://talmadge.me/,2026-11-29,NH,No agendas or minutes posted
+me-town-talmadge,records_contact,fail,https://talmadge.me/,https://web.archive.org/web/20261201005037/https://talmadge.me/,2026-11-29,NH,General town email only; no records request contact or form
 me-town-abbot,website,fail,,,2026-11-29,NH,"No town website found (Wikidata, address checks, statewide municipal website list, web search for some)"
 me-town-abbot,budget,fail,,,2026-11-29,NH,No town website
 me-town-abbot,audit_online,fail,,,2026-11-29,NH,No town website
@@ -2475,63 +2475,63 @@ me-town-palmyra,budget,fail,http://www.palmyra.govoffice.com,,2026-11-29,NH,No t
 me-town-palmyra,audit_online,fail,http://www.palmyra.govoffice.com,,2026-11-29,NH,No town website
 me-town-palmyra,minutes,fail,http://www.palmyra.govoffice.com,,2026-11-29,NH,No town website
 me-town-palmyra,records_contact,fail,http://www.palmyra.govoffice.com,,2026-11-29,NH,No town website
-fl-200001,website,pass,http://www.cityofalachua.com/,,2026-11-29,NH,City of Alachua official site
-fl-200001,budget,pass,https://www.cityofalachua.com/DocumentCenter/View/2463/FY-2026-2027-Final-Budget-PDF,,2026-11-29,NH,FY 2026-2027 final budget posted (current fiscal year)
-fl-200001,audit_online,pass,https://www.cityofalachua.com/DocumentCenter/View/1369,,2026-11-29,NH,"ACFRs for FY2025 (latest due), FY2024 and FY2023 posted, each with auditor's report"
-fl-200001,minutes,pass,https://alachuafl.portal.civicclerk.com/,,2026-11-29,NH,CivicClerk portal has City Commission agendas through November 2026
-fl-200001,records_contact,pass,https://cityofalachuafl.nextrequest.com/,,2026-11-29,NH,Public Record Request link on the home page goes to an online request portal (NextRequest)
-fl-100001,website,pass,http://www.alachuacounty.us,,2026-11-29,NH,Alachua County official site
-fl-100001,budget,pass,https://www.alachuacounty.us/Depts/OMB/Budgets/FY27_Alachua_Budget_ADA_Repaired.pdf,,2026-11-29,NH,FY27 adopted budget posted (current fiscal year)
-fl-100001,audit_online,pass,https://www.alachuacounty.us/Depts/Clerk/Pages/FinancialReports.aspx,,2026-11-29,NH,"Clerk's Financial Reports page has the county ACFR for 2025 (latest due), 2024 and 2023"
-fl-100001,minutes,pass,https://public.govinity.com/portal/alachuacounty/meetings,,2026-11-29,NH,Agenda and minutes portal lists meetings with agendas in November 2026
-fl-100001,records_contact,pass,https://www.alachuacounty.us/Depts/Communications/Pages/PublicRecordsRequest.aspx,,2026-11-29,NH,Public Records Request page names the designated records custodian and links an online request portal
-fl-200003,website,pass,http://www.altamonte.org/,,2026-11-29,NH,City of Altamonte Springs official site
-fl-200003,budget,pass,https://www.altamonte.org/DocumentCenter/View/11499/2027-Annual-Budget,,2026-11-29,NH,Fiscal Year 2027 Commission Adopted Annual Budget posted
-fl-200003,audit_online,pass,https://www.altamonte.org/604/Financial-Reports,,2026-11-29,NH,"ACFRs for 2025 (latest due), 2024 and 2023 posted on Financial Reports page"
-fl-200003,minutes,pass,https://www.altamonte.org/AgendaCenter,,2026-11-29,NH,"Agenda Center has agendas through November 17, 2026"
-fl-200003,records_contact,pass,https://www.altamonte.org/401/Public-Records-Requests,,2026-11-29,NH,"Public Records Requests page: City Clerk Department handles requests by mail, email, phone or in person"
-fl-200005,website,pass,http://www.cityofannamaria.com/,,2026-11-29,NH,City of Anna Maria official site
-fl-200005,budget,pass,https://www.cityofannamaria.com/DocumentCenter/View/1069/Final-Budget-2026--2027,,2026-11-29,NH,Final Budget 2026-2027 posted on City Treasurer page
+fl-200001,website,pass,http://www.cityofalachua.com/,https://web.archive.org/web/20261201005143/https://www.cityofalachua.com/,2026-11-29,NH,City of Alachua official site
+fl-200001,budget,pass,https://www.cityofalachua.com/DocumentCenter/View/2463/FY-2026-2027-Final-Budget-PDF,https://web.archive.org/web/20261201005200/https://www.cityofalachua.com/DocumentCenter/View/2463/FY-2026-2027-Final-Budget-PDF,2026-11-29,NH,FY 2026-2027 final budget posted (current fiscal year)
+fl-200001,audit_online,pass,https://www.cityofalachua.com/DocumentCenter/View/1369,https://web.archive.org/web/20261201005226/https://www.cityofalachua.com/DocumentCenter/View/1369/ACFR-FY-2025-PDF?bidId=,2026-11-29,NH,"ACFRs for FY2025 (latest due), FY2024 and FY2023 posted, each with auditor's report"
+fl-200001,minutes,pass,https://alachuafl.portal.civicclerk.com/,https://web.archive.org/web/20261201005349/https://alachuafl.portal.civicclerk.com/,2026-11-29,NH,CivicClerk portal has City Commission agendas through November 2026
+fl-200001,records_contact,pass,https://cityofalachuafl.nextrequest.com/,https://web.archive.org/web/20261201005503/https://cityofalachuafl.nextrequest.com/,2026-11-29,NH,Public Record Request link on the home page goes to an online request portal (NextRequest)
+fl-100001,website,pass,http://www.alachuacounty.us,https://web.archive.org/web/20261201005544/https://www.alachuacounty.us/Pages/AlachuaCounty.aspx,2026-11-29,NH,Alachua County official site
+fl-100001,budget,pass,https://www.alachuacounty.us/Depts/OMB/Budgets/FY27_Alachua_Budget_ADA_Repaired.pdf,https://web.archive.org/web/20261201005621/https://www.alachuacounty.us/Depts/OMB/Budgets/FY27_Alachua_Budget_ADA_Repaired.pdf,2026-11-29,NH,FY27 adopted budget posted (current fiscal year)
+fl-100001,audit_online,pass,https://www.alachuacounty.us/Depts/Clerk/Pages/FinancialReports.aspx,https://web.archive.org/web/20261201005822/https://www.alachuacounty.us/Depts/Clerk/Pages/FinancialReports.aspx,2026-11-29,NH,"Clerk's Financial Reports page has the county ACFR for 2025 (latest due), 2024 and 2023"
+fl-100001,minutes,pass,https://public.govinity.com/portal/alachuacounty/meetings,https://web.archive.org/web/20261201005923/https://public.govinity.com/portal/alachuacounty/meetings,2026-11-29,NH,Agenda and minutes portal lists meetings with agendas in November 2026
+fl-100001,records_contact,pass,https://www.alachuacounty.us/Depts/Communications/Pages/PublicRecordsRequest.aspx,https://web.archive.org/web/20261201005945/https://www.alachuacounty.us/Depts/Attorney/Pages/PublicRecordsRequest.aspx,2026-11-29,NH,Public Records Request page names the designated records custodian and links an online request portal
+fl-200003,website,pass,http://www.altamonte.org/,https://web.archive.org/web/20261201010026/https://www.altamonte.org/,2026-11-29,NH,City of Altamonte Springs official site
+fl-200003,budget,pass,https://www.altamonte.org/DocumentCenter/View/11499/2027-Annual-Budget,https://web.archive.org/web/20261201010224/https://www.altamonte.org/DocumentCenter/View/11499/2027-Annual-Budget,2026-11-29,NH,Fiscal Year 2027 Commission Adopted Annual Budget posted
+fl-200003,audit_online,pass,https://www.altamonte.org/604/Financial-Reports,https://web.archive.org/web/20261201010246/https://www.altamonte.org/604/Financial-Reports,2026-11-29,NH,"ACFRs for 2025 (latest due), 2024 and 2023 posted on Financial Reports page"
+fl-200003,minutes,pass,https://www.altamonte.org/AgendaCenter,https://web.archive.org/web/20261201010349/https://www.altamonte.org/AgendaCenter,2026-11-29,NH,"Agenda Center has agendas through November 17, 2026"
+fl-200003,records_contact,pass,https://www.altamonte.org/401/Public-Records-Requests,https://web.archive.org/web/20261201010620/https://www.altamonte.org/401/Public-Records-Requests,2026-11-29,NH,"Public Records Requests page: City Clerk Department handles requests by mail, email, phone or in person"
+fl-200005,website,pass,http://www.cityofannamaria.com/,https://web.archive.org/web/20261201010705/https://www.cityofannamaria.com/,2026-11-29,NH,City of Anna Maria official site
+fl-200005,budget,pass,https://www.cityofannamaria.com/DocumentCenter/View/1069/Final-Budget-2026--2027,https://web.archive.org/web/20261201010831/https://www.cityofannamaria.com/DocumentCenter/View/1069/Final-Budget-2026--2027,2026-11-29,NH,Final Budget 2026-2027 posted on City Treasurer page
 fl-200005,audit_online,fail,https://www.cityofannamaria.com/187/City-Treasurer,,2026-11-29,NH,No audit or financial report found on the site (City Treasurer page lists budgets only); FY2025 (latest due) missing
-fl-200005,minutes,pass,https://www.cityofannamaria.com/AgendaCenter,,2026-11-29,NH,"Agenda Center has agendas through November 19, 2026"
-fl-200005,records_contact,pass,https://annamariafl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Public Records Request page links an online request portal (JustFOIA)
-fl-200006,website,pass,http://www.cityofapalachicola.com,,2026-11-29,NH,City of Apalachicola official site
+fl-200005,minutes,pass,https://www.cityofannamaria.com/AgendaCenter,https://web.archive.org/web/20261201010904/https://www.cityofannamaria.com/AgendaCenter,2026-11-29,NH,"Agenda Center has agendas through November 19, 2026"
+fl-200005,records_contact,pass,https://annamariafl.justfoia.com/publicportal/home/newrequest,https://web.archive.org/web/20261201011050/https://annamariafl.justfoia.com/publicportal/home/newrequest,2026-11-29,NH,Public Records Request page links an online request portal (JustFOIA)
+fl-200006,website,pass,http://www.cityofapalachicola.com,https://web.archive.org/web/20261201011152/https://www.cityofapalachicola.com/,2026-11-29,NH,City of Apalachicola official site
 fl-200006,budget,fail,https://www.cityofapalachicola.com/wp-content/uploads/2024/05/26-27-Final-Budget.pdf,,2026-11-29,NH,FY 26-27 final budget and public hearing files are scans (waiting on a person to look)
-fl-200006,audit_online,pass,https://www.cityofapalachicola.com/wp-content/uploads/2024/05/FY-24-25-Audit.pdf,,2026-11-29,NH,"Audits for FY2025 (latest due), FY2024 and FY2023 posted, each with independent auditor's report"
-fl-200006,minutes,pass,https://www.cityofapalachicola.com/wp-content/uploads/2026/11/CC-WS-SM-EM-11242026.pdf,,2026-11-29,NH,"City Commission agendas posted through November 24, 2026"
-fl-200006,records_contact,pass,https://www.cityofapalachicola.com/records-request/,,2026-11-29,NH,Public Records page names a records contact with phone and email
-fl-200007,website,pass,https://apopka.gov/,,2026-11-29,NH,City of Apopka official site
-fl-200007,budget,pass,https://apopka.gov/DocumentCenter/View/7640,,2026-11-29,NH,Fiscal Year 2027 adopted budget posted on City Budgets page
+fl-200006,audit_online,pass,https://www.cityofapalachicola.com/wp-content/uploads/2024/05/FY-24-25-Audit.pdf,https://web.archive.org/web/20261201011422/https://www.cityofapalachicola.com/wp-content/uploads/2024/05/FY-24-25-Audit.pdf,2026-11-29,NH,"Audits for FY2025 (latest due), FY2024 and FY2023 posted, each with independent auditor's report"
+fl-200006,minutes,pass,https://www.cityofapalachicola.com/wp-content/uploads/2026/11/CC-WS-SM-EM-11242026.pdf,https://web.archive.org/web/20261201011441/https://www.cityofapalachicola.com/wp-content/uploads/2026/11/CC-WS-SM-EM-11242026.pdf,2026-11-29,NH,"City Commission agendas posted through November 24, 2026"
+fl-200006,records_contact,pass,https://www.cityofapalachicola.com/records-request/,https://web.archive.org/web/20261201011604/https://www.cityofapalachicola.com/records-request/,2026-11-29,NH,Public Records page names a records contact with phone and email
+fl-200007,website,pass,https://apopka.gov/,https://web.archive.org/web/20261201011655/https://apopka.gov/,2026-11-29,NH,City of Apopka official site
+fl-200007,budget,pass,https://apopka.gov/DocumentCenter/View/7640,https://web.archive.org/web/20261201012034/https://apopka.gov/DocumentCenter/View/7640/City-of-Apopka-Fiscal-Year-2027-Citywide-Adopted-Budget-September-16-2026?bidId=,2026-11-29,NH,Fiscal Year 2027 adopted budget posted on City Budgets page
 fl-200007,audit_online,fail,https://apopka.gov/documentcenter/view/6619,,2026-11-29,NH,ACFRs for 2024 and 2023 posted; FY2025 (latest due) not found on the site
-fl-200007,minutes,pass,https://apopka.gov/129/Agendas-Minutes,,2026-11-29,NH,"CivicClerk portal has City Commission agendas through November 18, 2026"
-fl-200007,records_contact,pass,https://apopka.gov/987/Apopka-Public-Records-Request,,2026-11-29,NH,Public Records Request page links an online request portal (NextRequest)
-fl-200008,website,pass,https://arcadia-fl.gov/,,2026-11-29,NH,City of Arcadia official site
-fl-200008,budget,pass,https://arcadia-fl.gov/download/financial/budgets/2026-27/2026-27-Budget-Adopted-Budget-Final-for-website.pdf,,2026-11-29,NH,2026-27 adopted budget posted on Budgets page
-fl-200008,audit_online,pass,https://arcadia-fl.gov/departments/finance/audits/,,2026-11-29,NH,"Audited financial reports for years ended Sep 30, 2025 (latest due), 2024 and 2023 posted"
-fl-200008,minutes,pass,https://arcadia-fl.gov/city-council/agendas-minutes/,,2026-11-29,NH,"Council agenda packets posted through December 1, 2026"
-fl-200008,records_contact,pass,https://arcadia-fl.gov/departments/city-clerk/,,2026-11-29,NH,City Clerk page names the City Clerk as official custodian of public records; Audits page gives the clerk's phone and email
-fl-200009,website,pass,http://www.cityofarcher.com,,2026-11-29,NH,City of Archer official site
+fl-200007,minutes,pass,https://apopka.gov/129/Agendas-Minutes,https://web.archive.org/web/20261201012123/https://apopka.gov/129/Agendas-Minutes,2026-11-29,NH,"CivicClerk portal has City Commission agendas through November 18, 2026"
+fl-200007,records_contact,pass,https://apopka.gov/987/Apopka-Public-Records-Request,https://web.archive.org/web/20261201012344/https://apopka.gov/191/Public-Records,2026-11-29,NH,Public Records Request page links an online request portal (NextRequest)
+fl-200008,website,pass,https://arcadia-fl.gov/,https://web.archive.org/web/20261201012607/https://arcadia-fl.gov/,2026-11-29,NH,City of Arcadia official site
+fl-200008,budget,pass,https://arcadia-fl.gov/download/financial/budgets/2026-27/2026-27-Budget-Adopted-Budget-Final-for-website.pdf,https://web.archive.org/web/20261201012722/https://arcadia-fl.gov/download/financial/budgets/2026-27/2026-27-Budget-Adopted-Budget-Final-for-website.pdf,2026-11-29,NH,2026-27 adopted budget posted on Budgets page
+fl-200008,audit_online,pass,https://arcadia-fl.gov/departments/finance/audits/,https://web.archive.org/web/20261201012903/https://arcadia-fl.gov/departments/finance/audits/,2026-11-29,NH,"Audited financial reports for years ended Sep 30, 2025 (latest due), 2024 and 2023 posted"
+fl-200008,minutes,pass,https://arcadia-fl.gov/city-council/agendas-minutes/,https://web.archive.org/web/20261201012948/https://arcadia-fl.gov/city-council/agendas-minutes/,2026-11-29,NH,"Council agenda packets posted through December 1, 2026"
+fl-200008,records_contact,pass,https://arcadia-fl.gov/departments/city-clerk/,https://web.archive.org/web/20261201013106/https://arcadia-fl.gov/departments/city-clerk/,2026-11-29,NH,City Clerk page names the City Clerk as official custodian of public records; Audits page gives the clerk's phone and email
+fl-200009,website,pass,http://www.cityofarcher.com,https://web.archive.org/web/20261201013424/http://www.cityofarcher.com/,2026-11-29,NH,City of Archer official site
 fl-200009,budget,fail,https://www.cityofarcher.com/media/6946,,2026-11-29,NH,Resolution 2026-47 FY 2026-2027 budget exhibit is a scan (waiting on a person to look)
 fl-200009,audit_online,fail,https://www.cityofarcher.com/administration/page/annual-reports-postings,,2026-11-29,NH,Newest audit posted is FY2023; FY2025 (latest due) and FY2024 missing
-fl-200009,minutes,pass,https://www.cityofarcher.com/meetings/recent,,2026-11-29,NH,"Recent Meetings page lists meetings through November 19, 2026"
+fl-200009,minutes,pass,https://www.cityofarcher.com/meetings/recent,https://web.archive.org/web/20261201013509/https://www.cityofarcher.com/meetings/recent,2026-11-29,NH,"Recent Meetings page lists meetings through November 19, 2026"
 fl-200009,records_contact,fail,https://www.cityofarcher.com/administration/page/public-records-policy,,2026-11-29,NH,"Public Records Policy explains fees but names no records officer, email or request form"
-fl-200010,website,pass,https://townofastatula.com/docs/,,2026-11-29,NH,Town of Astatula official site
-fl-200010,budget,pass,https://townofastatula.com/docs/wp-content/uploads/2026/09/Astatula-FY-2027-Adopted-Budget-9.24.26-For-web-site.pdf,,2026-11-29,NH,FY 2027 adopted budget posted
+fl-200010,website,pass,https://townofastatula.com/docs/,https://web.archive.org/web/20261201013846/https://townofastatula.com/docs/,2026-11-29,NH,Town of Astatula official site
+fl-200010,budget,pass,https://townofastatula.com/docs/wp-content/uploads/2026/09/Astatula-FY-2027-Adopted-Budget-9.24.26-For-web-site.pdf,https://web.archive.org/web/20261201014222/https://townofastatula.com/docs/wp-content/uploads/2026/09/Astatula-FY-2027-Adopted-Budget-9.24.26-For-web-site.pdf,2026-11-29,NH,FY 2027 adopted budget posted
 fl-200010,audit_online,fail,https://townofastatula.com/docs/wp-content/uploads/2024/05/Astatula-FY2023-Financial-Statements.pdf,,2026-11-29,NH,Newest financial statements posted are FY2023; FY2025 (latest due) and FY2024 missing
-fl-200010,minutes,pass,https://townofastatula.com/docs/wp-content/uploads/2026/10/10222026_Regular-Council-Meeting-Agenda-Tuesday-October-27-202_001.pdf,,2026-11-29,NH,"Council agendas posted through October 27, 2026"
-fl-200010,records_contact,pass,https://townofastatula.com/docs/clerk/,,2026-11-29,NH,Clerk's Office page names the Custodian of Public Records
-fl-200011,website,pass,http://www.coab.us,,2026-11-29,NH,City of Atlantic Beach official site
-fl-200011,budget,pass,https://www.coab.us/DocumentCenter/View/19932/FY-2026-27-Adopted-Budget,,2026-11-29,NH,FY 2026-27 adopted budget posted
+fl-200010,minutes,pass,https://townofastatula.com/docs/wp-content/uploads/2026/10/10222026_Regular-Council-Meeting-Agenda-Tuesday-October-27-202_001.pdf,https://web.archive.org/web/20261201014242/https://townofastatula.com/docs/wp-content/uploads/2026/10/10222026_Regular-Council-Meeting-Agenda-Tuesday-October-27-202_001.pdf,2026-11-29,NH,"Council agendas posted through October 27, 2026"
+fl-200010,records_contact,pass,https://townofastatula.com/docs/clerk/,https://web.archive.org/web/20261201014355/https://townofastatula.com/docs/clerk/,2026-11-29,NH,Clerk's Office page names the Custodian of Public Records
+fl-200011,website,pass,http://www.coab.us,https://web.archive.org/web/20261201014713/http://www.coab.us/,2026-11-29,NH,City of Atlantic Beach official site
+fl-200011,budget,pass,https://www.coab.us/DocumentCenter/View/19932/FY-2026-27-Adopted-Budget,https://web.archive.org/web/20261201015141/https://www.coab.us/DocumentCenter/View/19932/FY-2026-27-Adopted-Budget,2026-11-29,NH,FY 2026-27 adopted budget posted
 fl-200011,audit_online,fail,https://weblink.coab.us/WebLink8/Browse.aspx?startid=402,,2026-11-29,NH,"Annual Financial Report page points to the city's Laserfiche WebLink archive, which did not load on 2026-11-29 (waiting on a person to look)"
-fl-200011,minutes,pass,https://atlanticbeachfl.new.swagit.com/videos/408562/agenda,,2026-11-29,NH,"Meeting agendas linked from the site through November 12, 2026 (Swagit)"
-fl-200011,records_contact,pass,https://www.coab.us/21/Public-Records,,2026-11-29,NH,Public Records page posts the notice naming the City Clerk as custodian of public records
-fl-200012,website,pass,http://www.atlantisfl.gov,,2026-11-29,NH,City of Atlantis official site
+fl-200011,minutes,pass,https://atlanticbeachfl.new.swagit.com/videos/408562/agenda,https://web.archive.org/web/20261201015331/https://swagit-attachments.granicus.com/uploads/video/agenda_file/408562/11-12_AB_Police.pdf,2026-11-29,NH,"Meeting agendas linked from the site through November 12, 2026 (Swagit)"
+fl-200011,records_contact,pass,https://www.coab.us/21/Public-Records,https://web.archive.org/web/20261201015728/https://www.coab.us/21/Public-Records,2026-11-29,NH,Public Records page posts the notice naming the City Clerk as custodian of public records
+fl-200012,website,pass,http://www.atlantisfl.gov,https://web.archive.org/web/20261201020148/https://www.atlantisfl.gov/,2026-11-29,NH,City of Atlantis official site
 fl-200012,budget,fail,https://www.atlantisfl.gov/DocumentCenter/View/581/Proposed-Budget-FY-2026-2027,,2026-11-29,NH,FY 2026-2027 budget posted only as proposed; Budgets page stops at FY 2024-2025 and the final hearing agenda shows no amounts
 fl-200012,audit_online,fail,https://www.atlantisfl.gov/189/Finance-Audit-Committee,,2026-11-29,NH,No audit or ACFR found on the site (site search and Finance & Audit Committee page); FY2025 (latest due) missing
-fl-200012,minutes,pass,https://www.atlantisfl.gov/AgendaCenter,,2026-11-29,NH,"Agenda Center has agendas through November 23, 2026"
-fl-200012,records_contact,pass,https://www.atlantisfl.gov/276/Records-Requests,,2026-11-29,NH,Records Requests page names the Records Custodian with an email address
-fl-200013,website,pass,http://www.auburndalefl.com,,2026-11-29,NH,City of Auburndale official site
-fl-200013,budget,pass,https://auburndalefl.com/wp-content/uploads/2026/10/1-FINAL-APPROVED-COA-FY2027-BUDGET-BOOK.pdf,,2026-11-29,NH,Approved FY 2027 budget book (adopted September 2026) posted
+fl-200012,minutes,pass,https://www.atlantisfl.gov/AgendaCenter,https://web.archive.org/web/20261201020628/https://www.atlantisfl.gov/AgendaCenter,2026-11-29,NH,"Agenda Center has agendas through November 23, 2026"
+fl-200012,records_contact,pass,https://www.atlantisfl.gov/276/Records-Requests,https://web.archive.org/web/20261201020949/https://www.atlantisfl.gov/276/Records-Requests,2026-11-29,NH,Records Requests page names the Records Custodian with an email address
+fl-200013,website,pass,http://www.auburndalefl.com,https://web.archive.org/web/20261201021123/https://auburndalefl.com/,2026-11-29,NH,City of Auburndale official site
+fl-200013,budget,pass,https://auburndalefl.com/wp-content/uploads/2026/10/1-FINAL-APPROVED-COA-FY2027-BUDGET-BOOK.pdf,https://web.archive.org/web/20261201021433/https://auburndalefl.com/wp-content/uploads/2026/10/1-FINAL-APPROVED-COA-FY2027-BUDGET-BOOK.pdf,2026-11-29,NH,Approved FY 2027 budget book (adopted September 2026) posted
 fl-200013,audit_online,pass,https://auburndalefl.com/wp-content/uploads/2026/05/2025-auburndale-audit.pdf,,2026-11-29,NH,"Audits for FY2025 (latest due), FY2024 and FY2023 posted"
 fl-200013,minutes,pass,https://auburndalefl.com/wp-content/uploads/2026/11/City-of-Auburndale-City-Commission-Meeting-Agenda-11-16-2026.pdf,,2026-11-29,NH,"City Commission agendas posted through November 16, 2026"
 fl-200013,records_contact,pass,https://auburndalefl.com/wp-content/uploads/2023/07/Requesting-Inspection-or-Copying-of-Public-Records-7-31-23.pdf,,2026-11-29,NH,Public Records Request guide names the City Clerk as custodian with phone and email
@@ -5868,3 +5868,283 @@ fl-300187,budget,fail,https://gladessoilandwater.org,,2026-11-30,NH,No budget on
 fl-300187,audit_online,fail,https://gladessoilandwater.org,,2026-11-30,NH,No audit on the site; only a link to DFS
 fl-300187,minutes,pass,https://gladessoilandwater.org/files/956e9d498/Agenda+September+10+th+2026.docx,,2026-11-30,NH,"Board agenda for Sep 10, 2026 posted"
 fl-300187,records_contact,fail,https://gladessoilandwater.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-302288,website,pass,https://GracewaterSarasotaCDD.net,,2026-11-30,NH,Gracewater Sarasota CDD official site
+fl-302288,budget,pass,https://gracewatersarasotacdd.net/_assets/documents/fy-2027/2027-GSCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302288,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Gracewater%20Sarasota%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-302288,minutes,pass,https://gracewatersarasotacdd.net/_assets/documents/fy-2027/2026-11-12-GSCDD-agenda-lo.pdf,,2026-11-30,NH,"Landowners' meeting agenda for Nov 12, 2026 posted"
+fl-302288,records_contact,fail,https://GracewaterSarasotaCDD.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-301683,website,pass,https://www.grandbayatdoralcdd.org,,2026-11-30,NH,Grand Bay at Doral CDD official site
+fl-301683,budget,pass,https://grandbayatdoralcdd.org/wp-content/uploads/2026/05/GB-Final-Budget-2026-2027.pdf,,2026-11-30,NH,GB Final Budget 2026-2027 posted
+fl-301683,audit_online,pass,https://grandbayatdoralcdd.org/wp-content/uploads/2026/05/2025-FINAL-REPORT-GRAND-BAY-AT-DORAL-CDD.pdf,,2026-11-30,NH,"2025, 2024 and 2023 final audit reports posted"
+fl-301683,minutes,pass,https://grandbayatdoralcdd.org/wp-content/uploads/2026/10/GB-2026-09-23-Regular-Board-Mtg.-Book.pdf,,2026-11-30,NH,"Meeting book for Sep 23, 2026 posted"
+fl-301683,records_contact,pass,https://grandbayatdoralcdd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-300173,website,pass,https://www.grandhavencdd.org,,2026-11-30,NH,Grand Haven CDD official site
+fl-300173,budget,pass,https://www.grandhavencdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY%202027%20Adopted%20Budget.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-300173,audit_online,fail,https://www.grandhavencdd.org/documents,,2026-11-30,NH,Documents page sends readers to the Auditor General for the latest audit (does not count)
+fl-300173,minutes,pass,https://www.grandhavencdd.org/files/documents/Meeting%20Documents/Agendas/FY%202027/2026-11-19%20Revised%20Agenda%20Package.pdf,,2026-11-30,NH,"Revised agenda package for Nov 19, 2026 posted"
+fl-300173,records_contact,pass,https://www.grandhavencdd.org/documents,,2026-11-30,NH,"Public records request instructions with phone, email and mailing address"
+fl-302179,website,pass,https://www.grandoakscdd.org,,2026-11-30,NH,Grand Oaks CDD official site
+fl-302179,budget,pass,https://grandoakscdd.org/wp-content/uploads/2026/08/Adopted-Budget-FY27-GO-.pdf,,2026-11-30,NH,FY27 Adopted Budget posted
+fl-302179,audit_online,pass,https://grandoakscdd.org/wp-content/uploads/2026/06/2025-FINAL-REPORT-GRAND-OAKS-CDD.pdf,,2026-11-30,NH,"2025, 2024 and 2023 final audit reports posted"
+fl-302179,minutes,pass,https://grandoakscdd.org/wp-content/uploads/2026/11/09.09.26-Minutes.pdf,,2026-11-30,NH,"Minutes for Sep 9, 2026 posted"
+fl-302179,records_contact,pass,https://grandoakscdd.org/documents/,,2026-11-30,NH,Notice of public record request names the custodian
+fl-302216,website,pass,https://GrandePinesCDD.com,,2026-11-30,NH,Grande Pines CDD official site
+fl-302216,budget,pass,https://grandepinescdd.com/wp-content/uploads/2026/07/grande-pines-fy27-adopted-budget.pdf,,2026-11-30,NH,Fiscal Year 2027 Adopted Budget posted
+fl-302216,audit_online,pass,https://grandepinescdd.com/wp-content/uploads/2026/06/2025-grande-pines-community-development-district.pdf,,2026-11-30,NH,"Audits for Fiscal Year 2025, 2024 and 2023 posted (links labeled only Audit PDF)"
+fl-302216,minutes,pass,https://grandepinescdd.com/wp-content/uploads/2026/11/gp_111626_agenda.pdf,,2026-11-30,NH,"Agenda for Nov 16, 2026 posted"
+fl-302216,records_contact,pass,https://GrandePinesCDD.com/#publicrecords,,2026-11-30,NH,Notice of public record request names the custodian
+fl-300385,website,pass,https://www.mybocaparks.org,,2026-11-30,NH,Greater Boca Raton Beach and Park District official site
+fl-300385,budget,pass,https://www.mybocaparks.org/sites/default/files/documents/Budget/2027%20Final%20Budget%20Summary%208.28.2027%20REV.pdf,,2026-11-30,NH,"Final Budget for the year ending September 30, 2027 posted"
+fl-300385,audit_online,pass,https://www.mybocaparks.org/sites/default/files/documents/2026/2025%20FINAL%20REPORT%20-%20GREATER%20BOCA%20RATON%20BEACH%20%26%20PARK%20DISTRICT.pdf,,2026-11-30,NH,"Final audit reports for fiscal years ending September 30, 2025, 2024 and 2023 posted"
+fl-300385,minutes,pass,https://mybocaparks.org/sites/default/files/documents/2027/2027%20Agendas/Agenda%2011-16-2026.pdf,,2026-11-30,NH,"Agenda for Nov 16, 2026 posted"
+fl-300385,records_contact,pass,https://mybocaparks.org/public-records-request,,2026-11-30,NH,Public Records Request page
+fl-301988,website,pass,https://greaternaplesfire.org,,2026-11-30,NH,Greater Naples Fire Rescue District official site
+fl-301988,budget,pass,https://greaternaplesfire.org/wp-content/uploads/2026/09/FY-26-27-Final-Adopted-Budget.pdf,,2026-11-30,NH,FY 26-27 Final Adopted Budget posted (link mislabeled FY 25-26)
+fl-301988,audit_online,pass,https://greaternaplesfire.org/wp-content/uploads/2026/08/2025-FINAL-REPORT-GREATER-NAPLES-FIRE-RESCUE-DISTRICT-2nd-REVISED.pdf,,2026-11-30,NH,"Final audit reports for FY 2024-2025, 2023-2024 and 2022-2023 posted"
+fl-301988,minutes,pass,https://greaternaplesfire.org/wp-content/uploads/2026/10/October-14-2026-BOFC-Agenda-Final_unlinked.pdf,,2026-11-30,NH,"Board agenda for Oct 14, 2026 posted"
+fl-301988,records_contact,pass,https://greaternaplesfire.org/resources/public-records-request/,,2026-11-30,NH,Public Records Request page
+fl-301307,website,pass,https://www.greenewayid.org,,2026-11-30,NH,GreeneWay Improvement District official site
+fl-301307,budget,pass,https://www.greenewayid.org/wp-content/uploads/2026/09/gid-fy-2027-adopted-om-budget-for-website-1.pdf,,2026-11-30,NH,Fiscal Year 2027 Adopted O&M Budget posted
+fl-301307,audit_online,pass,https://www.greenewayid.org/wp-content/uploads/2026/05/2025-greeneway-improvement-district-1.pdf,,2026-11-30,NH,"FY 2025, 2024 and 2023 audit reports posted on the documents page"
+fl-301307,minutes,pass,https://greenewayid.org/wp-content/uploads/2026/11/gid-agenda-11.17.26-1.pdf,,2026-11-30,NH,"Agenda for Nov 17, 2026 posted"
+fl-301307,records_contact,pass,https://www.greenewayid.org/contacts,,2026-11-30,NH,District records custodian named with address and records email
+fl-301245,website,pass,https://griffinlakescdd.com,,2026-11-30,NH,Griffin Lakes CDD official site
+fl-301245,budget,pass,https://griffinlakescdd.com/_files/ugd/f2bee9_6e242b5a022443078057e7bb163b1aba.pdf,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-301245,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/griffin%20lakes%20community%20development%20district.htm,,2026-11-30,NH,Audit link goes only to the Auditor General (does not count)
+fl-301245,minutes,pass,https://griffinlakescdd.com/_files/ugd/f2bee9_3629550d77774ccc974b5f4125d09b1f.rtf?dn=9-3-26%20Griffin%20Lakes%20Agenda.rtf,,2026-11-30,NH,"Agenda for Sep 3, 2026 posted"
+fl-301245,records_contact,fail,https://griffinlakescdd.com,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-301684,website,pass,https://www.grovecd.org,,2026-11-30,NH,Grove Community District official site
+fl-301684,budget,pass,https://grovecd.org/wp-content/uploads/2026/10/GCD-Final-Budget-2026-2027.pdf,,2026-11-30,NH,GCD Final Budget 2026-2027 posted
+fl-301684,audit_online,fail,https://grovecd.org/financial/,,2026-11-30,NH,No audit on the site; the financial page lists budgets only
+fl-301684,minutes,pass,https://grovecd.org/wp-content/uploads/2026/10/GCD-2026-11-03-LO-Regular-Board-Meeting-Book.pdf,,2026-11-30,NH,"Landowners' and regular meeting book for Nov 3, 2026 posted"
+fl-301684,records_contact,pass,https://grovecd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-302072,website,pass,https://groveresortcdd.com,,2026-11-30,NH,Grove Resort CDD official site
+fl-302072,budget,pass,https://groveresortcdd.com/wp-content/uploads/2026/08/gr-fy-2027-adopted-om-budget.pdf,,2026-11-30,NH,Fiscal Year 2027 Adopted O&M Budget posted
+fl-302072,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/grove%20resort%20community%20development%20district.htm,,2026-11-30,NH,Audited financial statements link goes only to the Auditor General (does not count)
+fl-302072,minutes,pass,https://groveresortcdd.com/wp-content/uploads/2026/11/gr-agenda-page-bos-11.10.26.pdf,,2026-11-30,NH,"Board agenda for Nov 10, 2026 posted"
+fl-302072,records_contact,pass,https://groveresortcdd.com/#PUBLICRECORDS,,2026-11-30,NH,District records custodian named with address and records email
+fl-301973,website,pass,https://www.gulfconsortium.org,,2026-11-30,NH,Gulf Consortium official site
+fl-301973,budget,fail,https://www.gulfconsortium.org/budget,,2026-11-30,NH,Newest budget posted is the FY 2022/23 Final Budget
+fl-301973,audit_online,fail,https://www.gulfconsortium.org/financial-audits,,2026-11-30,NH,Newest audit posted is 2020/2021; no FY2025 audit
+fl-301973,minutes,pass,https://www.gulfconsortium.org/2026,,2026-11-30,NH,"Board meeting agenda packet for June 25, 2026 posted"
+fl-301973,records_contact,fail,https://www.gulfconsortium.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-302061,website,pass,https://www.gulfstreampolocdd.org,,2026-11-30,NH,Gulfstream Polo CDD official site
+fl-302061,budget,pass,https://gulfstreampolocdd.org/wp-content/uploads/2026/10/GSP-Final-Budget-2026-2027.pdf,,2026-11-30,NH,GSP Final Budget 2026-2027 posted
+fl-302061,audit_online,pass,https://gulfstreampolocdd.org/wp-content/uploads/2026/05/2025-FINAL-REPORT-GULFSTREAM-POLO-CDD.pdf,,2026-11-30,NH,"2025, 2024 and 2023 final audit reports posted"
+fl-302061,minutes,pass,https://gulfstreampolocdd.org/wp-content/uploads/2026/11/GSP-2026-11-19-Regular-Board-Mtg.-Book.1.pdf,,2026-11-30,NH,"Meeting book for Nov 19, 2026 posted"
+fl-302061,records_contact,pass,https://gulfstreampolocdd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-301308,website,pass,https://habitatcdd.com,,2026-11-30,NH,Habitat CDD official site
+fl-301308,budget,pass,https://habitatcdd.com/wp-content/uploads/2026/08/HAB-Adopted-Budget-FY-2027.pdf,,2026-11-30,NH,Fiscal Year 2027 Adopted Budget posted
+fl-301308,audit_online,pass,https://habitatcdd.com/wp-content/uploads/2026/03/HAB-Audit-FY-2025.pdf,,2026-11-30,NH,"Fiscal Year 2025, 2024 and 2023 audits posted"
+fl-301308,minutes,pass,https://habitatcdd.com/meetings-agendas/meeting-agenda-november-17-2026/,,2026-11-30,NH,"Meeting agenda for Nov 17, 2026 posted"
+fl-301308,records_contact,pass,https://habitatcdd.com,,2026-11-30,NH,District Custodian of Public Records named
+fl-301940,website,pass,https://www.haciendalakescdd.com,,2026-11-30,NH,Hacienda Lakes CDD official site
+fl-301940,budget,pass,https://haciendalakescdd.com/wp-content/uploads/2026/08/hlcdd-fy-2027-adopted-om-budget-for-website-1.pdf,,2026-11-30,NH,FY 2027 Adopted O&M Budget posted
+fl-301940,audit_online,partial,https://www.haciendalakescdd.com/wp-content/uploads/2026/10/2025-final-report-hacienda-lakes-cdd-1.pdf,,2026-11-30,NH,FY 2024-2025 final audit report posted; no FY2024 or FY2023 audit
+fl-301940,minutes,pass,https://haciendalakescdd.com/wp-content/uploads/2026/11/hacienda-lakes-cdd-bos-agenda-packet-11.16.26.pdf,,2026-11-30,NH,"Board agenda packet for Nov 16, 2026 posted"
+fl-301940,records_contact,fail,https://www.haciendalakescdd.com,,2026-11-30,NH,"Only a general public records notice; no records request page, form or custodian"
+fl-302399,website,pass,https://haciendanorthcdd.com,,2026-11-30,NH,Hacienda North CDD official site
+fl-302399,budget,pass,https://haciendanorthcdd.com/wp-content/uploads/2026/08/hncdd-fy-2027-adopted-om-budget-for-website-1.pdf,,2026-11-30,NH,FY 2027 Adopted O&M Budget posted
+fl-302399,audit_online,pass,http://haciendanorthcdd.com/wp-content/uploads/2026/10/2025-final-report-hacienda-north-cdd-1.pdf,,2026-11-30,NH,"2025, 2024 and 2023 final audit reports posted"
+fl-302399,minutes,pass,https://haciendanorthcdd.com/wp-content/uploads/2026/11/hacienda-north-cdd-bos-agenda-packet-11.17.26.pdf,,2026-11-30,NH,"Board agenda packet for Nov 17, 2026 posted"
+fl-302399,records_contact,fail,https://haciendanorthcdd.com,,2026-11-30,NH,"Only a general public records notice; no records request page, form or custodian"
+fl-300431,website,pass,https://hainescitywatercontroldistrict.com,,2026-11-30,NH,Haines City Water Control District official site
+fl-300431,budget,fail,https://hainescitywatercontroldistrict.com/meeting-minutes/,,2026-11-30,NH,Newest budget posted is the FY 2024-2025 Annual Operating Budget
+fl-300431,audit_online,fail,https://hainescitywatercontroldistrict.com,,2026-11-30,NH,No audit on the site
+fl-300431,minutes,pass,https://hainescitywatercontroldistrict.com/wp-content/uploads/Approved-2.12.2026-minutes.pdf,,2026-11-30,NH,"Minutes for Feb 12, 2026 posted"
+fl-300431,records_contact,fail,https://hainescitywatercontroldistrict.com,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-302434,website,pass,https://hambrownreservecdd.net,,2026-11-30,NH,Ham Brown Reserve CDD official site
+fl-302434,budget,pass,https://hambrownreservecdd.net/_assets/documents/fy-2027/2027-HBRCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302434,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Ham%20Brown%20Reserve%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-302434,minutes,pass,https://hambrownreservecdd.net/_assets/documents/fy-2027/2026-11-03-HBRCDD-agenda-lo.pdf,,2026-11-30,NH,"Landowners' meeting agenda for Nov 3, 2026 posted"
+fl-302434,records_contact,fail,https://hambrownreservecdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-300485,website,pass,https://www.halifaxhealthdistrict.org,,2026-11-30,NH,Halifax Hospital Medical Center official site
+fl-300485,budget,fail,https://www.halifaxhealthdistrict.org/wp-content/uploads/FY-2027-BUDGET_1st-Public-Hearing_Final.pdf,,2026-11-30,NH,FY 2027 budget posted is the first public hearing version; no adopted budget
+fl-300485,audit_online,partial,https://www.halifaxhealthdistrict.org/wp-content/uploads/Halifax-Hospital-Medical-Center_25-GAS-FS_Final-Unsecured.pdf,,2026-11-30,NH,Only the 2025 financial statements posted; no FY2024 or FY2023 audit
+fl-300485,minutes,pass,https://www.halifaxhealthdistrict.org/wp-content/uploads/AF-Agenda-11042026-v2.pdf,,2026-11-30,NH,"Audit and finance committee agenda for Nov 4, 2026 posted"
+fl-300485,records_contact,fail,https://www.halifaxhealthdistrict.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301246,website,pass,https://www.hamalcdd.com,,2026-11-30,NH,Hamal CDD official site
+fl-301246,budget,pass,https://hamalcdd.com/_assets/documents/fy-2027/2027-HCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-301246,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Hamal%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-301246,minutes,pass,https://hamalcdd.com/_assets/documents/fy-2027/2026-12-01-HCDD-agenda.pdf,,2026-11-30,NH,"Regular meeting agenda for Dec 1, 2026 posted"
+fl-301246,records_contact,fail,https://www.hamalcdd.com,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-302352,website,pass,https://www.hamiltonbluffcdd.com,,2026-11-30,NH,Hamilton Bluff CDD official site
+fl-302352,budget,pass,https://hamiltonbluffcdd.com/wp-content/uploads/2026/08/HB-FY2027-Adopted-Budget-V2.pdf,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-302352,audit_online,pass,https://hamiltonbluffcdd.com/wp-content/uploads/2026/06/2025-hamilton-bluff-community-development-district.pdf,,2026-11-30,NH,"FY2025, FY2024 and FY2023 audits posted on the documents page"
+fl-302352,minutes,pass,https://hamiltonbluffcdd.com/wp-content/uploads/2026/11/HB_LOE_111626_AgendaPkg.pdf,,2026-11-30,NH,"Landowners' meeting agenda package for Nov 16, 2026 posted"
+fl-302352,records_contact,pass,https://hamiltonbluffcdd.com/documents/,,2026-11-30,NH,Notice of public record request names the custodian
+fl-300191,website,pass,https://www.hamiltoncda.org,,2026-11-30,NH,Hamilton County Development Authority official site
+fl-300191,budget,fail,https://www.hamiltoncda.org,,2026-11-30,NH,Newest budget posted is HCDA Budget 2026
+fl-300191,audit_online,fail,https://www.hamiltoncda.org/wp-content/uploads/HCDA-Financial-Statements-2024-1.pdf,,2026-11-30,NH,Newest financial statements posted are for 2024; no FY2025 audit
+fl-300191,minutes,fail,https://www.hamiltoncda.org,,2026-11-30,NH,No agendas or minutes on the site
+fl-300191,records_contact,fail,https://www.hamiltoncda.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-300193,website,pass,https://hamiltonswcd.weebly.com,,2026-11-30,NH,Hamilton County Soil and Water Conservation District official site
+fl-300193,budget,fail,https://hamiltonswcd.weebly.com,,2026-11-30,NH,No budget on the site
+fl-300193,audit_online,fail,https://hamiltonswcd.weebly.com,,2026-11-30,NH,No audit on the site
+fl-300193,minutes,fail,https://hamiltonswcd.weebly.com/agenda--meeting-minutes.html,,2026-11-30,NH,Agenda and meeting minutes page has no documents posted
+fl-300193,records_contact,fail,https://hamiltonswcd.weebly.com,,2026-11-30,NH,"No records request page, form or custodian"
+fl-302217,website,pass,https://HammockReserveCDD.com,,2026-11-30,NH,Hammock Reserve CDD official site
+fl-302217,budget,pass,https://hammockreservecdd.com/wp-content/uploads/2026/08/hr-adopted-budget-fy2027.pdf,,2026-11-30,NH,Fiscal Year 2027 Adopted Budget posted
+fl-302217,audit_online,pass,https://hammockreservecdd.com/wp-content/uploads/2026/06/2025-hammock-reserve-community-development-district.pdf,,2026-11-30,NH,"Audits for 2025, 2024 and 2023 posted (links labeled only Audit PDF)"
+fl-302217,minutes,pass,https://hammockreservecdd.com/wp-content/uploads/2026/11/hr_111126_short.pdf,,2026-11-30,NH,"Agenda for Nov 11, 2026 posted"
+fl-302217,records_contact,fail,https://HammockReserveCDD.com,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-300602,website,pass,https://HammockWoods.mydistrictwebsite.com,,2026-11-30,NH,Hammock Woods Special Dependent Tax District official site
+fl-300602,budget,fail,https://hammockwoods.mydistrictwebsite.com/wp-content/uploads/sites/39/2026/06/FY27-Budget.pdf,,2026-11-30,NH,FY27 Budget is a scan (waiting on a person to look)
+fl-300602,audit_online,fail,https://HammockWoods.mydistrictwebsite.com,,2026-11-30,NH,No audit on the site
+fl-300602,minutes,fail,https://HammockWoods.mydistrictwebsite.com,,2026-11-30,NH,No agendas or minutes on the site
+fl-300602,records_contact,fail,https://HammockWoods.mydistrictwebsite.com,,2026-11-30,NH,"No records request page, form or custodian"
+fl-302298,website,pass,https://HarborVillageCDD.net,,2026-11-30,NH,Harbor Village CDD official site
+fl-302298,budget,fail,https://harborvillagecdd.net/_assets/documents/fy-2026/2026-HVCDD-budget.pdf,,2026-11-30,NH,Newest budget posted is the Adopted Budget for Fiscal Year 2026
+fl-302298,audit_online,fail,https://HarborVillageCDD.net,,2026-11-30,NH,No audit on the site
+fl-302298,minutes,fail,https://harborvillagecdd.net/_assets/documents/fy-2026/2025-10-30-HVCDD-agenda.pdf,,2026-11-30,NH,"Newest agenda posted is for Oct 30, 2025"
+fl-302298,records_contact,fail,https://HarborVillageCDD.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-301890,website,pass,https://www.hwsd.org,,2026-11-30,NH,Harbour Waterway Special District official site
+fl-301890,budget,fail,https://www.hwsd.org/hwsd-documents/budget/,,2026-11-30,NH,Newest budget posted is the FY2024-2025 annual budget
+fl-301890,audit_online,pass,https://hwsd.org/app/download/7250810408/HWSD_FY2024-25+AUDIT+REPORT_01-28-2026.pdf,,2026-11-30,NH,"Audit reports for FY 2024-25, 2023-24 and 2022-23 posted"
+fl-301890,minutes,pass,https://www.hwsd.org/app/download/7250949636/HWSD_11NOV10-2026_Agenda.pdf,,2026-11-30,NH,"Agenda for Nov 10, 2026 posted"
+fl-301890,records_contact,fail,https://www.hwsd.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301896,website,pass,https://www.thedevelopmentgroup.net,,2026-11-30,NH,Hardee County Industrial Development Authority official site
+fl-301896,budget,fail,https://thedevelopmentgroup.net/public-records-reporting-info/budgets-and-amendments-fy-26-27/,,2026-11-30,NH,Only Draft FY 26-27 budgets posted
+fl-301896,audit_online,fail,https://thedevelopmentgroup.net/public-records-reporting-info,,2026-11-30,NH,No audit on the site
+fl-301896,minutes,pass,https://thedevelopmentgroup.net/wp-content/uploads/2026/08/Signed-Minutes-June-2026.pdf,,2026-11-30,NH,Minutes for June 2026 posted
+fl-301896,records_contact,fail,https://thedevelopmentgroup.net/public-records-reporting-info,,2026-11-30,NH,"No records request page, form or custodian"
+fl-300195,website,pass,https://www.hardeesoilandwater.org,,2026-11-30,NH,Hardee Soil and Water Conservation District official site
+fl-300195,budget,fail,https://www.hardeesoilandwater.org,,2026-11-30,NH,No budget on the site
+fl-300195,audit_online,fail,https://www.hardeesoilandwater.org,,2026-11-30,NH,Audit link goes only to the Auditor General (does not count)
+fl-300195,minutes,pass,https://www.hardeesoilandwater.org/files/a91d9634f/SWCD+Minutes+Sep+8%2C+2026.pdf,,2026-11-30,NH,"Minutes for Sep 8, 2026 posted"
+fl-300195,records_contact,fail,https://www.hardeesoilandwater.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301170,website,pass,https://Harmonycdd.org,,2026-11-30,NH,Harmony CDD official site
+fl-301170,budget,pass,https://harmonycdd.org/wp-content/uploads/2026/08/FY27-adopted-budget-1.pdf,,2026-11-30,NH,FY27 Adopted Budget posted
+fl-301170,audit_online,pass,https://harmonycdd.org/wp-content/uploads/2026/04/2025harmonycddfinalaudit-1.pdf,,2026-11-30,NH,"FY 2025, 2024 and 2023 audit reports posted"
+fl-301170,minutes,pass,https://harmonycdd.org/wp-content/uploads/2026/11/Harmony-CDD-Meeting-Agenda-11.19.26-1.pdf,,2026-11-30,NH,"Meeting agenda for Nov 19, 2026 posted"
+fl-301170,records_contact,pass,https://Harmonycdd.org,,2026-11-30,NH,Public Records Request email and mailing address listed
+fl-302324,website,pass,https://harmonyonlakeeloisecdd.net,,2026-11-30,NH,Harmony on Lake Eloise CDD official site
+fl-302324,budget,pass,https://harmonyonlakeeloisecdd.net/_assets/documents/fy-2027/2027-HOLECDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302324,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Harmony%20on%20Lake%20Eloise%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-302324,minutes,pass,https://harmonyonlakeeloisecdd.net/_assets/documents/fy-2027/2026-11-11-HOLECDD-agenda-lo.pdf,,2026-11-30,NH,"Landowners' meeting agenda for Nov 11, 2026 posted"
+fl-302324,records_contact,fail,https://harmonyonlakeeloisecdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-302099,website,pass,https://harmonywestcdd.net,,2026-11-30,NH,Harmony West CDD official site
+fl-302099,budget,pass,https://harmonywestcdd.net/_assets/documents/fy-2027/2027-HWCDD-budget.pdf,,2026-11-30,NH,Fiscal Year 2027 budget posted; the document is titled Adopted Budget
+fl-302099,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Harmony%20West%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-302099,minutes,pass,https://harmonywestcdd.net/_assets/documents/fy-2026/2026-08-20-HWCDD-agenda.pdf,,2026-11-30,NH,"Regular meeting agenda for Aug 20, 2026 posted"
+fl-302099,records_contact,fail,https://harmonywestcdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-302390,website,pass,https://www.hartfordterracecdd.com,,2026-11-30,NH,Hartford Terrace CDD official site
+fl-302390,budget,pass,https://hartfordterracecdd.com/wp-content/uploads/2026/08/Hartford-Terrace-FY27-Adopted-Budget.pdf,,2026-11-30,NH,FY 27 Adopted Budget posted
+fl-302390,audit_online,partial,https://hartfordterracecdd.com/wp-content/uploads/2026/06/2025-hartford-terrace-community-development-district.pdf,,2026-11-30,NH,FY 25 and FY 24 audits posted on the documents page; no FY 23 audit
+fl-302390,minutes,pass,https://hartfordterracecdd.com/wp-content/uploads/2026/11/HFT_111926_agenda.pdf,,2026-11-30,NH,"Agenda for Nov 19, 2026 posted"
+fl-302390,records_contact,pass,https://hartfordterracecdd.com/documents/,,2026-11-30,NH,Notice of public record request names the custodian
+fl-302479,website,pass,https://harvesthillscdd.net,,2026-11-30,NH,Harvest Hills CDD official site
+fl-302479,budget,pass,https://harvesthillscdd.net/_assets/documents/fy-2027/2027-HHCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302479,audit_online,fail,https://harvesthillscdd.net,,2026-11-30,NH,No audit on the site
+fl-302479,minutes,pass,https://harvesthillscdd.net/_assets/documents/fy-2027/2026-11-03-HHCDD-agenda-lo.pdf,,2026-11-30,NH,"Landowners' meeting agenda for Nov 3, 2026 posted"
+fl-302479,records_contact,fail,https://harvesthillscdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-300021,website,pass,https://HastingsDrainageDistrict.org,,2026-11-30,NH,Hastings Drainage District official site
+fl-300021,budget,fail,https://hastingsdrainagedistrict.org/document-library/,,2026-11-30,NH,No budget on the site
+fl-300021,audit_online,fail,https://hastingsdrainagedistrict.org/document-library/,,2026-11-30,NH,No audit on the site; only unaudited balance sheets and profit and loss statements
+fl-300021,minutes,pass,https://hastingsdrainagedistrict.org/wp-content/uploads/2026/09/HDD-QTRly-Agenda-9.15.26_accessible.pdf,,2026-11-30,NH,"Quarterly meeting agenda for Sep 15, 2026 posted"
+fl-300021,records_contact,fail,https://hastingsdrainagedistrict.org/contact/,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301687,website,pass,https://hawkspointcdd.org,,2026-11-30,NH,Hawk's Point CDD official site
+fl-301687,budget,pass,https://hawkspointcdd.org/files/documents/Financial%20Documents/Budget%20Documents/Hawks%20Point%20FY2027%20Adopted%20Budget.pdf,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-301687,audit_online,fail,https://hawkspointcdd.org/documents,,2026-11-30,NH,Newest audit posted is FY 2019; no FY2025 audit
+fl-301687,minutes,pass,https://hawkspointcdd.org/files/documents/Meeting%20Documents/Agendas/FY%202027/Hawks%20Point%2011-17-2026%20Agenda%20Package.pdf,,2026-11-30,NH,"Agenda package for Nov 17, 2026 posted"
+fl-301687,records_contact,pass,https://hawkspointcdd.org/contacts,,2026-11-30,NH,"Public records request instructions with phone, email and mailing address"
+fl-302325,website,pass,https://hawthornemillnorthcdd.net,,2026-11-30,NH,Hawthorne Mill North CDD official site
+fl-302325,budget,pass,https://hawthornemillnorthcdd.net/_assets/documents/fy-2027/2027-HMNCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302325,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Hawthorne%20Mill%20North%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-302325,minutes,pass,https://hawthornemillnorthcdd.net/_assets/documents/fy-2027/2026-11-11-HMNCDD-agenda-lo.pdf,,2026-11-30,NH,"Landowners' meeting agenda for Nov 11, 2026 posted"
+fl-302325,records_contact,fail,https://hawthornemillnorthcdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-301923,website,pass,https://www.hemingwaycdd.com,,2026-11-30,NH,Hemingway Point CDD official site
+fl-301923,budget,pass,https://hemingwaycdd.com/wp-content/uploads/2026/08/Hemingway-Point-Adopted-Budget-FY2027-Meeting-8.19.26.pdf,,2026-11-30,NH,Adopted Budget FY2027 posted
+fl-301923,audit_online,fail,https://www.hemingwaycdd.com/hemingway-point-documentation/,,2026-11-30,NH,Audit link goes only to the Auditor General (does not count)
+fl-301923,minutes,pass,https://hemingwaycdd.com/wp-content/uploads/2026/11/8-19-26-Minutes.pdf,,2026-11-30,NH,"Minutes for Aug 19, 2026 posted"
+fl-301923,records_contact,pass,https://www.hemingwaycdd.com,,2026-11-30,NH,"District records custodian named with address and phone, plus a record request form"
+fl-300022,website,pass,https://www.myhlc.org,,2026-11-30,NH,Heartland Library Cooperative official site
+fl-300022,budget,fail,https://www.myhlc.org/budgets,,2026-11-30,NH,Newest budget posted is Fiscal Year 2025-2026
+fl-300022,audit_online,fail,https://www.myhlc.org/fiscal-year-audit-report,,2026-11-30,NH,Newest audit posted is for the year ending 9/30/2024; no FY2025 audit
+fl-300022,minutes,pass,https://www.myhlc.org/files/e4548d45b/2026+1118+HLC+Agenda+-+Google+Docs.pdf,,2026-11-30,NH,"Agenda for Nov 18, 2026 posted"
+fl-300022,records_contact,fail,https://www.myhlc.org,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-300202,website,pass,https://www.hrmc.us,,2026-11-30,NH,Hendry County Hospital Authority official site
+fl-300202,budget,fail,https://www.hrmc.us/docs/Budget_2026.pdf,,2026-11-30,NH,Newest budget posted is for the fiscal year ending 9/30/2026
+fl-300202,audit_online,fail,https://www.hrmc.us,,2026-11-30,NH,No audit on the site
+fl-300202,minutes,fail,https://www.hrmc.us/getpage.php?name=board&sub=About%20Us,,2026-11-30,NH,No agendas or minutes on the site; board page says to call for meeting dates
+fl-300202,records_contact,fail,https://www.hrmc.us,,2026-11-30,NH,"No records request page, form or custodian"
+fl-300572,website,pass,https://hendrysoilandwater.org,,2026-11-30,NH,Hendry Soil and Water Conservation District official site
+fl-300572,budget,fail,https://hendrysoilandwater.org,,2026-11-30,NH,No budget on the site
+fl-300572,audit_online,fail,https://hendrysoilandwater.org,,2026-11-30,NH,No audit on the site
+fl-300572,minutes,pass,https://www.hendrysoilandwater.org/files/39747836c/Agenda+April+8th+2026.docx,,2026-11-30,NH,"Board agenda for April 8, 2026 posted"
+fl-300572,records_contact,fail,https://hendrysoilandwater.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-300203,website,pass,https://www.hendryhilliardwcd.com,,2026-11-30,NH,Hendry-Hilliard Water Control District official site
+fl-300203,budget,fail,https://www.hendryhilliardwcd.com/upload/pdf/2025/HENDRY-HILLIARD-2025-BUDGET.pdf,,2026-11-30,NH,"Newest budget posted is for the year ending September 30, 2025"
+fl-300203,audit_online,fail,https://www.hendryhilliardwcd.com,,2026-11-30,NH,No audit on the site; Audit Report link goes only to the Auditor General
+fl-300203,minutes,fail,https://hendryhilliardwcd.com/upload/pdf/2025/HH10292024min.pdf,,2026-11-30,NH,"Newest minutes posted are from Oct 29, 2024"
+fl-300203,records_contact,fail,https://www.hendryhilliardwcd.com,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301472,website,pass,https://heritagebaycdd.com,,2026-11-30,NH,Heritage Bay CDD official site
+fl-301472,budget,pass,https://heritagebaycdd.com/wp-content/uploads/2026/08/HBAY-Adopted-Budget-FY-2027.pdf,,2026-11-30,NH,Fiscal Year 2027 Adopted Budget posted
+fl-301472,audit_online,partial,https://heritagebaycdd.com/wp-content/uploads/2026/05/HBAY-Audit-FY-2025.pdf,,2026-11-30,NH,Fiscal Year 2025 and 2024 audit reports posted; no FY2023 audit
+fl-301472,minutes,pass,https://heritagebaycdd.com/meetings-agendas/meeting-agenda-november-5-2026/,,2026-11-30,NH,"Meeting agenda for Nov 5, 2026 posted"
+fl-301472,records_contact,pass,https://heritagebaycdd.com,,2026-11-30,NH,District Custodian of Public Records named with address
+fl-300204,website,pass,https://www.hendrylabellerecreation.org,,2026-11-30,NH,Hendry-La Belle Recreation Board official site
+fl-300204,budget,fail,https://hendrylabellerecreation.org/wp-content/uploads/2025-26%20Budget.pdf,,2026-11-30,NH,Newest budget posted is the 2025-26 Primary Budget
+fl-300204,audit_online,fail,https://www.hendrylabellerecreation.org,,2026-11-30,NH,No audit on the site
+fl-300204,minutes,pass,https://hendrylabellerecreation.org/wp-content/uploads/Minutes-2026-10-15.pdf,,2026-11-30,NH,"Minutes for Oct 15, 2026 posted"
+fl-300204,records_contact,pass,https://hendrylabellerecreation.org/public-records/,,2026-11-30,NH,Public Records Requests page
+fl-300219,website,pass,https://www.heritageharborcdd.org,,2026-11-30,NH,Heritage Harbor CDD official site
+fl-300219,budget,pass,https://heritageharborcdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY2026-2027%20Adopted%20Budget%20-%20Heritage%20Harbor.pdf,,2026-11-30,NH,FY2026-2027 Adopted Budget posted
+fl-300219,audit_online,fail,https://www.heritageharborcdd.org/documents,,2026-11-30,NH,Audit link goes only to the Auditor General (does not count)
+fl-300219,minutes,pass,https://heritageharborcdd.org/files/documents/Meeting%20Documents/Agendas/FY2027/@2026-11-10%20HH%20Draft%20Agenda.pdf,,2026-11-30,NH,"Agenda for Nov 10, 2026 posted"
+fl-300219,records_contact,pass,https://www.heritageharborcdd.org/documents,,2026-11-30,NH,"Public records request instructions with phone, email and mailing address"
+fl-301310,website,pass,https://www.heritageharbourmarketplacecdd.org,,2026-11-30,NH,Heritage Harbour Market Place CDD official site
+fl-301310,budget,pass,http://jimwardcdd.com/Files/HHMP_-_ADOPTED_Budget_-_FY_2027_-_04_02_2026.pdf,,2026-11-30,NH,Adopted Budget Fiscal Year 2027 posted
+fl-301310,audit_online,pass,http://jimwardcdd.com/Files/2025_Audited_Financial_Statements_-_HHMP.pdf,,2026-11-30,NH,"Audited financial statements for Fiscal Year 2025, 2024 and 2023 posted on the yearly document pages"
+fl-301310,minutes,pass,http://jimwardcdd.com/Files/HHMP_-_Agenda_11_05_2026_-_Complete.pdf,,2026-11-30,NH,"Meeting agenda for Nov 5, 2026 posted"
+fl-301310,records_contact,fail,https://www.heritageharbourmarketplacecdd.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301689,website,pass,https://www.heritageharbournorthcdd.org,,2026-11-30,NH,Heritage Harbour North CDD official site
+fl-301689,budget,pass,http://jimwardcdd.com/Files/HHN_-_ADOPTED_Budget_-_FY_2027_-_04_02_2026.pdf,,2026-11-30,NH,Adopted Budget Fiscal Year 2027 posted
+fl-301689,audit_online,pass,http://jimwardcdd.com/Files/2025_FINAL_REPORT_-_HERITAGE_HARBOUR_NORTH_CDD.pdf,,2026-11-30,NH,"Audited financial statements for Fiscal Year 2025, 2024 and 2023 posted on the yearly document pages"
+fl-301689,minutes,pass,http://jimwardcdd.com/Files/HHN_-_Agenda_09_03_2026_Complete.pdf,,2026-11-30,NH,"Meeting agenda for Sep 3, 2026 posted"
+fl-301689,records_contact,fail,https://www.heritageharbournorthcdd.org,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301112,website,pass,https://hopcdd.org,,2026-11-30,NH,Heritage Oak Park CDD official site
+fl-301112,budget,pass,https://hopcdd.org/wp-content/uploads/2026/09/Heritage-Oak-Park-FY-2027-Final-Adopted-Budget1.pdf,,2026-11-30,NH,FY 2027 Final Adopted Budget posted
+fl-301112,audit_online,fail,https://hopcdd.org/financials/,,2026-11-30,NH,Newest audit posted is 2023-24; no FY2025 audit
+fl-301112,minutes,pass,https://hopcdd.org/wp-content/uploads/2026/11/HOP-2026-11-10-Meeting-Agenda.pdf,,2026-11-30,NH,"Meeting agenda for Nov 10, 2026 posted"
+fl-301112,records_contact,pass,https://hopcdd.org,,2026-11-30,NH,Public Records Request contact with a dedicated records email
+fl-301124,website,pass,https://heritagepalmscdd.com,,2026-11-30,NH,Heritage Palms CDD official site
+fl-301124,budget,pass,https://heritagepalmscdd.com/wp-content/uploads/2026/08/HP-Adopted-Budget-FY-2027.pdf,,2026-11-30,NH,Fiscal Year 2027 Adopted Budget posted
+fl-301124,audit_online,pass,https://heritagepalmscdd.com/wp-content/uploads/2026/03/HP-Audit-FY-2025.pdf,,2026-11-30,NH,"Fiscal Year 2025, 2024 and 2023 audits posted"
+fl-301124,minutes,pass,https://heritagepalmscdd.com/meetings-agendas/meeting-agenda-november-23-2026/,,2026-11-30,NH,"Meeting agenda for Nov 23, 2026 posted"
+fl-301124,records_contact,pass,https://heritagepalmscdd.com,,2026-11-30,NH,District Custodian of Public Records named with address
+fl-301373,website,pass,https://www.heritageparkcdd.com,,2026-11-30,NH,Heritage Park CDD official site
+fl-301373,budget,pass,https://heritageparkcdd.com/wp-content/uploads/2026/08/heritage-park-fy-2027-adopted-budget-1.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301373,audit_online,pass,https://heritageparkcdd.com/wp-content/uploads/2026/04/2025-final-report-heritage-park-cdd.pdf,,2026-11-30,NH,"Audited financial statements for Fiscal Year 2025, 2024 and 2023 posted"
+fl-301373,minutes,pass,https://heritageparkcdd.com/wp-content/uploads/2026/11/11.19.26-heritage-park-agenda-package.pdf,,2026-11-30,NH,"Agenda package for Nov 19, 2026 posted"
+fl-301373,records_contact,pass,https://www.heritageparkcdd.com/#publicrecords,,2026-11-30,NH,Notice of public record request names the custodian
+fl-300408,website,pass,https://www.heritagepinescdd.net,,2026-11-30,NH,Heritage Pines CDD official site
+fl-300408,budget,pass,https://heritagepinescdd.net/_assets/documents/fy-2027/2027-HPCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-300408,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/Heritage%20Pines%20Community%20Development%20District.htm,,2026-11-30,NH,Audited Financial Reports link goes only to the Auditor General (does not count)
+fl-300408,minutes,pass,https://heritagepinescdd.net/_assets/documents/fy-2027/2026-10-20-HPCDD-agenda.pdf,,2026-11-30,NH,"Regular meeting agenda for Oct 20, 2026 posted"
+fl-300408,records_contact,fail,https://www.heritagepinescdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-301372,website,pass,https://heritagelandingcdd.vglobaltech.com/,,2026-11-30,NH,Heritage Landing CDD official site
+fl-301372,budget,pass,https://heritagelandingcdd.vglobaltech.com/wp-content/uploads/2026/08/2026-08-13-heritage-landing-cdd-adopted-budget-fy-2026-27.pdf,,2026-11-30,NH,Adopted Budget FY 2026-27 posted
+fl-301372,audit_online,fail,https://heritagelandingcdd.vglobaltech.com/documents,,2026-11-30,NH,Documents page sends readers to the Auditor General for audit reports (does not count)
+fl-301372,minutes,pass,https://heritagelandingcdd.vglobaltech.com/wp-content/uploads/2026/11/2026-11-24-heritage-landing-cdd-final-agenda.pdf,,2026-11-30,NH,"Final agenda for Nov 24, 2026 posted"
+fl-301372,records_contact,fail,https://heritagelandingcdd.vglobaltech.com/contacts,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
+fl-301978,website,pass,https://www.hiddencreekcdd.org,,2026-11-30,NH,Hidden Creek CDD official site
+fl-301978,budget,pass,https://www.hiddencreekcdd.org/documents/19784/download,,2026-11-30,NH,Fiscal Year 2027 Adopted Budget posted
+fl-301978,audit_online,pass,https://www.hiddencreekcdd.org/documents/19988/download,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-301978,minutes,pass,https://www.hiddencreekcdd.org/documents/23367/download,,2026-11-30,NH,"Minutes for Sep 14, 2026 posted"
+fl-301978,records_contact,pass,https://www.hiddencreekcdd.org/p/1163,,2026-11-30,NH,Public Records Request page and form
+fl-301125,website,pass,https://Heritagespringscdd.vglobaltech.com,,2026-11-30,NH,Heritage Springs CDD official site
+fl-301125,budget,pass,https://heritagespringscdd.vglobaltech.com/wp-content/uploads/2026/09/heritage-springs-fy27-adopted-budget-08.17.26.pdf,,2026-11-30,NH,FY27 Adopted Budget posted
+fl-301125,audit_online,fail,https://Heritagespringscdd.vglobaltech.com,,2026-11-30,NH,Newest audit posted is FY 2021; no FY2025 audit
+fl-301125,minutes,pass,https://heritagespringscdd.vglobaltech.com/wp-content/uploads/2026/11/heritage-springs-cdd-11-16-26-meeting-agenda.pdf,,2026-11-30,NH,"Meeting agenda for Nov 16, 2026 posted"
+fl-301125,records_contact,fail,https://Heritagespringscdd.vglobaltech.com,,2026-11-30,NH,"No records request page, form or custodian"
+fl-301374,website,pass,https://www.heronislescdd.com,,2026-11-30,NH,Heron Isles CDD official site
+fl-301374,budget,pass,https://heronislescdd.com/wp-content/uploads/2026/08/heron-isles-fy27-adopted-budget.pdf,,2026-11-30,NH,Fiscal Year 2027 Adopted Budget posted
+fl-301374,audit_online,fail,https://www.heronislescdd.com,,2026-11-30,NH,No audit on the site; only a link to DFS annual financial reports
+fl-301374,minutes,pass,https://heronislescdd.com/wp-content/uploads/2026/11/minutes-08-18-26.pdf,,2026-11-30,NH,"Minutes for Aug 18, 2026 posted"
+fl-301374,records_contact,pass,https://www.heronislescdd.com/#publicrecords,,2026-11-30,NH,Notice of public record request names the custodian
+fl-302391,website,pass,https://www.hickorytreecdd.com,,2026-11-30,NH,Hickory Tree CDD official site
+fl-302391,budget,pass,https://hickorytreecdd.com/wp-content/uploads/2026/08/HT-FY2027-Adopted-Budget.pdf,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-302391,audit_online,pass,https://hickorytreecdd.com/wp-content/uploads/2026/05/2025-hickory-tree-community-development-district.pdf,,2026-11-30,NH,"Audits for 2025, 2024 and 2023 posted on the documents page (labeled only Audit)"
+fl-302391,minutes,pass,https://hickorytreecdd.com/wp-content/uploads/2026/10/HT_LOE_110526_AgendaPkg.pdf,,2026-11-30,NH,"Landowners' meeting agenda package for Nov 5, 2026 posted"
+fl-302391,records_contact,pass,https://hickorytreecdd.com/documents/,,2026-11-30,NH,Notice of public record request names the custodian
