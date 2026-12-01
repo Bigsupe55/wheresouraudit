@@ -2031,50 +2031,50 @@ me-county-kennebec,audit_online,pass,https://kennebec.gov/documents/financial/au
 me-county-kennebec,minutes,pass,https://kennebec.gov/documents/commissioners/minutes/2026-11-03-Minutes.pdf,https://web.archive.org/web/20261201002420/https://kennebec.gov/documents/commissioners/minutes/2026-11-03-Minutes.pdf,2026-11-29,NH,Commissioners minutes dated 2026-11-03; agenda 2026-11-17
 me-county-kennebec,records_contact,pass,https://kennebec.gov/,https://web.archive.org/web/20261201002253/https://kennebec.gov/,2026-11-29,NH,Homepage links an email address for Freedom of Information (FOAA) requests
 me-county-lincoln,website,pass,https://www.lincolncountymaine.me/,https://web.archive.org/web/20261201002547/https://www.lincolncountymaine.me/,2026-11-29,NH,Lincoln County official site (listed co.lincoln.me.us no longer loads; override added)
-me-county-lincoln,budget,pass,https://www.lincolncountymaine.me/_files/ugd/5ad6c7_c1d3b027d7704debba993305d5376f8f.pdf,,2026-11-29,NH,2026 county budget posted on the Finance page
-me-county-lincoln,audit_online,pass,https://www.lincolncountymaine.me/finance,,2026-11-29,NH,"Finance page posts audits labeled 2025, 2024 and 2023"
-me-county-lincoln,minutes,pass,https://www.lincolncountymaine.me/_files/ugd/5ad6c7_169986a4b7cc4a0899ece8ef11e43edd.pdf,,2026-11-29,NH,Commissioners minutes dated 2026-11-03; agenda 2026-11-17
+me-county-lincoln,budget,pass,https://www.lincolncountymaine.me/_files/ugd/5ad6c7_c1d3b027d7704debba993305d5376f8f.pdf,https://web.archive.org/web/20260813160645/https://www.lincolncountymaine.me/_files/ugd/5ad6c7_c1d3b027d7704debba993305d5376f8f.pdf,2026-11-29,NH,2026 county budget posted on the Finance page
+me-county-lincoln,audit_online,pass,https://www.lincolncountymaine.me/finance,https://web.archive.org/web/20261201002743/https://www.lincolncountymaine.me/finance,2026-11-29,NH,"Finance page posts audits labeled 2025, 2024 and 2023"
+me-county-lincoln,minutes,pass,https://www.lincolncountymaine.me/_files/ugd/5ad6c7_169986a4b7cc4a0899ece8ef11e43edd.pdf,https://web.archive.org/web/20261201002759/https://www.lincolncountymaine.me/_files/ugd/5ad6c7_169986a4b7cc4a0899ece8ef11e43edd.pdf,2026-11-29,NH,Commissioners minutes dated 2026-11-03; agenda 2026-11-17
 me-county-lincoln,records_contact,fail,https://www.lincolncountymaine.me/,https://web.archive.org/web/20261201002547/https://www.lincolncountymaine.me/,2026-11-29,NH,No records request contact or form found
-me-county-washington,website,pass,https://washingtoncountymaine.com/,,2026-11-29,NH,Washington County official site (now loads; override added)
-me-county-washington,budget,pass,https://washingtoncountymaine.com/images/2026-budget-final/,,2026-11-29,NH,2026 budget final
+me-county-washington,website,pass,https://washingtoncountymaine.com/,https://web.archive.org/web/20261201003022/https://washingtoncountymaine.com/,2026-11-29,NH,Washington County official site (now loads; override added)
+me-county-washington,budget,pass,https://washingtoncountymaine.com/images/2026-budget-final/,https://web.archive.org/web/20261119080029/https://washingtoncountymaine.com/images/2026-budget-final/,2026-11-29,NH,2026 budget final
 me-county-washington,audit_online,fail,https://washingtoncountymaine.com/wp-content/uploads/2021-Audit-Washington-County.pdf,,2026-11-29,NH,Newest county audit posted is 2021; FY2024 (latest due) missing
-me-county-washington,minutes,pass,https://washingtoncountymaine.com/images/bac-meeting-minutes-10-20-2026/,,2026-11-29,NH,Budget advisory committee minutes dated 2026-10-20; special meeting agenda 2026-11-23
-me-county-washington,records_contact,fail,https://washingtoncountymaine.com/,,2026-11-29,NH,No records request contact or form found
-me-town-sabattus,website,pass,https://sabattus.org/,,2026-11-29,NH,Town of Sabattus official site (listed www.sabattus.org no longer resolves; override added)
-me-town-sabattus,budget,fail,https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,,2026-11-29,NH,"June 4, 2026 town meeting minutes are a scan that can't be read; FY27 budget sheets are the proposed version (waiting on a person to look)"
-me-town-sabattus,audit_online,pass,https://sabattus.org/financial-audits/,,2026-11-29,NH,"Financial audits FY25, FY24 and FY23 posted"
-me-town-sabattus,minutes,pass,https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,,2026-11-29,NH,Town meeting minutes dated 2026-06-04
-me-town-sabattus,records_contact,fail,https://sabattus.org/,,2026-11-29,NH,No records request contact or form found
-me-town-mechanic-falls,website,pass,https://mechanicfalls.org/,,2026-11-29,NH,Town of Mechanic Falls official site (listed mechanicfalls.govoffice.com has a broken certificate; override added)
+me-county-washington,minutes,pass,https://washingtoncountymaine.com/images/bac-meeting-minutes-10-20-2026/,https://web.archive.org/web/20261201003334/https://washingtoncountymaine.com/images/bac-meeting-minutes-10-20-2026/,2026-11-29,NH,Budget advisory committee minutes dated 2026-10-20; special meeting agenda 2026-11-23
+me-county-washington,records_contact,fail,https://washingtoncountymaine.com/,https://web.archive.org/web/20261201003022/https://washingtoncountymaine.com/,2026-11-29,NH,No records request contact or form found
+me-town-sabattus,website,pass,https://sabattus.org/,https://web.archive.org/web/20261201003424/https://sabattus.org/,2026-11-29,NH,Town of Sabattus official site (listed www.sabattus.org no longer resolves; override added)
+me-town-sabattus,budget,fail,https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,https://web.archive.org/web/20261201003711/https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,2026-11-29,NH,"June 4, 2026 town meeting minutes are a scan that can't be read; FY27 budget sheets are the proposed version (waiting on a person to look)"
+me-town-sabattus,audit_online,pass,https://sabattus.org/financial-audits/,https://web.archive.org/web/20261201003511/https://sabattus.org/financial-audits/,2026-11-29,NH,"Financial audits FY25, FY24 and FY23 posted"
+me-town-sabattus,minutes,pass,https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,https://web.archive.org/web/20261201003711/https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,2026-11-29,NH,Town meeting minutes dated 2026-06-04
+me-town-sabattus,records_contact,fail,https://sabattus.org/,https://web.archive.org/web/20261201003424/https://sabattus.org/,2026-11-29,NH,No records request contact or form found
+me-town-mechanic-falls,website,pass,https://mechanicfalls.org/,https://web.archive.org/web/20261201003743/https://mechanicfalls.org/,2026-11-29,NH,Town of Mechanic Falls official site (listed mechanicfalls.govoffice.com has a broken certificate; override added)
 me-town-mechanic-falls,budget,fail,https://mechanicfalls.org/government/boards___committees/budget_committee.php,,2026-11-29,NH,Newest budget vote record posted is FY '25; no adopted FY2026-27 budget found
-me-town-mechanic-falls,audit_online,pass,https://mechanicfalls.org/residents/town_audits.php,,2026-11-29,NH,"Town audits FY '25, FY '24 and FY '23 posted"
+me-town-mechanic-falls,audit_online,pass,https://mechanicfalls.org/residents/town_audits.php,https://web.archive.org/web/20261201003845/https://mechanicfalls.org/residents/town_audits.php,2026-11-29,NH,"Town audits FY '25, FY '24 and FY '23 posted"
 me-town-mechanic-falls,minutes,pass,https://mechanicfalls.org/PB%20Packet%2011-4-2026%201.pdf,,2026-11-29,NH,Planning board agenda dated 2026-11-04
 me-town-mechanic-falls,records_contact,pass,https://mechanicfalls.org/FOAA%20Request%20Form%205%2014%2026.pdf,,2026-11-29,NH,FOAA request form linked from the homepage
-me-town-norridgewock,website,pass,https://www.norridgewock.gov/,,2026-11-29,NH,Town of Norridgewock official site (listed townofnorridgewock.com no longer resolves; override added)
+me-town-norridgewock,website,pass,https://www.norridgewock.gov/,https://web.archive.org/web/20261201004041/https://www.norridgewock.gov/,2026-11-29,NH,Town of Norridgewock official site (listed townofnorridgewock.com no longer resolves; override added)
 me-town-norridgewock,budget,fail,https://www.norridgewock.gov/1264/Elections-Voting,,2026-11-29,NH,No 2026 annual town meeting results or adopted 2026 budget found (only the October 2026 special town meeting and a 2027 town meeting page)
-me-town-norridgewock,audit_online,pass,https://www.norridgewock.gov/DocumentCenter/View/1565/Annual-Town-Report-for-Year-Ending-December-31-2025,,2026-11-29,NH,"Annual town reports for 2025, 2024 and 2023 carry the auditor's report and statements"
-me-town-norridgewock,minutes,pass,https://www.norridgewock.gov/AgendaCenter/ViewFile/Agenda/_11182026-178,,2026-11-29,NH,Select board agenda dated 2026-11-18
+me-town-norridgewock,audit_online,pass,https://www.norridgewock.gov/DocumentCenter/View/1565/Annual-Town-Report-for-Year-Ending-December-31-2025,https://web.archive.org/web/20261201004155/https://www.norridgewock.gov/DocumentCenter/View/1565/Annual-Town-Report-for-Year-Ending-December-31-2025,2026-11-29,NH,"Annual town reports for 2025, 2024 and 2023 carry the auditor's report and statements"
+me-town-norridgewock,minutes,pass,https://www.norridgewock.gov/AgendaCenter/ViewFile/Agenda/_11182026-178,https://web.archive.org/web/20261201004213/https://www.norridgewock.gov/AgendaCenter/ViewFile/Agenda/_11182026-178,2026-11-29,NH,Select board agenda dated 2026-11-18
 me-town-norridgewock,records_contact,fail,https://www.norridgewock.gov/1261/Vital-Records,,2026-11-29,NH,Vital records page only; no public records contact
-me-town-amherst,website,pass,https://www.amherstme.com/,,2026-11-29,NH,Town of Amherst official site (listed amherstmaine.org no longer resolves; override added)
+me-town-amherst,website,pass,https://www.amherstme.com/,https://web.archive.org/web/20261201004241/https://www.amherstme.com/,2026-11-29,NH,Town of Amherst official site (listed amherstmaine.org no longer resolves; override added)
 me-town-amherst,budget,fail,https://www.amherstme.com/documents,,2026-11-29,NH,Newest annual meeting results posted are 2024; no FY2026-27 budget
 me-town-amherst,audit_online,fail,https://www.amherstme.com/_files/ugd/55e677_5b1a23ff58934cbfb17269aea3464f4a.pdf,,2026-11-29,NH,Town reports list audit fees but hold no audit; FY2025 (latest due) missing
 me-town-amherst,minutes,fail,https://www.amherstme.com/general-5,,2026-11-29,NH,"Newest minutes file is FY 2025 (ending June 2025), over 12 months old"
 me-town-amherst,records_contact,fail,https://www.amherstme.com/town-of-amherst-foaa-policy,,2026-11-29,NH,"FOAA policy explains how requests are handled but names no officer, request email or form"
-me-town-newburgh,website,pass,https://www.townofnewburghmaine.com/,,2026-11-29,NH,Town of Newburgh official site (listed newburghmaine.com redirects to a domain seller; override added)
+me-town-newburgh,website,pass,https://www.townofnewburghmaine.com/,https://web.archive.org/web/20261201004338/https://www.townofnewburghmaine.com/,2026-11-29,NH,Town of Newburgh official site (listed newburghmaine.com redirects to a domain seller; override added)
 me-town-newburgh,budget,fail,https://www.townofnewburghmaine.com/_files/ugd/28245a_23886b7983924a4b8a55a77a018ccf00.pdf,,2026-11-29,NH,2026-2027 town report is a scan that can't be read; no results found (waiting on a person to look)
 me-town-newburgh,audit_online,fail,https://www.townofnewburghmaine.com/town-reports,,2026-11-29,NH,Town reports are scans that can't be read; FY2025 (latest due) not confirmed (waiting on a person to look)
-me-town-newburgh,minutes,pass,https://www.townofnewburghmaine.com/news/2026-select-board-meeting-minutes,,2026-11-29,NH,2026 select board meeting minutes page
-me-town-newburgh,records_contact,fail,https://www.townofnewburghmaine.com/,,2026-11-29,NH,No records request contact or form found
-me-town-stoneham,website,pass,https://stoneham-maine.com/default.html,,2026-11-29,NH,Town of Stoneham official site (listed stonehammaine.com is empty; override added)
-me-town-stoneham,budget,fail,https://stoneham-maine.com/default.html,,2026-11-29,NH,No budget or town meeting documents found
-me-town-stoneham,audit_online,fail,https://stoneham-maine.com/default.html,,2026-11-29,NH,No audits found; FY2024 (latest due) missing
-me-town-stoneham,minutes,pass,https://stoneham-maine.com/Board%20Minutes%20-%207-8-2026.pdf,,2026-11-29,NH,Board minutes dated 2026-07-08
-me-town-stoneham,records_contact,fail,https://stoneham-maine.com/default.html,,2026-11-29,NH,No records request contact or form found
-me-town-strong,website,pass,https://strong-maine.com/,,2026-11-29,NH,Town of Strong official site (listed strongme.org is an unrelated business; override added)
+me-town-newburgh,minutes,pass,https://www.townofnewburghmaine.com/news/2026-select-board-meeting-minutes,https://web.archive.org/web/20261201004416/https://www.townofnewburghmaine.com/news/2026-select-board-meeting-minutes,2026-11-29,NH,2026 select board meeting minutes page
+me-town-newburgh,records_contact,fail,https://www.townofnewburghmaine.com/,https://web.archive.org/web/20261201004338/https://www.townofnewburghmaine.com/,2026-11-29,NH,No records request contact or form found
+me-town-stoneham,website,pass,https://stoneham-maine.com/default.html,https://web.archive.org/web/20261201004530/https://stoneham-maine.com/default.html,2026-11-29,NH,Town of Stoneham official site (listed stonehammaine.com is empty; override added)
+me-town-stoneham,budget,fail,https://stoneham-maine.com/default.html,https://web.archive.org/web/20261201004530/https://stoneham-maine.com/default.html,2026-11-29,NH,No budget or town meeting documents found
+me-town-stoneham,audit_online,fail,https://stoneham-maine.com/default.html,https://web.archive.org/web/20261201004530/https://stoneham-maine.com/default.html,2026-11-29,NH,No audits found; FY2024 (latest due) missing
+me-town-stoneham,minutes,pass,https://stoneham-maine.com/Board%20Minutes%20-%207-8-2026.pdf,https://web.archive.org/web/20261201004600/https://stoneham-maine.com/Board%20Minutes%20-%207-8-2026.pdf,2026-11-29,NH,Board minutes dated 2026-07-08
+me-town-stoneham,records_contact,fail,https://stoneham-maine.com/default.html,https://web.archive.org/web/20261201004530/https://stoneham-maine.com/default.html,2026-11-29,NH,No records request contact or form found
+me-town-strong,website,pass,https://strong-maine.com/,https://web.archive.org/web/20261201004637/https://strong-maine.com/,2026-11-29,NH,Town of Strong official site (listed strongme.org is an unrelated business; override added)
 me-town-strong,budget,fail,https://strong-maine.com/read-the-2026-town-meeting-minutes-below/,,2026-11-29,NH,2026 town meeting minutes page shows no readable text and the 2026 warrant file is a scan (waiting on a person to look)
 me-town-strong,audit_online,fail,https://strong-maine.com/wp-content/uploads/2026/04/Strong-Town-Report-2025.pdf,,2026-11-29,NH,2025 town report lists audit costs but holds no audit; FY2024 (latest due) missing
-me-town-strong,minutes,pass,https://strong-maine.com/wp-content/uploads/2026/11/Select-Board-Meeting-Minutes-10.27.2026.docx,,2026-11-29,NH,Select board minutes dated 2026-10-27; agenda 2026-11-10
-me-town-strong,records_contact,fail,https://strong-maine.com/,,2026-11-29,NH,No records request contact or form found
+me-town-strong,minutes,pass,https://strong-maine.com/wp-content/uploads/2026/11/Select-Board-Meeting-Minutes-10.27.2026.docx,https://web.archive.org/web/20261201004703/https://strong-maine.com/wp-content/uploads/2026/11/Select-Board-Meeting-Minutes-10.27.2026.docx,2026-11-29,NH,Select board minutes dated 2026-10-27; agenda 2026-11-10
+me-town-strong,records_contact,fail,https://strong-maine.com/,https://web.archive.org/web/20261201004637/https://strong-maine.com/,2026-11-29,NH,No records request contact or form found
 me-town-great-pond,website,pass,https://townofgreatpond.wixsite.com/gpredesign,,2026-11-29,NH,Town of Great Pond site (Wix; listed townofgreatpond.org no longer resolves; override added)
 me-town-great-pond,budget,fail,https://townofgreatpond.wixsite.com/gpredesign,,2026-11-29,NH,No budget or town meeting documents posted
 me-town-great-pond,audit_online,fail,https://06d2f410-a101-41f3-b800-b17e94a892ce.filesusr.com/ugd/50253a_8da466d1085b4dc4ae9eb7510d8ab3c6.pdf,,2026-11-29,NH,Only the 2024-2025 town report is posted and it could not be read as text; no audit confirmed; FY2025 (latest due) not confirmed (waiting on a person to look)
@@ -5853,3 +5853,18 @@ fl-300278,budget,pass,https://library.municode.com/FL/gateway_services/munidocs/
 fl-300278,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%20pages/gateway%20services%20community%20development%20district.htm,,2026-11-30,NH,Audit link goes only to the Auditor General (does not count)
 fl-300278,minutes,pass,http://gatewaydistrict.granicus.com/ViewPublisher.php?view_id=1,,2026-11-30,NH,"Board of supervisors agenda for Nov 19, 2026 posted"
 fl-300278,records_contact,pass,https://gatewaydistrict.org,,2026-11-30,NH,Custodian of public records named for records requests
+fl-300184,website,pass,https://gilchristsoilandwater.specialdistrict.org,,2026-11-30,NH,Gilchrist Soil and Water Conservation District official site
+fl-300184,budget,fail,https://gilchristsoilandwater.specialdistrict.org/files/2c5364f6b/2027+Budget+GSWCD.png,,2026-11-30,NH,2027 budget image shows only requested amounts; not labeled adopted or final
+fl-300184,audit_online,fail,https://gilchristsoilandwater.specialdistrict.org/financials,,2026-11-30,NH,Audit links go only to the Auditor General and DFS (do not count)
+fl-300184,minutes,pass,https://gilchristsoilandwater.specialdistrict.org/files/5b72f1c0a/GSWCD_BOS_Agenda_Revised_1-20-26.pdf,,2026-11-30,NH,"Board agenda for Jan 20, 2026 posted"
+fl-300184,records_contact,fail,https://gilchristsoilandwater.specialdistrict.org/contact-us,,2026-11-30,NH,"No records request page, form or custodian"
+fl-302438,website,pass,https://www.gireastcdd.com,,2026-11-30,NH,GIR East CDD official site
+fl-302438,budget,fail,https://gireastcdd.com/wp-content/uploads/2026/07/GIR-FY27-Proposed-Budget.pdf,,2026-11-30,NH,Only the FY27 Proposed Budget posted
+fl-302438,audit_online,fail,https://gireastcdd.com/documents/,,2026-11-30,NH,Newest audit posted is FY23; no FY25 audit
+fl-302438,minutes,pass,https://gireastcdd.com/wp-content/uploads/2026/07/GIR_080526_agenda.pdf,,2026-11-30,NH,"Agenda for Aug 5, 2026 posted"
+fl-302438,records_contact,pass,https://gireastcdd.com/documents/,,2026-11-30,NH,Notice of public record request names the custodian
+fl-300187,website,pass,https://gladessoilandwater.org,,2026-11-30,NH,Glades Soil and Water Conservation District official site
+fl-300187,budget,fail,https://gladessoilandwater.org,,2026-11-30,NH,No budget on the site
+fl-300187,audit_online,fail,https://gladessoilandwater.org,,2026-11-30,NH,No audit on the site; only a link to DFS
+fl-300187,minutes,pass,https://gladessoilandwater.org/files/956e9d498/Agenda+September+10+th+2026.docx,,2026-11-30,NH,"Board agenda for Sep 10, 2026 posted"
+fl-300187,records_contact,fail,https://gladessoilandwater.org,,2026-11-30,NH,"No records request page, form or custodian"
