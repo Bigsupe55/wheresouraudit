@@ -6243,3 +6243,143 @@ fl-300628,budget,fail,https://www.holmesedc.com,,2026-11-30,NH,No budget posted
 fl-300628,audit_online,fail,https://www.holmesedc.com,,2026-11-30,NH,No audits posted
 fl-300628,minutes,fail,https://www.holmesedc.com/contact/,,2026-11-30,NH,"Newest agenda posted is Jul 17, 2025"
 fl-300628,records_contact,fail,https://www.holmesedc.com/contact/,,2026-11-30,NH,Only a general info email and phone; no records request info
+fl-300350,website,pass,https://www.holtfiredistrict.com,,2026-11-30,NH,Holt Fire District official site
+fl-300350,budget,pass,https://www.holtfiredistrict.com/faq,,2026-11-30,NH,"FAQ page states FY Oct 1 2026 to Sep 30 2027 annual budget of $170,000; no budget document and not labeled adopted (close call)"
+fl-300350,audit_online,fail,https://www.holtfiredistrict.com/faq,,2026-11-30,NH,"No audited financial statements posted; only Auditor General link, a 2023 report and a state 5-year performance review"
+fl-300350,minutes,pass,https://www.holtfiredistrict.com/_files/ugd/a94b3a_db5c99cc25b644cfbdd2709524e6e930.pdf,,2026-11-30,NH,"Minutes for Oct 13, 2026 posted"
+fl-300350,records_contact,fail,https://www.holtfiredistrict.com/contact,,2026-11-30,NH,Only a general email and phone; no records request page or custodian
+fl-301633,website,pass,https://www.homestead50cdd.com,,2026-11-30,NH,Homestead 50 CDD official site
+fl-301633,budget,pass,https://www.homestead50cdd.com/_files/ugd/c75ea3_0777210649024b218921ad0c0a3c18b6.pdf,,2026-11-30,NH,FY2027 Approved Budget posted
+fl-301633,audit_online,fail,https://www.homestead50cdd.com/auditbudgets,,2026-11-30,NH,Audit link goes only to Auditor General site; no audited statements posted on district site
+fl-301633,minutes,pass,https://www.homestead50cdd.com/_files/ugd/c75ea3_450c151bd4fb44f0a3c1233caf9fe693.pdf,,2026-11-30,NH,"Agenda for Aug 13, 2026 posted"
+fl-301633,records_contact,pass,https://www.homestead50cdd.com/contact-us,,2026-11-30,NH,Records Custodian listed with phone and email
+fl-300636,website,pass,https://hfaleeco.org,,2026-11-30,NH,Housing Finance Authority of Lee County official site
+fl-300636,budget,pass,http://hfaleeco.org/wp-content/uploads/2026/06/09-30-27-Budget-executed.pdf,,2026-11-30,NH,"Budget for FY ending 9/30/27 posted, executed (close call)"
+fl-300636,audit_online,partial,http://hfaleeco.org/about-us/documents/,,2026-11-30,NH,FY 2025 and FY 2024 audited statements posted; FY 2023 not posted
+fl-300636,minutes,pass,http://hfaleeco.org/wp-content/uploads/2026/09/08-31-26T.MIN-REM.pdf,,2026-11-30,NH,"Minutes for Aug 31, 2026 posted"
+fl-300636,records_contact,fail,https://hfaleeco.org/contact-us/,,2026-11-30,NH,Only counsel mailing address and phone; no records request page or custodian
+fl-300687,website,pass,https://www.pbchfa.org,,2026-11-30,NH,Housing Finance Authority of Palm Beach County official site
+fl-300687,budget,fail,https://www.pbchfa.org/pdfs/Resolution_R-2026-13_for%20_FY2026-27_GF_budget-executed.pdf,,2026-11-30,NH,FY2026-27 budget resolution is a scan with no readable text (waiting on a person to look)
+fl-300687,audit_online,pass,https://www.pbchfa.org/meetings_notices.html,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted (2023 in archive page)"
+fl-300687,minutes,pass,https://www.pbchfa.org/meetings_notices.html,,2026-11-30,NH,"Agenda for Nov 20, 2026 meeting posted"
+fl-300687,records_contact,fail,https://www.pbchfa.org/pdfs/pbchfa_contacts.pdf,,2026-11-30,NH,Only generic email-is-public-record notice; no records request page or custodian
+fl-300742,website,pass,https://hfavolusia.com,,2026-11-30,NH,Housing Finance Authority of Volusia County official site
+fl-300742,budget,fail,https://hfavolusia.com/wp-content/uploads/2026/10/item-iiie-proposed-fy27-budget.pdf,,2026-11-30,NH,Only Proposed FY27 Budget posted; no adopted FY27 budget
+fl-300742,audit_online,pass,https://hfavolusia.com/financial/,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-300742,minutes,pass,https://hfavolusia.com/wp-content/uploads/2026/10/agenda-10.13.26-1.pdf,,2026-11-30,NH,"Agenda for Oct 13, 2026 meeting posted"
+fl-300742,records_contact,fail,https://hfavolusia.com/contact/,,2026-11-30,NH,Contact page lists only registered agent email; no records request page or custodian
+fl-302460,website,pass,https://huntclubgrovecdd.com,,2026-11-30,NH,Hunt Club Grove CDD official site
+fl-302460,budget,pass,https://huntclubgrovecdd.com/wp-content/uploads/2026/07/HCG-FY2027-Adopted-Budget.pdf,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-302460,audit_online,partial,https://huntclubgrovecdd.com/documents/,,2026-11-30,NH,FY 2025 and FY 2024 audits posted; FY 2023 audit missing (district established Jan 2023)
+fl-302460,minutes,pass,https://huntclubgrovecdd.com/wp-content/uploads/2026/11/HCG_111026_2.pdf,,2026-11-30,NH,"Agenda for Nov 10, 2026 meeting posted"
+fl-302460,records_contact,fail,https://huntclubgrovecdd.com/information/,,2026-11-30,NH,Only generic email-is-public-record notice and manager email; no records custodian
+fl-301979,website,pass,https://huntersridgecdd1.net/,,2026-11-30,NH,Hunter's Ridge No. 1 CDD official site
+fl-301979,budget,pass,https://huntersridgecdd1.net/_assets/documents/fy-2027/2027-HRCDD1-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-301979,audit_online,fail,https://huntersridgecdd1.net/documents,,2026-11-30,NH,No audits posted on district site; only a link to Auditor General
+fl-301979,minutes,pass,https://huntersridgecdd1.net/_assets/documents/fy-2026/2026-08-25-HRCDD1-agenda.pdf,,2026-11-30,NH,"Aug 25, 2026 agenda posted"
+fl-301979,records_contact,fail,https://huntersridgecdd1.net/contact,,2026-11-30,NH,Only generic Public Records Notice and info email; no custodian or request instructions
+fl-302273,website,pass,https://hydeparkcdd1.net/,,2026-11-30,NH,Hyde Park CDD 1 official site
+fl-302273,budget,pass,https://hydeparkcdd1.net/_assets/documents/fy-2027/2027-HPCDD1-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302273,audit_online,fail,https://hydeparkcdd1.net/documents,,2026-11-30,NH,No audits posted on district site; only a link to Auditor General
+fl-302273,minutes,pass,https://hydeparkcdd1.net/_assets/documents/fy-2027/2026-11-13-HPCDD1-agenda.pdf,,2026-11-30,NH,"Nov 13, 2026 regular meeting agenda posted"
+fl-302273,records_contact,fail,https://hydeparkcdd1.net/contact,,2026-11-30,NH,Only generic Public Records Notice and info email; no custodian or request instructions
+fl-301249,website,pass,https://hypoluxohaverhillcdd.org/,,2026-11-30,NH,Hypoluxo Haverhill CDD official site
+fl-301249,budget,pass,https://hypoluxohaverhillcdd.org/wp-content/uploads/2026/10/HH-Final-Budget-2026-2027.pdf,,2026-11-30,NH,Final Budget 2026-2027 posted
+fl-301249,audit_online,pass,https://hypoluxohaverhillcdd.org/financial/,,2026-11-30,NH,"FY 2025, 2024 and 2023 final audit reports posted"
+fl-301249,minutes,pass,https://hypoluxohaverhillcdd.org/wp-content/uploads/2026/11/HH-2026-11-12-Regular-Board-Meeting-Book.pdf,,2026-11-30,NH,"Nov 12, 2026 board meeting book posted"
+fl-301249,records_contact,pass,https://hypoluxohaverhillcdd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-300142,website,pass,https://www.immfire.com,,2026-11-30,NH,Immokalee Fire Control District official site
+fl-300142,budget,pass,https://www.immfire.com/files/cdb1a6802/Final+General+Fund+Final+Budget+FY27.pdf,,2026-11-30,NH,FY 2026-2027 Final General Fund budget and adopting resolution posted
+fl-300142,audit_online,fail,https://www.immfire.com/special-district-website-requirements,,2026-11-30,NH,Audit item only links to Auditor General; no audit posted on district site
+fl-300142,minutes,pass,https://www.immfire.com/files/c5e552998/Agenda+11-19-26+Regular+Board+Meeting.pdf,,2026-11-30,NH,"Agenda for Nov 19, 2026 posted"
+fl-300142,records_contact,pass,https://www.immfire.com/public-records-request,,2026-11-30,NH,Public records request page with custodian instructions and records email
+fl-302465,website,pass,https://independencecdd.net,,2026-11-30,NH,Independence CDD official site
+fl-302465,budget,pass,https://independencecdd.net/_assets/documents/fy-2027/2027-ICDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302465,audit_online,fail,https://independencecdd.net/documents,,2026-11-30,NH,No audited financial statements posted on documents page
+fl-302465,minutes,pass,https://independencecdd.net/_assets/documents/fy-2027/2026-12-01-ICDD-agenda.pdf,,2026-11-30,NH,"Agenda for Dec 1, 2026 meeting posted"
+fl-302465,records_contact,fail,https://independencecdd.net/faqs,,2026-11-30,NH,"FAQ quotes public records law only; no request page, form or custodian"
+fl-300609,website,pass,https://IndianHills-HickoryRidge.mydistrictwebsite.com,,2026-11-30,NH,Indian Hills-Hickory Ridge II district official site
+fl-300609,budget,fail,https://indianhills-hickoryridge.mydistrictwebsite.com/wp-content/uploads/sites/22/2026/05/Proposed-FY27-Budget.pdf,,2026-11-30,NH,Only Proposed FY27 Budget posted; FY26 adopted is newest adopted
+fl-300609,audit_online,fail,https://indianhills-hickoryridge.mydistrictwebsite.com/,,2026-11-30,NH,Newest audit posted is FY 2023; FY24 and FY25 only unaudited statements
+fl-300609,minutes,fail,https://indianhills-hickoryridge.mydistrictwebsite.com/,,2026-11-30,NH,No agendas or minutes posted
+fl-300609,records_contact,fail,https://indianhills-hickoryridge.mydistrictwebsite.com/,,2026-11-30,NH,"No records request page, form or custodian"
+fl-300243,website,pass,https://irchd.com,,2026-11-30,NH,Indian River County Hospital District official site
+fl-300243,budget,pass,https://irchd.com/wp-content/uploads/2024/03/Indian-River-County-Hospital-District-FY26-27-Updated-10.15.26.pdf,,2026-11-30,NH,"FY 2026-27 budget posted as amended after final hearing (Sep 8, 2026)"
+fl-300243,audit_online,partial,https://irchd.com/financials/,,2026-11-30,NH,FY 2025 audit posted (also shows FY 2024 comparatives); no separate FY 2024 or FY 2023 audits on site
+fl-300243,minutes,pass,https://irchd.com/chairman-meeting-minutes/chairmans-meeting-october-14th-2026-3/,,2026-11-30,NH,"Minutes for Oct 14, 2026 posted"
+fl-300243,records_contact,pass,https://irchd.com/contact-us/,,2026-11-30,NH,Named District Coordinator and Records Custodian listed for public records requests
+fl-300242,website,pass,https://irfwcd.com,,2026-11-30,NH,Indian River Farms Water Control District official site
+fl-300242,budget,fail,https://irfwcd.com/financial-information,,2026-11-30,NH,Newest budget posted is FY 2025-26; no FY 2026-27 budget
+fl-300242,audit_online,fail,https://irfwcd.com/financial-information,,2026-11-30,NH,"No audits posted, only a link to DFS; no FY2025 audit"
+fl-300242,minutes,pass,https://irfwcd.com/board-meetings,,2026-11-30,NH,Meeting minutes posted through Aug 2026
+fl-300242,records_contact,fail,https://irfwcd.com/contact-information,,2026-11-30,NH,Only a contact form and phone; no records request page or custodian
+fl-300244,website,pass,https://www.irmosquito.com,,2026-11-30,NH,Indian River Mosquito Control District official site
+fl-300244,budget,pass,https://www.irmosquito.com/files/be9edfea7/FY+2026-2027+Annual+Certified+Budget_Final_signed.pdf,,2026-11-30,NH,"FY 2026-2027 Annual Certified Budget (final, signed) posted"
+fl-300244,audit_online,fail,https://www.irmosquito.com/transparency.html,,2026-11-30,NH,Audit link goes only to Auditor General; no audits posted on district site
+fl-300244,minutes,pass,https://www.irmosquito.com/files/a30b42342/Aprroved+Minutes_20261013.pdf,,2026-11-30,NH,"Minutes for Oct 13, 2026 posted; Nov 17, 2026 agenda posted"
+fl-300244,records_contact,pass,https://www.irmosquito.com/public-records-request,,2026-11-30,NH,Public Records Request policy page on site
+fl-300245,website,pass,https://www.indianriverswcd.org,,2026-11-30,NH,Indian River Soil and Water Conservation District official site
+fl-300245,budget,fail,https://www.indianriverswcd.org/about,,2026-11-30,NH,Newest budget posted is FY 2024/25; no FY 2026-27 budget
+fl-300245,audit_online,fail,https://www.indianriverswcd.org/about,,2026-11-30,NH,No audits posted; FY2025 audit overdue per state
+fl-300245,minutes,pass,https://www.indianriverswcd.org/_files/ugd/bf45d2_dcbf927d3e2948b0895869e55f252f00.pdf,,2026-11-30,NH,"Supervisor agenda for Oct 5, 2026 posted"
+fl-300245,records_contact,fail,https://www.indianriverswcd.org/contact,,2026-11-30,NH,Only a general email and phone; no records request page or custodian
+fl-300486,website,pass,https://indigocdd.com,,2026-11-30,NH,Indigo CDD official site
+fl-300486,budget,pass,https://indigocdd.com/wp-content/uploads/2026/08/ind-fy27-adopted-budget.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-300486,audit_online,pass,https://indigocdd.com/wp-content/uploads/2026/06/2025-final-report-indigo-cdd.pdf,,2026-11-30,NH,"FY 2025, 2024 and 2023 audit reports posted"
+fl-300486,minutes,pass,https://indigocdd.com/wp-content/uploads/2026/11/ind_111826_agenda-v2-.pdf,,2026-11-30,NH,"Agenda for Nov 18, 2026 meeting posted"
+fl-300486,records_contact,pass,https://indigocdd.com,,2026-11-30,NH,Names records custodian and how to request public records
+fl-301312,website,pass,https://indigoeastcdd.com,,2026-11-30,NH,Indigo East CDD official site
+fl-301312,budget,pass,https://indigoeastcdd.com/wp-content/uploads/2026/08/ie-fy27-adopted-budget.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301312,audit_online,pass,https://indigoeastcdd.com/wp-content/uploads/2026/06/2025-indigo-east-community-development-district.pdf,,2026-11-30,NH,"FY 2025, 2024 and 2023 audit reports posted"
+fl-301312,minutes,pass,https://indigoeastcdd.com/wp-content/uploads/2026/11/ie_111726_agenda.pdf,,2026-11-30,NH,"Agenda for Nov 17, 2026 meeting posted"
+fl-301312,records_contact,pass,https://indigoeastcdd.com,,2026-11-30,NH,Names records custodian and how to request public records
+fl-301918,website,pass,https://www.interlakencdd.com,,2026-11-30,NH,Interlaken CDD official site
+fl-301918,budget,pass,https://www.interlakencdd.com/_files/ugd/c75ea3_9967ea574a8b44f88d282d6e7b991813.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301918,audit_online,fail,https://www.interlakencdd.com/auditbudgets,,2026-11-30,NH,No audits on district site; only a link to the Auditor General
+fl-301918,minutes,fail,https://www.interlakencdd.com/agendas,,2026-11-30,NH,"Newest agenda posted is June 26, 2026"
+fl-301918,records_contact,pass,https://www.interlakencdd.com/contact-us,,2026-11-30,NH,Records Custodian named with phone and email
+fl-300280,website,pass,https://ionafiredistrict.com,,2026-11-30,NH,Iona-McGregor Fire District official site
+fl-300280,budget,pass,https://ionafiredistrict.com/wp-content/uploads/2026/10/Published_FY-2027-Original-Adopted-Budget-rem.pdf,,2026-11-30,NH,Adopted Budget 2026-2027 posted
+fl-300280,audit_online,fail,https://ionafiredistrict.com/about-us/board-of-commissioners/budget/,,2026-11-30,NH,Newest audit posted is FY 2024; no FY2025 audit
+fl-300280,minutes,pass,https://ionafiredistrict.com/wp-content/uploads/2026/11/20261118-BOFC-MINUTES.pdf,,2026-11-30,NH,"Minutes for Nov 18, 2026 posted"
+fl-300280,records_contact,pass,https://ionafiredistrict.com/public-records-request/,,2026-11-30,NH,Public records request page
+fl-302002,website,pass,https://www.OneLagoon.org,,2026-11-30,NH,IRL Council official site
+fl-302002,budget,fail,https://onelagoon.org/wp-content/uploads/2027-Final-Budget-signed.pdf,,2026-11-30,NH,FY2027 final budget PDF is a scan with no readable text (waiting on a person to look)
+fl-302002,audit_online,pass,https://onelagoon.org/wp-content/uploads/FS-2025-Audited-Financial-Statements-IRL-Council.pdf,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302002,minutes,pass,https://onelagoon.org/wp-content/uploads/2026-11-13-BOD-Agenda-Final.pdf,,2026-11-30,NH,"Agenda for Nov 13, 2026 posted"
+fl-302002,records_contact,fail,https://onelagoon.org/resources/contact/,,2026-11-30,NH,"No records request page, form or custodian; only staff emails"
+fl-301379,website,pass,https://www.islandsdoralnecdd.org,,2026-11-30,NH,Islands at Doral (NE) CDD official site
+fl-301379,budget,pass,https://islandsdoralnecdd.org/wp-content/uploads/2026/10/IAD-NE-Final-Budget-2026-2027.pdf,,2026-11-30,NH,Final Budget 2026-2027 posted
+fl-301379,audit_online,pass,https://islandsdoralnecdd.org/financial/,,2026-11-30,NH,"FY 2025, 2024 and 2023 final audit reports posted"
+fl-301379,minutes,pass,https://islandsdoralnecdd.org/wp-content/uploads/2026/10/IAD-NE-2026-09-01-Special-Board-Mtg.-PH-Book.pdf,,2026-11-30,NH,"Board meeting book for Sep 1, 2026 posted"
+fl-301379,records_contact,pass,https://islandsdoralnecdd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-301314,website,pass,https://www.islandsdoralswcdd.org,,2026-11-30,NH,Islands at Doral (SW) CDD official site
+fl-301314,budget,pass,https://islandsdoralswcdd.org/wp-content/uploads/2026/10/IAD-SW-Final-Budget-2026-2027.pdf,,2026-11-30,NH,Final Budget 2026-2027 posted
+fl-301314,audit_online,pass,https://islandsdoralswcdd.org/financial/,,2026-11-30,NH,"FY 2025, 2024 and 2023 final audit reports posted"
+fl-301314,minutes,pass,https://islandsdoralswcdd.org/wp-content/uploads/2026/11/IAD-SW-2026-11-11-Regular-Board-Mtg.-Book.pdf,,2026-11-30,NH,"Board meeting book for Nov 11, 2026 posted"
+fl-301314,records_contact,pass,https://islandsdoralswcdd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-301580,website,pass,https://www.doraltownhomecdd.com,,2026-11-30,NH,Islands at Doral Townhomes CDD official site
+fl-301580,budget,fail,https://www.doraltownhomecdd.com/_files/ugd/c75ea3_a423709ad8394d58b43ac4609863cb6e.pdf,,2026-11-30,NH,FY2027 budget posted is labeled Adopted Proposed with April 2026 figures; no final FY2027 found
+fl-301580,audit_online,fail,https://www.doraltownhomecdd.com/auditbudgets,,2026-11-30,NH,No audits posted; Audit link goes to Auditor General site only
+fl-301580,minutes,pass,https://www.doraltownhomecdd.com/_files/ugd/c75ea3_bc109b1b136c4a7b8c6a521765cd7942.pdf,,2026-11-30,NH,"Agenda for Aug 11, 2026 posted"
+fl-301580,records_contact,pass,https://www.doraltownhomecdd.com/contact-us,,2026-11-30,NH,Records Custodian named with phone and email on Contact page
+fl-301932,website,pass,https://isleofpalmsjax.com,,2026-11-30,NH,Isle of Palms Special District official site
+fl-301932,budget,fail,https://isleofpalmsjax.com/dredging-district-information/,,2026-11-30,NH,"FY 2026-2027 budget posted is labeled Proposed, not adopted"
+fl-301932,audit_online,fail,https://isleofpalmsjax.com/dredging-district-information/,,2026-11-30,NH,No audited financial statements posted for any year
+fl-301932,minutes,pass,https://isleofpalmsjax.com/isle-of-palms-dredging-tax-district-agendas/,,2026-11-30,NH,"Agendas for Sep 29, 2026 and Jan 13, 2027 meetings posted"
+fl-301932,records_contact,fail,https://isleofpalmsjax.com/contact/,,2026-11-30,NH,"Only board member emails and a mailing address; no records request page, form or custodian"
+fl-301692,website,pass,https://www.islesofbartramparkcdd.com,,2026-11-30,NH,Isles of Bartram Park CDD official site
+fl-301692,budget,pass,https://www.islesofbartramparkcdd.com/wp-content/uploads/2026/09/isles-of-bartram-park-fy27-adopted-budget-1.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301692,audit_online,pass,https://www.islesofbartramparkcdd.com/wp-content/uploads/2026/02/2025-final-report-isles-of-bartram-park-cdd.pdf,,2026-11-30,NH,"FY 2025, 2024 and 2023 audits posted (fy-2024-audit.pdf, fy-2023-audit.pdf)"
+fl-301692,minutes,pass,https://www.islesofbartramparkcdd.com/wp-content/uploads/2026/11/11.20.26-isles-of-bartram-park-agenda-package.pdf,,2026-11-30,NH,"Agenda package for Nov 20, 2026 meeting posted"
+fl-301692,records_contact,pass,https://www.islesofbartramparkcdd.com/#publicrecords,,2026-11-30,NH,Notice of Public Record Request names the records custodian with address and phone
+fl-300251,website,pass,https://www.jackson-hospital.com,,2026-11-30,NH,Jackson Hospital site run by the Hospital District (close call: hospital-branded site)
+fl-300251,budget,fail,https://www.jackson-hospital.com,,2026-11-30,NH,No district budget posted anywhere on site
+fl-300251,audit_online,fail,https://www.jackson-hospital.com,,2026-11-30,NH,No audited financial statements posted
+fl-300251,minutes,fail,https://www.jackson-hospital.com/calendar/,,2026-11-30,NH,No board agendas or minutes posted
+fl-300251,records_contact,fail,https://www.jackson-hospital.com/patients-visitors/patient-rights/medical-records/,,2026-11-30,NH,Only a patient medical records request page; no public records request info
+fl-300250,website,pass,https://www.jacksonswcd.com,,2026-11-30,NH,Jackson Soil and Water Conservation District official site
+fl-300250,budget,fail,https://www.jacksonswcd.com/financials,,2026-11-30,NH,Only FY 2025-2026 final budget (on county site) and FY 2023-2024 budget; no FY 2027 budget
+fl-300250,audit_online,fail,https://www.jacksonswcd.com/transparency.html,,2026-11-30,NH,Newest audit posted is FY 2022; no FY2025 audit
+fl-300250,minutes,pass,https://www.jacksonswcd.com/files/f34776119/JSWCD+Minutes+09-09-2026.pdf,,2026-11-30,NH,"Agenda and minutes for Sep 9, 2026 posted"
+fl-300250,records_contact,fail,https://www.jacksonswcd.com/contact-us,,2026-11-30,NH,Bare general email only; no records request page or custodian
