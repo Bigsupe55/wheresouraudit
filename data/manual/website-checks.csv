@@ -6336,7 +6336,6 @@ fl-301312,records_contact,pass,https://indigoeastcdd.com,,2026-11-30,NH,Names re
 fl-301918,website,pass,https://www.interlakencdd.com,,2026-11-30,NH,Interlaken CDD official site
 fl-301918,budget,pass,https://www.interlakencdd.com/_files/ugd/c75ea3_9967ea574a8b44f88d282d6e7b991813.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
 fl-301918,audit_online,fail,https://www.interlakencdd.com/auditbudgets,,2026-11-30,NH,No audits on district site; only a link to the Auditor General
-fl-301918,minutes,fail,https://www.interlakencdd.com/agendas,,2026-11-30,NH,"Newest agenda posted is June 26, 2026"
 fl-301918,records_contact,pass,https://www.interlakencdd.com/contact-us,,2026-11-30,NH,Records Custodian named with phone and email
 fl-300280,website,pass,https://ionafiredistrict.com,,2026-11-30,NH,Iona-McGregor Fire District official site
 fl-300280,budget,pass,https://ionafiredistrict.com/wp-content/uploads/2026/10/Published_FY-2027-Original-Adopted-Budget-rem.pdf,,2026-11-30,NH,Adopted Budget 2026-2027 posted
@@ -6383,3 +6382,94 @@ fl-300250,budget,fail,https://www.jacksonswcd.com/financials,,2026-11-30,NH,Only
 fl-300250,audit_online,fail,https://www.jacksonswcd.com/transparency.html,,2026-11-30,NH,Newest audit posted is FY 2022; no FY2025 audit
 fl-300250,minutes,pass,https://www.jacksonswcd.com/files/f34776119/JSWCD+Minutes+09-09-2026.pdf,,2026-11-30,NH,"Agenda and minutes for Sep 9, 2026 posted"
 fl-300250,records_contact,fail,https://www.jacksonswcd.com/contact-us,,2026-11-30,NH,Bare general email only; no records request page or custodian
+fl-301918,minutes,pass,https://www.interlakencdd.com/agendas,,2026-11-30,NH,"Agenda for June 26, 2026 posted"
+fl-301250,website,pass,https://flyjacksonville.com,,2026-11-30,NH,Jacksonville Aviation Authority official site
+fl-301250,budget,fail,https://flyjacksonville.com/PDFs/FY27JAABudget.pdf,,2026-11-30,NH,"FY 2026/27 budget posted is labeled ""Proposed Budget"""
+fl-301250,audit_online,pass,https://flyjacksonville.com/jaa/content.aspx?id=76,,2026-11-30,NH,"FY 2025, 2024 and 2023 ACFRs with audited statements posted"
+fl-301250,minutes,pass,https://flyjacksonville.com/jaa/content.aspx?id=73,,2026-11-30,NH,"Board minutes for Jul 16, 2026 posted"
+fl-301250,records_contact,pass,https://flyjacksonville.com/jaa/content.aspx?id=77,,2026-11-30,NH,Public Records page names JAA Records Custodian with labeled records email
+fl-301251,website,pass,https://www.jaxport.com,,2026-11-30,NH,JAXPORT official site
+fl-301251,budget,fail,https://www.jaxport.com/corporate/about-jaxport/financial-reports/,,2026-11-30,NH,Newest budget posted is FY 2024/2025; no FY 2027 budget
+fl-301251,audit_online,partial,https://www.jaxport.com/corporate/about-jaxport/financial-reports/,,2026-11-30,NH,FY 2025 and FY 2024 audited reports posted; no separate FY 2023 audit (only comparative figures)
+fl-301251,minutes,pass,https://www.jaxport.com/wp-content/uploads/gravity_forms/4-e3e3fcc1f67e66dffdc27b05f4b8b546/2026/02/2025.12.01.Board_.Minutes.pdf,,2026-11-30,NH,"Board agenda and minutes for Dec 1, 2025 posted"
+fl-301251,records_contact,pass,https://www.jaxport.com/corporate/public-records/,,2026-11-30,NH,Public Records page with phone and labeled records email for requests
+fl-300163,website,pass,https://www.jtafla.com,,2026-11-30,NH,JTA official site
+fl-300163,budget,fail,https://www.jtafla.com/about-us/transparency/financial/,,2026-11-30,NH,Newest budget posted is FY 2026; no FY 2027 budget document
+fl-300163,audit_online,pass,https://www.jtafla.com/about-us/transparency/financial/,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-300163,minutes,pass,https://www.jtafla.com/about-us/leadership/board-of-directors/jta-board-meetings/board-meeting-november-19-2026/,,2026-11-30,NH,"Agenda for Nov 19, 2026 board meeting posted"
+fl-300163,records_contact,pass,https://www.jtafla.com/about-us/transparency/public-records-requests/,,2026-11-30,NH,Public Records Requests page with request form and Public Records Custodian
+fl-300252,website,pass,https://jeffersonconservation.weebly.com,,2026-11-30,NH,Jefferson SWCD official site
+fl-300252,budget,fail,https://jeffersonconservation.weebly.com/financial-information.html,,2026-11-30,NH,No FY2027 budget posted; page shows only an old tentative and final amount with no year
+fl-300252,audit_online,fail,https://jeffersonconservation.weebly.com/financial-information.html,,2026-11-30,NH,No audits posted; page only links to DFS reports
+fl-300252,minutes,fail,https://jeffersonconservation.weebly.com/agenda-and-meeting-minutes.html,,2026-11-30,NH,Newest agenda and minutes posted are 2019
+fl-300252,records_contact,fail,https://jeffersonconservation.weebly.com/contact.html,,2026-11-30,NH,Only general contact form and phone; no records request info
+fl-301172,website,pass,https://journeysendcdd.org,,2026-11-30,NH,Journey's End CDD official site
+fl-301172,budget,pass,https://journeysendcdd.org/wp-content/uploads/2026/07/JE-Final-Budget-2026-2027.pdf,,2026-11-30,NH,Final Budget 2026-2027 posted
+fl-301172,audit_online,pass,https://journeysendcdd.org/wp-content/uploads/2026/06/2025-FINAL-REPORT-JOURNEYS-END-CDD.pdf,,2026-11-30,NH,"FY 2025, 2024 and 2023 final audit reports posted"
+fl-301172,minutes,pass,https://journeysendcdd.org/wp-content/uploads/2026/11/JE-2026-11-18-Regular-Board-Meeting-Book.pdf,,2026-11-30,NH,"Meeting book for Nov 18, 2026 posted"
+fl-301172,records_contact,pass,https://journeysendcdd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-300442,website,pass,https://www.jcpcdd.org,,2026-11-30,NH,Julington Creek Plantation CDD official site
+fl-300442,budget,pass,https://www.jcpcdd.org/Archive.aspx?AMID=37,,2026-11-30,NH,FY2027 Adopted Budget posted
+fl-300442,audit_online,fail,https://www.jcpcdd.org/Archive.aspx?AMID=36,,2026-11-30,NH,Newest audit posted is FY 2020; no FY2025 audit
+fl-300442,minutes,pass,https://www.jcpcdd.org/AgendaCenter,,2026-11-30,NH,"Agenda for Nov 17, 2026 meeting posted"
+fl-300442,records_contact,pass,https://www.jcpcdd.org/260/Public-Records-Request-Policy,,2026-11-30,NH,Public Records Request Policy page posted
+fl-302339,website,pass,https://junipercovecdd.net,,2026-11-30,NH,Juniper Cove CDD official site
+fl-302339,budget,pass,https://junipercovecdd.net/_assets/documents/fy-2027/2027-JCCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302339,audit_online,fail,https://junipercovecdd.net/documents,,2026-11-30,NH,No audits posted on documents page
+fl-302339,minutes,pass,https://junipercovecdd.net/_assets/documents/fy-2027/2026-11-03-JCCDD-agenda-lo.pdf,,2026-11-30,NH,"Landowners' meeting agenda for Nov 3, 2026 posted"
+fl-302339,records_contact,fail,https://junipercovecdd.net/contact,,2026-11-30,NH,Only general email and phone plus public records notice boilerplate; no request page or custodian
+fl-300388,website,pass,https://www.jupiterinletdistrict.org,,2026-11-30,NH,Jupiter Inlet District official site
+fl-300388,budget,fail,https://www.jupiterinletdistrict.org/files/3afb1245a/FY+2026-2027+DRAFT+BUDGET.pdf,,2026-11-30,NH,Only FY 2026-2027 DRAFT budget posted; final hearing packet is a scanned image (waiting on a person to look)
+fl-300388,audit_online,fail,https://www.jupiterinletdistrict.org/district-transparency,,2026-11-30,NH,No audited financial statements posted on district site; only Auditor General link
+fl-300388,minutes,pass,https://www.jupiterinletdistrict.org/files/39d752102/November+11%2C+2026++Agenda.pdf,,2026-11-30,NH,"Agenda for Nov 11, 2026 meeting posted"
+fl-300388,records_contact,fail,https://www.jupiterinletdistrict.org/contact-us,,2026-11-30,NH,"No records request page, form or custodian; contact page only has general notice"
+fl-300419,website,pass,https://www.jwbpinellas.org,,2026-11-30,NH,Juvenile Welfare Board official site
+fl-300419,budget,pass,https://www.jwbpinellas.org/about/budget/,,2026-11-30,NH,Site labels FY27 Final Budget (FY27 Budget Book) posted
+fl-300419,audit_online,partial,https://www.jwbpinellas.org/wp-content/uploads/2026/04/Juvenile-Welfare-Board-9-30-25-ACFR-FS.pdf,,2026-11-30,NH,FY 2025 audited statements posted; FY 2024 and 2023 only via Auditor General link
+fl-300419,minutes,pass,https://www.jwbpinellas.org/board/board-meetings/,,2026-11-30,NH,"Packet posted for Dec 1, 2026 special board meeting (also Nov 19, 2026 monthly meeting)"
+fl-300419,records_contact,pass,https://www.jwbpinellas.org/public-record-requests/,,2026-11-30,NH,"Public Record Requests page names a records custodian with address, phone and email"
+fl-301581,website,pass,https://www.kbarranchcdd.com,,2026-11-30,NH,K-Bar Ranch CDD official site
+fl-301581,budget,pass,https://www.kbarranchcdd.com/files/documents/Financial%20Documents/Budget%20Documents/K%20Bar%20Ranch%20FY%202027%20Adopted%20Budget.pdf,,2026-11-30,NH,FY 2027 Adopted Budget posted
+fl-301581,audit_online,pass,https://www.kbarranchcdd.com/files/documents/Financial%20Documents/Audits/FY%202025%20Audited%20Financial%20Statements.pdf,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-301581,minutes,pass,https://www.kbarranchcdd.com/files/documents/Board%20Documents/Agendas/2026-2027/2026-11-02%20K%20Bar%20Ranch%20Agenda.pdf,,2026-11-30,NH,"Agenda for Nov 2, 2026 meeting posted"
+fl-301581,records_contact,pass,https://www.kbarranchcdd.com/request-records,,2026-11-30,NH,Request Records page with public records request form and submission instructions
+fl-302101,website,pass,https://www.kbarranchiicdd.org,,2026-11-30,NH,K-Bar Ranch II CDD official site
+fl-302101,budget,fail,https://www.kbarranchiicdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY%2027%20K-Bar%20Ranch%20II%20Approved%20Proposed%20Budget%20(With%20Assessment%20Schedules)%205-13.pdf,,2026-11-30,NH,Only FY 2027 PROPOSED budget posted; no adopted FY27 budget
+fl-302101,audit_online,pass,https://www.kbarranchiicdd.org/files/documents/Financial%20Documents/Audits/FY%2025%20K%20Bar%20Ranch%20II.pdf,,2026-11-30,NH,"FY 2025, 2024 and 2023 audits posted (FY25 text unreadable, year taken from file name and June 2026 upload; close call)"
+fl-302101,minutes,pass,https://www.kbarranchiicdd.org/files/documents/Board%20Documents/Agendas/2026-2027/2026-11-18%20KBAR%20RANCH%20II%20CDD%20Meeting%20Agenda.pdf,,2026-11-30,NH,"Agenda for Nov 18, 2026 meeting posted"
+fl-302101,records_contact,fail,https://www.kbarranchiicdd.org/contacts,,2026-11-30,NH,Only generic public records email notice and management company address; no records request page or custodian
+fl-302376,website,pass,https://kellyparkcdd.net,,2026-11-30,NH,Kelly Park CDD official site
+fl-302376,budget,pass,https://kellyparkcdd.net/_assets/documents/fy-2027/2027-KPCDD-budget.pdf,,2026-11-30,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302376,audit_online,fail,https://kellyparkcdd.net/documents,,2026-11-30,NH,No audits posted on district site; only a link to the Auditor General
+fl-302376,minutes,pass,https://kellyparkcdd.net/_assets/documents/fy-2027/2026-11-13-KPCDD-agenda.pdf,,2026-11-30,NH,"Agenda for Nov 13, 2026 meeting posted"
+fl-302376,records_contact,fail,https://kellyparkcdd.net/faqs,,2026-11-30,NH,"FAQ only quotes public records law and email notice; no request page, custodian or instructions"
+fl-301252,website,pass,https://kendallbreezecdd.org,,2026-11-30,NH,Kendall Breeze CDD official site
+fl-301252,budget,pass,https://kendallbreezecdd.org/wp-content/uploads/2026/10/KB-Final-Budget-2026-2027.pdf,,2026-11-30,NH,Final Budget 2026-2027 posted
+fl-301252,audit_online,pass,https://kendallbreezecdd.org/financial/,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-301252,minutes,pass,https://kendallbreezecdd.org/wp-content/uploads/2026/10/KB-2026-10-22-Regular-Board-Mtg.-Book.pdf,,2026-11-30,NH,"Board meeting book for Oct 22, 2026 posted"
+fl-301252,records_contact,pass,https://kendallbreezecdd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-301381,website,pass,https://kendallbreezewestcdd.org,,2026-11-30,NH,Kendall Breeze West CDD official site
+fl-301381,budget,pass,https://kendallbreezewestcdd.org/wp-content/uploads/2026/06/KBW-Final-Budget-2026-2027.pdf,,2026-11-30,NH,Final Budget 2026-2027 posted
+fl-301381,audit_online,pass,https://kendallbreezewestcdd.org/financial/,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-301381,minutes,pass,https://kendallbreezewestcdd.org/wp-content/uploads/2026/10/KBW-2026-10-21-Regular-Board-Meeting-Book-2.pdf,,2026-11-30,NH,"Board meeting book for Oct 21, 2026 posted"
+fl-301381,records_contact,pass,https://kendallbreezewestcdd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-301475,website,pass,https://keylargofirerescue-fl.gov,,2026-11-30,NH,Key Largo Fire Rescue and EMS District official site
+fl-301475,budget,pass,https://keylargofirerescue-fl.gov/documents/Resolution 2026-0026 - Final Budget [Executed].PDF,,2026-11-30,NH,"FY26/27 Final Budget resolution posted (Sep 24, 2026)"
+fl-301475,audit_online,partial,https://keylargofirerescue-fl.gov/documents/2025-district-financial-audit.pdf,,2026-11-30,NH,FY 2025 and FY 2024 audits posted; no FY 2023 audit found
+fl-301475,minutes,pass,https://keylargofirerescue-fl.gov/meetings.html,,2026-11-30,NH,"Agendas for Nov 9 and Dec 7, 2026 meetings listed"
+fl-301475,records_contact,pass,https://keylargofirerescue-fl.gov/community/records-request.php,,2026-11-30,NH,Public records request form and tracking page
+fl-301315,website,pass,https://klwtd.com,,2026-11-30,NH,Key Largo Wastewater Treatment District official site
+fl-301315,budget,fail,https://klwtd.com/wp-content/uploads/2026/09/FY27-Proposed-Budget-for-9.1.26-ADA.pdf,,2026-11-30,NH,FY27 budget posted is labeled Proposed; newest adopted is FY26
+fl-301315,audit_online,pass,https://klwtd.com/annual-comprehensive-financial-reports/,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited reports posted"
+fl-301315,minutes,pass,https://klwtd.com/current-agenda/,,2026-11-30,NH,"Agenda for Nov 17, 2026 meeting posted"
+fl-301315,records_contact,fail,https://klwtd.com,,2026-11-30,NH,"No records request page, form or custodian; only generic public record email notice"
+fl-300144,website,pass,https://www.keymarcocdd.com,,2026-11-30,NH,Key Marco CDD official site
+fl-300144,budget,pass,https://www.keymarcocdd.com/pdfs/KMCDD%20Final%20Budget%20GF%20-%20FY%202026-27.pdf,,2026-11-30,NH,Adopted Budget for FY 2027 posted
+fl-300144,audit_online,pass,https://www.keymarcocdd.com/financials.php,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited reports posted"
+fl-300144,minutes,pass,https://www.keymarcocdd.com/agenda.php,,2026-11-30,NH,"Agenda packets for Oct 21, 2026 and Nov 18, 2026 posted"
+fl-300144,records_contact,pass,https://www.keymarcocdd.com/communities.php?cid=1,,2026-11-30,NH,"Page says additional public records available by contacting the District office, with named manager phone and email (close call)"
+fl-301382,website,pass,https://keyscovecdd.org,,2026-11-30,NH,Keys Cove CDD official site
+fl-301382,budget,pass,https://keyscovecdd.org/wp-content/uploads/2026/10/KC-Final-Budget-2026-2027.pdf,,2026-11-30,NH,Final Budget 2026-2027 posted
+fl-301382,audit_online,pass,https://keyscovecdd.org/financial/,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited reports posted"
+fl-301382,minutes,pass,https://keyscovecdd.org/documents/,,2026-11-30,NH,"Meeting documents for Sep 29, 2026 posted"
+fl-301382,records_contact,pass,https://keyscovecdd.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
