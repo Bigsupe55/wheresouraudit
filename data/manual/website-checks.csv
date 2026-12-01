@@ -7673,3 +7673,108 @@ fl-301634,budget,pass,https://portofinovistacdd.com/wp-content/uploads/2026/09/P
 fl-301634,audit_online,fail,https://portofinovistacdd.com/documents/,,2026-12-01,NH,Newest audit posted is FY 2024; no FY2025 audit
 fl-301634,minutes,pass,https://portofinovistacdd.com/wp-content/uploads/2026/10/PV_110426_Agenda.pdf,,2026-12-01,NH,"Agenda for Nov 4, 2026 posted"
 fl-301634,records_contact,pass,https://portofinovistacdd.com/documents/,,2026-12-01,NH,"Notice of Public Record Request names custodian with address, phone and email"
+fl-302118,website,pass,https://www.thepreserveatsouthbranchcdd.org,,2026-12-01,NH,The Preserve at South Branch CDD official site
+fl-302118,budget,pass,https://www.thepreserveatsouthbranchcdd.org/files/documents/Financial%20Documents/FY2027%20Adopted%20Budget%20PSB.pdf,,2026-12-01,NH,FY2027 Adopted Budget posted
+fl-302118,audit_online,fail,https://www.thepreserveatsouthbranchcdd.org/documents,,2026-12-01,NH,No audited financial statements posted on district site; page only links to Auditor General and DFS
+fl-302118,minutes,pass,https://www.thepreserveatsouthbranchcdd.org/meetings,,2026-12-01,NH,"Agenda packet for Dec 3, 2026 meeting and Nov 5, 2026 packet posted"
+fl-302118,records_contact,pass,https://www.thepreserveatsouthbranchcdd.org/contacts,,2026-12-01,NH,"Public records requests directed to District Management with phone, email and mailing address"
+fl-302313,website,pass,https://prestoncovecdd.com,,2026-12-01,NH,Preston Cove CDD official site
+fl-302313,budget,pass,https://prestoncovecdd.com/wp-content/uploads/2026/09/Adopted-Budget-FY27-PRC.pdf,,2026-12-01,NH,FY2027 Adopted Budget posted
+fl-302313,audit_online,pass,https://prestoncovecdd.com/wp-content/uploads/2026/03/2025-FINAL-REPORT-PRESTON-COVE-CDD.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302313,minutes,pass,https://prestoncovecdd.com/wp-content/uploads/2026/08/PCV_082726_v2.pdf,,2026-12-01,NH,"Agenda for Aug 27, 2026 meeting posted"
+fl-302313,records_contact,pass,https://prestoncovecdd.com/documents/,,2026-12-01,NH,"Notice of Public Record Request names the records custodian with address, phone and email"
+fl-301504,website,pass,https://principalonecdd.org,,2026-12-01,NH,Principal One CDD official site (loads in browser; node fetch fails)
+fl-301504,budget,pass,https://principalonecdd.org/wp-content/uploads/2026/07/PO-Final-Budget-2026-2027.pdf,,2026-12-01,NH,Final Budget 2026-2027 posted
+fl-301504,audit_online,pass,https://principalonecdd.org/wp-content/uploads/2026/05/2025-FINAL-REPORT-PRINCIPAL-ONE-CDD.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-301504,minutes,pass,https://principalonecdd.org/wp-content/uploads/2026/10/PO-2026-11-04-Regular-Board-Meeting-Book.pdf,,2026-12-01,NH,"Board meeting book for Nov 4, 2026 posted"
+fl-301504,records_contact,pass,https://principalonecdd.org/faqs/,,2026-12-01,NH,FAQ directs public records inquiries to the District Office with its address (close call); site also has a Request Information link
+fl-302366,website,pass,https://ptccdd.net,,2026-12-01,NH,PTC CDD official site
+fl-302366,budget,fail,https://ptccdd.net/_assets/documents/fy-2027/2027-PTCCDD-budget-proposed.pdf,,2026-12-01,NH,Only Proposed Budget for FY2027 posted; no adopted version
+fl-302366,audit_online,fail,https://ptccdd.net/documents,,2026-12-01,NH,No audited financial statements posted; only a link to Auditor General
+fl-302366,minutes,pass,https://ptccdd.net/_assets/documents/fy-2027/2026-11-03-PTCCDD-agenda-lo.pdf,,2026-12-01,NH,"Agenda for Nov 3, 2026 landowners meeting posted"
+fl-302366,records_contact,fail,https://ptccdd.net/contact,,2026-12-01,NH,Only general contact email and generic public records law text; no request page or custodian
+fl-300439,website,pass,https://putnamcountydevelopmentauthority.com,,2026-12-01,NH,Putnam County Development Authority official site
+fl-300439,budget,fail,https://putnamcountydevelopmentauthority.com/general-financial-info/,,2026-12-01,NH,No budget posted
+fl-300439,audit_online,fail,https://putnamcountydevelopmentauthority.com/general-financial-info/,,2026-12-01,NH,Newest audit posted is FY 2023; no FY2025 audit
+fl-300439,minutes,fail,https://putnamcountydevelopmentauthority.com,,2026-12-01,NH,No agendas or minutes posted
+fl-300439,records_contact,fail,https://putnamcountydevelopmentauthority.com/contact/,,2026-12-01,NH,Contact page has only a general email; no records request info
+fl-302123,website,pass,https://www.quailroostcdd.com,,2026-12-01,NH,Quail Roost CDD official site
+fl-302123,budget,pass,https://www.quailroostcdd.com/_files/ugd/f2bee9_5ddeb2ff659f40458f391fba3f4d0409.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-302123,audit_online,fail,https://www.quailroostcdd.com/auditbudgets,,2026-12-01,NH,Audit link goes only to Auditor General; no audits posted on district site
+fl-302123,minutes,pass,https://www.quailroostcdd.com/agendas,,2026-12-01,NH,"Agenda for Sep 11, 2026 posted"
+fl-302123,records_contact,fail,https://www.quailroostcdd.com/contact-us,,2026-12-01,NH,Only generic email-is-public-record notice and management office phone
+fl-301149,website,pass,https://www.quincycra.org,,2026-12-01,NH,"Quincy CRA own site (own domain, CRA content)"
+fl-301149,budget,fail,https://www.quincycra.org/audit-information/,,2026-12-01,NH,FY2027 budget and resolution PDFs are scans (waiting on a person to look)
+fl-301149,audit_online,fail,https://www.quincycra.org/audit-information/,,2026-12-01,NH,"Newest readable audit posted is FY 2023; FY 23-24, 24-25 and 25-26 files are scans (waiting on a person to look)"
+fl-301149,minutes,pass,https://www.quincycra.org/wp-content/uploads/2026/10/CRA-Regular-Board-Meeting-minutes-July-23-2026.docx,,2026-12-01,NH,"Minutes for Jul 23, 2026 posted"
+fl-301149,records_contact,fail,https://www.quincycra.org,,2026-12-01,NH,"No records request page, form or custodian found"
+fl-300182,website,pass,https://quincy-gadsdenairport.mydistrictwebsite.com,,2026-12-01,NH,Quincy-Gadsden Airport Authority official site (mydistrictwebsite host)
+fl-300182,budget,fail,https://quincy-gadsdenairport.mydistrictwebsite.com,,2026-12-01,NH,No budget posted
+fl-300182,audit_online,fail,https://quincy-gadsdenairport.mydistrictwebsite.com,,2026-12-01,NH,No audits posted; only FY 2023-24 annual report goals
+fl-300182,minutes,fail,https://quincy-gadsdenairport.mydistrictwebsite.com,,2026-12-01,NH,No agendas or minutes posted
+fl-300182,records_contact,fail,https://quincy-gadsdenairport.mydistrictwebsite.com,,2026-12-01,NH,Contact fields show N/A; no records info
+fl-302393,website,pass,https://radiancecdd.org,,2026-12-01,NH,Radiance CDD official site
+fl-302393,budget,pass,http://radiancecdd.org/wp-content/uploads/2026/08/rad_fy2027-adopted-budget.pdf,,2026-12-01,NH,FY 2027 Adopted Budget posted
+fl-302393,audit_online,fail,https://radiancecdd.org/documents,,2026-12-01,NH,No audits posted; page only links to state DFS and Auditor General sites
+fl-302393,minutes,pass,http://radiancecdd.org/wp-content/uploads/2026/08/rad_082126_agendapackage.pdf,,2026-12-01,NH,"Agenda package for Aug 21, 2026 posted (also Nov 2026 agenda file)"
+fl-302393,records_contact,pass,https://radiancecdd.org/documents,,2026-12-01,NH,Public Records Request contact with labeled records email and phone
+fl-302268,website,pass,https://RanchesAtLakeMcLeodCDD.net,,2026-12-01,NH,Ranches at Lake McLeod CDD official site
+fl-302268,budget,pass,https://ranchesatlakemcleodcdd.net/wp-content/uploads/2026/07/RLM-FY27-Adopted-Budget.pdf,,2026-12-01,NH,FY 2027 Adopted Budget posted
+fl-302268,audit_online,partial,https://ranchesatlakemcleodcdd.net/documents/,,2026-12-01,NH,FY 2025 and FY 2024 audits posted; no FY 2023 audit
+fl-302268,minutes,pass,https://ranchesatlakemcleodcdd.net/wp-content/uploads/2026/11/RLM_101326_min.docx.pdf,,2026-12-01,NH,"Minutes for Oct 13, 2026 posted (Nov 10, 2026 agenda listed)"
+fl-302268,records_contact,pass,https://ranchesatlakemcleodcdd.net/documents/,,2026-12-01,NH,Notice of public record request naming the records custodian
+fl-301723,website,pass,https://www.randalparkcdd.com,,2026-12-01,NH,Randal Park CDD official site
+fl-301723,budget,pass,https://randalparkcdd.com/wp-content/uploads/2026/08/rp-adopted-budget-fy27.pdf,,2026-12-01,NH,FY 2027 Adopted Budget posted
+fl-301723,audit_online,pass,https://randalparkcdd.com/cdd-audits/,,2026-12-01,NH,"FY 2025, 2024 and 2023 audit reports posted"
+fl-301723,minutes,pass,https://randalparkcdd.com/wp-content/uploads/2026/11/rp_112026_agenda.pdf,,2026-12-01,NH,"Agenda for Nov 20, 2026 posted"
+fl-301723,records_contact,pass,https://randalparkcdd.com/public-records/,,2026-12-01,NH,Public Records page directs requests to District Management office with address and phone
+fl-300368,website,pass,https://www.RangerDrainageDistrict.com,,2026-12-01,NH,Ranger Drainage District official site
+fl-300368,budget,pass,https://www.rangerdrainagedistrict.com/_files/ugd/f79a5a_03aeee473a0c4d279febee1221585692.pdf,,2026-12-01,NH,"Approved Budget FY 2026-2027 posted (close call, labeled approved)"
+fl-300368,audit_online,fail,https://www.rangerdrainagedistrict.com/news-events,,2026-12-01,NH,No audited financial statements posted for any year
+fl-300368,minutes,pass,https://www.rangerdrainagedistrict.com/_files/ugd/f79a5a_6809eaf6e3f34fb9a41bf1e92db08487.pdf,,2026-12-01,NH,"Minutes for Oct 7, 2026 posted"
+fl-300368,records_contact,pass,https://www.rangerdrainagedistrict.com,,2026-12-01,NH,"Records custodian contact info with address, phone, email on home page"
+fl-300377,website,pass,https://remingtoncdd.com,,2026-12-01,NH,Remington CDD official site
+fl-300377,budget,pass,https://remingtoncdd.com/wp-content/uploads/2026/11/rem-fy27-adopted-budget.xlsx-group.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-300377,audit_online,pass,https://remingtoncdd.com/financial-documents,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-300377,minutes,pass,https://remingtoncdd.com/wp-content/uploads/2026/11/rem_111726_agenda-3.pdf,,2026-12-01,NH,"Agenda for Nov 17, 2026 posted"
+fl-300377,records_contact,pass,https://remingtoncdd.com/contact,,2026-12-01,NH,"Named custodian of public records with address, phone and records email"
+fl-301507,website,pass,https://renaissancecommonscdd.org,,2026-12-01,NH,Renaissance Commons CDD official site
+fl-301507,budget,pass,https://renaissancecommonscdd.org/wp-content/uploads/2026/05/RNC-Final-Budget-2026-2027.pdf,,2026-12-01,NH,Final Budget 2026-2027 posted
+fl-301507,audit_online,pass,https://renaissancecommonscdd.org/financial/,,2026-12-01,NH,"FY 2025, 2024 and 2023 final audit reports posted"
+fl-301507,minutes,pass,https://renaissancecommonscdd.org/wp-content/uploads/2026/11/RNC-2026-11-18-Regular-Board-Mtg.-Book.1.pdf,,2026-12-01,NH,"Board meeting book for Nov 18, 2026 posted"
+fl-301507,records_contact,pass,https://renaissancecommonscdd.org/faqs/,,2026-12-01,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-301212,website,pass,https://www.renaissancecdd.org,,2026-12-01,NH,Renaissance CDD official site
+fl-301212,budget,pass,https://renaissancecdd.org/wp-content/uploads/2026/08/REN-Adopted-Budget-FY-2027.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-301212,audit_online,pass,https://renaissancecdd.org/wp-content/uploads/2026/06/REN-Audit-Report-FY-2025.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial reports posted"
+fl-301212,minutes,pass,https://renaissancecdd.org/meetings-agendas/meeting-agenda-november-9-2026/,,2026-12-01,NH,"Agenda for Nov 9, 2026 posted"
+fl-301212,records_contact,pass,https://renaissancecdd.org/,,2026-12-01,NH,District Records Requests section; requests handled by District Custodian of Records
+fl-302367,website,pass,https://reserveatvanoakscdd.net,,2026-12-01,NH,Reserve at Van Oaks CDD official site
+fl-302367,budget,pass,https://reserveatvanoakscdd.net/_assets/documents/fy-2027/2027-RAVOCDD-budget.pdf,,2026-12-01,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302367,audit_online,fail,https://reserveatvanoakscdd.net/documents,,2026-12-01,NH,"No audits posted on district site, only a link to the Auditor General; none found"
+fl-302367,minutes,pass,https://reserveatvanoakscdd.net/_assets/documents/fy-2027/2026-11-03-RAVOCDD-agenda-lo.pdf,,2026-12-01,NH,"Agenda for Nov 3, 2026 posted"
+fl-302367,records_contact,fail,https://reserveatvanoakscdd.net/contact,,2026-12-01,NH,Only generic public records notice and general email; no request page or custodian
+fl-300452,website,pass,https://www.reserve1cdd.com,,2026-12-01,NH,Reserve CDD official site
+fl-300452,budget,pass,https://www.reserve1cdd.com/_files/ugd/f2bee9_3767b5e6c2214b65a0124968a75c2c2c.pdf,,2026-12-01,NH,FY2027 Adopted Budget posted
+fl-300452,audit_online,fail,https://www.reserve1cdd.com/auditbudgets,,2026-12-01,NH,No audits posted on district site; only a link to the Auditor General
+fl-300452,minutes,pass,https://www.reserve1cdd.com/copy-of-agendas,,2026-12-01,NH,"Minutes for Oct 13, 2026 posted"
+fl-300452,records_contact,pass,https://www.reserve1cdd.com/contact-us,,2026-12-01,NH,"Named records custodian with address, phone and records email"
+fl-301270,website,pass,https://reunioneastcdd.com,,2026-12-01,NH,Reunion East CDD official site
+fl-301270,budget,pass,https://reunioneastcdd.com/wp-content/uploads/2026/08/re-fy27-adopted-budget.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-301270,audit_online,pass,https://reunioneastcdd.com/wp-content/uploads/2026/06/2025-final-report-reunion-east-cdd.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-301270,minutes,pass,https://reunioneastcdd.com,,2026-12-01,NH,"Minutes for Jul 9, 2026 and Nov 2026 agenda package posted"
+fl-301270,records_contact,pass,https://reunioneastcdd.com,,2026-12-01,NH,"Notice of public record request names the records custodian with address, phone and email"
+fl-301271,website,pass,https://reunionwestcdd.com,,2026-12-01,NH,Reunion West CDD official site
+fl-301271,budget,pass,https://reunionwestcdd.com/wp-content/uploads/2026/08/rw-fy27-adopted-budget.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-301271,audit_online,pass,https://reunionwestcdd.com/wp-content/uploads/2026/06/2025-final-report-reunion-west-cdd.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-301271,minutes,pass,https://reunionwestcdd.com,,2026-12-01,NH,"Minutes for Jul 9, 2026 posted"
+fl-301271,records_contact,pass,https://reunionwestcdd.com,,2026-12-01,NH,"Notice of public record request names the records custodian with address, phone and email"
+fl-302169,website,pass,https://rhodineroadnorthcdd.com,,2026-12-01,NH,Rhodine Road North CDD official site
+fl-302169,budget,pass,https://rhodineroadnorthcdd.com/wp-content/uploads/2026/07/rrn-fy27-adopted-budget.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-302169,audit_online,pass,https://rhodineroadnorthcdd.com/wp-content/uploads/2026/08/2025-final-report-rhodine-road-north-cdd.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302169,minutes,pass,https://rhodineroadnorthcdd.com/wp-content/uploads/2026/11/rrn_loe-and-bos_111226_agendapkg-1.pdf,,2026-12-01,NH,"Agenda package for Nov 12, 2026 meeting posted"
+fl-302169,records_contact,pass,https://rhodineroadnorthcdd.com,,2026-12-01,NH,"Notice of public record request names the records custodian with address, phone and email"
+fl-302320,website,pass,https://ridgeatapopkacdd.net,,2026-12-01,NH,Ridge at Apopka CDD official site
+fl-302320,budget,pass,https://ridgeatapopkacdd.net/wp-content/uploads/2026/10/RidgeAppokaBudget.pdf,,2026-12-01,NH,FY27 Adopted Budget posted on documents page
+fl-302320,audit_online,pass,https://ridgeatapopkacdd.net/wp-content/uploads/2026/03/2025-FINAL-REPORT-RIDGE-AT-APOPKA-CDD.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302320,minutes,pass,https://ridgeatapopkacdd.net/documents/,,2026-12-01,NH,"Minutes for Jul 28, 2026 and agenda for Nov 24, 2026 posted"
+fl-302320,records_contact,pass,https://ridgeatapopkacdd.net/documents/,,2026-12-01,NH,"Notice of public record request names the records custodian with address, phone and records email"
