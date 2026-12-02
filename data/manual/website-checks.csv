@@ -212,7 +212,7 @@ me-town-bristol,minutes,pass,https://www.bristolmaine.org/AgendaCenter/ViewFile/
 me-town-bristol,records_contact,fail,https://www.bristolmaine.org/252/Town-Clerk,,2026-11-26,NH,Town Clerk page covers vital records only; no FOAA contact
 me-town-brooklin,website,pass,https://www.brooklinmaine.com/,https://web.archive.org/web/20261129005414/https://www.brooklinmaine.com/,2026-11-26,NH,Town of Brooklin official site
 me-town-brooklin,budget,fail,https://www.brooklinmaine.com/,https://web.archive.org/web/20261129005414/https://www.brooklinmaine.com/,2026-11-26,NH,No budget on the site
-me-town-brooklin,audit_online,fail,https://www.brooklinmaine.com/directory/annual_town_reports.php,,2026-11-26,NH,2023-24 and 2024-25 town reports are scans that could not be read; no separate audit posted (waiting on a person to look)
+me-town-brooklin,audit_online,pass,https://www.brooklinmaine.com/directory/annual_town_reports.php,,2026-12-02,NH,"Town reports for 2024-25, 2023-24 and 2022-23 carry the audits for FY2025, FY2024 and FY2023 (scan read by a person)"
 me-town-brooklin,minutes,pass,https://www.brooklinmaine.com/directory/11-5-2026%20Minutes.pdf?t=202611190949460,,2026-11-26,NH,Minutes 11-5-2026
 me-town-brooklin,records_contact,fail,https://www.brooklinmaine.com/,https://web.archive.org/web/20261129005414/https://www.brooklinmaine.com/,2026-11-26,NH,No records or FOAA contact
 me-town-brooks,website,pass,https://www.brooksme.org/,https://web.archive.org/web/20261129005500/https://www.brooksme.org/,2026-11-26,NH,Town of Brooks official site
@@ -232,7 +232,7 @@ me-town-brownfield,minutes,pass,https://www.brownfieldmaine.gov/AgendaCenter/Vie
 me-town-brownfield,records_contact,fail,https://www.brownfieldmaine.gov/,https://web.archive.org/web/20261129010123/https://www.brownfieldmaine.gov/,2026-11-26,NH,No records or FOAA contact
 me-town-brownville,website,pass,http://www.brownville.org,https://web.archive.org/web/20261129010300/https://www.brownville.org/,2026-11-26,NH,Town of Brownville official site
 me-town-brownville,budget,fail,https://www.brownville.org/_files/ugd/a6f212_96a197ef79ba49708c3d3d4086e4c5b4.pdf,,2026-12-02,NH,Only budget link is January 2024 budget committee minutes; no FY2026-27 budget or results (scan read by a person)
-me-town-brownville,audit_online,fail,https://www.brownville.org/_files/ugd/78f5a4_8de388d824b649189aee2ec2a28602d4.pdf,,2026-11-26,NH,2023 to 2025 annual town reports are image scans that could not be read (waiting on a person to look)
+me-town-brownville,audit_online,fail,https://www.brownville.org/_files/ugd/78f5a4_8de388d824b649189aee2ec2a28602d4.pdf,,2026-12-02,NH,2025 annual report has no audit; FY2024 (latest due) audit not posted (scan read by a person)
 me-town-brownville,minutes,pass,https://www.brownville.org/select-board,https://web.archive.org/web/20261129010555/https://www.brownville.org/select-board,2026-11-26,NH,Select Board documents to 2-10-2026
 me-town-brownville,records_contact,fail,https://www.brownville.org/select-board,https://web.archive.org/web/20261129010555/https://www.brownville.org/select-board,2026-11-26,NH,"Says to send FOAA requests in writing to the town but names no officer, email or form"
 me-town-brunswick,website,pass,https://www.brunswickme.gov/,https://web.archive.org/web/20261129010728/https://www.brunswickme.gov/,2026-11-26,NH,Town of Brunswick official site
@@ -247,12 +247,12 @@ me-town-bucksport,minutes,pass,https://www.bucksportmaine.gov/Meetings/Town%20Co
 me-town-bucksport,records_contact,fail,https://www.bucksportmaine.gov/,,2026-11-26,NH,No records or FOAA contact
 me-town-burlington,website,pass,https://burlingtonme.com/,https://web.archive.org/web/20261129012034/https://burlingtonme.com/,2026-11-26,NH,Town of Burlington official site
 me-town-burlington,budget,fail,https://burlingtonme.com/download/416/2026-town-meeting/2425/burlington-march30-2026-final-annual-warrent-articles.docx,,2026-11-26,NH,2026 town meeting folder has the warrant and budget workbook prepared for the meeting; no results
-me-town-burlington,audit_online,fail,https://burlingtonme.com/download/416/2026-town-meeting/2442/townreport25-26.pdf,,2026-11-26,NH,2025-26 town report is an image scan that could not be read; no separate audit posted (waiting on a person to look)
+me-town-burlington,audit_online,partial,https://burlingtonme.com/download/416/2026-town-meeting/2442/townreport25-26.pdf,,2026-12-02,NH,"2025-26 town report carries the audit for the year ended Jan 31, 2026; the two years before it are not posted (scan read by a person)"
 me-town-burlington,minutes,fail,https://burlingtonme.com/documents/,,2026-11-26,NH,No agendas or minutes on the site
 me-town-burlington,records_contact,fail,https://burlingtonme.com/,https://web.archive.org/web/20261129012034/https://burlingtonme.com/,2026-11-26,NH,No records or FOAA contact
 me-town-burnham,website,pass,https://burnham-maine.us/,https://web.archive.org/web/20261129012217/https://burnham-maine.us/,2026-11-26,NH,Town of Burnham official site
 me-town-burnham,budget,fail,https://burnham-maine.us/,https://web.archive.org/web/20261129012217/https://burnham-maine.us/,2026-11-26,NH,No budget on the site
-me-town-burnham,audit_online,fail,https://img1.wsimg.com/blobby/go/a5fbdd84-2eca-4232-90f1-4d64925d1775/downloads/ed66bf79-600e-497d-8144-38a7e5ad204e/2025%20TOWN%20REPORT.pdf?ver=1780063874614,,2026-11-26,NH,2023 to 2025 annual reports are image scans that could not be read (waiting on a person to look)
+me-town-burnham,audit_online,partial,https://img1.wsimg.com/blobby/go/a5fbdd84-2eca-4232-90f1-4d64925d1775/downloads/ed66bf79-600e-497d-8144-38a7e5ad204e/2025%20TOWN%20REPORT.pdf?ver=1780063874614,,2026-12-02,NH,"2025 town report carries excerpts of the audit for the year ended Dec 31, 2025; FY2024 and FY2023 audits not confirmed on the site (scan read by a person)"
 me-town-burnham,minutes,pass,https://img1.wsimg.com/blobby/go/a5fbdd84-2eca-4232-90f1-4d64925d1775/downloads/94baf21b-6bd3-4085-bbc7-5eacbe6c90e8/MINUTES%20(3).pdf?ver=1780074778788,https://web.archive.org/web/20261129012308/https://img1.wsimg.com/blobby/go/a5fbdd84-2eca-4232-90f1-4d64925d1775/downloads/94baf21b-6bd3-4085-bbc7-5eacbe6c90e8/MINUTES%20(3).pdf?ver=1780074778788,2026-11-26,NH,"Selectmen minutes May 11, 2026"
 me-town-burnham,records_contact,fail,https://burnham-maine.us/,https://web.archive.org/web/20261129012217/https://burnham-maine.us/,2026-11-26,NH,No records or FOAA contact
 me-town-buxton,website,pass,http://www.buxton.me.us/,https://web.archive.org/web/20261129012603/https://www.buxton.me.us/,2026-11-26,NH,Town of Buxton official site
@@ -387,7 +387,7 @@ me-town-clinton,minutes,pass,https://www.clinton-me.us/vertical/sites/%7B8223271
 me-town-clinton,records_contact,fail,http://www.clinton-me.us,https://web.archive.org/web/20261130001203/https://www.clinton-me.us/,2026-11-26,NH,No records or FOAA contact
 me-town-columbia-falls,website,pass,https://columbiafallsmaine.org/,https://web.archive.org/web/20261130001303/https://columbiafallsmaine.org/,2026-11-26,NH,Town of Columbia Falls official site
 me-town-columbia-falls,budget,fail,https://columbiafallsmaine.org/town-meeting-1,,2026-11-26,NH,Only the 2026 warrant articles (proposal)
-me-town-columbia-falls,audit_online,fail,https://img1.wsimg.com/blobby/go/c2ec5918-6266-4033-b272-434a7a214384/downloads/1674b007-7cf5-4107-b7bd-672ce7269322/2025%20Town%20Report.pdf?ver=1795552362866,,2026-11-26,NH,2025 town report is an image scan that could not be read (waiting on a person to look)
+me-town-columbia-falls,audit_online,fail,https://img1.wsimg.com/blobby/go/c2ec5918-6266-4033-b272-434a7a214384/downloads/1674b007-7cf5-4107-b7bd-672ce7269322/2025%20Town%20Report.pdf?ver=1795552362866,,2026-12-02,NH,2025 town report figures are marked prepared prior to audit; no audit posted (scan read by a person)
 me-town-columbia-falls,minutes,fail,https://columbiafallsmaine.org/,https://web.archive.org/web/20261130001303/https://columbiafallsmaine.org/,2026-11-26,NH,No agendas or minutes on the site
 me-town-columbia-falls,records_contact,fail,https://columbiafallsmaine.org/,https://web.archive.org/web/20261130001303/https://columbiafallsmaine.org/,2026-11-26,NH,No records or FOAA contact
 me-town-cooper,website,pass,https://www.coopermaine.com/,https://web.archive.org/web/20261130001337/https://www.coopermaine.com/,2026-11-26,NH,Town of Cooper official site
@@ -432,7 +432,7 @@ me-town-cutler,minutes,fail,http://cutlermaine.net/,https://web.archive.org/web/
 me-town-cutler,records_contact,fail,http://cutlermaine.net/,https://web.archive.org/web/20261130002533/http://cutlermaine.net/,2026-11-26,NH,No records or FOAA contact
 me-plantation-dallas,website,pass,https://dallasplantation.com/,https://web.archive.org/web/20261130002642/https://dallasplantation.com/,2026-11-26,NH,Dallas Plantation official site
 me-plantation-dallas,budget,pass,https://dallasplantation.com/wp-content/uploads/2026/06/Annual-Town-Meeting-Minutes-FY-26.27.pdf,https://web.archive.org/web/20260722105048/https://dallasplantation.com/wp-content/uploads/2026/06/Annual-Town-Meeting-Minutes-FY-26.27.pdf,2026-11-26,NH,"Annual meeting minutes for FY 26/27 (June 12, 2026) record the motions on each article (scan, read from page images)"
-me-plantation-dallas,audit_online,fail,https://dallasplantation.com/wp-content/uploads/2026/06/24.25-Annual-Report.pdf,,2026-11-26,NH,2024-25 annual report is an image scan with no readable audit (waiting on a person to look)
+me-plantation-dallas,audit_online,fail,https://dallasplantation.com/wp-content/uploads/2026/06/24.25-Annual-Report.pdf,,2026-12-02,NH,2024-25 annual report says the audit was not complete at printing; no audit posted (scan read by a person)
 me-plantation-dallas,minutes,pass,https://dallasplantation.com/wp-content/uploads/2026/11/Minutes-11.10.2026.pdf,https://web.archive.org/web/20261130002803/https://dallasplantation.com/wp-content/uploads/2026/11/Minutes-11.10.2026.pdf,2026-11-26,NH,"Minutes November 10, 2026"
 me-plantation-dallas,records_contact,fail,https://dallasplantation.com/,https://web.archive.org/web/20261130002642/https://dallasplantation.com/,2026-11-26,NH,No records or FOAA contact
 me-town-dayton,website,pass,https://www.dayton-me.gov/,https://web.archive.org/web/20261130002923/https://www.dayton-me.gov/,2026-11-26,NH,Town of Dayton official site
@@ -467,7 +467,7 @@ me-town-dexter,minutes,fail,http://www.dextermaine.org/,https://web.archive.org/
 me-town-dexter,records_contact,fail,http://www.dextermaine.org/,https://web.archive.org/web/20261130004010/https://www.dextermaine.org/,2026-11-26,NH,No records or FOAA contact
 me-town-dixfield,website,pass,http://www.dixfield.org/,https://web.archive.org/web/20261130004050/https://www.dixfield.org/,2026-11-26,NH,Town of Dixfield official site
 me-town-dixfield,budget,fail,http://www.dixfield.org/,https://web.archive.org/web/20261130004050/https://www.dixfield.org/,2026-11-26,NH,No budget on the site
-me-town-dixfield,audit_online,fail,https://www.dixfield.org/Fiscal%20Year%202025%20Annual%20Report.pdf?t=202605260947550,,2026-11-26,NH,FY2025 annual report lists an auditors' report but no audited year is readable (waiting on a person to look)
+me-town-dixfield,audit_online,fail,https://www.dixfield.org/Fiscal%20Year%202025%20Annual%20Report.pdf?t=202605260947550,,2026-12-02,NH,FY2025 annual report says the audit is not yet complete and previous audits are available at the office; no audit posted (scan read by a person)
 me-town-dixfield,minutes,fail,https://www.dixfield.org/Planning%20Agenda%208.21.25.pdf?t=202508180927510,,2026-11-26,NH,"Newest agenda is August 21, 2025, more than 12 months old"
 me-town-dixfield,records_contact,fail,http://www.dixfield.org/,https://web.archive.org/web/20261130004050/https://www.dixfield.org/,2026-11-26,NH,No records or FOAA contact
 me-town-dixmont,website,pass,http://WWW.TOWNOFDIXMONT.ORG,https://web.archive.org/web/20261130004143/https://www.townofdixmont.org/,2026-11-26,NH,Town of Dixmont official site
@@ -502,7 +502,7 @@ me-city-eastport,minutes,pass,https://www.eastport-me.gov/AgendaCenter/ViewFile/
 me-city-eastport,records_contact,fail,http://www.eastport-me.gov,https://web.archive.org/web/20261130005032/https://www.eastport-me.gov/,2026-11-26,NH,No records or FOAA contact
 me-town-eddington,website,pass,https://www.eddingtonmaine.gov/,https://web.archive.org/web/20261130005144/https://www.eddingtonmaine.gov/,2026-11-26,NH,Town of Eddington official site
 me-town-eddington,budget,fail,https://drive.google.com/drive/folders/1DyL2y_dalK56y7v5lYcAeOAz5qhsE1r0?usp=drive_link,,2026-11-26,NH,"Newest town meeting results are June 17, 2025 (FY26); nothing for FY27"
-me-town-eddington,audit_online,fail,https://drive.google.com/drive/folders/1AuDhuGR2Mif-Gj8YORyKwhmgnNH0nh3F,,2026-11-26,NH,2024-25 and 2025-26 annual town reports are image scans that could not be read (waiting on a person to look)
+me-town-eddington,audit_online,fail,https://drive.google.com/drive/folders/1AuDhuGR2Mif-Gj8YORyKwhmgnNH0nh3F,,2026-12-02,NH,Newest audit posted is FY2024 (in the 2025-26 town report); FY2025 (latest due) missing (scan read by a person)
 me-town-eddington,minutes,pass,https://drive.google.com/drive/folders/1tHVbqZSLDiZ9iGSRC24aLsuaTkauOHPf,https://web.archive.org/web/20261130005223/https://drive.google.com/drive/folders/1tHVbqZSLDiZ9iGSRC24aLsuaTkauOHPf,2026-11-26,NH,"Select Board agenda and minutes December 16, 2025 (Drive folder linked from the town site)"
 me-town-eddington,records_contact,fail,https://www.eddingtonmaine.gov/,https://web.archive.org/web/20261130005144/https://www.eddingtonmaine.gov/,2026-11-26,NH,No records or FOAA contact
 me-town-edinburg,website,pass,https://www.edinburgmaine.org/,https://web.archive.org/web/20261130005305/https://www.edinburgmaine.org/,2026-11-26,NH,Town of Edinburg official site
@@ -527,7 +527,7 @@ me-town-embden,minutes,pass,https://embden.maine.gov/wp-content/uploads/2026/11/
 me-town-embden,records_contact,fail,https://embden.maine.gov/,https://web.archive.org/web/20261130010116/https://embden.maine.gov/,2026-11-26,NH,No records or FOAA contact
 me-town-enfield,website,pass,https://www.enfieldmaine.org/,https://web.archive.org/web/20261130010508/https://www.enfieldmaine.org/,2026-11-26,NH,Town of Enfield official site
 me-town-enfield,budget,fail,https://www.enfieldmaine.org/,https://web.archive.org/web/20261130010508/https://www.enfieldmaine.org/,2026-11-26,NH,No budget or town meeting results on the site
-me-town-enfield,audit_online,fail,https://www.enfieldmaine.org/Documents/Government/Town%20Report/Website%20Copy%20of%20Town%20Report.pdf?t=202606021158440,,2026-11-26,NH,Town report is mostly an image scan; no readable audit (waiting on a person to look)
+me-town-enfield,audit_online,partial,https://www.enfieldmaine.org/Documents/Government/Town%20Report/Website%20Copy%20of%20Town%20Report.pdf?t=202606021158440,,2026-12-02,NH,Town report carries the FY2025 audit; FY2024 and FY2023 audits not posted (scan read by a person)
 me-town-enfield,minutes,fail,https://www.enfieldmaine.org/,https://web.archive.org/web/20261130010508/https://www.enfieldmaine.org/,2026-11-26,NH,No agendas or minutes found on the site
 me-town-enfield,records_contact,pass,https://www.enfieldmaine.org/government/town_roster.php,https://web.archive.org/web/20261130010603/https://www.enfieldmaine.org/government/town_roster.php,2026-11-26,NH,Town Manager named as FOAA Officer with email
 me-town-etna,website,pass,https://www.townofetna.com/,https://web.archive.org/web/20261130010629/https://www.townofetna.com/,2026-11-26,NH,Town of Etna official site
@@ -577,12 +577,12 @@ me-town-fort-fairfield,minutes,pass,https://www.fortfairfield.org/wp-content/upl
 me-town-fort-fairfield,records_contact,pass,https://www.fortfairfield.org/town-services/town-office/staff/,https://web.archive.org/web/20261130015902/https://www.fortfairfield.org/town-services/town-office/staff/,2026-11-26,NH,Staff page names the Town Clerk as FOAA Official with email
 me-town-fort-kent,website,pass,http://www.fortkent.org/,https://web.archive.org/web/20261130015922/https://www.fortkent.org/,2026-11-26,NH,Town of Fort Kent official site
 me-town-fort-kent,budget,fail,http://www.fortkent.org/,https://web.archive.org/web/20261130015922/https://www.fortkent.org/,2026-11-26,NH,No budget on the site
-me-town-fort-kent,audit_online,fail,https://www.fortkent.org/_files/ugd/e92145_75eaee37e2bd446ebd2c764c7e184780.pdf,,2026-11-26,NH,Only annual report posted is an image scan of unknown year (waiting on a person to look)
+me-town-fort-kent,audit_online,fail,https://www.fortkent.org/_files/ugd/e92145_75eaee37e2bd446ebd2c764c7e184780.pdf,,2026-12-02,NH,Only annual report file is a single page with no audit (scan read by a person)
 me-town-fort-kent,minutes,fail,https://www.fortkent.org/,,2026-11-26,NH,"Newest agenda is June 12, 2023"
 me-town-fort-kent,records_contact,fail,http://www.fortkent.org/,https://web.archive.org/web/20261130015922/https://www.fortkent.org/,2026-11-26,NH,No records or FOAA contact
 me-town-frankfort,website,pass,https://frankfortme.com/,https://web.archive.org/web/20261130020303/https://frankfortme.com/,2026-11-26,NH,Town of Frankfort official site
 me-town-frankfort,budget,fail,https://frankfortme.com/,https://web.archive.org/web/20261130020303/https://frankfortme.com/,2026-11-26,NH,No budget or town meeting results found
-me-town-frankfort,audit_online,fail,https://frankfortme.com/app/uploads/2026/03/2025-Annual-Town-Report.pdf,,2026-11-26,NH,2022 to 2025 annual town reports are image scans that could not be read (waiting on a person to look)
+me-town-frankfort,audit_online,fail,https://frankfortme.com/app/uploads/2026/03/2025-Annual-Town-Report.pdf,,2026-12-02,NH,"2025 annual town report has no audit, only the auditor named in the town officers list (scan read by a person)"
 me-town-frankfort,minutes,pass,https://frankfortme.com/app/uploads/2026/11/selectmen-meeting-minutes-11-16-26.docx,https://web.archive.org/web/20261130020422/https://frankfortme.com/app/uploads/2026/11/selectmen-meeting-minutes-11-16-26.docx,2026-11-26,NH,Selectmen minutes 11-16-26
 me-town-frankfort,records_contact,fail,https://frankfortme.com/,https://web.archive.org/web/20261130020303/https://frankfortme.com/,2026-11-26,NH,No records or FOAA contact
 me-town-franklin,website,pass,https://www.franklinmaine.com/,https://web.archive.org/web/20261130020655/https://www.franklinmaine.com/,2026-11-26,NH,Town of Franklin official site
@@ -687,7 +687,7 @@ me-town-hampden,minutes,pass,https://www.hampdenmaine.gov/vertical/sites/%7B1FCA
 me-town-hampden,records_contact,fail,https://www.hampdenmaine.gov/,,2026-11-26,NH,No records or FOAA contact
 me-town-hancock,website,pass,http://www.hancockmaine.org,,2026-11-26,NH,Town of Hancock official site
 me-town-hancock,budget,pass,https://hancockmaine.org/wp-content/uploads/2026/06/20260604115305537.pdf,,2026-11-26,NH,"Town meeting minutes of 05/11/2026 record motions passed with amounts (scan, read from page images)"
-me-town-hancock,audit_online,fail,https://hancockmaine.org/wp-content/uploads/2026/05/20260527103919857.pdf,,2026-11-26,NH,2026 annual report is an image scan; no readable audit (waiting on a person to look)
+me-town-hancock,audit_online,fail,https://hancockmaine.org/wp-content/uploads/2026/05/20260527103919857.pdf,,2026-12-02,NH,2026 annual report has no town audit (scan read by a person)
 me-town-hancock,minutes,pass,https://hancockmaine.org/wp-content/uploads/2026/11/20261120102053599.pdf,,2026-11-26,NH,Minutes of 11/04/2026
 me-town-hancock,records_contact,fail,http://www.hancockmaine.org,,2026-11-26,NH,No records or FOAA contact
 me-county-hancock,website,pass,https://hancockcountymaine.gov/,,2026-11-26,NH,Hancock County official site
@@ -697,7 +697,7 @@ me-county-hancock,minutes,pass,https://hancockcountymaine.gov/hancock-county-com
 me-county-hancock,records_contact,pass,https://hancockcountymaine.gov/contact/freedom-of-access-act-requests/,,2026-11-26,NH,Freedom of Access Act Requests page with FOAA email
 me-town-hanover,website,pass,http://www.hanoverme.org,,2026-11-26,NH,Town of Hanover official site
 me-town-hanover,budget,fail,https://hanoverme.org/annual-meeting,,2026-11-26,NH,Annual Meeting page has town reports only; no 2026 results or adopted budget found
-me-town-hanover,audit_online,fail,https://hanoverme.org/annual-meeting,,2026-11-26,NH,Town reports 2023 to 2026 are image scans that could not be read (waiting on a person to look)
+me-town-hanover,audit_online,pass,https://hanoverme.org/annual-meeting,,2026-12-02,NH,"Town reports 2023 to 2026 carry the audits for June 30, 2023, 2024, 2025 and 2026 (scan read by a person)"
 me-town-hanover,minutes,pass,https://img1.wsimg.com/blobby/go/b77f19a7-7d83-4eb0-b750-e3f0caab6600/downloads/8e33a485-57f7-41a0-b090-7ee66a392226/Sept%2022%2C%202026%20minutes.pdf?ver=1792673407907,,2026-11-26,NH,"Selectboard minutes Sept 22, 2026"
 me-town-hanover,records_contact,fail,http://www.hanoverme.org,,2026-11-26,NH,No records or FOAA contact
 me-town-harpswell,website,pass,http://www.harpswell.maine.gov/,,2026-11-26,NH,Town of Harpswell official site
@@ -727,7 +727,7 @@ me-town-haynesville,minutes,pass,https://img1.wsimg.com/blobby/go/01267b6b-256b-
 me-town-haynesville,records_contact,fail,https://haynesvilleme.gov/,,2026-11-26,NH,No records or FOAA contact
 me-town-hebron,website,pass,https://hebronmaine.org/,,2026-11-26,NH,Town of Hebron official site
 me-town-hebron,budget,fail,https://hebronmaine.org/,,2026-11-26,NH,No budget or town meeting results found
-me-town-hebron,audit_online,fail,https://hebronmaine.org/wp-content/uploads/2025/03/Final-Year-Ending-2024-Town-Report.pdf,,2026-11-26,NH,Year-ending 2024 town report is an image scan that could not be read (waiting on a person to look)
+me-town-hebron,audit_online,pass,https://hebronmaine.org/wp-content/uploads/2025/03/Final-Year-Ending-2024-Town-Report.pdf,,2026-12-02,NH,"Town reports for 2024, 2023 and 2022 carry audited statements (draft excerpts) for those years (close call) (scan read by a person)"
 me-town-hebron,minutes,pass,https://hebronmaine.org/wp-content/uploads/2026/11/11-23-2026-agenda.pdf,,2026-11-26,NH,"Selectmen's agenda November 23, 2026"
 me-town-hebron,records_contact,fail,https://hebronmaine.org/,,2026-11-26,NH,No records or FOAA contact
 me-town-hermon,website,pass,https://www.hermonmaine.gov/,,2026-11-26,NH,Town of Hermon official site (listed hermon.net is the Hermon School Department; override added 2026-11-26)
@@ -797,7 +797,7 @@ me-town-jonesport,minutes,pass,https://www.townofjonesport.com/_cmsupl/min/oct-7
 me-town-jonesport,records_contact,pass,https://www.townofjonesport.com/office/,,2026-11-26,NH,Office staff page names the Local Public Access Officer
 me-town-kenduskeag,website,pass,https://kenduskeag.org/,,2026-11-26,NH,Town of Kenduskeag official site
 me-town-kenduskeag,budget,fail,https://kenduskeag.org/budget-advisory-committee/,,2026-11-26,NH,No budget or town meeting results; only a scanned town meeting changes notice
-me-town-kenduskeag,audit_online,fail,https://kenduskeag.org/wp-content/uploads/2025/03/Town-Report-2025.pdf,,2026-11-26,NH,2024-25 town report is an image scan (2023-24 report holds the FY2023 audit) (waiting on a person to look)
+me-town-kenduskeag,audit_online,partial,https://kenduskeag.org/wp-content/uploads/2025/03/Town-Report-2025.pdf,,2026-12-02,NH,"2024-25 town report carries the audit for Dec 31, 2024 and the 2023-24 report holds FY2023; the 2022-23 report is not posted (scan read by a person)"
 me-town-kenduskeag,minutes,fail,https://kenduskeag.org/,,2026-11-26,NH,No agendas or minutes on the site
 me-town-kenduskeag,records_contact,fail,https://kenduskeag.org/,,2026-11-26,NH,No records or FOAA contact
 me-town-kennebunk,website,pass,http://www.kennebunkmaine.us/,,2026-11-26,NH,Town of Kennebunk official site
@@ -1027,7 +1027,7 @@ me-town-montville,minutes,pass,https://www.montvillemaine.org/_files/ugd/3de6cf_
 me-town-montville,records_contact,fail,http://www.montvillemaine.org,,2026-11-26,NH,No records or FOAA contact
 me-town-morrill,website,pass,https://www.morrillme.org/,,2026-11-26,NH,Town of Morrill official site
 me-town-morrill,budget,fail,https://www.morrillme.org/,,2026-11-26,NH,No budget or town meeting results posted
-me-town-morrill,audit_online,fail,https://drive.google.com/file/d/1a2Q0r-tWBYmbSwTGWPSWGsNOdmX8moFY/view?usp=drive_link,,2026-11-26,NH,2024 town report is an image scan that could not be read (waiting on a person to look)
+me-town-morrill,audit_online,fail,https://drive.google.com/file/d/1a2Q0r-tWBYmbSwTGWPSWGsNOdmX8moFY/view?usp=drive_link,,2026-12-02,NH,Only the 2024 town report is posted and it has no audit (scan read by a person)
 me-town-morrill,minutes,pass,https://docs.google.com/folder/d/0B237QjVi2zcwSk9WaGZRODJWT2c,,2026-11-26,NH,Selectmen minutes folder to 2026-11-23
 me-town-morrill,records_contact,fail,https://www.morrillme.org/,,2026-11-26,NH,No records or FOAA contact
 me-town-moscow,website,pass,https://moscowmaine.org/,,2026-11-26,NH,Town of Moscow official site
@@ -1075,7 +1075,7 @@ me-town-newcastle,minutes,pass,https://drive.google.com/drive/folders/17xsASEnaH
 me-town-newcastle,records_contact,fail,http://www.newcastlemaine.us,,2026-11-26,NH,No records or FOAA contact
 me-town-newfield,website,pass,https://www.newfieldme.org/,,2026-11-26,NH,Town of Newfield official site
 me-town-newfield,budget,fail,https://www.newfieldme.org/departments/elections_-_town/annual_town_meeting_results.php,,2026-11-26,NH,March 2026 town meeting results are a scan that can't be read (waiting on a person to look)
-me-town-newfield,audit_online,fail,https://www.newfieldme.org/boards/selectmen_board/annual_town_report.php,,2026-11-26,NH,"Town reports (YE Jan 2026, 2025, 2024) are scans that can't be read (waiting on a person to look)"
+me-town-newfield,audit_online,fail,https://www.newfieldme.org/boards/selectmen_board/annual_town_report.php,,2026-12-02,NH,"Newest audit posted is for the year ended Jan 31, 2024 (in the YE Jan 2026 report); the Jan 31, 2025 audit (latest due) is missing (scan read by a person)"
 me-town-newfield,minutes,pass,https://www.newfieldme.org/boards/selectmen_board/select_board_meeting_minutes___agenda.php,,2026-11-26,NH,Select Board agenda 11-10-2026
 me-town-newfield,records_contact,fail,https://www.newfieldme.org/,,2026-11-26,NH,No records or FOAA contact
 me-town-newport,website,pass,https://newportme.org/,,2026-11-26,NH,Town of Newport official site
@@ -1084,7 +1084,7 @@ me-town-newport,minutes,pass,https://newportme.org/vertical/sites/%7B0B8C3247-C1
 me-town-newport,records_contact,fail,https://newportme.org/,,2026-11-26,NH,No records or FOAA contact
 me-town-newry,website,pass,http://www.newrymaine.org,,2026-11-26,NH,Town of Newry official site
 me-town-newry,budget,fail,https://newrymaine.org/2025-town-report/,,2026-11-26,NH,2025 town report is a faint scan that can't be read (waiting on a person to look)
-me-town-newry,audit_online,fail,https://newrymaine.org/2025-town-report/,,2026-11-26,NH,No audit posted except possibly in the 2025 town report scan (waiting on a person to look)
+me-town-newry,audit_online,partial,https://newrymaine.org/wp-content/uploads/2026/04/SKM_C450i26042708530.pdf,,2026-12-02,NH,2025 town report carries the FY2025 audit; FY2024 and FY2023 audits not posted (scan read by a person)
 me-town-newry,minutes,pass,https://newrymaine.org/?page_id=113,,2026-11-26,NH,Select Board agenda 12-1-2026; minutes 10-20-2026
 me-town-newry,records_contact,fail,https://newrymaine.org/contact/,,2026-11-26,NH,No records or FOAA contact
 me-town-newcastle,budget,fail,https://www.newcastlemaine.us/departments/finance/fiscal_budgets/fiscal_year_2027_budget.php,,2026-11-26,NH,FY27 page has only the Select Board (proposed) budget; FY26 adopted figures shown for comparison; no FY27 town meeting results
@@ -1177,7 +1177,7 @@ me-town-otisfield,minutes,pass,https://www.otisfieldme.gov/AgendaCenter/ViewFile
 me-town-otisfield,records_contact,fail,http://www.otisfieldme.gov,,2026-11-26,NH,No records or FOAA contact
 me-town-owls-head,website,pass,https://www.owlshead.maine.gov/,,2026-11-26,NH,Town of Owls Head official site
 me-town-owls-head,budget,fail,https://www.owlshead.maine.gov/2025%20Annual%20Town%20Warrant%20results.docx?t=202512081243390,,2026-11-26,NH,Newest results are the 2025 annual town meeting (FY26); no FY27 results
-me-town-owls-head,audit_online,partial,https://webgen1files1.revize.com/owlsheadme/Owls%20Head%20TR_2026_WEB.pdf,,2026-11-26,NH,"2026 town report holds an independent auditor's report (image, likely FY2025; waiting on a person to confirm the year); FY2024 not posted (2025 report says audit unfinished)"
+me-town-owls-head,audit_online,fail,https://webgen1files1.revize.com/owlsheadme/Owls%20Head%20TR_2026_WEB.pdf,,2026-12-02,NH,"2026 town report holds the auditor report for the year ended June 30, 2024; FY2025 (latest due) not posted (scan read by a person)"
 me-town-owls-head,minutes,pass,https://www.owlshead.maine.gov/11.16.26%20AGENDA.docx?t=202611161158580,,2026-11-26,NH,Select Board agenda 11-16-2026
 me-town-owls-head,records_contact,fail,https://www.owlshead.maine.gov/,,2026-11-26,NH,No records or FOAA contact
 me-town-oxford,website,pass,https://www.oxfordmaine.org/,,2026-11-26,NH,Town of Oxford official site
@@ -1272,12 +1272,12 @@ me-town-plymouth,minutes,fail,https://townofplymouthmaine.com/,,2026-11-28,NH,Si
 me-town-plymouth,records_contact,fail,https://townofplymouthmaine.com/,,2026-11-28,NH,Site content loads by script and could not be read (waiting on a person to look)
 me-town-porter,website,pass,http://www.portermaine.org,,2026-11-28,NH,Town of Porter official site
 me-town-porter,budget,pass,https://img1.wsimg.com/blobby/go/76dfee07-09ed-467c-bf00-6ae5199ed748/downloads/4621dcf8-13e6-4de2-b603-f0088bddb73a/March%2027%20%26%2028%2C%202026%20Town%20Meeting%20Minutes.pdf,,2026-12-02,NH,"March 27-28, 2026 town meeting results show amounts voted (scan read by a person)"
-me-town-porter,audit_online,pass,https://img1.wsimg.com/blobby/go/76dfee07-09ed-467c-bf00-6ae5199ed748/2025%20Town%20Report.pdf,,2026-11-28,NH,"Town reports (YE Jan 2026, 2024, 2023) each list a Short Audit section (image pages; year not confirmed, waiting on a person to look)"
+me-town-porter,audit_online,pass,https://img1.wsimg.com/blobby/go/76dfee07-09ed-467c-bf00-6ae5199ed748/2025%20Town%20Report.pdf,,2026-12-02,NH,"Town reports carry the audits for the years ended Jan 31, 2023, 2024, 2025 and 2026 (scan read by a person)"
 me-town-porter,minutes,pass,https://img1.wsimg.com/blobby/go/76dfee07-09ed-467c-bf00-6ae5199ed748/downloads/3ebeed47-50e7-4bd7-9f37-343c34be4327/(11-18-2026)%20BOS%20Mtg.%20Agenda.pdf,,2026-11-28,NH,Board of Selectmen agenda 11-18-2026; minutes 11-4-2026
 me-town-porter,records_contact,fail,http://www.portermaine.org,,2026-11-28,NH,No records or FOAA contact
 me-city-portland,website,pass,http://www.portlandmaine.gov,,2026-11-28,NH,City of Portland official site
 me-city-portland,budget,pass,https://www.portlandmaine.gov/194/Budget-Financial-Documents-Policies,,2026-11-28,NH,"FY27 Budget Book and Appropriation Resolve listed; budget approved June 1, 2026"
-me-city-portland,audit_online,fail,https://www.portlandmaine.gov/194/Budget-Financial-Documents-Policies,,2026-11-28,NH,Page links to ACFRs but loads by script; FY2025 report not confirmed (waiting on a person to look)
+me-city-portland,audit_online,pass,https://www.portlandmaine.gov/annual-comprehensive-financial-reports-acfr,,2026-12-02,NH,"Annual Comprehensive Financial Reports for FY2025, FY2024 and FY2023 posted"
 me-city-portland,minutes,pass,https://portlandmaine.gov/home?contentId=322925ed-7059-48fe-8d66-f5f0c162b778,,2026-11-28,NH,City Council meeting 11-16-2026 (recap and agenda posted)
 me-city-portland,records_contact,fail,https://www.portlandmaine.gov/city-clerk,,2026-11-28,NH,Clerk page loads by script; records contact not confirmed (waiting on a person to look)
 me-town-pownal,website,pass,http://www.pownalmaine.org,,2026-11-28,NH,Town of Pownal official site
@@ -1377,7 +1377,7 @@ me-town-searsmont,minutes,pass,https://searsmont.com/vertical/sites/%7B7328C2DC-
 me-town-searsmont,records_contact,fail,https://searsmont.com/,,2026-11-28,NH,Only a general town clerk email; no records or FOAA contact
 me-town-searsport,website,pass,https://searsport.maine.gov/,,2026-11-28,NH,Town of Searsport official site
 me-town-searsport,budget,pass,https://searsport.maine.gov/uploads/dm/8277/2026_Annual_Town_Meeting_Minutes.pdf,,2026-12-02,NH,March 2026 town meeting minutes show amounts voted (scan read by a person)
-me-town-searsport,audit_online,fail,https://searsport.maine.gov/uploads/dm/7553/2025_Town_Report_33.pdf,,2026-11-28,NH,2025 town report is a scan that cannot be read (waiting on a person to look); newest readable audit is in the 2023 report
+me-town-searsport,audit_online,fail,https://searsport.maine.gov/uploads/dm/7553/2025_Town_Report_33.pdf,,2026-12-02,NH,"2025 town report carries the audit for Dec 31, 2023; FY2024 (latest due) missing (scan read by a person)"
 me-town-searsport,minutes,pass,https://searsport.maine.gov/vertical/sites/%7B109E833E-7C03-47C1-9A66-DB12796F6D6C%7D/uploads/HPC_Minutes__April_16_2026.pdf,,2026-11-28,NH,"Historic Preservation Commission minutes April 16, 2026"
 me-town-searsport,records_contact,fail,https://searsport.maine.gov/contact-us,,2026-11-28,NH,No records or FOAA contact
 me-town-sebec,website,pass,https://townofsebec.com/,,2026-11-28,NH,Town of Sebec official site
@@ -1497,7 +1497,7 @@ me-town-steuben,minutes,pass,https://www.townofsteuben.com/meetings,,2026-11-28,
 me-town-steuben,records_contact,fail,https://www.townofsteuben.com/,,2026-11-28,NH,No records or FOAA contact
 me-town-stockton-springs,website,pass,https://www.stocktonsprings.org/,,2026-11-28,NH,Town of Stockton Springs official site
 me-town-stockton-springs,budget,fail,https://www.stocktonsprings.org/vertical/sites/%7B8949E95B-F68F-4A72-B7A8-584080603AC0%7D/uploads/2026_Annual_Town_Report_FY26-27.pdf,,2026-12-02,NH,2026 annual town report has no town meeting results with amounts (scan read by a person)
-me-town-stockton-springs,audit_online,fail,https://www.stocktonsprings.org/vertical/sites/%7B8949E95B-F68F-4A72-B7A8-584080603AC0%7D/uploads/2026_Annual_Town_Report_FY26-27.pdf,,2026-11-28,NH,FY2024 audit in the 2025 report; the 2026 report that would hold FY2025 is an unreadable scan (waiting on a person to look)
+me-town-stockton-springs,audit_online,partial,https://www.stocktonsprings.org/vertical/sites/%7B8949E95B-F68F-4A72-B7A8-584080603AC0%7D/uploads/2026_Annual_Town_Report_FY26-27.pdf,,2026-12-02,NH,2026 town report carries the FY2025 audit and the 2025 report holds FY2024; FY2023 not confirmed (scan read by a person)
 me-town-stockton-springs,minutes,pass,https://www.stocktonsprings.org/vertical/sites/%7B8949E95B-F68F-4A72-B7A8-584080603AC0%7D/uploads/Agenda_November_23_2026.doc,,2026-11-28,NH,"Select Board agenda November 23, 2026"
 me-town-stockton-springs,records_contact,fail,https://www.stocktonsprings.org/administration,,2026-11-28,NH,Vital records only; no records or FOAA contact
 me-town-stonington,website,pass,https://www.stoningtonmaine.org/,,2026-11-28,NH,Town of Stonington official site
@@ -1567,7 +1567,7 @@ me-town-trenton,minutes,pass,https://www.trentonme.com/wp-content/uploads/2026/1
 me-town-trenton,records_contact,fail,https://www.trentonme.com/town-office/,,2026-11-28,NH,No records or FOAA contact
 me-town-troy,website,pass,https://troyme.org/,,2026-11-28,NH,Town of Troy official site
 me-town-troy,budget,fail,https://troyme.org/vertical/sites/%7B0E98E514-339E-404E-8555-D67F1B0CD960%7D/uploads/doc00342420260310141610.pdf,,2026-12-02,NH,2026-2027 annual report holds the warrant for the 2026-2027 town meeting only; no results (scan read by a person)
-me-town-troy,audit_online,fail,https://troyme.org/reports,,2026-11-28,NH,Town reports are scans that cannot be read (waiting on a person to look)
+me-town-troy,audit_online,pass,https://troyme.org/reports,,2026-12-02,NH,"Town reports carry the audits for the years ended Jan 31, 2024, 2025 and 2026 (scan read by a person)"
 me-town-troy,minutes,pass,https://troyme.org/vertical/sites/%7B0E98E514-339E-404E-8555-D67F1B0CD960%7D/uploads/doc00916220261119142124.pdf,,2026-11-28,NH,Select Board agenda 11-18-2026
 me-town-troy,records_contact,fail,https://troyme.org/contact,,2026-11-28,NH,Contact form only; no records or FOAA contact
 me-town-turner,website,pass,https://www.turnermaine.com/,,2026-11-28,NH,Town of Turner official site
@@ -1672,7 +1672,7 @@ me-town-wellington,minutes,fail,https://www.townofwellington.org/agendas-minutes
 me-town-wellington,records_contact,fail,https://www.townofwellington.org/departments/clerk/,,2026-11-28,NH,Clerk page lists a general town email only; no records request contact or form
 me-town-wells,website,pass,https://www.wellstown.org/,,2026-11-28,NH,Town of Wells official site
 me-town-wells,budget,pass,https://www.wellstown.org/DocumentCenter/View/8370,,2026-12-02,NH,"June 9, 2026 town meeting results show FY2027 amounts voted (scan read by a person)"
-me-town-wells,audit_online,partial,https://www.wellstown.org/501/Annual-Town-Reports,,2026-11-28,NH,"2025 and 2024 annual town reports carry audited FY2025 and FY2024 statements (excerpts); 2023 report is a scan that can't be searched, so FY2023 is not confirmed (waiting on a person to look)"
+me-town-wells,audit_online,pass,https://www.wellstown.org/501/Annual-Town-Reports,,2026-12-02,NH,"Town reports for 2025, 2024 and 2023 carry audited statements for FY2025, FY2024 and FY2023 (scan read by a person)"
 me-town-wells,minutes,pass,http://wellstown.org/AgendaCenter/ViewFile/Agenda/_11242026-1758,,2026-11-28,NH,"Agenda Center, newest agenda 2026-11-24"
 me-town-wells,records_contact,fail,https://www.wellstown.org/FormCenter,,2026-11-28,NH,"No records request contact or form; forms cover code enforcement research, plans and complaints only"
 me-town-west-bath,website,pass,https://www.westbath.org/,,2026-11-28,NH,Town of West Bath official site
@@ -1687,7 +1687,7 @@ me-town-west-gardiner,minutes,pass,https://www.westgardinermaine.org/vertical/si
 me-town-west-gardiner,records_contact,fail,https://www.westgardinermaine.org/,,2026-11-28,NH,No records request contact or form found
 me-town-west-paris,website,pass,https://westparisme.com/,,2026-11-28,NH,Town of West Paris official site (TownCloud)
 me-town-west-paris,budget,fail,https://westparisme.com/uploads/2026-town-report.pdf,,2026-12-02,NH,"Annual town report is for the year ending Dec 31, 2025; no 2026 town meeting results (scan read by a person)"
-me-town-west-paris,audit_online,fail,https://westparisme.com/documents,,2026-11-28,NH,"Only the 2025 and 2026 town reports, both scans that can't be read; no audit found; FY2024 (latest due) not confirmed (waiting on a person to look)"
+me-town-west-paris,audit_online,fail,https://westparisme.com/documents,,2026-12-02,NH,2025 and 2026 town reports say the audit is available on request; no audit posted (scan read by a person)
 me-town-west-paris,minutes,fail,https://westparisme.com/news/upcoming-regularly-scheduled-meetings,,2026-11-28,NH,Only meeting date notices (Nov 2026) with no agenda items; no agendas or minutes posted
 me-town-west-paris,records_contact,fail,https://westparisme.com/,,2026-11-28,NH,Assistant clerk email shown as general contact only; no records request contact or form
 me-city-westbrook,website,pass,https://www.westbrookmaine.gov/,,2026-11-28,NH,City of Westbrook official site
@@ -1702,7 +1702,7 @@ me-town-westfield,minutes,pass,https://www.westfieldmaine.org/select-board-minut
 me-town-westfield,records_contact,fail,https://www.westfieldmaine.org/contact-us,,2026-11-28,NH,General info email and vital records forms only; no records request contact
 me-town-weston,website,pass,https://townofweston.net/,,2026-11-28,NH,Town of Weston official site
 me-town-weston,budget,fail,http://townofweston.net/wp-content/uploads/2026/05/20260529140149903.pdf,,2026-12-02,NH,"Town report for the year ending June 30, 2026 has no town meeting results with amounts (scan read by a person)"
-me-town-weston,audit_online,fail,https://townofweston.net/town-reports/,,2026-11-28,NH,FY2024 and FY2023 audits posted; FY2025 (latest due) not found as text; may be inside the May 2026 scanned report (waiting on a person to look)
+me-town-weston,audit_online,fail,https://townofweston.net/town-reports/,,2026-12-02,NH,FY2024 and FY2023 audits posted; the May 2026 town report has no FY2025 audit (scan read by a person)
 me-town-weston,minutes,fail,https://townofweston.net/,,2026-11-28,NH,No agendas or minutes posted
 me-town-weston,records_contact,fail,https://townofweston.net/contact/,,2026-11-28,NH,No records request contact or form found
 me-town-westport-island,website,pass,https://www.westportisland.gov/,,2026-11-28,NH,Town of Westport Island official site
@@ -1732,7 +1732,7 @@ me-town-wilton,minutes,pass,https://www.wiltonmaine.gov/wp-content/uploads/2026/
 me-town-wilton,records_contact,fail,https://www.wiltonmaine.gov/departments/town-office/clerk/,,2026-11-28,NH,No records request contact or form found
 me-town-windham,website,pass,https://www.windhammaine.us/,,2026-11-28,NH,Town of Windham official site
 me-town-windham,budget,pass,https://www.windhammaine.us/882/Adopted-2026-2027-Budget,,2026-11-28,NH,Adopted 2026-2027 Budget page with the council approved budget and FY2026-27 town warrant
-me-town-windham,audit_online,fail,https://www.windhammaine.us/Archive.aspx?ADID=287,,2026-11-28,NH,"FY2024, FY2023 and FY2022 audited annual reports posted; the 2025 annual report is a scan that can't be read, so FY2025 (latest due) is not confirmed (waiting on a person to look)"
+me-town-windham,audit_online,pass,https://www.windhammaine.us/Archive.aspx?ADID=287,,2026-12-02,NH,"2025 annual report carries the FY2025 audit; FY2024, FY2023 and FY2022 audited reports also posted (scan read by a person)"
 me-town-windham,minutes,pass,https://windhamweb.legistar.com/Calendar.aspx,,2026-11-28,NH,"Legistar calendar: planning board agenda 2026-11-23, town council agenda 2026-11-10"
 me-town-windham,records_contact,pass,https://www.windhammaine.us/FormCenter/Freedom-of-Access-Act-Requests-16/Freedom-of-Access-Act-Requests-100,,2026-11-28,NH,Freedom of Access Act request form
 me-town-windsor,website,pass,https://windsor.maine.gov/,,2026-11-28,NH,Town of Windsor official site
@@ -1762,7 +1762,7 @@ me-town-winthrop,minutes,pass,https://www.winthropmaine.gov/AgendaCenter/ViewFil
 me-town-winthrop,records_contact,pass,https://www.winthropmaine.gov/423/Public-Records,,2026-11-28,NH,Public Records page on FOAA requests
 me-town-wiscasset,website,pass,https://www.wiscasset.gov/,,2026-11-28,NH,Town of Wiscasset official site
 me-town-wiscasset,budget,fail,https://www.wiscasset.gov/DocumentCenter/View/1338/Proposed-FY27-budget-updated,,2026-11-28,NH,Proposed FY27 budget only; no June 2026 town meeting results or adopted budget posted
-me-town-wiscasset,audit_online,partial,https://www.wiscasset.gov/272/Annual-Town-Reports,,2026-11-28,NH,"2025 and 2024 town reports carry the FY2025 and FY2024 audits; the 2023 report lists an auditors' report but its year can't be read as text, so FY2023 is not confirmed (waiting on a person to look). Audit Report page requires a login"
+me-town-wiscasset,audit_online,pass,https://www.wiscasset.gov/272/Annual-Town-Reports,,2026-12-02,NH,"Town reports for 2025, 2024 and 2023 carry the FY2025, FY2024 and FY2023 audits (scan read by a person)"
 me-town-wiscasset,minutes,pass,https://www.wiscasset.gov/AgendaCenter/ViewFile/Agenda/_11192026-820,,2026-11-28,NH,"Agenda Center, newest agenda 2026-11-19"
 me-town-wiscasset,records_contact,fail,https://www.wiscasset.gov/192/Town-Clerk-Elections,,2026-11-28,NH,No records request contact or form found
 me-town-woodland,website,pass,https://woodlandto.com/,,2026-11-28,NH,Town of Woodland official site
@@ -1807,7 +1807,7 @@ me-town-damariscotta,minutes,pass,https://www.damariscotta.maine.gov/AgendaCente
 me-town-damariscotta,records_contact,pass,https://www.damariscotta.maine.gov/337/FOAA-Request,,2026-11-29,NH,Submit FOAA Request page
 me-town-east-millinocket,website,pass,https://www.eastmillinocket.org/,,2026-11-29,NH,Town of East Millinocket official site (listed eastmillionrocket.org is a misspelling that doesn't resolve; override added)
 me-town-east-millinocket,budget,fail,http://admin.phdcon.com/news/userfiles/140/file/119th%20Annual%20Town%20Report.pdf,,2026-12-02,NH,2026 annual town report has proposed budgets only; no results or adopted budget (scan read by a person)
-me-town-east-millinocket,audit_online,fail,https://www.eastmillinocket.org/PDF/town-reports/2025.pdf,,2026-11-29,NH,118th and 119th town reports are mostly scans; no audit found as text; FY2025 (latest due) not confirmed (waiting on a person to look)
+me-town-east-millinocket,audit_online,fail,https://www.eastmillinocket.org/PDF/town-reports/2025.pdf,,2026-12-02,NH,Newest audit is FY2024 (in the 2025 town report); FY2025 (latest due) not posted (scan read by a person)
 me-town-east-millinocket,minutes,pass,http://admin.phdcon.com/news/userfiles/140/file/Meeting%20Minutes%2002032026.pdf,,2026-11-29,NH,Select board minutes dated 2026-02-03
 me-town-east-millinocket,records_contact,fail,https://www.eastmillinocket.org/,,2026-11-29,NH,No records request contact or form found
 me-town-edgecomb,website,pass,https://www.edgecomb.org/,,2026-11-29,NH,"Town of Edgecomb official site (Munibit; override added, no site was listed)"
@@ -1857,7 +1857,7 @@ me-town-orrington,minutes,pass,https://orrington.org/vertical/sites/%7B66869F6F-
 me-town-orrington,records_contact,fail,https://orrington.org/index.asp?SEC=157AF8AA-912F-4F6D-B29F-86A9A660F3B3,,2026-11-29,NH,Certificates & Records page covers vital records only
 me-town-portage-lake,website,pass,https://townofportage.org/,,2026-11-29,NH,Town of Portage Lake official site (listed portagelakemaine.org no longer resolves; override added)
 me-town-portage-lake,budget,pass,https://townofportage.org/wp-content/uploads/2026/04/Annual-Town-Meeting-Minutes-2026.pdf,,2026-11-29,NH,2026 annual town meeting minutes with amounts appropriated by article
-me-town-portage-lake,audit_online,fail,https://townofportage.org/wp-content/uploads/2026/03/2025-Annual-Town-Report.pdf,,2026-11-29,NH,2025 town report and 2023 audit file are scans that can't be read; FY2024 (latest due) not confirmed (waiting on a person to look)
+me-town-portage-lake,audit_online,partial,https://townofportage.org/wp-content/uploads/2026/03/2025-Annual-Town-Report.pdf,,2026-12-02,NH,"2025 town report carries the audit for Dec 31, 2025 and a 2023 audit file is posted; FY2024 not confirmed (scan read by a person)"
 me-town-portage-lake,minutes,pass,https://townofportage.org/wp-content/uploads/2026/11/10-21-2026-SB-Minutes.pdf,,2026-11-29,NH,Select board minutes dated 2026-10-21
 me-town-portage-lake,records_contact,pass,https://townofportage.org/town-government/office-personnel/,,2026-11-29,NH,"Staff page names the Town Manager as FOAA Officer, with email"
 me-town-sangerville,website,pass,https://sangervilleme.com/,,2026-11-29,NH,Town of Sangerville official site (listed sangervillemaine.org no longer resolves; override added)
@@ -1977,7 +1977,7 @@ me-town-belgrade,minutes,pass,https://www.belgrademaine.gov/sites/g/files/vyhlif
 me-town-belgrade,records_contact,fail,https://www.belgrademaine.gov/,,2026-11-29,NH,No records request contact or form found
 me-town-bowdoinham,website,pass,https://www.bowdoinham.com/,,2026-11-29,NH,Town of Bowdoinham official site (behind a Cloudflare check; graded in the browser)
 me-town-bowdoinham,budget,fail,https://www.bowdoinham.com/sites/default/files/meeting/Town%20of%20Bowdoinham_20260526_154029.pdf,,2026-11-29,NH,FY26-27 municipal budget message (proposed) only; 2026 town meeting page has no results
-me-town-bowdoinham,audit_online,fail,https://www.bowdoinham.com/sites/default/files/town-document/2026%20Bowdoinham%20Annual%20Report.pdf,,2026-11-29,NH,Newest standalone audit posted is FY2019; annual reports 2024 to 2026 could not be opened by script to check for audits (waiting on a person to look)
+me-town-bowdoinham,audit_online,pass,https://www.bowdoinham.com/annual-reports,,2026-12-02,NH,"Audits for June 30, 2025, 2024 and 2023 posted on the Annual Reports page"
 me-town-bowdoinham,minutes,pass,https://www.bowdoinham.com/sites/default/files/meeting/03-25-2026_THC_Meeting-Minutes.pdf,,2026-11-29,NH,Town hall committee minutes dated 2026-03-25
 me-town-bowdoinham,records_contact,fail,https://www.bowdoinham.com/,,2026-11-29,NH,No records request contact or form found
 me-town-crystal,website,pass,https://www.islandfallsme.us/crystal-town-reports,,2026-11-29,NH,Town of Crystal pages on the Town of Island Falls site (listed crystalme.com is unrelated; override added)
@@ -2062,7 +2062,7 @@ me-town-amherst,minutes,fail,https://www.amherstme.com/general-5,,2026-11-29,NH,
 me-town-amherst,records_contact,fail,https://www.amherstme.com/town-of-amherst-foaa-policy,,2026-11-29,NH,"FOAA policy explains how requests are handled but names no officer, request email or form"
 me-town-newburgh,website,pass,https://www.townofnewburghmaine.com/,https://web.archive.org/web/20261201004338/https://www.townofnewburghmaine.com/,2026-11-29,NH,Town of Newburgh official site (listed newburghmaine.com redirects to a domain seller; override added)
 me-town-newburgh,budget,fail,https://www.townofnewburghmaine.com/_files/ugd/28245a_23886b7983924a4b8a55a77a018ccf00.pdf,,2026-12-02,NH,2026-2027 town report holds the warrant for the June 2026 meeting only; no results (scan read by a person)
-me-town-newburgh,audit_online,fail,https://www.townofnewburghmaine.com/town-reports,,2026-11-29,NH,Town reports are scans that can't be read; FY2025 (latest due) not confirmed (waiting on a person to look)
+me-town-newburgh,audit_online,pass,https://www.townofnewburghmaine.com/town-reports,,2026-12-02,NH,"Town reports 2024-25 to 2026-27 carry the audits for June 30, 2023, 2024 and 2025 (scan read by a person)"
 me-town-newburgh,minutes,pass,https://www.townofnewburghmaine.com/news/2026-select-board-meeting-minutes,https://web.archive.org/web/20261201004416/https://www.townofnewburghmaine.com/news/2026-select-board-meeting-minutes,2026-11-29,NH,2026 select board meeting minutes page
 me-town-newburgh,records_contact,fail,https://www.townofnewburghmaine.com/,https://web.archive.org/web/20261201004338/https://www.townofnewburghmaine.com/,2026-11-29,NH,No records request contact or form found
 me-town-stoneham,website,pass,https://stoneham-maine.com/default.html,https://web.archive.org/web/20261201004530/https://stoneham-maine.com/default.html,2026-11-29,NH,Town of Stoneham official site (listed stonehammaine.com is empty; override added)
@@ -2077,12 +2077,12 @@ me-town-strong,minutes,pass,https://strong-maine.com/wp-content/uploads/2026/11/
 me-town-strong,records_contact,fail,https://strong-maine.com/,https://web.archive.org/web/20261201004637/https://strong-maine.com/,2026-11-29,NH,No records request contact or form found
 me-town-great-pond,website,pass,https://townofgreatpond.wixsite.com/gpredesign,https://web.archive.org/web/20261201004745/https://townofgreatpond.wixsite.com/gpredesign,2026-11-29,NH,Town of Great Pond site (Wix; listed townofgreatpond.org no longer resolves; override added)
 me-town-great-pond,budget,fail,https://townofgreatpond.wixsite.com/gpredesign,https://web.archive.org/web/20261201004745/https://townofgreatpond.wixsite.com/gpredesign,2026-11-29,NH,No budget or town meeting documents posted
-me-town-great-pond,audit_online,fail,https://06d2f410-a101-41f3-b800-b17e94a892ce.filesusr.com/ugd/50253a_8da466d1085b4dc4ae9eb7510d8ab3c6.pdf,,2026-11-29,NH,Only the 2024-2025 town report is posted and it could not be read as text; no audit confirmed; FY2025 (latest due) not confirmed (waiting on a person to look)
+me-town-great-pond,audit_online,fail,https://06d2f410-a101-41f3-b800-b17e94a892ce.filesusr.com/ugd/50253a_8da466d1085b4dc4ae9eb7510d8ab3c6.pdf,,2026-12-02,NH,2024-2025 town report has no audit (scan read by a person)
 me-town-great-pond,minutes,fail,https://townofgreatpond.wixsite.com/gpredesign,https://web.archive.org/web/20261201004745/https://townofgreatpond.wixsite.com/gpredesign,2026-11-29,NH,No agendas or minutes posted
 me-town-great-pond,records_contact,fail,https://townofgreatpond.wixsite.com/gpredesign,https://web.archive.org/web/20261201004745/https://townofgreatpond.wixsite.com/gpredesign,2026-11-29,NH,No records request contact or form found
 me-town-orient,website,pass,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,Town of Orient information page on the Town of Weston site (listed orientmaine.org is empty; override added)
 me-town-orient,budget,fail,https://townofwestonnet.ipower.com/wp-content/uploads/2025/06/Orient-Town-Report-2025-pt1-.pdf,,2026-12-02,NH,"Newest town report is for the year ending June 30, 2025; no 2026 results (scan read by a person)"
-me-town-orient,audit_online,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No Orient audit found as text; 2025 town report is a scan; FY2025 (latest due) not confirmed (waiting on a person to look)
+me-town-orient,audit_online,fail,https://townofweston.net/orient-town-report-2025/,,2026-12-02,NH,2025 town report parts have no audit (scan read by a person)
 me-town-orient,minutes,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No agendas or minutes posted for Orient
 me-town-orient,records_contact,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No records request contact or form found
 me-town-isle-au-haut,website,pass,https://www.isleauhautmaine.us/,https://web.archive.org/web/20261201004924/https://www.isleauhautmaine.us/,2026-11-29,NH,"Town of Isle au Haut official site (override added, no site was listed)"
@@ -2742,7 +2742,7 @@ fl-200064,minutes,pass,https://clermontfl.portal.civicclerk.com/,,2026-11-29,NH,
 fl-200064,records_contact,pass,https://clermontfl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Public records request portal linked from the site
 fl-200065,website,pass,https://www.clewiston-fl.gov/,,2026-11-29,NH,City of Clewiston official site
 fl-200065,budget,pass,https://www.clewiston-fl.gov/DocumentCenter/View/2250/FY-2026-2027-Final-Budget,,2026-11-29,NH,FY 2026-2027 final budget posted
-fl-200065,audit_online,fail,https://www.clewiston-fl.gov/DocumentCenter/View/2163/2025-Annual-Financial-Report,,2026-11-29,NH,"2025 annual financial report is a scan (waiting on a person to look); city 2024 report missing, 2023 present"
+fl-200065,audit_online,partial,https://www.clewiston-fl.gov/DocumentCenter/View/2163/2025-Annual-Financial-Report,,2026-12-02,NH,"2025 annual financial report carries the FY2025 audit; city FY2024 report missing, FY2023 present (scan read by a person)"
 fl-200065,minutes,pass,https://clewistonfl.civicpluswebopen.com/meetings/recent,,2026-11-29,NH,"City Commission agenda and packet for Nov 16, 2026"
 fl-200065,records_contact,pass,https://www.clewiston-fl.gov/191/Public-Record-Requests,,2026-11-29,NH,Public record requests page
 fl-200067,website,pass,https://www.cocoafl.gov/,,2026-11-29,NH,City of Cocoa official site
@@ -3447,7 +3447,7 @@ fl-200219,minutes,pass,https://madeirabeach-fl.municodemeetings.com/,,2026-11-29
 fl-200219,records_contact,pass,https://madeirabeachfl.gov/public-records-requests/,,2026-11-29,NH,Public records requests page
 fl-200220,website,pass,http://www.cityofmadisonfl.com,,2026-11-29,NH,City of Madison official site
 fl-200220,budget,fail,https://cityofmadisonfl.com/wp-content/uploads/20250924060430392.pdf,,2026-11-29,NH,Newest final budget posted is FY 2025-2026; no FY27 budget found
-fl-200220,audit_online,fail,https://cityofmadisonfl.com/wp-content/uploads/FY-2425-audit-report.pdf,,2026-11-29,NH,FY 2024-25 audit posted as a scan (waiting on a person to look)
+fl-200220,audit_online,pass,https://cityofmadisonfl.com/city-clerk/,,2026-12-02,NH,"FY2025, FY2024 and FY2023 annual audit reports posted (scan read by a person)"
 fl-200220,minutes,pass,https://cityofmadisonfl.com/wp-content/uploads/082726-budget-workshop-minutes.docx,,2026-11-29,NH,"Budget workshop minutes for Aug 27, 2026 posted"
 fl-200220,records_contact,fail,https://cityofmadisonfl.com/,,2026-11-29,NH,"No records officer, records email or request form found"
 fl-100040,website,pass,http://www.madisoncountyfl.com/,,2026-11-29,NH,Madison County official site
@@ -3672,7 +3672,7 @@ fl-200265,minutes,pass,https://cityofnorthport.legistar.com/Calendar.aspx,,2026-
 fl-200265,records_contact,pass,https://www.northportfl.gov/City-Government/City-Resources/Public-Records-and-Documents,,2026-11-29,NH,Submit a public records request page
 fl-200266,website,pass,http://www.townofnorthredingtonbeach.com,,2026-11-29,NH,Town of North Redington Beach official site
 fl-200266,budget,fail,https://www.townofnorthredingtonbeach.com/wp-content/uploads/2026/08/Budget-Worksheets-2026-2027-for-website.pdf,,2026-11-29,NH,FY 2026-2027 posted only as tentative budget worksheets
-fl-200266,audit_online,fail,https://www.townofnorthredingtonbeach.com/wp-content/uploads/2026/09/2024-2025-Financial-Statements.pdf,,2026-11-29,NH,FY 2024-2025 financial statements posted as a scan (waiting on a person to look)
+fl-200266,audit_online,partial,https://www.townofnorthredingtonbeach.com/wp-content/uploads/2026/09/2024-2025-Financial-Statements.pdf,,2026-12-02,NH,FY 2024-2025 audited financial statements posted; FY2024 and FY2023 not found (scan read by a person)
 fl-200266,minutes,pass,https://www.townofnorthredingtonbeach.com/wp-content/uploads/2026/10/11-12-26.pdf,,2026-11-29,NH,"Commission meeting agenda for Nov 12, 2026 posted"
 fl-200266,records_contact,fail,http://www.townofnorthredingtonbeach.com,,2026-11-29,NH,"No records officer, records email or request form found"
 fl-200267,website,pass,https://www.oakhillfl.gov/,,2026-11-29,NH,City of Oak Hill official site
@@ -4232,7 +4232,7 @@ fl-200388,minutes,pass,https://cityofwewahitchka.com/pdf/agendas/11.19.26-agenda
 fl-200388,records_contact,pass,http://www.cityofwewahitchka.com/,,2026-11-29,NH,Home page names the City Clerk as records custodian for public records requests
 fl-200389,website,pass,http://WWW.WHITESPRINGS.ORG,,2026-11-29,NH,Town of White Springs official site
 fl-200389,budget,fail,https://whitesprings.org/finance/page/2024-2025-tenative-budgets,,2026-11-29,NH,Newest budget posted is the 2024-2025 tentative budget
-fl-200389,audit_online,fail,https://www.whitesprings.org/community/page/town-white-springs-2025-audit,,2026-11-29,NH,2025 audit files are scans (waiting on a person to look); no separate FY2024 audit found; 2023 report posted
+fl-200389,audit_online,partial,https://www.whitesprings.org/community/page/town-white-springs-2024-2025-audit,,2026-12-02,NH,FY2025 audit posted in two files; no FY2024 audit; FY2023 report posted (scan read by a person)
 fl-200389,minutes,pass,https://whitesprings.org/sites/default/files/fileattachments/town_council/meeting/2707/tows_agenda_9.8.2026_.pdf,,2026-11-29,NH,"Town Council agenda for Sep 8, 2026 posted"
 fl-200389,records_contact,pass,https://www.whitesprings.org/contact,,2026-11-29,NH,Records Request (119) link opens the contact form for public records requests
 fl-200390,website,pass,https://www.wildwood-fl.gov/,,2026-11-29,NH,City of Wildwood official site
@@ -7705,7 +7705,7 @@ fl-302123,minutes,pass,https://www.quailroostcdd.com/agendas,,2026-12-01,NH,"Age
 fl-302123,records_contact,fail,https://www.quailroostcdd.com/contact-us,,2026-12-01,NH,Only generic email-is-public-record notice and management office phone
 fl-301149,website,pass,https://www.quincycra.org,,2026-12-01,NH,"Quincy CRA own site (own domain, CRA content)"
 fl-301149,budget,pass,https://www.quincycra.org/wp-content/uploads/2026/10/26-Sept-29-CRA-FY27-Budget-Resolution-2.pdf,,2026-12-02,NH,Budget Resolution 2026-01 adopting the FY 2026-2027 budget (scan read by a person)
-fl-301149,audit_online,fail,https://www.quincycra.org/audit-information/,,2026-12-01,NH,"Newest readable audit posted is FY 2023; FY 23-24, 24-25 and 25-26 files are scans (waiting on a person to look)"
+fl-301149,audit_online,fail,https://www.quincycra.org/audit-information/,,2026-12-02,NH,"Newest audit posted is FY 2023; the FY 23-24, 24-25 and 25-26 files are city budget ordinances, not audits (scan read by a person)"
 fl-301149,minutes,pass,https://www.quincycra.org/wp-content/uploads/2026/10/CRA-Regular-Board-Meeting-minutes-July-23-2026.docx,,2026-12-01,NH,"Minutes for Jul 23, 2026 posted"
 fl-301149,records_contact,fail,https://www.quincycra.org,,2026-12-01,NH,"No records request page, form or custodian found"
 fl-300182,website,pass,https://quincy-gadsdenairport.mydistrictwebsite.com,,2026-12-01,NH,Quincy-Gadsden Airport Authority official site (mydistrictwebsite host)
