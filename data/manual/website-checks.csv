@@ -231,7 +231,7 @@ me-town-brownfield,audit_online,fail,https://www.brownfieldmaine.gov/1202/Brownf
 me-town-brownfield,minutes,pass,https://www.brownfieldmaine.gov/AgendaCenter/ViewFile/Agenda/_11172026-153,https://web.archive.org/web/20261129010243/https://www.brownfieldmaine.gov/AgendaCenter/ViewFile/Agenda/_11172026-153,2026-11-26,NH,Select Board agenda 11/17/2026
 me-town-brownfield,records_contact,fail,https://www.brownfieldmaine.gov/,https://web.archive.org/web/20261129010123/https://www.brownfieldmaine.gov/,2026-11-26,NH,No records or FOAA contact
 me-town-brownville,website,pass,http://www.brownville.org,https://web.archive.org/web/20261129010300/https://www.brownville.org/,2026-11-26,NH,Town of Brownville official site
-me-town-brownville,budget,fail,https://www.brownville.org/_files/ugd/a6f212_96a197ef79ba49708c3d3d4086e4c5b4.pdf,,2026-11-26,NH,Only budget link is an image scan of unknown year (waiting on a person to look)
+me-town-brownville,budget,fail,https://www.brownville.org/_files/ugd/a6f212_96a197ef79ba49708c3d3d4086e4c5b4.pdf,,2026-12-02,NH,Only budget link is January 2024 budget committee minutes; no FY2026-27 budget or results (scan read by a person)
 me-town-brownville,audit_online,fail,https://www.brownville.org/_files/ugd/78f5a4_8de388d824b649189aee2ec2a28602d4.pdf,,2026-11-26,NH,2023 to 2025 annual town reports are image scans that could not be read (waiting on a person to look)
 me-town-brownville,minutes,pass,https://www.brownville.org/select-board,https://web.archive.org/web/20261129010555/https://www.brownville.org/select-board,2026-11-26,NH,Select Board documents to 2-10-2026
 me-town-brownville,records_contact,fail,https://www.brownville.org/select-board,https://web.archive.org/web/20261129010555/https://www.brownville.org/select-board,2026-11-26,NH,"Says to send FOAA requests in writing to the town but names no officer, email or form"
@@ -491,7 +491,7 @@ me-town-eagle-lake,audit_online,fail,https://storage.googleapis.com/juniper-medi
 me-town-eagle-lake,minutes,fail,https://www.townofeaglelake.org/agendas-minutes,,2026-11-26,NH,Agendas and Minutes page loads by script and could not be checked (waiting on a person to look)
 me-town-eagle-lake,records_contact,fail,https://www.townofeaglelake.org/,https://web.archive.org/web/20261130004703/https://www.townofeaglelake.org/,2026-11-26,NH,No records or FOAA contact
 me-town-eastbrook,website,pass,https://www.eastbrookme.com/,https://web.archive.org/web/20261130004742/https://www.eastbrookme.com/,2026-11-26,NH,Town of Eastbrook official site
-me-town-eastbrook,budget,fail,https://www.eastbrookme.com/wp-content/uploads/2026/07/Xerox-Scan_07292026111907.pdf,https://web.archive.org/web/20261130004800/https://www.eastbrookme.com/wp-content/uploads/2026/07/Xerox-Scan_07292026111907.pdf,2026-11-26,NH,"July 27, 2026 town meeting document is an image scan that could not be read (waiting on a person to look)"
+me-town-eastbrook,budget,fail,https://www.eastbrookme.com/wp-content/uploads/2026/07/Xerox-Scan_07292026111907.pdf,https://web.archive.org/web/20261130004800/https://www.eastbrookme.com/wp-content/uploads/2026/07/Xerox-Scan_07292026111907.pdf,2026-12-02,NH,July 2026 file is the town meeting warrant with asking and recommended amounts; no results (scan read by a person)
 me-town-eastbrook,audit_online,fail,https://www.eastbrookme.com/,https://web.archive.org/web/20261130004742/https://www.eastbrookme.com/,2026-11-26,NH,No audit or town report on the site
 me-town-eastbrook,minutes,pass,https://www.eastbrookme.com/wp-content/uploads/2026/07/Xerox-Scan_07292026111907.pdf,https://web.archive.org/web/20261130004800/https://www.eastbrookme.com/wp-content/uploads/2026/07/Xerox-Scan_07292026111907.pdf,2026-11-26,NH,"Town meeting July 27, 2026 document (warrant or minutes)"
 me-town-eastbrook,records_contact,fail,https://www.eastbrookme.com/,https://web.archive.org/web/20261130004742/https://www.eastbrookme.com/,2026-11-26,NH,No records or FOAA contact
@@ -711,12 +711,12 @@ me-town-harrington,audit_online,fail,https://www.harringtonmaine.com/_files/ugd/
 me-town-harrington,minutes,fail,https://www.harringtonmaine.com/,,2026-11-26,NH,No agendas or minutes on the site
 me-town-harrington,records_contact,fail,https://www.harringtonmaine.com/,,2026-11-26,NH,No records or FOAA contact
 me-town-harrison,website,pass,https://www.harrisonmaine.org/,,2026-11-26,NH,Town of Harrison official site
-me-town-harrison,budget,fail,https://www.harrisonmaine.org/vertical/sites/%7B32DD80B8-6129-40D9-B7AC-35A636B33571%7D/uploads/Town_Meeting_Minutes_6.10.2026(1).pdf,,2026-11-26,NH,"June 10, 2026 town meeting minutes are an image scan that could not be read; FY27 budget posted is the April draft (waiting on a person to look)"
+me-town-harrison,budget,pass,https://www.harrisonmaine.org/vertical/sites/%7B32DD80B8-6129-40D9-B7AC-35A636B33571%7D/uploads/Town_Meeting_Minutes_6.10.2026(1).pdf,,2026-12-02,NH,"June 9-10, 2026 town meeting minutes show amounts voted (scan read by a person)"
 me-town-harrison,audit_online,fail,https://www.harrisonmaine.org/index.asp?SEC=57124FE2-54DD-48FA-AF9F-E3BDA0FCBD2E,,2026-11-26,NH,Newest audited statements are FY2023; no FY2025
 me-town-harrison,minutes,pass,https://www.harrisonmaine.org/vertical/sites/%7B32DD80B8-6129-40D9-B7AC-35A636B33571%7D/uploads/Town_Meeting_Minutes_6.10.2026(1).pdf,,2026-11-26,NH,"Town meeting minutes June 10, 2026"
 me-town-harrison,records_contact,fail,https://www.harrisonmaine.org/,,2026-11-26,NH,No records or FOAA contact
 me-town-hartford,website,pass,https://www.townofhartfordmaine.com/,,2026-11-26,NH,Town of Hartford official site
-me-town-hartford,budget,fail,https://www.townofhartfordmaine.com/uploads/town_meeting_minutes_6.13.2026.pdf,,2026-11-26,NH,"June 13, 2026 town meeting minutes are a faint image scan that could not be read (waiting on a person to look)"
+me-town-hartford,budget,pass,https://www.townofhartfordmaine.com/uploads/town_meeting_minutes_6.13.2026.pdf,,2026-12-02,NH,June 2026 town meeting minutes for FY July 2026 to June 2027 show amounts voted (scan read by a person)
 me-town-hartford,audit_online,partial,https://www.townofhartfordmaine.com/uploads/2025_town_of_hartford_maine_audit_reportpdf.pdf,,2026-11-26,NH,FY2025 audit posted; FY2024 and FY2023 are missing from the site
 me-town-hartford,minutes,pass,https://www.townofhartfordmaine.com/uploads/selectmen_minutes_06.02.2026.docx,,2026-11-26,NH,Selectmen minutes 06.02.2026
 me-town-hartford,records_contact,fail,https://www.townofhartfordmaine.com/,,2026-11-26,NH,No records or FOAA contact
@@ -931,7 +931,7 @@ me-town-lubec,audit_online,fail,https://lubecme.gov/resources/annual-town-report
 me-town-lubec,minutes,fail,https://youtu.be/vyKuxCHdNJA?si=-B8hOv2UNJswu0r0,,2026-11-26,NH,Select Board meeting links go to YouTube videos; no agenda or minutes documents
 me-town-lubec,records_contact,fail,https://lubecme.gov/,,2026-11-26,NH,No records or FOAA contact
 me-town-lyman,website,pass,https://lyman-me.gov/,,2026-11-26,NH,Town of Lyman official site
-me-town-lyman,budget,fail,https://lyman-me.gov/wp-content/uploads/2026/06/All-Election-Results-6-9-2026.pdf,,2026-11-26,NH,"FY-2027 budget summary and warrant articles posted; June 9, 2026 results are a scan that could not be read (waiting on a person to look)"
+me-town-lyman,budget,fail,https://lyman-me.gov/wp-content/uploads/2026/06/All-Election-Results-6-9-2026.pdf,,2026-12-02,NH,"FY-2027 budget summary and warrant posted; June 9, 2026 results file is the state primary return, with no town budget results (scan read by a person)"
 me-town-lyman,audit_online,partial,https://drive.google.com/file/d/1k9PvYXBmOdNRVWKEjLoq19SiIOBCno-l/view?usp=sharing,,2026-11-26,NH,FY-2025 annual town report includes the auditors' report; FY2024 and FY2023 are missing from the site
 me-town-lyman,minutes,pass,https://lyman-me.gov/wp-content/uploads/2026/11/11-18-2026-Agenda.pdf,,2026-11-26,NH,"Planning Board agenda November 18, 2026"
 me-town-lyman,records_contact,fail,https://lyman-me.gov/,,2026-11-26,NH,No records or FOAA contact
@@ -1216,7 +1216,7 @@ me-town-passadumkeag,audit_online,fail,https://www.townofpassadumkeag.org/annual
 me-town-passadumkeag,minutes,pass,https://www.townofpassadumkeag.org/info-blog,,2026-11-28,NH,Special town meeting notice for 7-9-2026 with articles (treated as warrant/agenda)
 me-town-passadumkeag,records_contact,fail,https://www.townofpassadumkeag.org/contact,,2026-11-28,NH,No records or FOAA contact
 me-town-patten,website,pass,https://www.pattenmaine.org/,,2026-11-28,NH,Town of Patten official site
-me-town-patten,budget,fail,https://www.pattenmaine.org/_files/ugd/6a5fb0_462c6b64a4cb44c5ad2827780da525e0.pdf,,2026-11-28,NH,4-23-2026 annual town meeting document is a scan that can't be read (waiting on a person to look)
+me-town-patten,budget,pass,https://www.pattenmaine.org/_files/ugd/6a5fb0_462c6b64a4cb44c5ad2827780da525e0.pdf,,2026-12-02,NH,"April 23, 2026 town meeting minutes show amounts voted (scan read by a person)"
 me-town-patten,audit_online,pass,https://www.pattenmaine.org/_files/ugd/6a5fb0_32903d53fc43476faf005b1e70ab4b08.pdf,,2026-11-28,NH,"2024, 2023 and 2022 financial statements (audits) on the Patten page"
 me-town-patten,minutes,pass,https://www.pattenmaine.org/_files/ugd/6a5fb0_c3eaf73a69764d47aa79c90697a4bb62.pdf,,2026-11-28,NH,Select Board meeting document 11-10-2026
 me-town-patten,records_contact,pass,https://www.pattenmaine.org/_files/ugd/6a5fb0_e406a6f72efc425dbb611b206bceaa63.pdf,,2026-11-28,NH,FOAA Request Form on the Forms page
@@ -1271,7 +1271,7 @@ me-town-plymouth,audit_online,fail,https://townofplymouthmaine.com/,,2026-11-28,
 me-town-plymouth,minutes,fail,https://townofplymouthmaine.com/,,2026-11-28,NH,Site content loads by script and could not be read (waiting on a person to look)
 me-town-plymouth,records_contact,fail,https://townofplymouthmaine.com/,,2026-11-28,NH,Site content loads by script and could not be read (waiting on a person to look)
 me-town-porter,website,pass,http://www.portermaine.org,,2026-11-28,NH,Town of Porter official site
-me-town-porter,budget,fail,https://img1.wsimg.com/blobby/go/76dfee07-09ed-467c-bf00-6ae5199ed748/downloads/4621dcf8-13e6-4de2-b603-f0088bddb73a/March%2027%20%26%2028%2C%202026%20Town%20Meeting%20Minutes.pdf,,2026-11-28,NH,"March 27-28, 2026 town meeting minutes are a faint scan that can't be read (waiting on a person to look)"
+me-town-porter,budget,pass,https://img1.wsimg.com/blobby/go/76dfee07-09ed-467c-bf00-6ae5199ed748/downloads/4621dcf8-13e6-4de2-b603-f0088bddb73a/March%2027%20%26%2028%2C%202026%20Town%20Meeting%20Minutes.pdf,,2026-12-02,NH,"March 27-28, 2026 town meeting results show amounts voted (scan read by a person)"
 me-town-porter,audit_online,pass,https://img1.wsimg.com/blobby/go/76dfee07-09ed-467c-bf00-6ae5199ed748/2025%20Town%20Report.pdf,,2026-11-28,NH,"Town reports (YE Jan 2026, 2024, 2023) each list a Short Audit section (image pages; year not confirmed, waiting on a person to look)"
 me-town-porter,minutes,pass,https://img1.wsimg.com/blobby/go/76dfee07-09ed-467c-bf00-6ae5199ed748/downloads/3ebeed47-50e7-4bd7-9f37-343c34be4327/(11-18-2026)%20BOS%20Mtg.%20Agenda.pdf,,2026-11-28,NH,Board of Selectmen agenda 11-18-2026; minutes 11-4-2026
 me-town-porter,records_contact,fail,http://www.portermaine.org,,2026-11-28,NH,No records or FOAA contact
@@ -1346,7 +1346,7 @@ me-town-roque-bluffs,audit_online,fail,https://roquebluffsmaine.us/town-office/,
 me-town-roque-bluffs,minutes,pass,https://roquebluffsmaine.us/wp-content/uploads/2026/07/25-26-Annual-Report.pdf,,2026-11-28,NH,2026 annual town meeting warrant (counts as an agenda)
 me-town-roque-bluffs,records_contact,fail,https://roquebluffsmaine.us/town-office/,,2026-11-28,NH,No records or FOAA contact
 me-town-roxbury,website,pass,https://www.roxburymaine.com/,,2026-11-28,NH,Town of Roxbury official site
-me-town-roxbury,budget,fail,https://www.roxburymaine.com/Document%20Center/Residents/Warrants%20For%20Annual%20Town%20Meetings/Returns%20of%20Town%20Meetings/2026%20return%20warrant%20signed.pdf?t=202603250942060,,2026-11-28,NH,Return of 2026 annual town meeting is a scan that cannot be read (waiting on a person to look)
+me-town-roxbury,budget,pass,https://www.roxburymaine.com/Document%20Center/Residents/Warrants%20For%20Annual%20Town%20Meetings/Returns%20of%20Town%20Meetings/2026%20return%20warrant%20signed.pdf?t=202603250942060,,2026-12-02,NH,Return of the 2026 annual town meeting shows amounts voted (scan read by a person)
 me-town-roxbury,audit_online,pass,"https://www.roxburymaine.com/Document%20Center/Residents/Annual%20Town%20Reports%20Audits/Audit%20Report/Town%20of%20Roxbury,%20ME%202024%20Financial%20Statements%20-%20Final.pdf?t=202509101427160",,2026-11-28,NH,"FY2024, FY2023 and FY2022 audits posted"
 me-town-roxbury,minutes,pass,https://www.roxburymaine.com/Document%20Center/Residents/Warrants%20For%20Annual%20Town%20Meetings/Returns%20of%20Town%20Meetings/Special%20meeting%20return%20warrant%20signed%207%2028%2026.pdf?t=202608120805460,,2026-11-28,NH,Special town meeting warrant and return 7/28/2026
 me-town-roxbury,records_contact,fail,https://www.roxburymaine.com/departments/town_clerk.php,,2026-11-28,NH,No records or FOAA contact
@@ -1376,7 +1376,7 @@ me-town-searsmont,audit_online,fail,https://searsmont.com/,,2026-11-28,NH,No aud
 me-town-searsmont,minutes,pass,https://searsmont.com/vertical/sites/%7B7328C2DC-F563-4F6C-913A-980BB86174B2%7D/uploads/Selectmens_Meeting_Minutes_11-9-26.pdf,,2026-11-28,NH,Selectmen meeting minutes 11-9-2026
 me-town-searsmont,records_contact,fail,https://searsmont.com/,,2026-11-28,NH,Only a general town clerk email; no records or FOAA contact
 me-town-searsport,website,pass,https://searsport.maine.gov/,,2026-11-28,NH,Town of Searsport official site
-me-town-searsport,budget,fail,https://searsport.maine.gov/uploads/dm/8277/2026_Annual_Town_Meeting_Minutes.pdf,,2026-11-28,NH,2026 annual town meeting minutes are a scan that cannot be read (waiting on a person to look)
+me-town-searsport,budget,pass,https://searsport.maine.gov/uploads/dm/8277/2026_Annual_Town_Meeting_Minutes.pdf,,2026-12-02,NH,March 2026 town meeting minutes show amounts voted (scan read by a person)
 me-town-searsport,audit_online,fail,https://searsport.maine.gov/uploads/dm/7553/2025_Town_Report_33.pdf,,2026-11-28,NH,2025 town report is a scan that cannot be read (waiting on a person to look); newest readable audit is in the 2023 report
 me-town-searsport,minutes,pass,https://searsport.maine.gov/vertical/sites/%7B109E833E-7C03-47C1-9A66-DB12796F6D6C%7D/uploads/HPC_Minutes__April_16_2026.pdf,,2026-11-28,NH,"Historic Preservation Commission minutes April 16, 2026"
 me-town-searsport,records_contact,fail,https://searsport.maine.gov/contact-us,,2026-11-28,NH,No records or FOAA contact
@@ -1411,7 +1411,7 @@ me-town-skowhegan,audit_online,fail,https://www.skowhegan.org/,,2026-11-28,NH,No
 me-town-skowhegan,minutes,pass,https://www.skowhegan.org/AgendaCenter/ViewFile/Agenda/_11242026-1692,,2026-11-28,NH,"Regular Selectboard agenda November 24, 2026"
 me-town-skowhegan,records_contact,fail,https://www.skowhegan.org/158/Town-Clerk-Treasurer,,2026-11-28,NH,Vital records only; no records or FOAA contact
 me-town-smithfield,website,pass,https://smithfieldmaine.us/,,2026-11-28,NH,Town of Smithfield official site
-me-town-smithfield,budget,fail,https://smithfieldmaine.us/wp-content/uploads/2026/05/2026-Town-Report-Clerk-Results.pdf,,2026-11-28,NH,2026 town meeting warrant results are a scan that cannot be read (waiting on a person to look)
+me-town-smithfield,budget,pass,https://smithfieldmaine.us/wp-content/uploads/2026/05/2026-Town-Report-Clerk-Results.pdf,,2026-12-02,NH,2026 town meeting results show amounts voted (scan read by a person)
 me-town-smithfield,audit_online,pass,https://smithfieldmaine.us/town-audit/,,2026-11-28,NH,"Audits for years ended January 31, 2025, 2024 and 2023 posted"
 me-town-smithfield,minutes,pass,https://smithfieldmaine.us/wp-content/uploads/2026/04/7april26-Select-Board-Agenda.jpg,,2026-11-28,NH,"Select Board agenda April 7, 2026"
 me-town-smithfield,records_contact,fail,https://smithfieldmaine.us/town-clerk/,,2026-11-28,NH,Clerk page lists vital records and licensing only; no records or FOAA contact
@@ -1431,7 +1431,7 @@ me-town-somerville,audit_online,fail,https://www.somervillemaine.org/,,2026-11-2
 me-town-somerville,minutes,pass,https://www.somervillemaine.org/home/the-select-board/minutes,,2026-11-28,NH,Select Board minutes listed through 2026
 me-town-somerville,records_contact,pass,https://www.somervillemaine.org/home/services/clerk/freedom-of-access,,2026-11-28,NH,Freedom of Access page
 me-town-sorrento,website,pass,https://www.sorrentome.org/,,2026-11-28,NH,Town of Sorrento official site
-me-town-sorrento,budget,fail,https://www.sorrentome.org/_files/ugd/37388a_3484d4015cf7487da2b56c95726f5552.pdf,,2026-11-28,NH,"June 9, 2026 annual meeting minutes are a scan that cannot be read (waiting on a person to look)"
+me-town-sorrento,budget,pass,https://www.sorrentome.org/_files/ugd/37388a_3484d4015cf7487da2b56c95726f5552.pdf,,2026-12-02,NH,2026-2027 town meeting results show amounts voted (scan read by a person)
 me-town-sorrento,audit_online,fail,https://www.sorrentome.org/_files/ugd/04b480_00abe1e6c681496dbcca94444f3bdc35.pdf,,2026-11-28,NH,Newest audit found is FY2022 (in the 2024 report); 2025 report has no audit; FY2025 missing
 me-town-sorrento,minutes,pass,https://www.sorrentome.org/_files/ugd/37388a_3484d4015cf7487da2b56c95726f5552.pdf,,2026-11-28,NH,"Annual meeting minutes June 9, 2026"
 me-town-sorrento,records_contact,fail,https://www.sorrentome.org/_files/ugd/1fa940_e6cff8d5c70b45c69014e0f316c45cfd.pdf,,2026-11-28,NH,FOAA policy adopted 4/15/2026 is a scan that cannot be read (waiting on a person to look)
@@ -1441,7 +1441,7 @@ me-town-south-berwick,audit_online,pass,https://www.southberwickmaine.org/depart
 me-town-south-berwick,minutes,pass,https://www.southberwickmaine.org/Document%20Center/Agendas%20&%20Minutes/Town%20Council/2026/Documents/11.24.26%20TC%20Meeting%20Agenda.pdf?t=202611241200370,,2026-11-28,NH,Town Council agenda 11-24-2026
 me-town-south-berwick,records_contact,pass,https://www.southberwickmaine.org/departments/town_clerk/index.php,,2026-11-28,NH,Freedom of Access Act (FOAA) information request form
 me-town-south-bristol,website,pass,https://sbristolme.gov/,,2026-11-28,NH,Town of South Bristol official site
-me-town-south-bristol,budget,fail,https://sbristolme.gov/wp-content/uploads/2026/03/TOWN-ELECTION-RESULTS-2026.pdf,,2026-11-28,NH,2026 annual town meeting warrant posted; the 2026 results are a scan that cannot be read (waiting on a person to look)
+me-town-south-bristol,budget,fail,https://sbristolme.gov/wp-content/uploads/2026/03/TOWN-ELECTION-RESULTS-2026.pdf,,2026-12-02,NH,2026 annual town meeting warrant posted; the 2026 results file covers the officer election only (scan read by a person)
 me-town-south-bristol,audit_online,partial,https://sbristolme.gov/wp-content/uploads/2025/03/2024-Town-of-South-Bristol-Audit.pdf,,2026-11-28,NH,2024 audit and the 2025 auditors' report posted; FY2023 town audit is missing from the site
 me-town-south-bristol,minutes,pass,https://sbristolme.gov/2026/11/26/revised-planning-board-agenda/,,2026-11-28,NH,Planning Board agenda posted 11-26-2026
 me-town-south-bristol,records_contact,fail,https://sbristolme.gov/town-clerk/,,2026-11-28,NH,Vital records request forms only; no public records or FOAA contact
@@ -1496,7 +1496,7 @@ me-town-steuben,audit_online,fail,https://www.townofsteuben.com/,,2026-11-28,NH,
 me-town-steuben,minutes,pass,https://www.townofsteuben.com/meetings,,2026-11-28,NH,Selectmen meeting 11-25-2026 with a public agenda
 me-town-steuben,records_contact,fail,https://www.townofsteuben.com/,,2026-11-28,NH,No records or FOAA contact
 me-town-stockton-springs,website,pass,https://www.stocktonsprings.org/,,2026-11-28,NH,Town of Stockton Springs official site
-me-town-stockton-springs,budget,fail,https://www.stocktonsprings.org/vertical/sites/%7B8949E95B-F68F-4A72-B7A8-584080603AC0%7D/uploads/2026_Annual_Town_Report_FY26-27.pdf,,2026-11-28,NH,2026 annual town report (FY26-27) is a scan that cannot be read (waiting on a person to look)
+me-town-stockton-springs,budget,fail,https://www.stocktonsprings.org/vertical/sites/%7B8949E95B-F68F-4A72-B7A8-584080603AC0%7D/uploads/2026_Annual_Town_Report_FY26-27.pdf,,2026-12-02,NH,2026 annual town report has no town meeting results with amounts (scan read by a person)
 me-town-stockton-springs,audit_online,fail,https://www.stocktonsprings.org/vertical/sites/%7B8949E95B-F68F-4A72-B7A8-584080603AC0%7D/uploads/2026_Annual_Town_Report_FY26-27.pdf,,2026-11-28,NH,FY2024 audit in the 2025 report; the 2026 report that would hold FY2025 is an unreadable scan (waiting on a person to look)
 me-town-stockton-springs,minutes,pass,https://www.stocktonsprings.org/vertical/sites/%7B8949E95B-F68F-4A72-B7A8-584080603AC0%7D/uploads/Agenda_November_23_2026.doc,,2026-11-28,NH,"Select Board agenda November 23, 2026"
 me-town-stockton-springs,records_contact,fail,https://www.stocktonsprings.org/administration,,2026-11-28,NH,Vital records only; no records or FOAA contact
@@ -1566,7 +1566,7 @@ me-town-trenton,audit_online,fail,https://www.trentonme.com/town-selectmen/#audi
 me-town-trenton,minutes,pass,https://www.trentonme.com/wp-content/uploads/2026/11/BOS-Agenda-November-10-2026.pdf,,2026-11-28,NH,"Board of Selectmen agenda November 10, 2026"
 me-town-trenton,records_contact,fail,https://www.trentonme.com/town-office/,,2026-11-28,NH,No records or FOAA contact
 me-town-troy,website,pass,https://troyme.org/,,2026-11-28,NH,Town of Troy official site
-me-town-troy,budget,fail,https://troyme.org/vertical/sites/%7B0E98E514-339E-404E-8555-D67F1B0CD960%7D/uploads/doc00342420260310141610.pdf,,2026-11-28,NH,2026-2027 annual report is a scan that cannot be read (waiting on a person to look)
+me-town-troy,budget,fail,https://troyme.org/vertical/sites/%7B0E98E514-339E-404E-8555-D67F1B0CD960%7D/uploads/doc00342420260310141610.pdf,,2026-12-02,NH,2026-2027 annual report holds the warrant for the 2026-2027 town meeting only; no results (scan read by a person)
 me-town-troy,audit_online,fail,https://troyme.org/reports,,2026-11-28,NH,Town reports are scans that cannot be read (waiting on a person to look)
 me-town-troy,minutes,pass,https://troyme.org/vertical/sites/%7B0E98E514-339E-404E-8555-D67F1B0CD960%7D/uploads/doc00916220261119142124.pdf,,2026-11-28,NH,Select Board agenda 11-18-2026
 me-town-troy,records_contact,fail,https://troyme.org/contact,,2026-11-28,NH,Contact form only; no records or FOAA contact
@@ -1621,7 +1621,7 @@ me-town-waldoboro,audit_online,fail,https://www.waldoboromaine.org/2025%20Annual
 me-town-waldoboro,minutes,pass,https://www.waldoboromaine.org/11.24.2026a.pdf?t=202611241315370,,2026-11-28,NH,Select Board agenda 11/24/2026
 me-town-waldoboro,records_contact,fail,https://www.waldoboromaine.org/departments/town_clerk/index.php,,2026-11-28,NH,No records or FOAA contact
 me-town-wales,website,pass,https://walesmaine.gov/,,2026-11-28,NH,Town of Wales official site
-me-town-wales,budget,fail,https://walesmaine.gov/vertical/sites/%7B83671989-A378-4CA9-998C-F8E8A0885F3E%7D/uploads/2026_Town_Meeting_Minutes_-_Signed.pdf,,2026-11-28,NH,2026 town meeting minutes are a scan that cannot be read (waiting on a person to look)
+me-town-wales,budget,pass,https://walesmaine.gov/vertical/sites/%7B83671989-A378-4CA9-998C-F8E8A0885F3E%7D/uploads/2026_Town_Meeting_Minutes_-_Signed.pdf,,2026-12-02,NH,"June 13, 2026 town meeting minutes show amounts voted (scan read by a person)"
 me-town-wales,audit_online,partial,https://walesmaine.gov/vertical/sites/%7B83671989-A378-4CA9-998C-F8E8A0885F3E%7D/uploads/FY25_AUDIT_-_FINAL.pdf,,2026-11-28,NH,FY25 audit posted; the 2025 and 2024 annual reports that would hold earlier years are unreadable scans
 me-town-wales,minutes,pass,https://walesmaine.gov/vertical/sites/%7B83671989-A378-4CA9-998C-F8E8A0885F3E%7D/uploads/BOS_MINUTES_-_10.06.2026.pdf,,2026-11-28,NH,Board of Selectmen minutes 10.06.2026
 me-town-wales,records_contact,fail,https://walesmaine.gov/contact-us,,2026-11-28,NH,Contact form only; no records or FOAA contact
@@ -1656,12 +1656,12 @@ me-city-waterville,audit_online,pass,https://www.waterville-me.gov/Archive.aspx,
 me-city-waterville,minutes,pass,https://www.waterville-me.gov/AgendaCenter/ViewFile/Agenda/_11182026-70,,2026-11-28,NH,Parks and Recreation Advisory Committee agenda 11-18-2026
 me-city-waterville,records_contact,pass,https://www.waterville-me.gov/203/Freedom-of-Access-Act-FOAA-Requests,,2026-11-28,NH,Freedom of Access Act (FOAA) Requests page
 me-town-wayne,website,pass,https://www.waynemaine.org/,,2026-11-28,NH,Town of Wayne official site
-me-town-wayne,budget,fail,https://www.waynemaine.org/uploads/annual-town-meeting-minutes-signed.pdf,,2026-11-28,NH,2026 annual town meeting minutes are a scan that cannot be read (waiting on a person to look)
+me-town-wayne,budget,pass,https://www.waynemaine.org/uploads/annual-town-meeting-minutes-signed.pdf,,2026-12-02,NH,2026 annual town meeting minutes show amounts voted (scan read by a person)
 me-town-wayne,audit_online,fail,https://www.waynemaine.org/uploads/town-of-wayne-fy-23-town-of-wayne-maine-audit-report.pdf,,2026-11-28,NH,Newest audit posted is FY2023; FY2025 (latest due) missing
 me-town-wayne,minutes,pass,https://www.waynemaine.org/uploads/minutes-2026-09-20.docx,,2026-11-28,NH,"Minutes September 20, 2026"
 me-town-wayne,records_contact,fail,https://www.waynemaine.org/uploads/doc06717020241024150853.pdf,,2026-11-28,NH,Freedom of Access Act policy is a scan that cannot be read (waiting on a person to look)
 me-town-weld,website,pass,https://www.weld-maine.gov/,,2026-11-28,NH,Town of Weld official site
-me-town-weld,budget,fail,https://www.weld-maine.gov/Documents/Municipal%20Meetings/Town%20Meetings/Agenda%20and%20Minutes/2026/Minutes/2026-Weld-Town-Meeting-Warrant-and-Attachments-signedposted02_23_2026-2.pdf,,2026-11-28,NH,2026 town meeting warrant and attachments are a scan that can't be read; no results with amounts found (waiting on a person to look)
+me-town-weld,budget,fail,https://www.weld-maine.gov/Documents/Municipal%20Meetings/Town%20Meetings/Agenda%20and%20Minutes/2026/Minutes/2026-Weld-Town-Meeting-Warrant-and-Attachments-signedposted02_23_2026-2.pdf,,2026-12-02,NH,2026 town meeting warrant and attachments only; no results with amounts (scan read by a person)
 me-town-weld,audit_online,fail,https://www.weld-maine.gov/,,2026-11-28,NH,No audits or annual reports found on the site; FY2024 (latest due) missing
 me-town-weld,minutes,pass,https://www.weld-maine.gov/municipal_meetings/budget_committee_meetings.php,,2026-11-28,NH,Budget committee agenda dated 2026-11-19; select board agenda 2026-11-04
 me-town-weld,records_contact,fail,https://www.weld-maine.gov/municipal_meetings/town_meetings.php,,2026-11-28,NH,"General Freedom of Access statement only; no officer, request email or form named"
@@ -1671,7 +1671,7 @@ me-town-wellington,audit_online,fail,https://www.townofwellington.org/,,2026-11-
 me-town-wellington,minutes,fail,https://www.townofwellington.org/agendas-minutes/,,2026-11-28,NH,"Agendas and minutes page says ""Coming soon"""
 me-town-wellington,records_contact,fail,https://www.townofwellington.org/departments/clerk/,,2026-11-28,NH,Clerk page lists a general town email only; no records request contact or form
 me-town-wells,website,pass,https://www.wellstown.org/,,2026-11-28,NH,Town of Wells official site
-me-town-wells,budget,fail,https://www.wellstown.org/DocumentCenter/View/8370,,2026-11-28,NH,"June 9, 2026 annual town meeting results are a scan that can't be read; warrant (View/8307) has FY2027 amounts (waiting on a person to look)"
+me-town-wells,budget,pass,https://www.wellstown.org/DocumentCenter/View/8370,,2026-12-02,NH,"June 9, 2026 town meeting results show FY2027 amounts voted (scan read by a person)"
 me-town-wells,audit_online,partial,https://www.wellstown.org/501/Annual-Town-Reports,,2026-11-28,NH,"2025 and 2024 annual town reports carry audited FY2025 and FY2024 statements (excerpts); 2023 report is a scan that can't be searched, so FY2023 is not confirmed (waiting on a person to look)"
 me-town-wells,minutes,pass,http://wellstown.org/AgendaCenter/ViewFile/Agenda/_11242026-1758,,2026-11-28,NH,"Agenda Center, newest agenda 2026-11-24"
 me-town-wells,records_contact,fail,https://www.wellstown.org/FormCenter,,2026-11-28,NH,"No records request contact or form; forms cover code enforcement research, plans and complaints only"
@@ -1686,7 +1686,7 @@ me-town-west-gardiner,audit_online,partial,https://www.westgardinermaine.org/ver
 me-town-west-gardiner,minutes,pass,https://www.westgardinermaine.org/vertical/sites/%7B430DC3D6-3D5B-4160-ACC5-9122AD84E74F%7D/uploads/Agenda_10-01-2026.pdf,,2026-11-28,NH,Select board agenda dated 2026-10-01
 me-town-west-gardiner,records_contact,fail,https://www.westgardinermaine.org/,,2026-11-28,NH,No records request contact or form found
 me-town-west-paris,website,pass,https://westparisme.com/,,2026-11-28,NH,Town of West Paris official site (TownCloud)
-me-town-west-paris,budget,fail,https://westparisme.com/uploads/2026-town-report.pdf,,2026-11-28,NH,2026 annual town report is a scan that can't be read; no town meeting results found (waiting on a person to look)
+me-town-west-paris,budget,fail,https://westparisme.com/uploads/2026-town-report.pdf,,2026-12-02,NH,"Annual town report is for the year ending Dec 31, 2025; no 2026 town meeting results (scan read by a person)"
 me-town-west-paris,audit_online,fail,https://westparisme.com/documents,,2026-11-28,NH,"Only the 2025 and 2026 town reports, both scans that can't be read; no audit found; FY2024 (latest due) not confirmed (waiting on a person to look)"
 me-town-west-paris,minutes,fail,https://westparisme.com/news/upcoming-regularly-scheduled-meetings,,2026-11-28,NH,Only meeting date notices (Nov 2026) with no agenda items; no agendas or minutes posted
 me-town-west-paris,records_contact,fail,https://westparisme.com/,,2026-11-28,NH,Assistant clerk email shown as general contact only; no records request contact or form
@@ -1701,7 +1701,7 @@ me-town-westfield,audit_online,fail,https://www.westfieldmaine.org/,,2026-11-28,
 me-town-westfield,minutes,pass,https://www.westfieldmaine.org/select-board-minutes,,2026-11-28,NH,Select board minutes dated 2026-07-21; agenda 2026-08-18
 me-town-westfield,records_contact,fail,https://www.westfieldmaine.org/contact-us,,2026-11-28,NH,General info email and vital records forms only; no records request contact
 me-town-weston,website,pass,https://townofweston.net/,,2026-11-28,NH,Town of Weston official site
-me-town-weston,budget,fail,http://townofweston.net/wp-content/uploads/2026/05/20260529140149903.pdf,,2026-11-28,NH,May 2026 town report files are scans that can't be read; no results with amounts found (waiting on a person to look)
+me-town-weston,budget,fail,http://townofweston.net/wp-content/uploads/2026/05/20260529140149903.pdf,,2026-12-02,NH,"Town report for the year ending June 30, 2026 has no town meeting results with amounts (scan read by a person)"
 me-town-weston,audit_online,fail,https://townofweston.net/town-reports/,,2026-11-28,NH,FY2024 and FY2023 audits posted; FY2025 (latest due) not found as text; may be inside the May 2026 scanned report (waiting on a person to look)
 me-town-weston,minutes,fail,https://townofweston.net/,,2026-11-28,NH,No agendas or minutes posted
 me-town-weston,records_contact,fail,https://townofweston.net/contact/,,2026-11-28,NH,No records request contact or form found
@@ -1766,7 +1766,7 @@ me-town-wiscasset,audit_online,partial,https://www.wiscasset.gov/272/Annual-Town
 me-town-wiscasset,minutes,pass,https://www.wiscasset.gov/AgendaCenter/ViewFile/Agenda/_11192026-820,,2026-11-28,NH,"Agenda Center, newest agenda 2026-11-19"
 me-town-wiscasset,records_contact,fail,https://www.wiscasset.gov/192/Town-Clerk-Elections,,2026-11-28,NH,No records request contact or form found
 me-town-woodland,website,pass,https://woodlandto.com/,,2026-11-28,NH,Town of Woodland official site
-me-town-woodland,budget,fail,https://woodlandto.com/Documents/Town%20Minutes/2175_001.pdf,,2026-11-28,NH,June 2026 open town meeting warrant and minutes are scans that can't be read (waiting on a person to look)
+me-town-woodland,budget,fail,https://woodlandto.com/Documents/Town%20Minutes/2175_001.pdf,,2026-12-02,NH,June 2026 file covers the school budget meeting only; no town budget results (scan read by a person)
 me-town-woodland,audit_online,fail,https://woodlandto.com/,,2026-11-28,NH,No audits on the site; FY2025 (latest due) missing
 me-town-woodland,minutes,pass,https://woodlandto.com/town_minutes/index.php,,2026-11-28,NH,Select board minutes dated 2026-10-05
 me-town-woodland,records_contact,fail,https://woodlandto.com/foaa_requests/index.php,,2026-11-28,NH,"FOAA Requests page logs requests received but names no officer, email or form for making one"
@@ -1806,7 +1806,7 @@ me-town-damariscotta,audit_online,fail,https://www.damariscotta.maine.gov/340/An
 me-town-damariscotta,minutes,pass,https://www.damariscotta.maine.gov/AgendaCenter/ViewFile/Agenda/_11182026-209,,2026-11-29,NH,Select board agenda dated 2026-11-18
 me-town-damariscotta,records_contact,pass,https://www.damariscotta.maine.gov/337/FOAA-Request,,2026-11-29,NH,Submit FOAA Request page
 me-town-east-millinocket,website,pass,https://www.eastmillinocket.org/,,2026-11-29,NH,Town of East Millinocket official site (listed eastmillionrocket.org is a misspelling that doesn't resolve; override added)
-me-town-east-millinocket,budget,fail,http://admin.phdcon.com/news/userfiles/140/file/119th%20Annual%20Town%20Report.pdf,,2026-11-29,NH,119th annual town report (2026) is a scan that can't be read; no FY2026-27 results or adopted budget found (waiting on a person to look)
+me-town-east-millinocket,budget,fail,http://admin.phdcon.com/news/userfiles/140/file/119th%20Annual%20Town%20Report.pdf,,2026-12-02,NH,2026 annual town report has proposed budgets only; no results or adopted budget (scan read by a person)
 me-town-east-millinocket,audit_online,fail,https://www.eastmillinocket.org/PDF/town-reports/2025.pdf,,2026-11-29,NH,118th and 119th town reports are mostly scans; no audit found as text; FY2025 (latest due) not confirmed (waiting on a person to look)
 me-town-east-millinocket,minutes,pass,http://admin.phdcon.com/news/userfiles/140/file/Meeting%20Minutes%2002032026.pdf,,2026-11-29,NH,Select board minutes dated 2026-02-03
 me-town-east-millinocket,records_contact,fail,https://www.eastmillinocket.org/,,2026-11-29,NH,No records request contact or form found
@@ -1836,12 +1836,12 @@ me-town-industry,audit_online,fail,https://townofindustry.com/government/annual-
 me-town-industry,minutes,pass,https://townofindustry.com/government/selectboard/,,2026-11-29,NH,"Select board agendas posted for 2026 (2026 folder, loads by script)"
 me-town-industry,records_contact,fail,https://townofindustry.com/departments/townclerk/,,2026-11-29,NH,Clerk page covers vital records requests only
 me-town-island-falls,website,pass,https://www.islandfallsme.us/,,2026-11-29,NH,"Town of Island Falls official site (override added, no site was listed)"
-me-town-island-falls,budget,fail,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/ANNUAL_TOWN_MEETING_3.26.26.pdf,,2026-11-29,NH,"March 26, 2026 annual town meeting minutes are a scan that can't be read (waiting on a person to look)"
+me-town-island-falls,budget,pass,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/ANNUAL_TOWN_MEETING_3.26.26.pdf,,2026-12-02,NH,"March 26, 2026 town meeting minutes show amounts voted (scan read by a person)"
 me-town-island-falls,audit_online,partial,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/2025_Town_of_Island_Falls_town_report.pdf,,2026-11-29,NH,"2025 town report carries audited statements for the year ended Dec 31, 2025 (newer than the latest due FY2024); no earlier reports on the site, so FY2023 and FY2022 missing"
 me-town-island-falls,minutes,pass,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/11.4.2026.pdf,,2026-11-29,NH,Select board minutes dated 2026-11-04
 me-town-island-falls,records_contact,fail,https://www.islandfallsme.us/,,2026-11-29,NH,No records request contact or form found
 me-town-jackman,website,pass,https://jackmanme.net/,,2026-11-29,NH,"Town of Jackman official site (override added, no site was listed)"
-me-town-jackman,budget,fail,https://jackmanme.net/vertical/sites/%7B51EB72E9-3442-4EDF-AC20-00E0B0D413C3%7D/uploads/2026_Town_Meeting_Minutes-Signed.pdf,,2026-11-29,NH,2026 town meeting minutes are a scan that can't be read (waiting on a person to look)
+me-town-jackman,budget,pass,https://jackmanme.net/vertical/sites/%7B51EB72E9-3442-4EDF-AC20-00E0B0D413C3%7D/uploads/2026_Town_Meeting_Minutes-Signed.pdf,,2026-12-02,NH,"March 19, 2026 town meeting minutes show amounts voted (scan read by a person)"
 me-town-jackman,audit_online,fail,https://jackmanme.net/,,2026-11-29,NH,No audits on the site; FY2024 (latest due) missing
 me-town-jackman,minutes,pass,https://jackmanme.net/vertical/sites/%7B51EB72E9-3442-4EDF-AC20-00E0B0D413C3%7D/uploads/10-19-2026_SELECT_BOARD__MEETING__MINUTES-SIGNED.pdf,,2026-11-29,NH,Select board minutes dated 2026-10-19
 me-town-jackman,records_contact,fail,https://jackmanme.net/,,2026-11-29,NH,No records request contact or form found
@@ -1886,7 +1886,7 @@ me-town-sumner,audit_online,fail,https://www.townofsumner.me/resourcelibrary,,20
 me-town-sumner,minutes,fail,https://www.townofsumner.me/agendasandminutes,,2026-11-29,NH,Agendas and minutes page is empty
 me-town-sumner,records_contact,fail,https://www.townofsumner.me/contactus,,2026-11-29,NH,Vital records page only; no public records contact
 me-town-union,website,pass,https://www.union.maine.gov/,,2026-11-29,NH,Town of Union official site (listed union.govoffice2.com has a broken certificate; override added)
-me-town-union,budget,fail,https://www.union.maine.gov/vertical/sites/%7B45C83186-1E71-4F7C-A6A6-4C9EBBC99C05%7D/uploads/Local_results_-_Union_ME.pdf,,2026-11-29,NH,"June 9, 2026 local results and annual town meeting warrant are scans that can't be read (waiting on a person to look)"
+me-town-union,budget,fail,https://www.union.maine.gov/vertical/sites/%7B45C83186-1E71-4F7C-A6A6-4C9EBBC99C05%7D/uploads/Local_results_-_Union_ME.pdf,,2026-12-02,NH,"June 9, 2026 tally sheet lists yes and no votes by article with no amounts (scan read by a person)"
 me-town-union,audit_online,pass,https://www.union.maine.gov/,,2026-11-29,NH,"Annual town reports 2025-26, 2024-25 and 2023-24 carry audited statements for June 30, 2025, 2024 and 2023"
 me-town-union,minutes,pass,https://www.union.maine.gov/vertical/sites/%7B45C83186-1E71-4F7C-A6A6-4C9EBBC99C05%7D/uploads/November_17_2026_Select_Board_PUBLIC_Packet.pdf,,2026-11-29,NH,Select board packet dated 2026-11-17
 me-town-union,records_contact,fail,https://www.union.maine.gov/,,2026-11-29,NH,No records request contact or form found
@@ -1921,7 +1921,7 @@ me-town-winslow,audit_online,pass,https://winslow-me.gov/departments/administrat
 me-town-winslow,minutes,pass,https://towncloud.io/go/winslow-me,,2026-11-29,NH,TownCloud meeting portal linked from the town site: council agenda 2026-11-19
 me-town-winslow,records_contact,fail,https://winslow-me.gov/,,2026-11-29,NH,No records request contact or form found
 me-plantation-moro,website,pass,https://www.pattenmaine.org/moro-plantation,,2026-11-29,NH,"Moro Plantation section of the Town of Patten site (override added, no site was listed)"
-me-plantation-moro,budget,fail,https://www.pattenmaine.org/_files/ugd/6a5fb0_f1cee89a61f54e0baa7c71aceed0c219.pdf,,2026-11-29,NH,2026 annual meeting document is a scan that can't be read; no results with amounts confirmed (waiting on a person to look)
+me-plantation-moro,budget,pass,https://www.pattenmaine.org/_files/ugd/6a5fb0_f1cee89a61f54e0baa7c71aceed0c219.pdf,,2026-12-02,NH,"July 20, 2026 town meeting minutes (FYE 2027) show amounts voted (scan read by a person)"
 me-plantation-moro,audit_online,fail,https://www.pattenmaine.org/_files/ugd/6a5fb0_ae7efe8525734019adc2d9832bffcfd5.pdf,,2026-11-29,NH,"Moro town reports (FYE 2025, 2024) hold no audit; FY2025 (latest due) missing"
 me-plantation-moro,minutes,pass,https://www.pattenmaine.org/moro-meeting-agendas-and-minutes,,2026-11-29,NH,Board of assessors agendas through 2026-11-23
 me-plantation-moro,records_contact,fail,https://www.pattenmaine.org/moro-plantation,,2026-11-29,NH,No records request contact or form found
@@ -1961,7 +1961,7 @@ me-town-lebanon,audit_online,fail,https://www.lebanon-me.org/treasurer/pages/aud
 me-town-lebanon,minutes,pass,https://www.lebanon-me.org/planning-board/minutes/planning-board-meetingpublic-hearing-minutes-10192026,,2026-11-29,NH,Planning board minutes dated 2026-10-19
 me-town-lebanon,records_contact,pass,https://www.lebanon-me.org/right-know-requests/files/right-know-request-form,,2026-11-29,NH,Right to Know request form
 me-town-machias,website,pass,https://www.machiasme.gov/,,2026-11-29,NH,Town of Machias official site (behind a Cloudflare check; graded in the browser)
-me-town-machias,budget,fail,https://www.machiasme.gov/wp-content/uploads/AnnualTwnMtg0609and062326-07072026152704.pdf,,2026-11-29,NH,June 2026 annual town meeting minutes are a scan that can't be read (waiting on a person to look)
+me-town-machias,budget,fail,https://www.machiasme.gov/wp-content/uploads/AnnualTwnMtg0609and062326-07072026152704.pdf,,2026-12-02,NH,June 2026 town meeting results say articles were accepted as written but list no amounts (scan read by a person)
 me-town-machias,audit_online,fail,https://www.machiasme.gov/wp-content/uploads/2026-2027-Town-of-Machias-Town-Report-2.pdf,,2026-11-29,NH,Town reports say the auditor's report is available on request from the Finance Director; no audit posted; FY2025 (latest due) missing
 me-town-machias,minutes,pass,https://www.machiasme.gov/boards-committees/boards-selectmen/2026-meetings-agenda-minutes/,,2026-11-29,NH,Select board agenda dated 2026-12-02; minutes through 2026-09-21
 me-town-machias,records_contact,fail,https://www.machiasme.gov/,,2026-11-29,NH,No records request contact or form found
@@ -1981,7 +1981,7 @@ me-town-bowdoinham,audit_online,fail,https://www.bowdoinham.com/sites/default/fi
 me-town-bowdoinham,minutes,pass,https://www.bowdoinham.com/sites/default/files/meeting/03-25-2026_THC_Meeting-Minutes.pdf,,2026-11-29,NH,Town hall committee minutes dated 2026-03-25
 me-town-bowdoinham,records_contact,fail,https://www.bowdoinham.com/,,2026-11-29,NH,No records request contact or form found
 me-town-crystal,website,pass,https://www.islandfallsme.us/crystal-town-reports,,2026-11-29,NH,Town of Crystal pages on the Town of Island Falls site (listed crystalme.com is unrelated; override added)
-me-town-crystal,budget,fail,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/ANNUAL_TOWN_MEETING_3.23.2026.pdf,,2026-11-29,NH,"March 23, 2026 annual town meeting minutes are a scan that can't be read (waiting on a person to look)"
+me-town-crystal,budget,pass,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/ANNUAL_TOWN_MEETING_3.23.2026.pdf,,2026-12-02,NH,"March 23, 2026 town meeting minutes show amounts voted (scan read by a person)"
 me-town-crystal,audit_online,partial,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/2025_Town_of_Crystal_Annual_Report.pdf,,2026-11-29,NH,"2025 annual report carries audited statements for the year ended Dec 31, 2025 (newer than the latest due FY2024); no earlier reports posted, so FY2023 and FY2022 missing"
 me-town-crystal,minutes,pass,https://www.islandfallsme.us/vertical/sites/%7B22C70384-7073-450B-957A-33378347F000%7D/uploads/9.24.26.pdf,,2026-11-29,NH,Crystal board minutes dated 2026-09-24
 me-town-crystal,records_contact,fail,https://www.islandfallsme.us/crystal-town-reports,,2026-11-29,NH,No records request contact or form found
@@ -2041,7 +2041,7 @@ me-county-washington,audit_online,fail,https://washingtoncountymaine.com/wp-cont
 me-county-washington,minutes,pass,https://washingtoncountymaine.com/images/bac-meeting-minutes-10-20-2026/,https://web.archive.org/web/20261201003334/https://washingtoncountymaine.com/images/bac-meeting-minutes-10-20-2026/,2026-11-29,NH,Budget advisory committee minutes dated 2026-10-20; special meeting agenda 2026-11-23
 me-county-washington,records_contact,fail,https://washingtoncountymaine.com/,https://web.archive.org/web/20261201003022/https://washingtoncountymaine.com/,2026-11-29,NH,No records request contact or form found
 me-town-sabattus,website,pass,https://sabattus.org/,https://web.archive.org/web/20261201003424/https://sabattus.org/,2026-11-29,NH,Town of Sabattus official site (listed www.sabattus.org no longer resolves; override added)
-me-town-sabattus,budget,fail,https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,https://web.archive.org/web/20261201003711/https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,2026-11-29,NH,"June 4, 2026 town meeting minutes are a scan that can't be read; FY27 budget sheets are the proposed version (waiting on a person to look)"
+me-town-sabattus,budget,pass,https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,https://web.archive.org/web/20261201003711/https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,2026-12-02,NH,"June 4, 2026 town meeting minutes show amounts voted (scan read by a person)"
 me-town-sabattus,audit_online,pass,https://sabattus.org/financial-audits/,https://web.archive.org/web/20261201003511/https://sabattus.org/financial-audits/,2026-11-29,NH,"Financial audits FY25, FY24 and FY23 posted"
 me-town-sabattus,minutes,pass,https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,https://web.archive.org/web/20261201003711/https://storage.googleapis.com/juniper-media-library/571/2026/06/06.04.2026%20-%20Town%20Meeting%20Minutes.pdf,2026-11-29,NH,Town meeting minutes dated 2026-06-04
 me-town-sabattus,records_contact,fail,https://sabattus.org/,https://web.archive.org/web/20261201003424/https://sabattus.org/,2026-11-29,NH,No records request contact or form found
@@ -2061,7 +2061,7 @@ me-town-amherst,audit_online,fail,https://www.amherstme.com/_files/ugd/55e677_5b
 me-town-amherst,minutes,fail,https://www.amherstme.com/general-5,,2026-11-29,NH,"Newest minutes file is FY 2025 (ending June 2025), over 12 months old"
 me-town-amherst,records_contact,fail,https://www.amherstme.com/town-of-amherst-foaa-policy,,2026-11-29,NH,"FOAA policy explains how requests are handled but names no officer, request email or form"
 me-town-newburgh,website,pass,https://www.townofnewburghmaine.com/,https://web.archive.org/web/20261201004338/https://www.townofnewburghmaine.com/,2026-11-29,NH,Town of Newburgh official site (listed newburghmaine.com redirects to a domain seller; override added)
-me-town-newburgh,budget,fail,https://www.townofnewburghmaine.com/_files/ugd/28245a_23886b7983924a4b8a55a77a018ccf00.pdf,,2026-11-29,NH,2026-2027 town report is a scan that can't be read; no results found (waiting on a person to look)
+me-town-newburgh,budget,fail,https://www.townofnewburghmaine.com/_files/ugd/28245a_23886b7983924a4b8a55a77a018ccf00.pdf,,2026-12-02,NH,2026-2027 town report holds the warrant for the June 2026 meeting only; no results (scan read by a person)
 me-town-newburgh,audit_online,fail,https://www.townofnewburghmaine.com/town-reports,,2026-11-29,NH,Town reports are scans that can't be read; FY2025 (latest due) not confirmed (waiting on a person to look)
 me-town-newburgh,minutes,pass,https://www.townofnewburghmaine.com/news/2026-select-board-meeting-minutes,https://web.archive.org/web/20261201004416/https://www.townofnewburghmaine.com/news/2026-select-board-meeting-minutes,2026-11-29,NH,2026 select board meeting minutes page
 me-town-newburgh,records_contact,fail,https://www.townofnewburghmaine.com/,https://web.archive.org/web/20261201004338/https://www.townofnewburghmaine.com/,2026-11-29,NH,No records request contact or form found
@@ -2081,7 +2081,7 @@ me-town-great-pond,audit_online,fail,https://06d2f410-a101-41f3-b800-b17e94a892c
 me-town-great-pond,minutes,fail,https://townofgreatpond.wixsite.com/gpredesign,https://web.archive.org/web/20261201004745/https://townofgreatpond.wixsite.com/gpredesign,2026-11-29,NH,No agendas or minutes posted
 me-town-great-pond,records_contact,fail,https://townofgreatpond.wixsite.com/gpredesign,https://web.archive.org/web/20261201004745/https://townofgreatpond.wixsite.com/gpredesign,2026-11-29,NH,No records request contact or form found
 me-town-orient,website,pass,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,Town of Orient information page on the Town of Weston site (listed orientmaine.org is empty; override added)
-me-town-orient,budget,fail,https://townofwestonnet.ipower.com/wp-content/uploads/2025/06/Orient-Town-Report-2025-pt1-.pdf,,2026-11-29,NH,Orient 2025 town report files are scans that can't be read; no 2026 results found (waiting on a person to look)
+me-town-orient,budget,fail,https://townofwestonnet.ipower.com/wp-content/uploads/2025/06/Orient-Town-Report-2025-pt1-.pdf,,2026-12-02,NH,"Newest town report is for the year ending June 30, 2025; no 2026 results (scan read by a person)"
 me-town-orient,audit_online,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No Orient audit found as text; 2025 town report is a scan; FY2025 (latest due) not confirmed (waiting on a person to look)
 me-town-orient,minutes,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No agendas or minutes posted for Orient
 me-town-orient,records_contact,fail,https://townofweston.net/orient-town-report-2025/,,2026-11-29,NH,No records request contact or form found
@@ -2496,7 +2496,7 @@ fl-200005,audit_online,fail,https://www.cityofannamaria.com/187/City-Treasurer,,
 fl-200005,minutes,pass,https://www.cityofannamaria.com/AgendaCenter,https://web.archive.org/web/20261201010904/https://www.cityofannamaria.com/AgendaCenter,2026-11-29,NH,"Agenda Center has agendas through November 19, 2026"
 fl-200005,records_contact,pass,https://annamariafl.justfoia.com/publicportal/home/newrequest,https://web.archive.org/web/20261201011050/https://annamariafl.justfoia.com/publicportal/home/newrequest,2026-11-29,NH,Public Records Request page links an online request portal (JustFOIA)
 fl-200006,website,pass,http://www.cityofapalachicola.com,https://web.archive.org/web/20261201011152/https://www.cityofapalachicola.com/,2026-11-29,NH,City of Apalachicola official site
-fl-200006,budget,fail,https://www.cityofapalachicola.com/wp-content/uploads/2024/05/26-27-Final-Budget.pdf,,2026-11-29,NH,FY 26-27 final budget and public hearing files are scans (waiting on a person to look)
+fl-200006,budget,pass,https://www.cityofapalachicola.com/wp-content/uploads/2024/05/26-27-Final-Budget.pdf,,2026-12-02,NH,FY 2026/2027 Budget - Final posted (scan read by a person)
 fl-200006,audit_online,pass,https://www.cityofapalachicola.com/wp-content/uploads/2024/05/FY-24-25-Audit.pdf,https://web.archive.org/web/20261201011422/https://www.cityofapalachicola.com/wp-content/uploads/2024/05/FY-24-25-Audit.pdf,2026-11-29,NH,"Audits for FY2025 (latest due), FY2024 and FY2023 posted, each with independent auditor's report"
 fl-200006,minutes,pass,https://www.cityofapalachicola.com/wp-content/uploads/2026/11/CC-WS-SM-EM-11242026.pdf,https://web.archive.org/web/20261201011441/https://www.cityofapalachicola.com/wp-content/uploads/2026/11/CC-WS-SM-EM-11242026.pdf,2026-11-29,NH,"City Commission agendas posted through November 24, 2026"
 fl-200006,records_contact,pass,https://www.cityofapalachicola.com/records-request/,https://web.archive.org/web/20261201011604/https://www.cityofapalachicola.com/records-request/,2026-11-29,NH,Public Records page names a records contact with phone and email
@@ -2511,7 +2511,7 @@ fl-200008,audit_online,pass,https://arcadia-fl.gov/departments/finance/audits/,h
 fl-200008,minutes,pass,https://arcadia-fl.gov/city-council/agendas-minutes/,https://web.archive.org/web/20261201012948/https://arcadia-fl.gov/city-council/agendas-minutes/,2026-11-29,NH,"Council agenda packets posted through December 1, 2026"
 fl-200008,records_contact,pass,https://arcadia-fl.gov/departments/city-clerk/,https://web.archive.org/web/20261201013106/https://arcadia-fl.gov/departments/city-clerk/,2026-11-29,NH,City Clerk page names the City Clerk as official custodian of public records; Audits page gives the clerk's phone and email
 fl-200009,website,pass,http://www.cityofarcher.com,https://web.archive.org/web/20261201013424/http://www.cityofarcher.com/,2026-11-29,NH,City of Archer official site
-fl-200009,budget,fail,https://www.cityofarcher.com/media/6946,,2026-11-29,NH,Resolution 2026-47 FY 2026-2027 budget exhibit is a scan (waiting on a person to look)
+fl-200009,budget,pass,https://www.cityofarcher.com/media/6946,,2026-12-02,NH,Resolution 2026-47 adopting the final FY 2026-2027 budget (scan read by a person)
 fl-200009,audit_online,fail,https://www.cityofarcher.com/administration/page/annual-reports-postings,,2026-11-29,NH,Newest audit posted is FY2023; FY2025 (latest due) and FY2024 missing
 fl-200009,minutes,pass,https://www.cityofarcher.com/meetings/recent,https://web.archive.org/web/20261201013509/https://www.cityofarcher.com/meetings/recent,2026-11-29,NH,"Recent Meetings page lists meetings through November 19, 2026"
 fl-200009,records_contact,fail,https://www.cityofarcher.com/administration/page/public-records-policy,,2026-11-29,NH,"Public Records Policy explains fees but names no records officer, email or request form"
@@ -2626,7 +2626,7 @@ fl-200039,audit_online,fail,https://www.townofbranford.net/1199/Town-Auditor,,20
 fl-200039,minutes,fail,https://www.townofbranford.net/AgendaCenter,,2026-11-29,NH,Agenda Center is empty; no agendas or minutes posted
 fl-200039,records_contact,pass,https://www.townofbranford.net/1205/Town-Clerk,,2026-11-29,NH,Town Clerk page says the Clerk keeps the town's records and gives an email link; close call (no records request wording)
 fl-200041,website,pass,https://cityofbristolfl.gov/,,2026-11-29,NH,City of Bristol official site
-fl-200041,budget,fail,https://cityofbristolfl.gov/uploads/final-budget-fy2026-2027.pdf,,2026-11-29,NH,FY 2026-2027 final budget is a scan (waiting on a person to look)
+fl-200041,budget,pass,https://cityofbristolfl.gov/uploads/final-budget-fy2026-2027.pdf,,2026-12-02,NH,FY 2026-2027 final budget posted; budget summary has no label of its own (scan read by a person)
 fl-200041,audit_online,fail,https://cityofbristolfl.gov/documents,,2026-11-29,NH,No audit found on the Documents page or elsewhere on the site; FY2025 (latest due) missing
 fl-200041,minutes,pass,https://cityofbristolfl.gov/agendas,,2026-11-29,NH,Agendas (TownCloud) posted through October 2026
 fl-200041,records_contact,fail,https://cityofbristolfl.gov/pages/city-info,,2026-11-29,NH,"City Clerk listed with an email, but nothing says where to send records requests; no request form"
@@ -2636,7 +2636,7 @@ fl-200042,audit_online,fail,https://library.municode.com/fl/bronson/munidocs/mun
 fl-200042,minutes,pass,https://library.municode.com/fl/bronson/munidocs/munidocs?nodeId=agendas,,2026-11-29,NH,Town Council agendas folder for 2026 in the town's Municode document library
 fl-200042,records_contact,pass,https://bronsonfl.gov/wp-content/uploads/Records-Request-Fillable-Form.pdf,,2026-11-29,NH,Records request form posted
 fl-200043,website,pass,https://townofbrooker.com/,,2026-11-29,NH,Town of Brooker official site
-fl-200043,budget,fail,https://townofbrooker.com/wp-content/uploads/Budget-2026-2027.pdf,,2026-11-29,NH,FY 2026/2027 budget is a scan (waiting on a person to look)
+fl-200043,budget,pass,https://townofbrooker.com/wp-content/uploads/Budget-2026-2027.pdf,,2026-12-02,NH,"FY 2026/2027 budget posted, not labeled adopted or proposed (close call; scan read by a person)"
 fl-200043,audit_online,fail,https://townofbrooker.com/finance/,,2026-11-29,NH,Finance page lists budgets only; no audit found; FY2025 (latest due) missing
 fl-200043,minutes,pass,https://townofbrooker.com/agendas-minutes/,,2026-11-29,NH,Minutes posted through August 2026
 fl-200043,records_contact,fail,https://townofbrooker.com/town-clerk/,,2026-11-29,NH,"Town Clerk contact listed, but nothing says where to send records requests; no request form"
@@ -2646,12 +2646,12 @@ fl-200044,audit_online,pass,https://www.cityofbrooksville.us/Archive.aspx?ADID=4
 fl-200044,minutes,pass,https://destinyhosted.com/agenda_publish.cfm?id=27665,,2026-11-29,NH,"Agendas and minutes portal (Destiny) with meetings through November 18, 2026"
 fl-200044,records_contact,pass,https://cityofbrooksvillefl.nextrequest.com/,,2026-11-29,NH,Site links an online public records request portal (NextRequest)
 fl-200045,website,pass,http://www.bunnellcity.us,,2026-11-29,NH,City of Bunnell official site
-fl-200045,budget,fail,https://www.bunnellcity.us/DocumentCenter/View/2399,,2026-11-29,NH,Resolution 2026-15 final budget FY26-27 is a scan (waiting on a person to look)
+fl-200045,budget,pass,https://www.bunnellcity.us/DocumentCenter/View/2399,,2026-12-02,NH,Resolution 2026-15 adopting the final FY 2026-27 budget (scan read by a person)
 fl-200045,audit_online,pass,https://www.bunnellcity.us/1240/Annual-Financial-Statements,,2026-11-29,NH,"Annual financial statements for FY2025 (latest due), FY2024 and FY2023 posted"
 fl-200045,minutes,pass,https://www.bunnellcity.us/AgendaCenter,,2026-11-29,NH,Agenda Center has agendas and minutes from 2026
 fl-200045,records_contact,pass,https://www.bunnellcity.us/1201/Public-Records-Request,,2026-11-29,NH,Public Records Request page on the site
 fl-200046,website,pass,http://www.cityofbushnellfl.com,,2026-11-29,NH,City of Bushnell official site
-fl-200046,budget,fail,https://www.cityofbushnellfl.com/departments/finance_department/adopted_budgets.php,,2026-11-29,NH,"Adopted Budgets page stops at 2025-2026; the September 28, 2026 final budget hearing packet is a scan (waiting on a person to look)"
+fl-200046,budget,pass,https://www.cityofbushnellfl.com/2026-2027%20Master%20Budget.pdf,,2026-12-02,NH,FY 2026-2027 budget posted on the Adopted Budgets page (its link there is broken; the file loads at this address)
 fl-200046,audit_online,pass,https://www.cityofbushnellfl.com/departments/finance_department/comprehensive_financial_reports.php,,2026-11-29,NH,"ACFRs for 2025 (latest due), 2024 and 2023 posted"
 fl-200046,minutes,pass,https://www.cityofbushnellfl.com/,,2026-11-29,NH,"City Council agendas and packets posted through November 2, 2026"
 fl-200046,records_contact,pass,https://www.cityofbushnellfl.com/government/city_clerk/public_records.php,,2026-11-29,NH,Public Records page names the City Clerk as public records custodian with phone and email
@@ -2661,7 +2661,7 @@ fl-100007,audit_online,fail,https://www.calhouncountyfl.gov/about/links-informat
 fl-100007,minutes,pass,https://towncloud.io/go/calhoun-county-fl,,2026-11-29,NH,"County agenda portal (TownCloud, linked from the site) lists meetings with agendas and minutes through November 2026"
 fl-100007,records_contact,pass,https://www.calhouncountyfl.gov/county-information/,,2026-11-29,NH,County Information page says Board public records requests go to the Board's custodian of public records
 fl-200047,website,pass,https://www.townofcallahan-fl.gov/,,2026-11-29,NH,Town of Callahan official site
-fl-200047,budget,fail,https://www.townofcallahan-fl.gov/wp-content/uploads/SKM_C450i26101516170.pdf,,2026-11-29,NH,2026-2027 final approved budget is a scan (waiting on a person to look)
+fl-200047,budget,pass,https://www.townofcallahan-fl.gov/wp-content/uploads/SKM_C450i26101516170.pdf,,2026-12-02,NH,FY 26-27 budget posted under a link labeled final approved budget (scan read by a person)
 fl-200047,audit_online,fail,https://flauditor.gov/pages/mun_efile%20pages/callahan%20town%20of.htm,,2026-11-29,NH,"Annual financial reports link goes to the Auditor General's site, which does not count; none on the town site"
 fl-200047,minutes,pass,https://www.townofcallahan-fl.gov/wp-content/uploads/Agenda-November-16-2026-1.pdf,,2026-11-29,NH,"Town Council agendas posted through November 16, 2026"
 fl-200047,records_contact,pass,https://www.townofcallahan-fl.gov/contact-us/,,2026-11-29,NH,Contact page names the Town Clerk as public records custodian with a records request email
@@ -2696,7 +2696,7 @@ fl-200054,audit_online,pass,https://portal.laserfiche.com/Portal/DocView.aspx?id
 fl-200054,minutes,pass,https://portal.laserfiche.com/Portal/Browse.aspx?id=550&repo=r-f8dedfba,,2026-11-29,NH,City Commission agendas folder for 2026 in the city's Laserfiche portal
 fl-200054,records_contact,pass,https://www.casselberry.org/841/Notice-of-Custodian-of-Public-Records,,2026-11-29,NH,Notice of Custodian of Public Records page and a Public Records Request page
 fl-200056,website,pass,https://www.cityofcedarkey.org/,,2026-11-29,NH,City of Cedar Key official site
-fl-200056,budget,fail,https://www.cityofcedarkey.org/DocumentCenter/View/818/Resolution-511-FY2027-Budget-Adoption-with-Attachment-Signed,,2026-11-29,NH,Resolution 511 FY2027 budget adoption with attachment is a scan (waiting on a person to look)
+fl-200056,budget,pass,https://www.cityofcedarkey.org/DocumentCenter/View/818/Resolution-511-FY2027-Budget-Adoption-with-Attachment-Signed,,2026-12-02,NH,Resolution 511 adopting the FY 2027 budget (scan read by a person)
 fl-200056,audit_online,fail,https://www.cityofcedarkey.org/Search?searchPhrase=audit,,2026-11-29,NH,No audit found on the site; FY2025 (latest due) missing
 fl-200056,minutes,pass,https://www.cityofcedarkey.org/AgendaCenter,,2026-11-29,NH,"Agenda Center has agendas through November 19, 2026"
 fl-200056,records_contact,pass,https://www.cityofcedarkey.org/202/Public-Records-Requests,,2026-11-29,NH,Public Records Requests page names the City Clerk as custodian of public records
@@ -3156,7 +3156,7 @@ fl-200155,audit_online,partial,https://www.homesteadfl.gov/188/Financial-Reports
 fl-200155,minutes,pass,https://play.champds.com/homesteadfl/archive/1,,2026-11-29,NH,"Meeting archive lists the Nov 18, 2026 City Council meeting (close call: the agenda opens in a pop-up the review browser blocks)"
 fl-200155,records_contact,pass,https://www.homesteadfl.gov/210/Reports-Public-Records,,2026-11-29,NH,Reports and public records page
 fl-200158,website,pass,http://www.hypoluxo.org/,,2026-11-29,NH,Town of Hypoluxo official site
-fl-200158,budget,fail,https://www.hypoluxo.org/administration/page/budget,,2026-11-29,NH,2026-2027 budget summary is a scan (waiting on a person to look)
+fl-200158,budget,pass,https://www.hypoluxo.org/administration/page/budget,,2026-12-02,NH,"Sep 16, 2026 council packet with the FY 2026-2027 budget summary and the resolution adopting the final budget (scan read by a person)"
 fl-200158,audit_online,fail,https://www.hypoluxo.org/,,2026-11-29,NH,Annual financial report only via a state link; FY2025 (latest due) not on the town's site
 fl-200158,minutes,pass,https://www.hypoluxo.org/sites/default/files/fileattachments/administration/meeting/3066/november_18_2026_council_agenda.pdf,,2026-11-29,NH,"Council agenda for Nov 18, 2026 posted"
 fl-200158,records_contact,pass,https://www.hypoluxo.org/administration/page/town-clerk-website-notice,,2026-11-29,NH,Town Clerk named custodian of public records with request contact
@@ -3316,7 +3316,7 @@ fl-200190,audit_online,fail,https://cityoflakebuenavistafl.gov/,,2026-11-29,NH,N
 fl-200190,minutes,pass,https://www.dropbox.com/scl/fi/lvdxrk7jrgfqaqoyrg7gx/LBV-Agenda-Packet-11-09-26.pdf,,2026-11-29,NH,"Agenda packet for Nov 9, 2026 (Dropbox, linked from the site)"
 fl-200190,records_contact,pass,https://cityoflakebuenavistafl.gov/public-records/,,2026-11-29,NH,Public records page
 fl-200191,website,pass,https://www.cityoflakebutler.com/,,2026-11-29,NH,City of Lake Butler official site (listed cityoflakebutler.org is now a loan site)
-fl-200191,budget,fail,https://www.cityoflakebutler.com/wp-content/uploads/2026-2027-City-Budget.pdf,,2026-11-29,NH,2026-2027 city budget is a scan (waiting on a person to look)
+fl-200191,budget,pass,https://www.cityoflakebutler.com/wp-content/uploads/2026-2027-City-Budget.pdf,,2026-12-02,NH,"FY 2026-2027 budget workpapers marked approved at the second hearing on Sep 15, 2026 (scan read by a person)"
 fl-200191,audit_online,partial,https://www.cityoflakebutler.com/wp-content/uploads/Audit-for-City-of-Lake-Butler-09-30-2025.pdf,,2026-11-29,NH,Audits for 9-30-2025 and 9-30-2024 posted; FY2023 missing
 fl-200191,minutes,pass,https://www.cityoflakebutler.com/agendas/,,2026-11-29,NH,"Agendas page lists meetings through Nov 17, 2026"
 fl-200191,records_contact,pass,https://cityoflakebutler.com/public-records-custodian/,,2026-11-29,NH,Public records custodian page
@@ -3326,7 +3326,7 @@ fl-200192,audit_online,pass,https://www.lcfla.com/383/2025-Audited-Financial-Sta
 fl-200192,minutes,pass,https://lakecityfl.portal.civicclerk.com/,,2026-11-29,NH,"City Council regular session agenda packet for Nov 16, 2026 on CivicClerk"
 fl-200192,records_contact,pass,https://lakecityfl.justfoia.com/publicportal/home/newrequest,,2026-11-29,NH,Records request portal linked from the site
 fl-200194,website,pass,http://www.townoflakehamilton.com,,2026-11-29,NH,Town of Lake Hamilton official site
-fl-200194,budget,fail,https://www.townoflakehamilton.com/DocumentCenter/View/645/2026-2027-Budget-PDF,,2026-11-29,NH,2026-2027 budget is a scan (waiting on a person to look)
+fl-200194,budget,fail,https://www.townoflakehamilton.com/DocumentCenter/View/645/2026-2027-Budget-PDF,,2026-12-02,NH,FY 2026-2027 budget book is presented as the proposed budget; no adopted version found (scan read by a person)
 fl-200194,audit_online,fail,https://www.townoflakehamilton.com/DocumentCenter/View/624/2024-Annual-Financial-Report-PDF,,2026-11-29,NH,Newest annual financial report 2024; FY2025 (latest due) missing
 fl-200194,minutes,pass,https://townoflakehamilton.granicus.com/ViewPublisher.php?view_id=1,,2026-11-29,NH,"Agendas on Granicus, posted Nov 24, 2026"
 fl-200194,records_contact,pass,https://www.townoflakehamilton.com/1211/Public-Records-Request,,2026-11-29,NH,Public records request page
@@ -3511,7 +3511,7 @@ fl-200230,audit_online,pass,https://www.cityofmaryesther.com/DocumentCenter/Inde
 fl-200230,minutes,pass,https://maryestherfl.portal.civicclerk.com/,,2026-11-29,NH,"Regular City Council meeting Nov 2, 2026 with agenda packet on CivicClerk"
 fl-200230,records_contact,fail,https://www.cityofmaryesther.com/DocumentCenter,,2026-11-29,NH,Only a Public Records link to the document center; no records contact or request form
 fl-200231,website,pass,http://www.cityofmascotte.com,,2026-11-29,NH,City of Mascotte official site
-fl-200231,budget,fail,https://www.cityofmascotte.com/DocumentCenter/View/1737,,2026-11-29,NH,FY 2026-2027 operating budget posted as a scan (waiting on a person to look)
+fl-200231,budget,pass,https://www.cityofmascotte.com/DocumentCenter/View/1737,,2026-12-02,NH,"FY 2026-2027 operating budget, adopted Sep 24, 2026 (scan read by a person)"
 fl-200231,audit_online,fail,https://www.cityofmascotte.com/Archive.aspx?AMID=38,,2026-11-29,NH,Newest audit on the site is FY 2023-2024; FY2025 (latest due) missing
 fl-200231,minutes,pass,https://www.cityofmascotte.com/AgendaCenter/ViewFile/Agenda/_06232026-67,,2026-11-29,NH,"Special Magistrate meeting agenda for Jun 23, 2026 posted"
 fl-200231,records_contact,pass,https://www.cityofmascotte.com/154/Public-Record-Request-Information,,2026-11-29,NH,Public record request information page
@@ -3631,7 +3631,7 @@ fl-200256,audit_online,pass,https://www.cityofnsb.com/105/Financial-Reports,,202
 fl-200256,minutes,pass,https://cityofnsb.granicus.com/ViewPublisher.php?view_id=1,,2026-11-29,NH,"Special Magistrate agenda for Nov 23, 2026 on Granicus"
 fl-200256,records_contact,pass,https://www.cityofnsb.com/1302/Public-Records-Request,,2026-11-29,NH,Public Records Request page and form
 fl-200257,website,pass,https://www.newberryfl.gov/,,2026-11-29,NH,City of Newberry official site
-fl-200257,budget,fail,https://www.newberryfl.gov/DocumentCenter/View/984/FY-2026-2027-Budget,,2026-11-29,NH,FY 2026-2027 budget posted as a scan (waiting on a person to look)
+fl-200257,budget,pass,https://www.newberryfl.gov/DocumentCenter/View/984/FY-2026-2027-Budget,,2026-12-02,NH,Resolution 2026-40 adopting the final FY 2026-2027 budget (scan read by a person)
 fl-200257,audit_online,partial,https://www.newberryfl.gov/1262/Financial-Statements,,2026-11-29,NH,Only the FYE 2025 ACFR posted; older years link to the Auditor General
 fl-200257,minutes,pass,https://legacynewberryfl.teammunicode.com/meetings,,2026-11-29,NH,"Commission meeting Nov 23, 2026 on Municode Meetings"
 fl-200257,records_contact,pass,https://www.newberryfl.gov/1201/Public-Records-Request,,2026-11-29,NH,Public Records Request page
@@ -3701,7 +3701,7 @@ fl-200272,audit_online,pass,https://www.oceanridge.gov/Documents/Departments/Fin
 fl-200272,minutes,pass,https://oceanridgefl.portal.civicclerk.com/,,2026-11-29,NH,"Town Commission meeting Nov 2, 2026 with agenda packet on CivicClerk"
 fl-200272,records_contact,pass,https://www.oceanridge.gov/departments/town_clerk/public_records_request.php,,2026-11-29,NH,Town Clerk public records request page
 fl-200273,website,pass,http://www.ocoee.org/,,2026-11-29,NH,City of Ocoee official site
-fl-200273,budget,fail,https://www.ocoee.org/Archive.aspx?ADID=1854,,2026-11-29,NH,Fiscal Year 2026-2027 budget posted as a scan (waiting on a person to look)
+fl-200273,budget,pass,https://www.ocoee.org/Archive.aspx?ADID=1854,,2026-12-02,NH,Fiscal Year 2026-2027 Adopted Budget (scan read by a person)
 fl-200273,audit_online,pass,https://www.ocoee.org/Archive.aspx?AMID=42,,2026-11-29,NH,"ACFRs for 2025, 2024 and 2023 posted"
 fl-200273,minutes,pass,https://www.ocoee.org/745/Agenda-Center,,2026-11-29,NH,City meeting agendas posted Nov 2026 on CivicClerk via the agenda center
 fl-200273,records_contact,pass,https://www.ocoee.org/140/Public-Records-Requests,,2026-11-29,NH,Public Records Requests page
@@ -3996,7 +3996,7 @@ fl-200345,audit_online,pass,https://sneadsfl.com/finances/,,2026-11-29,NH,"Finan
 fl-200345,minutes,fail,https://sneadsfl.com/meeting-minutes/,,2026-11-29,NH,Meeting minutes page holds no minutes or agendas from the past 12 months
 fl-200345,records_contact,fail,http://sneadsfl.com/,,2026-11-29,NH,"No records officer, records email or request form found"
 fl-200346,website,pass,http://www.sopchoppy.org,,2026-11-29,NH,City of Sopchoppy official site
-fl-200346,budget,fail,https://www.sopchoppy.org/uploads/5/4/8/4/5484400/doc100526-10052026154420.pdf,,2026-11-29,NH,Adopted 2026-27 budget posted as a scan (waiting on a person to look)
+fl-200346,budget,pass,https://www.sopchoppy.org/uploads/5/4/8/4/5484400/doc100526-10052026154420.pdf,,2026-12-02,NH,Ordinance 2026-03 adopting the 2026-2027 operating budgets (scan read by a person)
 fl-200346,audit_online,fail,http://www.sopchoppy.org,,2026-11-29,NH,No audit posted on the site; FY2025 (latest due) missing
 fl-200346,minutes,fail,https://www.sopchoppy.org/uploads/5/4/8/4/5484400/february_13_2023_minutes.pdf,,2026-11-29,NH,"Newest minutes posted are Feb 13, 2023; nothing within 12 months"
 fl-200346,records_contact,fail,http://www.sopchoppy.org,,2026-11-29,NH,"No records officer, records email or request form found"
@@ -4096,7 +4096,7 @@ fl-200366,audit_online,pass,https://www.titusville.com/410/Annual-Comprehensive-
 fl-200366,minutes,pass,https://titusvillefl.portal.civicclerk.com/,,2026-11-29,NH,"Meeting agenda posted Nov 19, 2026 on CivicClerk"
 fl-200366,records_contact,pass,https://www.titusville.com/164/Public-Records-Requests,,2026-11-29,NH,Public Records Requests page
 fl-200368,website,pass,http://www.trentonflorida.org,,2026-11-29,NH,City of Trenton official site
-fl-200368,budget,fail,https://www.trentonflorida.org/wp-content/uploads/09-28-26-Final-Budget-Hearing-Combined.pdf,,2026-11-29,NH,"FY27 budget only in the final budget hearing packet, posted as a scan (waiting on a person to look)"
+fl-200368,budget,pass,https://www.trentonflorida.org/wp-content/uploads/09-28-26-Final-Budget-Hearing-Combined.pdf,,2026-12-02,NH,"Final budget hearing packet with Resolution 2026-19, final budget for FY 2026/2027 (scan read by a person)"
 fl-200368,audit_online,fail,https://flauditor.gov/pages/mun_efile%20pages/trenton%20city%20of.htm,,2026-11-29,NH,Audit link goes only to the Auditor General; no audit posted on the site
 fl-200368,minutes,pass,https://www.trentonflorida.org/wp-content/uploads/11-09-26-Commission-Meeting-Agenda.docx,,2026-11-29,NH,"Commission meeting agenda for Nov 9, 2026 posted"
 fl-200368,records_contact,fail,http://www.trentonflorida.org,,2026-11-29,NH,"No records officer, records email or request form found"
@@ -4151,7 +4151,7 @@ fl-200361,audit_online,partial,https://www.tampa.gov/accounting/annual-comprehen
 fl-200361,minutes,pass,https://www.tampa.gov/document/notice-public-meeting-12-03-2026-city-council-regular-agenda-198426,,2026-11-29,NH,"City Council regular agenda notice for Dec 3, 2026 posted"
 fl-200361,records_contact,pass,https://cityoftampa.govqa.us/WEBAPP/_rs/SupportHome.aspx,,2026-11-29,NH,Public records request portal
 fl-200362,website,pass,http://www.ctsfl.us,,2026-11-29,NH,City of Tarpon Springs official site
-fl-200362,budget,fail,https://www.ctsfl.us/Archive.aspx?ADID=118,,2026-11-29,NH,FY27 Annual Budget 090326 is a scan (waiting on a person to look); found by site search
+fl-200362,budget,fail,https://www.ctsfl.us/Archive.aspx?ADID=118,,2026-12-02,NH,"FY27 budget file is the proposed budget as of Sep 3, 2026 (scan read by a person)"
 fl-200362,audit_online,fail,https://www.ctsfl.us/238/Finance,,2026-11-29,NH,No city audit on the site; site search finds only CRA audits through 2022
 fl-200362,minutes,pass,https://tarponspringsfl.portal.civicclerk.com/,,2026-11-29,NH,"Sustainability meeting Nov 19, 2026 on CivicClerk"
 fl-200362,records_contact,pass,https://www.ctsfl.us/DocumentCenter/View/633/Request-Public-Records-PDF,,2026-11-29,NH,Request Public Records form
@@ -4581,7 +4581,7 @@ fl-302124,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%2
 fl-302124,minutes,pass,https://boyetteparkcdd.net/_assets/documents/fy-2027/2026-11-23-BPCDD-agenda.pdf,,2026-11-30,NH,"Regular meeting agenda for Nov 23, 2026 posted"
 fl-302124,records_contact,fail,https://www.boyetteparkcdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
 fl-300592,website,pass,https://www.boyettespringssdd.com,,2026-11-30,NH,Boyette Springs Special Dependent District official site
-fl-300592,budget,fail,https://boyettespringssdd.com/_files/ugd/8bd47b_348f5403bb87490fa936cb08967798b0.pdf,,2026-11-30,NH,"FY 27 budget posted only as tentative, and the file is a scan (waiting on a person to look)"
+fl-300592,budget,fail,https://boyettespringssdd.com/_files/ugd/8bd47b_348f5403bb87490fa936cb08967798b0.pdf,,2026-12-02,NH,FY 27 budget posted only as the tentative budget (scan read by a person)
 fl-300592,audit_online,fail,https://boyettespringssdd.com/_files/ugd/8bd47b_0831ce53790e482696cab5bef0ba41fe.pdf,,2026-11-30,NH,"Newest audit posted is FY ended Sept 30, 2024; no FY2025 audit"
 fl-300592,minutes,pass,https://boyettespringssdd.com/_files/ugd/8bd47b_93bd28ce0d194881b184ab2af8822ccf.pdf,,2026-11-30,NH,"Agenda for Oct 14, 2026 posted"
 fl-300592,records_contact,fail,https://www.boyettespringssdd.com,,2026-11-30,NH,"No records request page, form or records contact"
@@ -4661,7 +4661,7 @@ fl-300060,audit_online,fail,https://alachuasoilandwater.org,,2026-11-30,NH,No pu
 fl-300060,minutes,fail,https://alachuasoilandwater.org,,2026-11-30,NH,No public site to post agendas or minutes
 fl-300060,records_contact,fail,https://alachuasoilandwater.org,,2026-11-30,NH,No public site with a records contact
 fl-300174,website,pass,https://www.alligatorpointwater.com,,2026-11-30,NH,Alligator Point Water Resources District official site (read in the browser pane)
-fl-300174,budget,fail,https://www.alligatorpointwater.com/budget-summary,,2026-11-30,NH,"Page says the final budget was adopted Sep 12, 2026, but the budget is shown only as images (waiting on a person to look)"
+fl-300174,budget,pass,https://www.alligatorpointwater.com/budget-summary,,2026-12-02,NH,"Page says the final budget was adopted Sep 12, 2026; FY 2026/2027 budget summary shown as an image (read by a person)"
 fl-300174,audit_online,fail,https://www.alligatorpointwater.com/apwrd-financial-audits,,2026-11-30,NH,Financial Audits page links only to the Auditor General (does not count)
 fl-300174,minutes,fail,https://www.alligatorpointwater.com/board-meetings?year=2026,,2026-11-30,NH,2026 board meetings page lists only a Dec 19 meeting without an agenda and a cancelled Nov 21 meeting; no agendas or minutes
 fl-300174,records_contact,fail,https://www.alligatorpointwater.com,,2026-11-30,NH,"No records request page, form or custodian"
@@ -4716,7 +4716,7 @@ fl-300062,audit_online,pass,https://choosebakercountyfl.com/wp-content/uploads/2
 fl-300062,minutes,pass,https://choosebakercountyfl.com/wp-content/uploads/2026/11/Nov-18-RM.pdf,,2026-11-30,NH,"Regular meeting packet for Nov 18, 2026 posted"
 fl-300062,records_contact,fail,https://www.choosebakercountyfl.com,,2026-11-30,NH,"No records request page, form or records contact"
 fl-300063,website,pass,https://bakercountyflhospitalauth.com,,2026-11-30,NH,Baker County Hospital District official site (read in the browser pane)
-fl-300063,budget,fail,https://bakercountyflhospitalauth.com/resources/budgets/bcha-final-budget-hearing-and-rm-packet---sept.-14--2026.pdf,,2026-11-30,NH,"FY27 budget only in the Sep 14, 2026 final hearing packet, which is a scan (waiting on a person to look)"
+fl-300063,budget,pass,https://bakercountyflhospitalauth.com/resources/budgets/bcha-final-budget-hearing-and-rm-packet---sept.-14--2026.pdf,,2026-12-02,NH,"Sep 14, 2026 meeting packet with Resolution 2026-024, FY 26/27 final budget (scan read by a person)"
 fl-300063,audit_online,pass,https://bakercountyflhospitalauth.com/resources/audits/2025-baker-county-hospital-authority.pdf,,2026-11-30,NH,"Audits for 2025, FY 2023-2024 and FY 2022-2023 posted"
 fl-300063,minutes,pass,https://bakercountyflhospitalauth.com/resources/agenda/oct.-28--2026-bcha-rm-packet.pdf,,2026-11-30,NH,"Regular meeting packet for Oct 28, 2026 posted"
 fl-300063,records_contact,fail,https://bakercountyflhospitalauth.com,,2026-11-30,NH,"No records request page, form or records contact"
@@ -4816,7 +4816,7 @@ fl-300512,audit_online,pass,https://brevardhfa.org/wp-content/uploads/2026/05/20
 fl-300512,minutes,pass,https://brevardhfa.org/hfa-meeting-agendas-and-materials/,,2026-11-30,NH,June 2026 agenda posted
 fl-300512,records_contact,fail,https://www.brevardhfa.org,,2026-11-30,NH,"No records request page, form or records contact"
 fl-301931,website,pass,https://districtgov.org/yourdistrict/front.aspx?district=bw,,2026-11-30,NH,Brownwood CDD page on the Villages district government site
-fl-301931,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/Brownwood-Final-Budget-FY2026-27.pdf,,2026-11-30,NH,FY2026-27 Final Budget Resolution is a scan (waiting on a person to look)
+fl-301931,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/Brownwood-Final-Budget-FY2026-27.pdf,,2026-12-02,NH,Resolution 2026-04 adopting the final FY 2026-27 budget (scan read by a person)
 fl-301931,audit_online,partial,https://www.districtgov.org/wp-content/uploads/2026/01/BCDD-2025-FINAL-AUDIT-REPORT-1.4.2026.pdf,,2026-11-30,NH,Only the 2025 audit report posted on the district page
 fl-301931,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=28,,2026-11-30,NH,"Agendas posted for the Jun 11 and Sep 10, 2026 meetings"
 fl-301931,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-11-30,NH,Public records request portal
@@ -4826,7 +4826,7 @@ fl-300185,audit_online,fail,https://buckheadmcd.org/financials/,,2026-11-30,NH,N
 fl-300185,minutes,fail,https://buckheadmcd.org,,2026-11-30,NH,No agendas or minutes posted
 fl-300185,records_contact,fail,https://buckheadmcd.org,,2026-11-30,NH,"No records request page, form or records contact"
 fl-300594,website,pass,https://BuckhornEstates.mydistrictwebsite.com,,2026-11-30,NH,Buckhorn Estates Special Dependent District official site (read in the browser pane)
-fl-300594,budget,fail,https://buckhornestates.mydistrictwebsite.com/wp-content/uploads/sites/37/2026/07/Buckhorn-Estates-FY27-Budget.pdf,,2026-11-30,NH,FY27 Final Budget file is a scan (waiting on a person to look)
+fl-300594,budget,pass,https://buckhornestates.mydistrictwebsite.com/wp-content/uploads/sites/37/2026/07/Buckhorn-Estates-FY27-Budget.pdf,,2026-12-02,NH,"FY27 final budget, approved at the public hearing on Jun 9, 2026 (scan read by a person)"
 fl-300594,audit_online,partial,https://buckhornestates.mydistrictwebsite.com/wp-content/uploads/sites/37/2026/01/FY25-Final-Audit-Report.pdf,,2026-11-30,NH,Only the FY25 audit posted
 fl-300594,minutes,pass,https://buckhornestates.mydistrictwebsite.com/wp-content/uploads/sites/37/2026/11/November-Meeting-Agenda-11.06.2026.pdf,,2026-11-30,NH,"Agenda for Nov 6, 2026 posted"
 fl-300594,records_contact,fail,https://BuckhornEstates.mydistrictwebsite.com,,2026-11-30,NH,"No records request page, form or records contact"
@@ -4921,7 +4921,7 @@ fl-302512,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%2
 fl-302512,minutes,pass,https://caymascdd.net/_assets/documents/fy-2027/2026-11-03-CCDD-agenda-lo.pdf,,2026-11-30,NH,"Landowners' meeting agenda for Nov 3, 2026 posted"
 fl-302512,records_contact,fail,https://caymascdd.net,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
 fl-300307,website,pass,https://www.chfr.org,,2026-11-30,NH,Cedar Hammock Fire Control District official site
-fl-300307,budget,fail,https://www.chfr.org/files/f67334360/2026-2027+Final+Budget.pdf,,2026-11-30,NH,2026-2027 Final Budget is a scan (waiting on a person to look)
+fl-300307,budget,pass,https://www.chfr.org/files/f67334360/2026-2027+Final+Budget.pdf,,2026-12-02,NH,2026-2027 Final Budget (scan read by a person)
 fl-300307,audit_online,pass,https://www.chfr.org/files/f7f99a34f/Fiscal+Year+2024-+2025+Audited+Financial+Report.pdf,,2026-11-30,NH,"Audited financial reports for FY 2025, 2024 and 2023 posted"
 fl-300307,minutes,pass,https://www.chfr.org/files/f9ed43414/Agenda-7-16-2026+-+Final.pdf,,2026-11-30,NH,"Agenda for Jul 16, 2026 posted"
 fl-300307,records_contact,pass,https://www.chfr.org/public-records-request,,2026-11-30,NH,Public Records Request page; custodian of public records named
@@ -5146,7 +5146,7 @@ fl-300323,audit_online,fail,https://coldspringsid.org/financial/,,2026-11-30,NH,
 fl-300323,minutes,pass,https://coldspringsid.org/wp-content/uploads/2026/10/CSID-2026-10-01-LO-Regular-Board-Meeting-Book.pdf,,2026-11-30,NH,"Meeting book for Oct 1, 2026 posted"
 fl-300323,records_contact,pass,https://coldspringsid.org/faqs/,,2026-11-30,NH,FAQ directs public records inquiries to the District Office with its address (close call)
 fl-302348,website,pass,https://myfamilydistrict.org/coleman-ridge/,,2026-11-30,NH,Coleman Ridge CDD page on the shared Village Community Development Districts site
-fl-302348,budget,fail,https://myfamilydistrict.org/wp-content/uploads/2026/09/Coleman-Ridge-Final-Budget-FY2026-27.pdf,,2026-11-30,NH,FY2026-27 Adopted Budget is a scan (waiting on a person to look)
+fl-302348,budget,pass,https://myfamilydistrict.org/wp-content/uploads/2026/09/Coleman-Ridge-Final-Budget-FY2026-27.pdf,,2026-12-02,NH,Resolution 2026-02 adopting the final FY 2026-27 budget (scan read by a person)
 fl-302348,audit_online,fail,https://myfamilydistrict.org/coleman-ridge/finance-statements-and-reports/,,2026-11-30,NH,Newest annual financial report posted is FY2024; no FY2025 audit
 fl-302348,minutes,pass,https://myfamilydistrict.org/coleman-ridge/meetings-agendas/,,2026-11-30,NH,"Agenda posted for the Sep 10, 2026 board meeting"
 fl-302348,records_contact,pass,https://myfamilydistrict.org/coleman-ridge/,,2026-11-30,NH,Public Records Custodian section directs requests to the District Clerk with address and phone
@@ -5564,7 +5564,7 @@ fl-301202,audit_online,fail,https://www.elfr.org/auditor-general-latest-filed-au
 fl-301202,minutes,pass,https://www.elfr.org/files/713692a2e/11-17-2026+Agenda.pdf,,2026-11-30,NH,"Agenda for Nov 17, 2026 posted"
 fl-301202,records_contact,pass,https://www.elfr.org/public-records-requests,,2026-11-30,NH,Public Records Requests page
 fl-300306,website,pass,https://emfr.org,,2026-11-30,NH,East Manatee Fire Rescue District official site
-fl-300306,budget,fail,https://emfr.org/wp-content/uploads/2026/09/Resolution-26-15-2026-27-Final-Budget.pdf,,2026-11-30,NH,2026-2027 Final Budget resolution is a scan (waiting on a person to look)
+fl-300306,budget,pass,https://emfr.org/wp-content/uploads/2026/09/Resolution-26-15-2026-27-Final-Budget.pdf,,2026-12-02,NH,Resolution 26-15 adopting the FY 2026-2027 final budget (scan read by a person)
 fl-300306,audit_online,fail,https://emfr.org,,2026-11-30,NH,No audit on the site
 fl-300306,minutes,pass,https://emfr.org/wp-content/uploads/2026/10/November-16-2026-agenda.pdf,,2026-11-30,NH,"Agenda for Nov 16, 2026 posted"
 fl-300306,records_contact,fail,https://emfr.org,,2026-11-30,NH,"No records request page, form or custodian"
@@ -5589,7 +5589,7 @@ fl-300176,audit_online,fail,https://www.ewsdfl.com,,2026-11-30,NH,No audit on th
 fl-300176,minutes,pass,https://img1.wsimg.com/blobby/go/3204d8b4-6a1d-4b6c-9794-c464556ca29c/downloads/bf9e522a-8c69-4d09-8949-7aaaf8ea6cf9/October%2020%2C%202026.pdf,,2026-11-30,NH,"Agenda for Oct 20, 2026 posted"
 fl-300176,records_contact,fail,https://www.ewsdfl.com,,2026-11-30,NH,"No records request page, form or custodian"
 fl-302478,website,pass,https://www.districtgov.org/yourdistrict/front.aspx?district=ep,,2026-11-30,NH,Eastport CDD page on the Villages district government site
-fl-302478,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/Eastport-Resolution-2026-10-FY2026-27-Final-Budget.pdf,,2026-11-30,NH,FY2026-27 Final Budget Resolution is a scan (waiting on a person to look)
+fl-302478,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/Eastport-Resolution-2026-10-FY2026-27-Final-Budget.pdf,,2026-12-02,NH,Resolution 2026-10 adopting the final FY 2026-27 budget (scan read by a person)
 fl-302478,audit_online,partial,https://www.districtgov.org/wp-content/uploads/2026/04/Easport-CDD-2025-FINAL-AUDIT-Report.pdf,,2026-11-30,NH,Only the 2025 audit report posted on the district page
 fl-302478,minutes,pass,https://thevillagesfl.portal.civicclerk.com/event/7271/files,,2026-11-30,NH,"Agenda for Nov 10, 2026 posted"
 fl-302478,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-11-30,NH,Public records request portal
@@ -5629,7 +5629,7 @@ fl-301635,audit_online,fail,https://flauditor.gov/pages/specialdistricts_efile%2
 fl-301635,minutes,pass,https://www.enclaveatblackpointcdd.com/_files/ugd/f2bee9_fe11d61556e34b55a1985b764c47ac5c.rtf?dn=11-12-26%20Enclave%20at%20Black%20Point%20Marina%20Agenda.rtf,,2026-11-30,NH,"Agenda for Nov 12, 2026 posted"
 fl-301635,records_contact,fail,https://www.enclaveatblackpointcdd.com,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
 fl-300012,website,pass,https://www.englewood-fire.com,,2026-11-30,NH,Englewood Area Fire Control District official site
-fl-300012,budget,fail,https://www.englewood-fire.com/files/ee962cd3b/Adopted+Budget+2027.pdf,,2026-11-30,NH,"Adopted Budget 2027 has no readable figures, only page headers (waiting on a person to look)"
+fl-300012,budget,pass,https://www.englewood-fire.com/files/ee962cd3b/Adopted+Budget+2027.pdf,,2026-12-02,NH,Adopted Budget 2027 (scan read by a person)
 fl-300012,audit_online,fail,https://www.englewood-fire.com/financial-audits,,2026-11-30,NH,Financial Audits page lists no audits
 fl-300012,minutes,pass,https://www.englewood-fire.com/files/91c1b926c/10.28.26+Agenda.pdf,,2026-11-30,NH,"Agenda for Oct 28, 2026 posted"
 fl-300012,records_contact,pass,https://www.englewood-fire.com/public-records,,2026-11-30,NH,Public Records page names the custodian and has a request form
@@ -5664,7 +5664,7 @@ fl-300556,audit_online,fail,https://escambialawlibrary.weebly.com,,2026-11-30,NH
 fl-300556,minutes,fail,https://escambialawlibrary.weebly.com,,2026-11-30,NH,No agendas or minutes on the site; only a 2020 meeting schedule
 fl-300556,records_contact,fail,https://escambialawlibrary.weebly.com,,2026-11-30,NH,"No records request page, form or custodian"
 fl-300557,website,pass,https://www.echealthfinance.org,,2026-11-30,NH,Escambia Health Facilities Authority official site
-fl-300557,budget,fail,https://echealthfinance.org/uploads/FY%202027%20Budget%20as%20approved%208-25-26.pdf,,2026-11-30,NH,FY 2027 Budget as approved is a scan (waiting on a person to look)
+fl-300557,budget,pass,https://echealthfinance.org/uploads/FY%202027%20Budget%20as%20approved%208-25-26.pdf,,2026-12-02,NH,"Fiscal Year 2027 budget, adopted Aug 25, 2026 (scan read by a person)"
 fl-300557,audit_online,pass,https://echealthfinance.org/uploads/Escambia%20County%20Health%20FA%2025-24%20Audit.pdf,,2026-11-30,NH,"Audits for FY 25-24, 24-23 and FY23 posted"
 fl-300557,minutes,pass,https://echealthfinance.org/meetinginfo/Meeting%20Agenda%2011-17-2026.pdf,,2026-11-30,NH,"Meeting agenda for Nov 17, 2026 posted"
 fl-300557,records_contact,fail,https://www.echealthfinance.org/contactus.php,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
@@ -5754,7 +5754,7 @@ fl-300332,audit_online,pass,https://www.fkaa.com/Archive.aspx?ADID=142,,2026-11-
 fl-300332,minutes,pass,https://www.fkaa.com/AgendaCenter/ViewFile/Agenda/_11032026-254,,2026-11-30,NH,"Agenda for Nov 3, 2026 posted"
 fl-300332,records_contact,pass,https://www.fkaa.com/282/public-records-request,,2026-11-30,NH,Public Records Request page and form
 fl-300335,website,pass,https://keysmosquito.org,,2026-11-30,NH,Florida Keys Mosquito Control District official site
-fl-300335,budget,fail,https://www.keysmosquito.org/files/88fd5cd0b/FL+Keys+-+Annual+Certified+Budget+2026-2027_Signed.pdf,,2026-11-30,NH,Annual Certified Budget 2026-2027 is a scan (waiting on a person to look)
+fl-300335,budget,pass,https://www.keysmosquito.org/files/88fd5cd0b/FL+Keys+-+Annual+Certified+Budget+2026-2027_Signed.pdf,,2026-12-02,NH,"Annual certified budget for Oct 1, 2026 to Sep 30, 2027, adopted Sep 15, 2026 (scan read by a person)"
 fl-300335,audit_online,partial,https://www.keysmosquito.org/files/509207207/2025+Financial+Statements+-+Florida+Keys+Mosquito+Control+District+%281%29.pdf,,2026-11-30,NH,Only the FY2025 audited financial statements posted; no FY2024 or FY2023 audit
 fl-300335,minutes,pass,https://keysmosquito.org/2026-11-17-fkmcd-board-meetings-and-minutes-audit-committee-meeting,,2026-11-30,NH,"Audit committee meeting agenda for Nov 17, 2026 posted"
 fl-300335,records_contact,pass,https://keysmosquito.org/public-records-requests,,2026-11-30,NH,Public Records Request page
@@ -5989,7 +5989,7 @@ fl-302217,audit_online,pass,https://hammockreservecdd.com/wp-content/uploads/202
 fl-302217,minutes,pass,https://hammockreservecdd.com/wp-content/uploads/2026/11/hr_111126_short.pdf,,2026-11-30,NH,"Agenda for Nov 11, 2026 posted"
 fl-302217,records_contact,fail,https://HammockReserveCDD.com,,2026-11-30,NH,"Only the standard email public records notice; no records request page, form or custodian"
 fl-300602,website,pass,https://HammockWoods.mydistrictwebsite.com,,2026-11-30,NH,Hammock Woods Special Dependent Tax District official site
-fl-300602,budget,fail,https://hammockwoods.mydistrictwebsite.com/wp-content/uploads/sites/39/2026/06/FY27-Budget.pdf,,2026-11-30,NH,FY27 Budget is a scan (waiting on a person to look)
+fl-300602,budget,fail,https://hammockwoods.mydistrictwebsite.com/wp-content/uploads/sites/39/2026/06/FY27-Budget.pdf,,2026-12-02,NH,FY 27 budget is marked proposed (scan read by a person)
 fl-300602,audit_online,fail,https://HammockWoods.mydistrictwebsite.com,,2026-11-30,NH,No audit on the site
 fl-300602,minutes,fail,https://HammockWoods.mydistrictwebsite.com,,2026-11-30,NH,No agendas or minutes on the site
 fl-300602,records_contact,fail,https://HammockWoods.mydistrictwebsite.com,,2026-11-30,NH,"No records request page, form or custodian"
@@ -6259,7 +6259,7 @@ fl-300636,audit_online,partial,http://hfaleeco.org/about-us/documents/,,2026-11-
 fl-300636,minutes,pass,http://hfaleeco.org/wp-content/uploads/2026/09/08-31-26T.MIN-REM.pdf,,2026-11-30,NH,"Minutes for Aug 31, 2026 posted"
 fl-300636,records_contact,fail,https://hfaleeco.org/contact-us/,,2026-11-30,NH,Only counsel mailing address and phone; no records request page or custodian
 fl-300687,website,pass,https://www.pbchfa.org,,2026-11-30,NH,Housing Finance Authority of Palm Beach County official site
-fl-300687,budget,fail,https://www.pbchfa.org/pdfs/Resolution_R-2026-13_for%20_FY2026-27_GF_budget-executed.pdf,,2026-11-30,NH,FY2026-27 budget resolution is a scan with no readable text (waiting on a person to look)
+fl-300687,budget,pass,https://www.pbchfa.org/pdfs/Resolution_R-2026-13_for%20_FY2026-27_GF_budget-executed.pdf,,2026-12-02,NH,Resolution R-2026-13 adopting the FY 2026/2027 general fund budget (scan read by a person)
 fl-300687,audit_online,pass,https://www.pbchfa.org/meetings_notices.html,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted (2023 in archive page)"
 fl-300687,minutes,pass,https://www.pbchfa.org/meetings_notices.html,,2026-11-30,NH,"Agenda for Nov 20, 2026 meeting posted"
 fl-300687,records_contact,fail,https://www.pbchfa.org/pdfs/pbchfa_contacts.pdf,,2026-11-30,NH,Only generic email-is-public-record notice; no records request page or custodian
@@ -6343,7 +6343,7 @@ fl-300280,audit_online,fail,https://ionafiredistrict.com/about-us/board-of-commi
 fl-300280,minutes,pass,https://ionafiredistrict.com/wp-content/uploads/2026/11/20261118-BOFC-MINUTES.pdf,,2026-11-30,NH,"Minutes for Nov 18, 2026 posted"
 fl-300280,records_contact,pass,https://ionafiredistrict.com/public-records-request/,,2026-11-30,NH,Public records request page
 fl-302002,website,pass,https://www.OneLagoon.org,,2026-11-30,NH,IRL Council official site
-fl-302002,budget,fail,https://onelagoon.org/wp-content/uploads/2027-Final-Budget-signed.pdf,,2026-11-30,NH,FY2027 final budget PDF is a scan with no readable text (waiting on a person to look)
+fl-302002,budget,pass,https://onelagoon.org/wp-content/uploads/2027-Final-Budget-signed.pdf,,2026-12-02,NH,Resolution 2026-02 adopting the final FY 2027 budget (scan read by a person)
 fl-302002,audit_online,pass,https://onelagoon.org/wp-content/uploads/FS-2025-Audited-Financial-Statements-IRL-Council.pdf,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-302002,minutes,pass,https://onelagoon.org/wp-content/uploads/2026-11-13-BOD-Agenda-Final.pdf,,2026-11-30,NH,"Agenda for Nov 13, 2026 posted"
 fl-302002,records_contact,fail,https://onelagoon.org/resources/contact/,,2026-11-30,NH,"No records request page, form or custodian; only staff emails"
@@ -6584,7 +6584,7 @@ fl-301206,audit_online,fail,https://lakepowellcdd.net/documents,,2026-11-30,NH,N
 fl-301206,minutes,pass,https://lakepowellcdd.net/_assets/documents/fy-2027/2026-12-02-LPRGCDD-agenda.pdf,,2026-11-30,NH,"Agenda for Dec 2, 2026 meeting posted"
 fl-301206,records_contact,fail,https://lakepowellcdd.net/contact,,2026-11-30,NH,"Only general email, phone and generic Public Records Notice; no request page or custodian"
 fl-300432,website,pass,https://lakesmgmtdist.com,,2026-11-30,NH,Lake Region Lakes Management District official site
-fl-300432,budget,fail,https://lakesmgmtdist.com/wp-content/uploads/2026/10/2026-2027-Final-Budget.pdf,,2026-11-30,NH,FY2027 final budget PDF is a scan with no readable text (waiting on a person to look)
+fl-300432,budget,pass,https://lakesmgmtdist.com/wp-content/uploads/2026/10/2026-2027-Final-Budget.pdf,,2026-12-02,NH,Operating budget 2026-2027 posted as the final budget (scan read by a person)
 fl-300432,audit_online,fail,https://lakesmgmtdist.com/meeting-dates-and-budget/,,2026-11-30,NH,No audited financial statements posted on the site
 fl-300432,minutes,pass,https://lakesmgmtdist.com/wp-content/uploads/2026/11/Agenda-November-18-2026.doc,,2026-11-30,NH,"Agenda for Nov 18, 2026 posted"
 fl-300432,records_contact,fail,https://lakesmgmtdist.com/contact-us/,,2026-11-30,NH,"Only phone, general email and generic public records email notice; no request page or custodian"
@@ -6609,7 +6609,7 @@ fl-300921,audit_online,pass,https://www.lakeworthbeachcra.org/about/budgets.php,
 fl-300921,minutes,pass,https://www.lakeworthbeachcra.org/agendas_minutes___calendar/board_meeting_agendas___minutes.php,,2026-11-30,NH,"Agenda for Oct 13, 2026 and minutes for Sep 8, 2026 posted"
 fl-300921,records_contact,fail,https://www.lakeworthbeachcra.org/contact/cra_general_contact.php,,2026-11-30,NH,Only a general info email and phone; no records request page or custodian
 fl-300389,website,pass,https://www.lwdd.net,,2026-11-30,NH,Lake Worth Drainage District official site
-fl-300389,budget,fail,https://www.lwdd.net/wp-content/uploads/2026/08/FinalBoardMaterials_20260812_Resolution_2026-03.pdf,,2026-11-30,NH,FY 2027 approved budget link is a scan with no readable text (waiting on a person to look)
+fl-300389,budget,pass,https://www.lwdd.net/wp-content/uploads/2026/08/FinalBoardMaterials_20260812_Resolution_2026-03.pdf,,2026-12-02,NH,"Resolution 2026-03 approving and adopting the budget for the year ending Sep 30, 2027 (scan read by a person)"
 fl-300389,audit_online,pass,https://www.lwdd.net/about-us/financial-information,,2026-11-30,NH,"FY 2025, 2024 and 2023 audited financial reports posted"
 fl-300389,minutes,pass,https://www.lwdd.net/board-of-supervisors/meeting-agendas-minutes,,2026-11-30,NH,"Agenda for Nov 2026 board meeting and minutes for Sep 16, 2026 posted"
 fl-300389,records_contact,pass,https://www.lwdd.net/contact/public-records-request,,2026-11-30,NH,Public records request page
@@ -6704,7 +6704,7 @@ fl-302343,audit_online,pass,https://lawsondunescdd.com/wp-content/uploads/2026/0
 fl-302343,minutes,pass,https://lawsondunescdd.com/wp-content/uploads/2026/11/LSND_111126_AgendaPkg.pdf,,2026-11-30,NH,"Agenda package for Nov 11, 2026 posted"
 fl-302343,records_contact,pass,https://lawsondunescdd.com/documents/,,2026-11-30,NH,"Public record request notice names the custodian with address, phone and records email"
 fl-301224,website,pass,https://www.lealmanfire.com,,2026-11-30,NH,Lealman Fire District official site
-fl-301224,budget,fail,https://www.lealmanfire.com/files/10d003d26/2026-2027+Budgets.pdf,,2026-11-30,NH,2026-2027 Budgets PDF posted but it is a scan with no readable text (waiting on a person to look)
+fl-301224,budget,pass,https://www.lealmanfire.com/files/10d003d26/2026-2027+Budgets.pdf,,2026-12-02,NH,"Fiscal Year 2026-2027 budget dated Aug 19, 2026, not labeled adopted or proposed (close call; scan read by a person)"
 fl-301224,audit_online,fail,https://www.lealmanfire.com/fiscal-year-audit-report,,2026-11-30,NH,Newest audit posted is FY 2023; no FY2025 or FY2024 audit
 fl-301224,minutes,pass,https://www.lealmanfire.com/2026-09-16-commission-final-budget-hearing-5-01-pm,,2026-11-30,NH,"Agenda for Sep 16, 2026 commission meeting posted"
 fl-301224,records_contact,pass,https://www.lealmanfire.com/contact-us,,2026-11-30,NH,Contact page lists a Records Custodian with address and phone
@@ -7214,7 +7214,7 @@ fl-300341,audit_online,partial,https://irp.cdn-website.com/e70a78bb/files/upload
 fl-300341,minutes,fail,https://www.portoffernandina.org/,,2026-12-01,NH,"No agenda or minutes posted; home page shows next meeting Dec 9, 2026 with agenda TBD"
 fl-300341,records_contact,pass,https://www.portoffernandina.org/contact,,2026-12-01,NH,Request for Information form for public records requests
 fl-301819,website,pass,https://www.ocoeecra.com,,2026-12-01,NH,"Ocoee CRA site on its own domain (city-platform template, close call)"
-fl-301819,budget,fail,https://www.ocoeecra.com/Archive.aspx?ADID=1853,,2026-12-01,NH,Adopted FY 2026-2027 budget PDF is a scan with no readable text (waiting on a person to look)
+fl-301819,budget,pass,https://www.ocoeecra.com/Archive.aspx?ADID=1853,,2026-12-02,NH,CRA Resolution 2026-002 adopting the FY 2026-2027 budget (scan read by a person)
 fl-301819,audit_online,pass,https://www.ocoeecra.com/Archive.aspx?AMID=60,,2026-12-01,NH,"FY 2025, 2024 and 2023 CRA audited financial statements posted"
 fl-301819,minutes,fail,https://www.ocoeecra.com/745/Agenda-Center,,2026-12-01,NH,Agenda Center lists no agendas or minutes; none found on CRA site
 fl-301819,records_contact,fail,https://www.ocoeecra.com/,,2026-12-01,NH,"Only generic Florida email-is-public-record notice; no request page, form or custodian"
@@ -7234,7 +7234,7 @@ fl-300361,audit_online,fail,https://www.okeechobeeswcd.org/financials,,2026-12-0
 fl-300361,minutes,pass,https://www.okeechobeeswcd.org/files/7129e9bdf/Minutes_BOS_May_05.13.2026_Accessible.pdf,,2026-12-01,NH,"Minutes for May 13, 2026 posted"
 fl-300361,records_contact,fail,https://www.okeechobeeswcd.org/contact-us,,2026-12-01,NH,"General contact form only, no records request page or custodian"
 fl-300362,website,pass,https://www.ouafl.com,,2026-12-01,NH,Okeechobee Utility Authority official site
-fl-300362,budget,fail,https://www.ouafl.com/files/57494ec79/FY27+Budget.pdf,,2026-12-01,NH,"FY27 budget labeled adopted Sep 15, 2026 but PDF is a scan (waiting on a person to look)"
+fl-300362,budget,pass,https://www.ouafl.com/files/57494ec79/FY27+Budget.pdf,,2026-12-02,NH,"FY27 budget document dated Sep 15, 2026, marked adopted (scan read by a person)"
 fl-300362,audit_online,pass,https://www.ouafl.com/files/a1153f64f/OUA+2025+Annual+Audit+Report.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audit reports posted"
 fl-300362,minutes,pass,https://www.ouafl.com/files/fcf493155/Agenda+11.17.2026_opt.pdf,,2026-12-01,NH,"Agenda for Nov 17, 2026 posted"
 fl-300362,records_contact,fail,https://www.ouafl.com/contact-us,,2026-12-01,NH,"No records request page, form or custodian found"
@@ -7339,7 +7339,7 @@ fl-302258,audit_online,fail,https://pacificacecdd.net/documents,,2026-12-01,NH,O
 fl-302258,minutes,pass,https://pacificacecdd.net/_assets/documents/fy-2026/2026-08-20-PACDD-minutes.pdf,,2026-12-01,NH,"Minutes for Aug 20, 2026 and agenda for Nov 2, 2026 posted"
 fl-302258,records_contact,fail,https://pacificacecdd.net/faqs,,2026-12-01,NH,"FAQ quotes public records law but gives no request page, form or custodian; only generic notice"
 fl-301894,website,pass,https://pal-cooperative.org,,2026-12-01,NH,PAL Public Library Cooperative official site
-fl-301894,budget,fail,https://pal-cooperative.org/?page_id=69,,2026-12-01,NH,"Newest budget posted is FY 2026 (scan, no readable text); no FY2027 budget (waiting on a person to look)"
+fl-301894,budget,fail,https://pal-cooperative.org/?page_id=69,,2026-12-02,NH,Newest budget posted is FY 2026; no FY2027 budget
 fl-301894,audit_online,pass,http://pal-cooperative.org/wp-content/uploads/2026/09/2025-pal-public-library-cooperative.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-301894,minutes,fail,https://pal-cooperative.org/?page_id=22,,2026-12-01,NH,"Newest agenda and minutes posted are May 20, 2024"
 fl-301894,records_contact,fail,https://pal-cooperative.org/?page_id=16,,2026-12-01,NH,"No records request page, form or custodian"
@@ -7619,7 +7619,7 @@ fl-300032,audit_online,fail,https://plcdd.mydistrictwebsite.com,,2026-12-01,NH,N
 fl-300032,minutes,pass,https://plcdd.mydistrictwebsite.com/wp-content/uploads/sites/44/2026/10/PLCDD-BOS-Mtg-Minutes-9-10-26.pdf,,2026-12-01,NH,"Minutes for Sep 10, 2026 posted"
 fl-300032,records_contact,fail,https://plcdd.mydistrictwebsite.com,,2026-12-01,NH,Only a general manager email and PO box; no records request page or custodian
 fl-300081,website,pass,https://holidayparkfl.com,,2026-12-01,NH,Port Malabar Holiday Park district official site
-fl-300081,budget,fail,https://d5hqsqeck3un.cloudfront.net/wp-content/uploads/2026/05/20260520141729672.pdf,,2026-12-01,NH,Approved Budget 26-27 link is a scan with no readable text (waiting on a person to look)
+fl-300081,budget,pass,https://d5hqsqeck3un.cloudfront.net/wp-content/uploads/2026/05/20260520141729672.pdf,,2026-12-02,NH,Approved Budget 2026-27 (scan read by a person)
 fl-300081,audit_online,fail,https://d5hqsqeck3un.cloudfront.net/wp-content/uploads/2022/06/2021-port-malabar-holiday-park-mobile-home-park-recreation-district-audit.pdf,,2026-12-01,NH,Newest audit posted is FY 2021; no FY2025 audit
 fl-300081,minutes,pass,https://d5hqsqeck3un.cloudfront.net/wp-content/uploads/2026/11/11.23.26-BOT-WORKSHOP-MEETING-WEBSITE.pdf,,2026-12-01,NH,"Agenda for Nov 23, 2026 workshop posted"
 fl-300081,records_contact,fail,https://holidayparkfl.com/contact-us/,,2026-12-01,NH,Only a general email; no records request page or custodian
@@ -7704,7 +7704,7 @@ fl-302123,audit_online,fail,https://www.quailroostcdd.com/auditbudgets,,2026-12-
 fl-302123,minutes,pass,https://www.quailroostcdd.com/agendas,,2026-12-01,NH,"Agenda for Sep 11, 2026 posted"
 fl-302123,records_contact,fail,https://www.quailroostcdd.com/contact-us,,2026-12-01,NH,Only generic email-is-public-record notice and management office phone
 fl-301149,website,pass,https://www.quincycra.org,,2026-12-01,NH,"Quincy CRA own site (own domain, CRA content)"
-fl-301149,budget,fail,https://www.quincycra.org/audit-information/,,2026-12-01,NH,FY2027 budget and resolution PDFs are scans (waiting on a person to look)
+fl-301149,budget,pass,https://www.quincycra.org/wp-content/uploads/2026/10/26-Sept-29-CRA-FY27-Budget-Resolution-2.pdf,,2026-12-02,NH,Budget Resolution 2026-01 adopting the FY 2026-2027 budget (scan read by a person)
 fl-301149,audit_online,fail,https://www.quincycra.org/audit-information/,,2026-12-01,NH,"Newest readable audit posted is FY 2023; FY 23-24, 24-25 and 25-26 files are scans (waiting on a person to look)"
 fl-301149,minutes,pass,https://www.quincycra.org/wp-content/uploads/2026/10/CRA-Regular-Board-Meeting-minutes-July-23-2026.docx,,2026-12-01,NH,"Minutes for Jul 23, 2026 posted"
 fl-301149,records_contact,fail,https://www.quincycra.org,,2026-12-01,NH,"No records request page, form or custodian found"
@@ -7904,12 +7904,12 @@ fl-301193,audit_online,pass,https://www.stjohnsgcc.org/documents/,,2026-12-01,NH
 fl-301193,minutes,pass,https://www.stjohnsgcc.org/wp-content/uploads/2026/11/Minutes-10-15-26.pdf,,2026-12-01,NH,"Minutes for Oct 15, 2026 posted"
 fl-301193,records_contact,pass,https://www.stjohnsgcc.org/documents/,,2026-12-01,NH,Notice of Public Record Request names GMS as records custodian
 fl-300290,website,pass,https://scewcd.specialdistrict.org/,,2026-12-01,NH,San Carlos Estates Water Control District official site
-fl-300290,budget,fail,https://scewcd.specialdistrict.org/files/14cbe8d4f/FY26-27+Budget.pdf,,2026-12-01,NH,FY26-27 budget PDF is a scan with no readable text (waiting on a person to look)
+fl-300290,budget,pass,https://scewcd.specialdistrict.org/files/14cbe8d4f/FY26-27+Budget.pdf,,2026-12-02,NH,"FY 2026/2027 budget (Exhibit A), not labeled adopted or proposed (close call; scan read by a person)"
 fl-300290,audit_online,pass,https://scewcd.specialdistrict.org/reports,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-300290,minutes,fail,https://scewcd.specialdistrict.org/files/6140d5c8c/Agenda+Special+Meeting+Executive+Session+9.15.25.pdf,,2026-12-01,NH,"Newest agenda found is Sep 15, 2025"
 fl-300290,records_contact,pass,https://scewcd.specialdistrict.org/about-the-water-district,,2026-12-01,NH,Names a Custodian of Records with email and phone for public records requests
 fl-300291,website,pass,https://www.sancarlosfire.org,,2026-12-01,NH,San Carlos Park Fire District official site
-fl-300291,budget,fail,https://www.sancarlosfire.org/files/b0bf475b5/2026+2027+Final+FY+Budget.pdf,,2026-12-01,NH,2026 2027 Final FY Budget PDF is a scan with no readable text (waiting on a person to look)
+fl-300291,budget,pass,https://www.sancarlosfire.org/files/b0bf475b5/2026+2027+Final+FY+Budget.pdf,,2026-12-02,NH,Final Budget 2026/2027 (scan read by a person)
 fl-300291,audit_online,partial,https://www.sancarlosfire.org/fiscal-reports,,2026-12-01,NH,FY 2025 audit posted; no FY 2024 or FY 2023 audit found
 fl-300291,minutes,pass,https://www.sancarlosfire.org/files/7028acd36/July+9%2C+2026+Board+Meeting+Packet.pdf,,2026-12-01,NH,"Board meeting packet for Jul 9, 2026 posted"
 fl-300291,records_contact,pass,https://www.sancarlosfire.org/public-records-request,,2026-12-01,NH,Public Records Request form page
@@ -8279,7 +8279,7 @@ fl-301733,audit_online,pass,https://www.springlakecdd.org/documents/16998/downlo
 fl-301733,minutes,pass,https://www.springlakecdd.org/documents/22026/download,,2026-12-01,NH,"Minutes for Sep 22, 2026 and agenda for Dec 7, 2026 posted"
 fl-301733,records_contact,pass,https://www.springlakecdd.org/contacts,,2026-12-01,NH,District Manager listed as Custodian of Public Records
 fl-300209,website,pass,https://www.springlakefl.com,,2026-12-01,NH,Spring Lake Improvement District official site
-fl-300209,budget,fail,https://www.springlakefl.com/files/45ff70431/Resolution+2026-16+FY+2027+Budgets.pdf,,2026-12-01,NH,FY 2027 budget resolution and budget drafts are scans with no readable text (waiting on a person to look)
+fl-300209,budget,pass,https://www.springlakefl.com/files/45ff70431/Resolution+2026-16+FY+2027+Budgets.pdf,,2026-12-02,NH,Resolution 2026-16 adopting the final FY 2027 budgets (scan read by a person)
 fl-300209,audit_online,pass,https://www.springlakefl.com/financials,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-300209,minutes,pass,https://www.springlakefl.com/board-meetings,,2026-12-01,NH,"Agenda for Dec 9, 2026 and minutes for Nov 10, 2026 posted"
 fl-300209,records_contact,pass,https://www.springlakefl.com/staff,,2026-12-01,NH,District Manager named as Public Records Custodian with email
@@ -8434,7 +8434,7 @@ fl-100060,audit_online,pass,https://www.sumterclerk.com/comptroller-services/fin
 fl-100060,minutes,pass,https://www.sumtercountyfl.gov/AgendaCenter,,2026-12-01,NH,"Agendas posted through 2026 (July 14-15, 2026 budget workshop agenda)"
 fl-100060,records_contact,pass,https://www.sumtercountyfl.gov/625/Public-Records,,2026-12-01,NH,"Public Records Request page with form, mail, phone and email options"
 fl-301345,website,pass,https://districtgov.org/yourdistrict/front.aspx?district=sl,,2026-12-01,NH,"Sumter Landing CDD page on districtgov.org, The Villages district government site"
-fl-301345,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/SLCDD-Final-Budget-FY2026-27.pdf,,2026-12-01,NH,FY2026-27 Final Budget is a scan with no readable text (waiting on a person to look)
+fl-301345,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/SLCDD-Final-Budget-FY2026-27.pdf,,2026-12-02,NH,Resolution 2026-10 adopting the final FY 2026-27 budget (scan read by a person)
 fl-301345,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/04/SLCDD-2025-FINAL-AUDIT-REPORT.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-301345,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=27,,2026-12-01,NH,"Agendas for Sumter Landing CDD meetings through Oct 5, 2026 posted"
 fl-301345,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request online portal linked on site
@@ -8999,7 +8999,7 @@ fl-300262,audit_online,pass,https://www.districtgov.org/districts/commercial/vil
 fl-300262,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=26,,2026-12-01,NH,"Agenda for Nov 18, 2026 meeting posted"
 fl-300262,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request link to district records portal (justfoia)
 fl-300475,website,pass,https://www.districtgov.org/districts/residential/one/,,2026-12-01,NH,Village CDD No. 1 page on The Villages district government official site
-fl-300475,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/District-1-Final-Budget-FY2026-27-1.pdf,,2026-12-01,NH,FY 2026-27 Final Budget PDF is a scan with no readable text (waiting on a person to look)
+fl-300475,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/District-1-Final-Budget-FY2026-27-1.pdf,,2026-12-02,NH,Resolution 2026-07 adopting the final FY 2026-27 budget (scan read by a person)
 fl-300475,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/01/VCCDD-District-1-2025-FINAL-AUDIT-REPORT-1.4.2026.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-300475,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=29,,2026-12-01,NH,"Agenda for Nov 13, 2026 meeting posted"
 fl-300475,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request link to district records portal (justfoia)
@@ -9014,12 +9014,12 @@ fl-301993,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/
 fl-301993,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=39,,2026-12-01,NH,"Agenda for Nov 10, 2026 meeting posted"
 fl-301993,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request link to district records portal (justfoia)
 fl-301921,website,pass,https://www.districtgov.org/districts/residential/twelve/,,2026-12-01,NH,Village CDD No. 12 page on The Villages district government official site
-fl-301921,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/District-12-Final-Budget-FY2026-27.pdf,,2026-12-01,NH,FY 2026-27 Final Budget PDF is a scan with no readable text (waiting on a person to look)
+fl-301921,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/District-12-Final-Budget-FY2026-27.pdf,,2026-12-02,NH,Resolution 2026-06 adopting the final FY 2026-27 budget (scan read by a person)
 fl-301921,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/02/District-12-Audit-Report-FINAL-2.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-301921,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=40,,2026-12-01,NH,"Agenda for Nov 9, 2026 meeting posted"
 fl-301921,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request link to district records portal (justfoia)
 fl-302144,website,pass,https://www.districtgov.org/districts/residential/thirteen/,,2026-12-01,NH,Village CDD No. 13 page on The Villages district government official site
-fl-302144,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/District-13-Final-Budget-FY2026-27.pdf,,2026-12-01,NH,FY 2026-27 Final Budget PDF is a scan with no readable text (waiting on a person to look)
+fl-302144,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/District-13-Final-Budget-FY2026-27.pdf,,2026-12-02,NH,Resolution 2026-04 adopting the final FY 2026-27 budget (scan read by a person)
 fl-302144,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/02/District-13-Audit-Report-FINAL.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-302144,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=41,,2026-12-01,NH,"Agenda for Dec 7, 2026 meeting posted"
 fl-302144,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request link to district records portal (justfoia)
@@ -9034,27 +9034,27 @@ fl-302456,audit_online,pass,https://www.districtgov.org/districts/residential/fi
 fl-302456,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=52,,2026-12-01,NH,"Agenda for Nov 12, 2026 meeting posted"
 fl-302456,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request link to district records portal (justfoia)
 fl-300474,website,pass,https://www.districtgov.org/districts/residential/two/,,2026-12-01,NH,Village CDD No. 2 page on The Villages district government official site
-fl-300474,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/District-2-Final-Budget-FY2026-27-2.pdf,,2026-12-01,NH,FY 2026-27 Final Budget PDF is a scan with no readable text (waiting on a person to look)
+fl-300474,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/District-2-Final-Budget-FY2026-27-2.pdf,,2026-12-02,NH,Resolution 2026-05 adopting the final FY 2026-27 budget (scan read by a person)
 fl-300474,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/01/VCCDD-District-2-2025-FINAL-AUDIT-REPORT-1.4.2026.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-300474,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=30,,2026-12-01,NH,"Agenda for Nov 13, 2026 meeting posted"
 fl-300474,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request link to district records portal (justfoia)
 fl-301136,website,pass,https://www.districtgov.org/districts/residential/three/,,2026-12-01,NH,Village CDD No. 3 page on The Villages district government official site
-fl-301136,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/District-3-Final-Budget-FY2026-27.pdf,,2026-12-01,NH,FY 2026-27 Final Budget PDF is a scan with no readable text (waiting on a person to look)
+fl-301136,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/District-3-Final-Budget-FY2026-27.pdf,,2026-12-02,NH,Resolution 2026-05 adopting the final FY 2026-27 budget (scan read by a person)
 fl-301136,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/02/District-3-Audit-Report-FINAL.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-301136,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=31,,2026-12-01,NH,"Agenda for Dec 4, 2026 meeting posted"
 fl-301136,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request link to district records portal (justfoia)
 fl-301213,website,pass,https://www.districtgov.org/districts/residential/four/,,2026-12-01,NH,Village CDD No. 4 page on the districts' own official site
-fl-301213,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/District-4-Final-Budget-FY2026-27.pdf,,2026-12-01,NH,FY2026-27 Final Budget posted but it is a scan with no readable text (waiting on a person to look)
+fl-301213,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/District-4-Final-Budget-FY2026-27.pdf,,2026-12-02,NH,Resolution 2026-11 adopting the final FY 2026-27 budget (scan read by a person)
 fl-301213,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/02/District-4-Audit-Report-FINAL.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-301213,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=32,,2026-12-01,NH,"Agenda for Nov 13, 2026 meeting posted"
 fl-301213,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request portal linked from site
 fl-301346,website,pass,https://www.districtgov.org/districts/residential/five/,,2026-12-01,NH,Village CDD No. 5 page on the districts' own official site
-fl-301346,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/District-5-Final-Budget-FY2026-27.pdf,,2026-12-01,NH,FY2026-27 Final Budget posted but it is a scan with no readable text (waiting on a person to look)
+fl-301346,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/District-5-Final-Budget-FY2026-27.pdf,,2026-12-02,NH,Resolution 2026-05 adopting the final FY 2026-27 budget (scan read by a person)
 fl-301346,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/02/District-5-Audit-Report-FINAL.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-301346,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=33,,2026-12-01,NH,"Agenda for Nov 9, 2026 meeting posted"
 fl-301346,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request portal linked from site
 fl-301426,website,pass,https://www.districtgov.org/districts/residential/six/,,2026-12-01,NH,Village CDD No. 6 page on the districts' own official site
-fl-301426,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/District-6-Final-Budget-FY2026-27.pdf,,2026-12-01,NH,FY2026-27 Final Budget posted but it is a scan with no readable text (waiting on a person to look)
+fl-301426,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/District-6-Final-Budget-FY2026-27.pdf,,2026-12-02,NH,Resolution 2026-07 adopting the final FY 2026-27 budget (scan read by a person)
 fl-301426,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/04/District-6-FINAL-2025-Audit-Report.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-301426,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=34,,2026-12-01,NH,"Agenda for Nov 11, 2026 meeting posted"
 fl-301426,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request portal linked from site
@@ -9064,7 +9064,7 @@ fl-301427,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/
 fl-301427,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=35,,2026-12-01,NH,"Agenda for Nov 11, 2026 meeting posted"
 fl-301427,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request portal linked from site
 fl-301429,website,pass,https://www.districtgov.org/districts/residential/nine/,,2026-12-01,NH,Village CDD No. 9 page on the districts' own official site
-fl-301429,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/09/District-9-Final-Budget-FY2026-27.pdf,,2026-12-01,NH,FY2026-27 Final Budget posted but it is a scan with no readable text (waiting on a person to look)
+fl-301429,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/09/District-9-Final-Budget-FY2026-27.pdf,,2026-12-02,NH,Resolution 2026-15 adopting the final FY 2026-27 budget (scan read by a person)
 fl-301429,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/02/District-9-Audit-Report-FINAL.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-301429,minutes,pass,https://www.districtgov.org/meeting-agenda-minutes/?category=37,,2026-12-01,NH,"Agenda for Nov 12, 2026 meeting posted"
 fl-301429,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request portal linked from site
@@ -9214,7 +9214,7 @@ fl-301435,audit_online,fail,https://westvillagesid.org/financial/,,2026-12-01,NH
 fl-301435,minutes,pass,https://westvillagesid.org/wp-content/uploads/2026/11/WVID-2026-11-12-Regular-Board-Meeting-PH-Book.3.pdf,,2026-12-01,NH,"Board meeting book for Nov 12, 2026 posted"
 fl-301435,records_contact,pass,https://westvillagesid.org/faqs/,,2026-12-01,NH,FAQ directs public records inquiries to the District Office with its address (close call)
 fl-300690,website,pass,https://westgatecra.org,,2026-12-01,NH,Westgate CRA official site
-fl-300690,budget,fail,https://westgatecra.org/wp-content/uploads/2026/10/FY-2027-Adopted-Budget.pdf,,2026-12-01,NH,FY 2027 Adopted Budget is a scan with no readable text (waiting on a person to look)
+fl-300690,budget,fail,https://westgatecra.org/wp-content/uploads/2026/10/FY-2027-Adopted-Budget.pdf,,2026-12-02,NH,File labeled FY 2027 adopted budget is the county approval of the Fiscal Year 2026 budget; no FY 2027 budget found (scan read by a person)
 fl-300690,audit_online,pass,https://westgatecra.org/how-a-cra-works/plans-reports-resources/,,2026-12-01,NH,"FY25, FY24 and FY23 audit reports posted (PDFs are scans; judged by file names and upload dates)"
 fl-300690,minutes,pass,https://westgatecra.org/wp-content/uploads/2026/11/November-9-2026-CRA-Board-Meeting-Agenda-Packet.pdf,,2026-12-01,NH,"Agenda packet for Nov 9, 2026 posted"
 fl-300690,records_contact,fail,https://westgatecra.org/how-a-cra-works/board-staff/,,2026-12-01,NH,"No records request page, form or custodian"
@@ -9259,7 +9259,7 @@ fl-300056,audit_online,fail,https://www.wildernesscoast.org/fiscal-information,,
 fl-300056,minutes,fail,https://www.wildernesscoast.org/board-meetings,,2026-12-01,NH,"Newest agenda or minutes found is May 8, 2023"
 fl-300056,records_contact,fail,https://www.wildernesscoast.org/contact-us,,2026-12-01,NH,"No records request page, form or custodian"
 fl-302281,website,pass,https://www.districtgov.org/districts/dependent/wildwood/,,2026-12-01,NH,Wildwood Utility Dependent District page on The Villages district government site
-fl-302281,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/10/WUDD-Resolution-2027-01-FY2026-27.pdf,,2026-12-01,NH,FY2026-27 budget documents are scanned images with no readable text (waiting on a person to look)
+fl-302281,budget,pass,https://www.districtgov.org/wp-content/uploads/2026/10/WUDD-Resolution-2027-01-FY2026-27.pdf,,2026-12-02,NH,Resolution 2027-01 amending the adopted FY 2026-27 budget (close call; scan read by a person)
 fl-302281,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/04/WUDD-FINAL-2025-AUDIT-3-11-2026.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
 fl-302281,minutes,pass,https://thevillagesfl.portal.civicclerk.com/event/7090/files,,2026-12-01,NH,"Agenda for Nov 10, 2026 meeting posted on meeting portal"
 fl-302281,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request link goes to online records request portal
@@ -9418,7 +9418,7 @@ fl-301625,budget,pass,https://www.zephyrridgecdd.org/documents/16973/download,,2
 fl-301625,audit_online,partial,https://www.zephyrridgecdd.org/documents,,2026-12-01,NH,FY 2025 and FY 2024 audits posted; FY 2023 audit missing (jumps from 2022 to 2024)
 fl-301625,minutes,pass,https://www.zephyrridgecdd.org/documents/23190/download,,2026-12-01,NH,"Agenda for Nov 23, 2026 meeting posted"
 fl-301625,records_contact,fail,https://www.zephyrridgecdd.org/contacts,,2026-12-01,NH,"No records request page, form or custodian; only generic email privacy notice"
-fl-300229,website,pass,https://www.tpoa.net/CDD.html,,2026-12-02,NH,"Tampa Palms CDD pages on the owners association site; the page calls itself the CDD portion of the website and lists the official district address"
+fl-300229,website,pass,https://www.tpoa.net/CDD.html,,2026-12-02,NH,Tampa Palms CDD pages on the owners association site; the page calls itself the CDD portion of the website and lists the official district address
 fl-300229,budget,pass,https://www.tpoa.net/AdoptedBudgetFY2026-27.pdf,,2026-12-02,NH,Adopted Budget FY 2026-27 posted
 fl-300229,audit_online,pass,https://www.tpoa.net/Financials.html,,2026-12-02,NH,"FY 2025, FY 2024 and FY 2023 audit reports posted"
 fl-300229,minutes,pass,https://www.tpoa.net/AgendaNov26.pdf,,2026-12-02,NH,November 2026 meeting agenda posted
