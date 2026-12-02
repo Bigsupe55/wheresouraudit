@@ -9133,3 +9133,288 @@ fl-302275,budget,pass,https://walkersgreencdd.com/wp-content/uploads/2026/08/202
 fl-302275,audit_online,fail,https://walkersgreencdd.com,,2026-12-01,NH,Audit link goes only to Auditor General; no audits posted on district site
 fl-302275,minutes,pass,https://walkersgreencdd.com/wp-content/uploads/2026/10/wg-loe-agenda-packet-11.05.26.pdf,,2026-12-01,NH,"Agenda packet for Nov 5, 2026 posted"
 fl-302275,records_contact,pass,https://walkersgreencdd.com,,2026-12-01,NH,"Records District Custodian listed with address, phone and records request email"
+fl-301145,website,pass,https://walnutcreekcdd.org/,,2026-12-01,NH,"Walnut Creek CDD official site (www redirects to non-www; node fetch failed, loaded in browser)"
+fl-301145,budget,pass,https://walnutcreekcdd.org/wp-content/uploads/2026/06/WC-Final-Budget-2026-2027.pdf,,2026-12-01,NH,Final Budget for Fiscal Year 2026/2027 posted
+fl-301145,audit_online,pass,https://walnutcreekcdd.org/financial/,,2026-12-01,NH,"FY 2025, 2024 and 2023 final audit reports posted"
+fl-301145,minutes,pass,https://walnutcreekcdd.org/wp-content/uploads/2026/10/WC-2026-10-20-Regular-Board-Meeting-Book.pdf,,2026-12-01,NH,"Board meeting book for Oct 20, 2026 posted"
+fl-301145,records_contact,pass,https://walnutcreekcdd.org/faqs/,,2026-12-01,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-301911,website,pass,https://www.watercoopcf.com,,2026-12-01,NH,Water Cooperative of Central Florida official site
+fl-301911,budget,pass,https://www.watercoopcf.com/_files/ugd/ea548a_9c265e0cb724439b973f5ab162a28d29.pdf,,2026-12-01,NH,"2026-27 Budget posted, FY2027 budget not labeled adopted or proposed (close call)"
+fl-301911,audit_online,partial,https://www.watercoopcf.com/about-us,,2026-12-01,NH,"FY2025 audit posted; 2023 and 2024 listed as ""not required"" with no audit files"
+fl-301911,minutes,pass,https://www.watercoopcf.com/_files/ugd/ea548a_fc9c1c6896394941b87fd1d60f54b7ee.pdf,,2026-12-01,NH,"Agenda for Dec 2, 2026 meeting posted"
+fl-301911,records_contact,fail,https://www.watercoopcf.com/contact,,2026-12-01,NH,Only a registered agent name and general email; no records request page or custodian
+fl-302183,website,pass,https://wstid.net,,2026-12-01,NH,Water Street Tampa ID official site
+fl-302183,budget,pass,https://wstid.net/_assets/documents/fy-2027/2027-WSTID-budget.pdf,,2026-12-01,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302183,audit_online,fail,https://wstid.net/documents,,2026-12-01,NH,No audits posted; page only links to the Florida Auditor General
+fl-302183,minutes,pass,https://wstid.net/_assets/documents/fy-2027/2026-11-03-WSTID-agenda-lo.pdf,,2026-12-01,NH,"Landowners' meeting agenda for Nov 3, 2026 posted"
+fl-302183,records_contact,fail,https://wstid.net/contact,,2026-12-01,NH,Only general email and generic Public Records Notice; no request page or custodian
+fl-301619,website,pass,https://www.waterfordestatescdd.com,,2026-12-01,NH,Waterford Estates CDD official site
+fl-301619,budget,pass,https://www.waterfordestatescdd.com/_files/ugd/f2bee9_0adf0edeb4b040f7b6fbe9a0e63d96b3.pdf,,2026-12-01,NH,"FY2027 Adopted Budget posted (link label says ""Adopted Proposed"")"
+fl-301619,audit_online,pass,https://www.waterfordestatescdd.com/auditbudgets,,2026-12-01,NH,"Audit reports for FY 2025, 2024 and 2023 posted (2024 and 2023 via Adobe links on the district page)"
+fl-301619,minutes,pass,https://www.waterfordestatescdd.com/_files/ugd/f2bee9_8e8dee98fe444ac2a1e69905c5ce71ab.pdf,,2026-12-01,NH,"Agenda package for Dec 7, 2026 posted"
+fl-301619,records_contact,pass,https://www.waterfordestatescdd.com/contact-us,,2026-12-01,NH,"Records Custodian named with address, phone and email"
+fl-301620,website,pass,https://waterfordlandingcdd.net,,2026-12-01,NH,Waterford Landing CDD official site
+fl-301620,budget,pass,https://waterfordlandingcdd.net/_assets/documents/fy-2027/2027-WLCDD-budget.pdf,,2026-12-01,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-301620,audit_online,fail,https://waterfordlandingcdd.net/documents,,2026-12-01,NH,No audits posted; page only links to the Florida Auditor General
+fl-301620,minutes,pass,https://waterfordlandingcdd.net/_assets/documents/fy-2026/2026-07-23-WLCDD-agenda.pdf,,2026-12-01,NH,"Agenda for Jul 23, 2026 meeting posted"
+fl-301620,records_contact,fail,https://waterfordlandingcdd.net/contact,,2026-12-01,NH,Only general email and generic Public Records Notice; no request page or custodian
+fl-301754,website,pass,https://www.waterleafcdd.org,,2026-12-01,NH,Waterleaf CDD official site
+fl-301754,budget,pass,https://www.waterleafcdd.org/documents/16935/download,,2026-12-01,NH,FY 2027 Adopted Budget posted
+fl-301754,audit_online,partial,https://www.waterleafcdd.org/p/1059,,2026-12-01,NH,FY2025 and FY2024 audits posted; no FY2023 audit
+fl-301754,minutes,pass,https://www.waterleafcdd.org/documents/23381/download,,2026-12-01,NH,"Minutes for Oct 21, 2026 posted"
+fl-301754,records_contact,fail,https://www.waterleafcdd.org/contacts,,2026-12-01,NH,"No records request page, form or custodian; only contact list"
+fl-302435,website,pass,https://watersidecdd.net,,2026-12-01,NH,Waterside CDD official site
+fl-302435,budget,pass,https://watersidecdd.net/_assets/documents/fy-2027/2027-WCDD-budget.pdf,,2026-12-01,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302435,audit_online,fail,https://watersidecdd.net/documents,,2026-12-01,NH,No audits posted; page only links to the Florida Auditor General
+fl-302435,minutes,pass,https://watersidecdd.net/_assets/documents/fy-2027/2026-11-03-WCDD-agenda-lo.pdf,,2026-12-01,NH,"Landowners' meeting agenda for Nov 3, 2026 posted"
+fl-302435,records_contact,fail,https://watersidecdd.net/contact,,2026-12-01,NH,Only general email and generic Public Records Notice; no request page or custodian
+fl-301621,website,pass,https://www.waterstonecdd.com,,2026-12-01,NH,Waterstone CDD official site
+fl-301621,budget,pass,https://www.waterstonecdd.com/_files/ugd/f2bee9_36e0522d54034b0fbd7aa23720a6deba.pdf,,2026-12-01,NH,FY 2027 Adopted Budget posted
+fl-301621,audit_online,fail,https://www.waterstonecdd.com/auditbudgets,,2026-12-01,NH,No audited financial statements posted on site; only a link to the Auditor General
+fl-301621,minutes,pass,https://www.waterstonecdd.com/_files/ugd/f2bee9_74c981912f534c7592ec13a6cd071d92.rtf?dn=11-12-26%20Revised%20Waterstone%20Agenda.rtf,,2026-12-01,NH,"Agenda for Nov 12, 2026 posted"
+fl-301621,records_contact,pass,https://www.waterstonecdd.com/contact-us,,2026-12-01,NH,"Records Custodian listed with address, phone and Records email"
+fl-302410,website,pass,https://www.weibergroadcdd.com,,2026-12-01,NH,Weiberg Road CDD official site
+fl-302410,budget,pass,https://weibergroadcdd.com/wp-content/uploads/2026/06/WEI-FY2027-Adopted-Budget.pdf,,2026-12-01,NH,FY 2027 Adopted Budget posted
+fl-302410,audit_online,pass,https://weibergroadcdd.com/documents/,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302410,minutes,pass,https://weibergroadcdd.com/wp-content/uploads/2026/10/WBR_LOE-and-BOS_110326_AgendaPkg-1.pdf,,2026-12-01,NH,"Agenda package for Nov 3, 2026 posted"
+fl-302410,records_contact,pass,https://weibergroadcdd.com/documents/,,2026-12-01,NH,Notice of Public Record Request names the records custodian and how to request
+fl-302386,website,pass,https://www.wellnessridgecdd.com,,2026-12-01,NH,Wellness Ridge CDD official site
+fl-302386,budget,pass,https://wellnessridgecdd.com/wp-content/uploads/2026/09/WR-FY2027-Adopted-Budget.pdf,,2026-12-01,NH,FY 2027 Adopted Budget posted
+fl-302386,audit_online,partial,https://wellnessridgecdd.com/documents/,,2026-12-01,NH,FY 2025 and FY 2024 audits posted; FY 2023 audit not found
+fl-302386,minutes,pass,https://wellnessridgecdd.com/wp-content/uploads/2026/10/WR_102826_agenda.pdf,,2026-12-01,NH,"Agenda for Oct 28, 2026 posted"
+fl-302386,records_contact,pass,https://wellnessridgecdd.com/documents/,,2026-12-01,NH,Notice of Public Record Request names the records custodian and how to request
+fl-301434,website,pass,https://www.wentworthestatescdd.org,,2026-12-01,NH,Wentworth Estates CDD official site
+fl-301434,budget,fail,https://www.wentworthestatescdd.org/Links.php,,2026-12-01,NH,No FY 2027 budget posted; only a notice of FY2027 meeting dates
+fl-301434,audit_online,fail,https://www.wentworthestatescdd.org/Links.php,,2026-12-01,NH,No audited financial statements posted; only links to Auditor General and DFS
+fl-301434,minutes,pass,http://jimwardcdd.com/Files/WE_-_Agenda_11_12_2026_-_Complete.pdf,,2026-12-01,NH,"Agenda for Nov 12, 2026 posted"
+fl-301434,records_contact,fail,https://www.wentworthestatescdd.org/contact.php,,2026-12-01,NH,"No records request page, form or custodian"
+fl-300055,website,pass,https://www.wcind.net,,2026-12-01,NH,West Coast Inland Navigation District official site
+fl-300055,budget,fail,https://www.wcind.net/wp-content/uploads/2026/09/Budget-FY26-27-Draft-.0394-proposed-FINAL-for-Board.pdf,,2026-12-01,NH,FY 2027 budget posted is labeled Draft and Proposed; no adopted budget found
+fl-300055,audit_online,fail,https://www.wcind.net/required-information/,,2026-12-01,NH,No audited financial statements posted on site; only a link to the Auditor General
+fl-300055,minutes,pass,https://www.wcind.net/wp-content/uploads/2026/09/FINAL_TRIM_Hearing_Agenda_Budget-Sept-11-2026-0.0394.pdf,,2026-12-01,NH,"Agenda for Sep 11, 2026 posted"
+fl-300055,records_contact,pass,https://www.wcind.net/custodian-of-public-records/,,2026-12-01,NH,Custodian of Public Records page with email
+fl-301162,website,pass,https://www.wmfr.org,,2026-12-01,NH,West Manatee Fire and Rescue District official site
+fl-301162,budget,pass,https://www.wmfr.org/files/fd081835f/2026-06+Adopted+Budget+2026-2027.pdf,,2026-12-01,NH,FY 2026-2027 Adopted Budget posted (close call: file includes budget adoption hearing resolution)
+fl-301162,audit_online,fail,https://www.wmfr.org/fiscal-year-audit-report,,2026-12-01,NH,Newest audit posted is FY 2024; no FY2025 audit
+fl-301162,minutes,pass,https://www.wmfr.org/files/0088a6614/10-20-26+Approved+Minutes.pdf,,2026-12-01,NH,"Minutes for Oct 20, 2026 posted"
+fl-301162,records_contact,pass,https://www.wmfr.org/public-records-request,,2026-12-01,NH,Public Records Request page with form and email
+fl-300407,website,pass,https://downtownwpb.com,,2026-12-01,NH,West Palm Beach DDA official site
+fl-300407,budget,fail,https://downtownwpb.com/dda/budget/,,2026-12-01,NH,Newest budget posted is FY 2025-26 Amended; no FY 2027 budget
+fl-300407,audit_online,fail,https://downtownwpb.com/work/reports-and-studies/,,2026-12-01,NH,No audited financial statements posted; only annual reports
+fl-300407,minutes,pass,https://issuu.com/westpalmdda/docs/dda_board_agenda_packet_-_november_17_2026,,2026-12-01,NH,"Agenda packet for Nov 17, 2026 posted"
+fl-300407,records_contact,fail,https://downtownwpb.com/live/resources/,,2026-12-01,NH,No DDA records request page or custodian; only a pointer to the City Clerk
+fl-302211,website,pass,https://westportcdd.net,,2026-12-01,NH,West Port CDD official site
+fl-302211,budget,pass,https://westportcdd.net/_assets/documents/fy-2027/2027-WPCDD-budget.pdf,,2026-12-01,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302211,audit_online,fail,https://westportcdd.net/documents,,2026-12-01,NH,No audits posted on district site; page only points to Auditor General website
+fl-302211,minutes,pass,https://westportcdd.net/_assets/documents/fy-2027/2026-11-10-WPCDD-agenda.pdf,,2026-12-01,NH,"Agenda for Nov 10, 2026 meeting posted"
+fl-302211,records_contact,fail,https://westportcdd.net/contact,,2026-12-01,NH,Only generic email and public records notice boilerplate; no request page or custodian
+fl-301435,website,pass,https://westvillagesid.org,,2026-12-01,NH,West Villages Improvement District official site
+fl-301435,budget,pass,https://westvillagesid.org/wp-content/uploads/2026/10/WV-Final-Budget-2026-2027.pdf,,2026-12-01,NH,Final Budget 2026-2027 posted
+fl-301435,audit_online,fail,https://westvillagesid.org/financial/,,2026-12-01,NH,Newest audit posted is FY 2021; no FY2025 audit
+fl-301435,minutes,pass,https://westvillagesid.org/wp-content/uploads/2026/11/WVID-2026-11-12-Regular-Board-Meeting-PH-Book.3.pdf,,2026-12-01,NH,"Board meeting book for Nov 12, 2026 posted"
+fl-301435,records_contact,pass,https://westvillagesid.org/faqs/,,2026-12-01,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-300690,website,pass,https://westgatecra.org,,2026-12-01,NH,Westgate CRA official site
+fl-300690,budget,fail,https://westgatecra.org/wp-content/uploads/2026/10/FY-2027-Adopted-Budget.pdf,,2026-12-01,NH,FY 2027 Adopted Budget is a scan with no readable text (waiting on a person to look)
+fl-300690,audit_online,pass,https://westgatecra.org/how-a-cra-works/plans-reports-resources/,,2026-12-01,NH,"FY25, FY24 and FY23 audit reports posted (PDFs are scans; judged by file names and upload dates)"
+fl-300690,minutes,pass,https://westgatecra.org/wp-content/uploads/2026/11/November-9-2026-CRA-Board-Meeting-Agenda-Packet.pdf,,2026-12-01,NH,"Agenda packet for Nov 9, 2026 posted"
+fl-300690,records_contact,fail,https://westgatecra.org/how-a-cra-works/board-staff/,,2026-12-01,NH,"No records request page, form or custodian"
+fl-301524,website,pass,https://westsidecdd.com,,2026-12-01,NH,Westside CDD official site
+fl-301524,budget,pass,https://westsidecdd.com/wp-content/uploads/2026/07/ws-fy27-adopted-budget.pdf,,2026-12-01,NH,FY27 adopted budget posted
+fl-301524,audit_online,pass,https://westsidecdd.com/wp-content/uploads/2026/06/2025-westside-community-development-district.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-301524,minutes,pass,https://westsidecdd.com/wp-content/uploads/2026/10/ws_110326_agenda.pdf,,2026-12-01,NH,"Agenda for Nov 3, 2026 meeting posted"
+fl-301524,records_contact,pass,https://westsidecdd.com,,2026-12-01,NH,Notice of Public Record Request with named custodian and records email
+fl-302276,website,pass,https://westsidehainescitycdd.com,,2026-12-01,NH,Westside Haines City CDD official site
+fl-302276,budget,pass,https://westsidehainescitycdd.com/wp-content/uploads/2026/07/WHC-FY2027-Adopted-Budget.pdf,,2026-12-01,NH,FY2027 Adopted Budget posted
+fl-302276,audit_online,pass,https://westsidehainescitycdd.com/documents/,,2026-12-01,NH,"FY 2025, 2024 and 2023 audits posted"
+fl-302276,minutes,pass,https://westsidehainescitycdd.com/wp-content/uploads/2026/11/WSHC_110426_AgendaPkg-1.pdf,,2026-12-01,NH,"Agenda package for Nov 4, 2026 meeting posted"
+fl-302276,records_contact,pass,https://westsidehainescitycdd.com/documents/,,2026-12-01,NH,Notice of Public Record Request with custodian and records email
+fl-302254,website,pass,https://westviewnorthcdd.com,,2026-12-01,NH,Westview North CDD official site
+fl-302254,budget,pass,https://www.westviewnorthcdd.com/_files/ugd/f2bee9_e51e8e60d5de4aba97e8fd0e1f83cd8b.pdf,,2026-12-01,NH,FY2027 Adopted Budget posted
+fl-302254,audit_online,fail,https://www.westviewnorthcdd.com/auditbudgets,,2026-12-01,NH,Audit link goes to Auditor General site; no audits posted on district site
+fl-302254,minutes,pass,https://www.westviewnorthcdd.com/agendas,,2026-12-01,NH,"Agenda for Nov 3, 2026 meeting posted"
+fl-302254,records_contact,pass,https://www.westviewnorthcdd.com/contact-us,,2026-12-01,NH,Records Custodian listed with address
+fl-302433,website,pass,https://westviewsouthcdd.net,,2026-12-01,NH,Westview South CDD official site
+fl-302433,budget,pass,https://westviewsouthcdd.net/_assets/documents/fy-2027/2027-WSCDD-budget.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-302433,audit_online,fail,https://westviewsouthcdd.net/documents,,2026-12-01,NH,No audited financial statements posted; only a link to the Auditor General site
+fl-302433,minutes,pass,https://westviewsouthcdd.net/_assets/documents/fy-2027/2026-11-03-WSCDD-agenda-lo.pdf,,2026-12-01,NH,"Agenda for Nov 3, 2026 posted"
+fl-302433,records_contact,fail,https://westviewsouthcdd.net/contact,,2026-12-01,NH,Only generic Florida public records notice; no request page or custodian
+fl-302205,website,pass,https://westwoodocc.com,,2026-12-01,NH,Westwood/OCC CDD official site
+fl-302205,budget,pass,https://westwoodocc.com/wp-content/uploads/2026/06/wocc-fy27-adopted-budget.pdf,,2026-12-01,NH,FY2027 Adopted Budget posted
+fl-302205,audit_online,pass,https://westwoodocc.com/wp-content/uploads/2026/04/2025-final-report-westwood-occ-cdd.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302205,minutes,pass,https://westwoodocc.com/wp-content/uploads/2026/08/wocc_081126_agenda.pdf,,2026-12-01,NH,"Agenda for Aug 11, 2026 posted"
+fl-302205,records_contact,pass,https://westwoodocc.com/,,2026-12-01,NH,"Notice of public record request names the custodian with address, phone and records email"
+fl-302407,website,pass,https://whisperingpinescdd.net,,2026-12-01,NH,Whispering Pines CDD official site
+fl-302407,budget,pass,https://whisperingpinescdd.net/_assets/documents/fy-2027/2027-WPCDD-budget.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-302407,audit_online,fail,https://whisperingpinescdd.net/documents,,2026-12-01,NH,No audited financial statements posted; only a link to the Auditor General site
+fl-302407,minutes,pass,https://whisperingpinescdd.net/_assets/documents/fy-2027/2026-11-03-WPCDD-agenda-lo.pdf,,2026-12-01,NH,"Agenda for Nov 3, 2026 posted"
+fl-302407,records_contact,fail,https://whisperingpinescdd.net/contact,,2026-12-01,NH,Only generic Florida public records notice; no request page or custodian
+fl-302112,website,pass,https://wildbluecdd.net,,2026-12-01,NH,WildBlue CDD official site
+fl-302112,budget,pass,https://wildbluecdd.net/_assets/documents/fy-2027/2027-WBCDD-budget.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-302112,audit_online,fail,https://wildbluecdd.net/documents,,2026-12-01,NH,No audited financial statements posted; only a link to the Auditor General site
+fl-302112,minutes,pass,https://wildbluecdd.net/_assets/documents/fy-2027/2026-11-05-WBCDD-agenda.pdf,,2026-12-01,NH,"Agenda for Nov 5, 2026 posted"
+fl-302112,records_contact,fail,https://wildbluecdd.net/contact,,2026-12-01,NH,Only generic Florida public records notice; no request page or custodian
+fl-300056,website,pass,https://www.wildernesscoast.org,,2026-12-01,NH,Wilderness Coast Public Libraries official site
+fl-300056,budget,fail,https://www.wildernesscoast.org/district-transparency,,2026-12-01,NH,No FY2027 budget; newest budget posted is 2023-24
+fl-300056,audit_online,fail,https://www.wildernesscoast.org/fiscal-information,,2026-12-01,NH,Newest audit posted is FY 2019; no FY2025 audit
+fl-300056,minutes,fail,https://www.wildernesscoast.org/board-meetings,,2026-12-01,NH,"Newest agenda or minutes found is May 8, 2023"
+fl-300056,records_contact,fail,https://www.wildernesscoast.org/contact-us,,2026-12-01,NH,"No records request page, form or custodian"
+fl-302281,website,pass,https://www.districtgov.org/districts/dependent/wildwood/,,2026-12-01,NH,Wildwood Utility Dependent District page on The Villages district government site
+fl-302281,budget,fail,https://www.districtgov.org/wp-content/uploads/2026/10/WUDD-Resolution-2027-01-FY2026-27.pdf,,2026-12-01,NH,FY2026-27 budget documents are scanned images with no readable text (waiting on a person to look)
+fl-302281,audit_online,pass,https://www.districtgov.org/wp-content/uploads/2026/04/WUDD-FINAL-2025-AUDIT-3-11-2026.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302281,minutes,pass,https://thevillagesfl.portal.civicclerk.com/event/7090/files,,2026-12-01,NH,"Agenda for Nov 10, 2026 meeting posted on meeting portal"
+fl-302281,records_contact,pass,https://districtgov.justfoia.com/publicportal/home/newrequest,,2026-12-01,NH,Public Records Request link goes to online records request portal
+fl-302083,website,pass,https://wilfordpreservecdd.com,,2026-12-01,NH,Wilford Preserve CDD official site
+fl-302083,budget,pass,https://wilfordpreservecdd.com/wp-content/uploads/2026/07/fy-2027-adopted.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-302083,audit_online,pass,https://wilfordpreservecdd.com/wp-content/uploads/2026/03/fy-2025.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302083,minutes,pass,https://wilfordpreservecdd.com/wp-content/uploads/2026/11/minutes-10-20-26.pdf,,2026-12-01,NH,"Minutes for Oct 20, 2026 posted"
+fl-302083,records_contact,pass,https://wilfordpreservecdd.com/,,2026-12-01,NH,Notice of public record request names the custodian with address and contact
+fl-301758,website,pass,https://williamscdds.com,,2026-12-01,NH,Williams CDD 1 to 7 shared official site
+fl-301758,budget,fail,https://williamscdds.com,,2026-12-01,NH,No budget posted; Budgets section is empty
+fl-301758,audit_online,fail,https://williamscdds.com,,2026-12-01,NH,No audited financial statements posted; Audited Financial Documents section is empty
+fl-301758,minutes,fail,https://williamscdds.com,,2026-12-01,NH,No agendas or minutes posted; Agenda section is empty and events page shows none
+fl-301758,records_contact,pass,https://williamscdds.com,,2026-12-01,NH,"Names custodian of public records with address, phone and records request email"
+fl-301759,website,pass,https://williamscdds.com,,2026-12-01,NH,Williams CDD 1 to 7 shared official site
+fl-301759,budget,fail,https://williamscdds.com,,2026-12-01,NH,No budget posted; Budgets section is empty
+fl-301759,audit_online,fail,https://williamscdds.com,,2026-12-01,NH,No audited financial statements posted; Audited Financial Documents section is empty
+fl-301759,minutes,fail,https://williamscdds.com,,2026-12-01,NH,No agendas or minutes posted; Agenda section is empty and events page shows none
+fl-301759,records_contact,pass,https://williamscdds.com,,2026-12-01,NH,"Names custodian of public records with address, phone and records request email"
+fl-301760,website,pass,https://williamscdds.com,,2026-12-01,NH,Williams CDD 1 to 7 shared official site
+fl-301760,budget,fail,https://williamscdds.com,,2026-12-01,NH,No budget posted; Budgets section is empty
+fl-301760,audit_online,fail,https://williamscdds.com,,2026-12-01,NH,No audited financial statements posted; Audited Financial Documents section is empty
+fl-301760,minutes,fail,https://williamscdds.com,,2026-12-01,NH,No agendas or minutes posted; Agenda section is empty and events page shows none
+fl-301760,records_contact,pass,https://williamscdds.com,,2026-12-01,NH,"Names custodian of public records with address, phone and records request email"
+fl-301761,website,pass,https://williamscdds.com,,2026-12-01,NH,Williams CDD 1 to 7 shared official site
+fl-301761,budget,fail,https://williamscdds.com,,2026-12-01,NH,No budget posted; Budgets section is empty
+fl-301761,audit_online,fail,https://williamscdds.com,,2026-12-01,NH,No audited financial statements posted; Audited Financial Documents section is empty
+fl-301761,minutes,fail,https://williamscdds.com,,2026-12-01,NH,No agendas or minutes posted; Agenda section is empty and events page shows none
+fl-301761,records_contact,pass,https://williamscdds.com,,2026-12-01,NH,"Names custodian of public records with address, phone and records request email"
+fl-301762,website,pass,https://williamscdds.com,,2026-12-01,NH,Williams CDD 1 to 7 shared official site
+fl-301762,budget,fail,https://williamscdds.com,,2026-12-01,NH,No budget posted; Budgets section is empty
+fl-301762,audit_online,fail,https://williamscdds.com,,2026-12-01,NH,No audited financial statements posted; Audited Financial Documents section is empty
+fl-301762,minutes,fail,https://williamscdds.com,,2026-12-01,NH,No agendas or minutes posted; Agenda section is empty and events page shows none
+fl-301762,records_contact,pass,https://williamscdds.com,,2026-12-01,NH,"Names custodian of public records with address, phone and records request email"
+fl-301763,website,pass,https://williamscdds.com,,2026-12-01,NH,Williams CDD 1 to 7 shared official site
+fl-301763,budget,fail,https://williamscdds.com,,2026-12-01,NH,No budget posted; Budgets section is empty
+fl-301763,audit_online,fail,https://williamscdds.com,,2026-12-01,NH,No audited financial statements posted; Audited Financial Documents section is empty
+fl-301763,minutes,fail,https://williamscdds.com,,2026-12-01,NH,No agendas or minutes posted; Agenda section is empty and events page shows none
+fl-301763,records_contact,pass,https://williamscdds.com,,2026-12-01,NH,"Names custodian of public records with address, phone and records request email"
+fl-301764,website,pass,https://williamscdds.com,,2026-12-01,NH,Williams CDD 1 to 7 shared official site
+fl-301764,budget,fail,https://williamscdds.com,,2026-12-01,NH,No budget posted; Budgets section is empty
+fl-301764,audit_online,fail,https://williamscdds.com,,2026-12-01,NH,No audited financial statements posted; Audited Financial Documents section is empty
+fl-301764,minutes,fail,https://williamscdds.com,,2026-12-01,NH,No agendas or minutes posted; Agenda section is empty and events page shows none
+fl-301764,records_contact,pass,https://williamscdds.com,,2026-12-01,NH,"Names custodian of public records with address, phone and records request email"
+fl-301623,website,pass,https://www.willowcreekcdd.com,,2026-12-01,NH,Willow Creek CDD official site
+fl-301623,budget,pass,https://www.willowcreekcdd.com/wp-content/uploads/2026/08/Willow-Creek-Adopted-Budget-FY-2027-8.11.26.pdf,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-301623,audit_online,fail,https://www.willowcreekcdd.com/documents/,,2026-12-01,NH,No audited financial statements posted; only a link to Auditor General site
+fl-301623,minutes,pass,https://www.willowcreekcdd.com/wp-content/uploads/2026/10/WCK_101326_agenda.pdf,,2026-12-01,NH,"Agenda for Oct 13, 2026 posted"
+fl-301623,records_contact,pass,https://www.willowcreekcdd.com/documents/,,2026-12-01,NH,GMS notice with labeled public records request email
+fl-302088,website,pass,https://willowhammockcdd.net,,2026-12-01,NH,Willow Hammock CDD official site
+fl-302088,budget,pass,https://willowhammockcdd.net/_assets/documents/fy-2027/2027-WHCDD-budget.pdf,,2026-12-01,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302088,audit_online,fail,https://willowhammockcdd.net/documents,,2026-12-01,NH,No audits posted; only a link to Auditor General site
+fl-302088,minutes,pass,https://willowhammockcdd.net/_assets/documents/fy-2026/2026-09-23-WHCDD-agenda.pdf,,2026-12-01,NH,"Agenda for Sep 23, 2026 posted"
+fl-302088,records_contact,fail,https://willowhammockcdd.net/faqs,,2026-12-01,NH,Only generic public records notice and statute text; no request page or custodian
+fl-302138,website,pass,https://www.willowscdd.net,,2026-12-01,NH,Willows CDD official site
+fl-302138,budget,pass,https://willowscdd.net/_assets/documents/fy-2027/2027-WCDD-budget.pdf,,2026-12-01,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302138,audit_online,fail,https://willowscdd.net/documents,,2026-12-01,NH,No audits posted; only a link to Auditor General site
+fl-302138,minutes,pass,https://willowscdd.net/_assets/documents/fy-2026/2026-08-07-WCDD-agenda.pdf,,2026-12-01,NH,"Agenda for Aug 7, 2026 posted"
+fl-302138,records_contact,fail,https://willowscdd.net/faqs,,2026-12-01,NH,Only generic public records notice and statute text; no request page or custodian
+fl-302296,website,pass,https://www.WindMeadowsSouthCDD.com,,2026-12-01,NH,Wind Meadows South CDD official site
+fl-302296,budget,pass,https://windmeadowssouthcdd.com/wp-content/uploads/2026/09/WMS-FY27-Adopted-Budget-.pdf,,2026-12-01,NH,FY27 Adopted Budget posted
+fl-302296,audit_online,pass,https://windmeadowssouthcdd.com/documents/,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302296,minutes,pass,https://windmeadowssouthcdd.com/wp-content/uploads/2026/11/WMS_120126_2.pdf,,2026-12-01,NH,"Agenda for Dec 1, 2026 posted"
+fl-302296,records_contact,pass,https://windmeadowssouthcdd.com/documents/,,2026-12-01,NH,GMS notice with labeled public records request email
+fl-300627,website,pass,https://www.windemeresdd.com,,2026-12-01,NH,Windemere SDD own site
+fl-300627,budget,fail,https://windemeresdd.com/windemere/budgets,,2026-12-01,NH,Newest budget posted is 2021; no FY2027 budget
+fl-300627,audit_online,fail,https://windemeresdd.com,,2026-12-01,NH,No audited financial statements posted
+fl-300627,minutes,fail,https://windemeresdd.com/windemere/meeting-information,,2026-12-01,NH,"Only a Jun 2020 hearing listed and a Nov 9, 2026 meeting notice; no agenda or minutes"
+fl-300627,records_contact,fail,https://windemeresdd.com,,2026-12-01,NH,Only registered agent contact with general email; no records request info
+fl-302027,website,pass,https://windingcypresscdd.org,,2026-12-01,NH,Winding Cypress CDD official site
+fl-302027,budget,pass,https://windingcypresscdd.org/wp-content/uploads/2026/07/WCy-Final-Budget-2026-2027.pdf,,2026-12-01,NH,Final Budget for Fiscal Year 2026/2027 posted
+fl-302027,audit_online,pass,https://windingcypresscdd.org/financial/,,2026-12-01,NH,"FY 2025, 2024 and 2023 final audit reports posted"
+fl-302027,minutes,pass,https://windingcypresscdd.org/wp-content/uploads/2026/10/WCy-2026-11-05-Regular-Board-Meeting-Book.pdf,,2026-12-01,NH,"Board meeting book for Nov 5, 2026 posted"
+fl-302027,records_contact,pass,https://windingcypresscdd.org/faqs/,,2026-12-01,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-301992,website,pass,https://www.windsoratwestsidecdd.com,,2026-12-01,NH,Windsor at Westside CDD official site
+fl-301992,budget,pass,https://windsoratwestsidecdd.com/wp-content/uploads/2026/08/waw-fy27-adopted-budget.pdf,,2026-12-01,NH,FY 2027 Adopted Budget posted
+fl-301992,audit_online,pass,https://windsoratwestsidecdd.com/wp-content/uploads/2026/05/2025-windsor-at-westside-community-development-district.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-301992,minutes,pass,https://windsoratwestsidecdd.com/wp-content/uploads/2026/07/waw_080726_agenda.pdf,,2026-12-01,NH,"Agenda for Aug 7, 2026 posted"
+fl-301992,records_contact,pass,https://windsoratwestsidecdd.com/,,2026-12-01,NH,"Notice of public record request names the records custodian with address, phone and email"
+fl-302458,website,pass,https://www.windsorcaycdd.com,,2026-12-01,NH,Windsor Cay CDD official site
+fl-302458,budget,pass,https://windsorcaycdd.com/wp-content/uploads/2026/08/FY27-Adopted-Budget-Windsor-Cay-.pdf,,2026-12-01,NH,FY2027 Adopted Budget posted
+fl-302458,audit_online,pass,https://windsorcaycdd.com/documents/,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted (FY2023 covers inception period)"
+fl-302458,minutes,pass,https://windsorcaycdd.com/wp-content/uploads/2026/09/WC_092326_agenda.pdf,,2026-12-01,NH,"Agenda for Sep 23, 2026 posted"
+fl-302458,records_contact,pass,https://windsorcaycdd.com/documents/,,2026-12-01,NH,"Notice of public record request names the records custodian with address, phone and email"
+fl-302224,website,pass,https://windwardatlakewoodranchcdd.com,,2026-12-01,NH,Windward at Lakewood Ranch CDD official site
+fl-302224,budget,pass,https://windwardatlakewoodranchcdd.com/_assets/documents/fy-2027/2027-WALRCDD-budget.pdf,,2026-12-01,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302224,audit_online,fail,https://windwardatlakewoodranchcdd.com/documents,,2026-12-01,NH,No audited financial statements posted; only a link to the Auditor General
+fl-302224,minutes,pass,https://windwardatlakewoodranchcdd.com/_assets/documents/fy-2027/2026-11-18-WALRCDD-agenda.pdf,,2026-12-01,NH,"Agenda for Nov 18, 2026 posted"
+fl-302224,records_contact,fail,https://windwardatlakewoodranchcdd.com/contact,,2026-12-01,NH,Only a general email and the generic public records notice; no request page or custodian
+fl-302089,website,pass,https://windwardcdd.com,,2026-12-01,NH,Windward CDD official site
+fl-302089,budget,pass,https://windwardcdd.com/wp-content/uploads/2026/07/adopted-budget-fy27-win.pdf,,2026-12-01,NH,FY 2027 Adopted Budget posted
+fl-302089,audit_online,pass,https://windwardcdd.com/wp-content/uploads/2026/06/2025-windward-community-development-district.pdf,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302089,minutes,pass,https://windwardcdd.com/wp-content/uploads/2026/11/win_111826_agenda.pdf,,2026-12-01,NH,"Agenda for Nov 18, 2026 posted"
+fl-302089,records_contact,pass,https://windwardcdd.com/,,2026-12-01,NH,"Notice of public record request names the records custodian with address, phone and email"
+fl-301133,website,pass,https://winstontrailseastcdd.org,,2026-12-01,NH,Winston Trails (East) CDD official site
+fl-301133,budget,pass,https://winstontrailseastcdd.org/wp-content/uploads/2026/06/WTE-Final-Budget-2026-2027.pdf,,2026-12-01,NH,Final Budget for Fiscal Year 2026/2027 posted
+fl-301133,audit_online,pass,https://winstontrailseastcdd.org/financial/,,2026-12-01,NH,"FY 2025, 2024 and 2023 final audit reports posted"
+fl-301133,minutes,pass,https://winstontrailseastcdd.org/wp-content/uploads/2026/11/WTE-2026-11-09-Regular-Board-Meeting-Book.pdf,,2026-12-01,NH,"Board meeting book for Nov 9, 2026 posted"
+fl-301133,records_contact,pass,https://winstontrailseastcdd.org/faqs/,,2026-12-01,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-301624,website,pass,https://wgvcdd.com,,2026-12-01,NH,Winter Garden Village at Fowler Groves CDD official site
+fl-301624,budget,pass,https://wgvcdd.com/wp-content/uploads/2026/07/wgv-fy-2027-adopted-budget-om-1.pdf,,2026-12-01,NH,FY 2027 Adopted O&M Budget posted
+fl-301624,audit_online,fail,https://wgvcdd.com,,2026-12-01,NH,No audited financial statements posted; page says to contact the District Office for audits
+fl-301624,minutes,pass,http://wgvcdd.com/wp-content/uploads/2026/11/wgvfg-cdd-loe-agenda-packet-11.4.2026-1-1.pdf,,2026-12-01,NH,"Agenda packet for Nov 4, 2026 posted"
+fl-301624,records_contact,pass,https://wgvcdd.com,,2026-12-01,NH,District Records Custodian listed
+fl-300057,website,pass,https://www.wrwsa.org,,2026-12-01,NH,Withlacoochee Regional Water Supply Authority official site
+fl-300057,budget,fail,https://www.wrwsa.org/downloads/09.09.2026%20WRWSA%20Bd%20Minutes%20aprvd.pdf,,2026-12-01,NH,"Only proposed FY 2026-27 budget in board packets; final budget adoption deferred to Nov 18, 2026 meeting"
+fl-300057,audit_online,pass,https://www.wrwsa.org/about.php,,2026-12-01,NH,"FY 2025, 2024 and 2023 audit reports posted"
+fl-300057,minutes,pass,https://www.wrwsa.org/downloads/WRWSA%20Agenda%20Nov%2018%202026.pdf,,2026-12-01,NH,"Agenda for Nov 18, 2026 posted"
+fl-300057,records_contact,pass,https://www.wrwsa.org/,,2026-12-01,NH,Contact link labeled Call or Email for Public Records Requests
+fl-302372,website,pass,https://woodcreekcdd.net,,2026-12-01,NH,Woodcreek CDD official site
+fl-302372,budget,pass,https://woodcreekcdd.net/_assets/documents/fy-2027/2027-WCDD-budget.pdf,,2026-12-01,NH,Adopted Budget for Fiscal Year 2027 posted
+fl-302372,audit_online,fail,https://woodcreekcdd.net/documents,,2026-12-01,NH,Only a link to Auditor General; no audit reports posted on district site
+fl-302372,minutes,pass,https://woodcreekcdd.net/_assets/documents/fy-2027/2026-11-03-WCDD-agenda-lo.pdf,,2026-12-01,NH,"Agenda for Nov 3, 2026 posted"
+fl-302372,records_contact,fail,https://woodcreekcdd.net/about,,2026-12-01,NH,Only generic public records email notice; no records request page or custodian
+fl-302411,website,pass,https://www.woodlandranchestatescdd.com,,2026-12-01,NH,Woodland Ranch Estates CDD official site
+fl-302411,budget,pass,https://woodlandranchestatescdd.com/wp-content/uploads/2026/07/Adopted-Budget-WRE-FY27-.pdf,,2026-12-01,NH,FY2027 Adopted Budget posted
+fl-302411,audit_online,partial,https://woodlandranchestatescdd.com/documents/,,2026-12-01,NH,FY 2025 and FY 2024 audits posted; no FY 2023 audit
+fl-302411,minutes,pass,https://woodlandranchestatescdd.com/wp-content/uploads/2026/08/WRE_081226_Agenda2.pdf,,2026-12-01,NH,"Agenda for Aug 12, 2026 posted"
+fl-302411,records_contact,pass,https://woodlandranchestatescdd.com/documents/,,2026-12-01,NH,Notice of Public Record Request with custodian and contact info
+fl-301343,website,pass,https://www.wyndamparkcdd.org,,2026-12-01,NH,Wyndam Park CDD official site
+fl-301343,budget,pass,https://wyndamparkcdd.org/wp-content/uploads/2026/10/WP-Final-Budget-2026-2027.pdf,,2026-12-01,NH,Final Budget for Fiscal Year 2026/2027 posted
+fl-301343,audit_online,pass,https://wyndamparkcdd.org/financial/,,2026-12-01,NH,"FY 2025, 2024 and 2023 final audit reports posted"
+fl-301343,minutes,pass,https://wyndamparkcdd.org/wp-content/uploads/2026/10/WP-2026-11-02-Regular-Board-Meeting-Book.pdf,,2026-12-01,NH,"Board meeting book for Nov 2, 2026 posted"
+fl-301343,records_contact,pass,https://wyndamparkcdd.org/faqs/,,2026-12-01,NH,FAQ directs public records inquiries to the District Office with its address (close call)
+fl-301525,website,pass,https://www.wynnfieldlakescdd.com,,2026-12-01,NH,Wynnfield Lakes CDD community site run by district manager; links to compliant site wynnfieldlakescdd.net (close call)
+fl-301525,budget,pass,https://wynnfieldlakescdd.net/wp-content/uploads/2026/07/adopted-budget-fy27.pdf,,2026-12-01,NH,FY27 Adopted Budget posted (on wynnfieldlakescdd.net)
+fl-301525,audit_online,pass,https://wynnfieldlakescdd.net/,,2026-12-01,NH,"FY 2025, 2024 and 2023 audits posted (on wynnfieldlakescdd.net)"
+fl-301525,minutes,pass,https://wynnfieldlakescdd.net/wp-content/uploads/2026/11/11-18-26-meeting-1.pdf,,2026-12-01,NH,"Meeting agenda for Nov 18, 2026 posted"
+fl-301525,records_contact,pass,https://wynnfieldlakescdd.net/,,2026-12-01,NH,"Notice of Public Record Request with custodian, address and phone"
+fl-302000,website,pass,https://wynnmereeastcdd.com,,2026-12-01,NH,Wynnmere East CDD official site
+fl-302000,budget,pass,http://wynnmereeastcdd.com/wp-content/uploads/2026/08/wynnmere-east-cdd-fy-2026-2027-adopted-budget-pkg.pdf,,2026-12-01,NH,FY 2026-2027 Adopted Budget package posted
+fl-302000,audit_online,partial,http://wynnmereeastcdd.com/documents/,,2026-12-01,NH,"FY 2025 and 2024 audits posted; file labeled FY 2023 is actually the FY 2024 audit, so no FY 2023 audit"
+fl-302000,minutes,pass,http://wynnmereeastcdd.com/wp-content/uploads/2026/10/2026-10-26-Wynnmere-East-CDD-Final-Agenda.pdf,,2026-12-01,NH,"Agenda for Oct 26, 2026 posted"
+fl-302000,records_contact,pass,https://wynnmereeastcdd.com/contact/,,2026-12-01,NH,Contacts page names the Agency's Custodian of Public Records with contact info
+fl-302008,website,pass,https://wynnmerewestcdd.com,,2026-12-01,NH,Wynnmere West CDD official site
+fl-302008,budget,pass,https://www.wynnmerewestcdd.com/documents/16970/download,,2026-12-01,NH,Fiscal Year 2027 Adopted Budget posted
+fl-302008,audit_online,pass,https://www.wynnmerewestcdd.com/documents/16605/download,,2026-12-01,NH,"FY 2025, 2024 and 2023 audit reports posted"
+fl-302008,minutes,pass,https://www.wynnmerewestcdd.com/documents/23384/download,,2026-12-01,NH,"Agenda for Dec 1, 2026 posted"
+fl-302008,records_contact,pass,https://www.wynnmerewestcdd.com/,,2026-12-01,NH,Footer labeled Public Record Requests with management company contact
+fl-302006,website,pass,https://wynwoodmiami.com,,2026-12-01,NH,Wynwood Business Improvement District official site
+fl-302006,budget,fail,https://wynwoodmiami.com/wp-content/uploads/WBID-FY27-Budget.pdf,,2026-12-01,NH,FY26/27 budget posted but labeled PROPOSED
+fl-302006,audit_online,fail,https://wynwoodmiami.com/learn/reports/,,2026-12-01,NH,Only annual reports posted (newest 2025 annual report); no audited financial statements
+fl-302006,minutes,pass,https://wynwoodmiami.com/learn/meeting-agenda/,,2026-12-01,NH,"Agenda for Nov 18, 2026 board meeting posted"
+fl-302006,records_contact,fail,https://wynwoodmiami.com/learn/contact/,,2026-12-01,NH,"No records request page, form or custodian"
+fl-302373,website,pass,https://yarboroughlanecdd.com,,2026-12-01,NH,Yarborough Lane CDD official site
+fl-302373,budget,pass,https://yarboroughlanecdd.com/wp-content/uploads/2026/07/YL-FY2027-Adopted-Budget.pdf,,2026-12-01,NH,FY2027 Adopted Budget posted
+fl-302373,audit_online,pass,https://yarboroughlanecdd.com/documents/,,2026-12-01,NH,"FY 2025, 2024 and 2023 audited financial statements posted"
+fl-302373,minutes,pass,https://yarboroughlanecdd.com/wp-content/uploads/2026/11/YBL_LOE-and-BOS_111226_AgendaPkg.pdf,,2026-12-01,NH,"Agenda package for Nov 12, 2026 meeting posted"
+fl-302373,records_contact,pass,https://yarboroughlanecdd.com/documents/,,2026-12-01,NH,Notice of public record request with custodian (GMS) and records email
+fl-301987,website,pass,https://www.zephyrlakescdd.org,,2026-12-01,NH,Zephyr Lakes CDD official site
+fl-301987,budget,pass,https://www.zephyrlakescdd.org/files/documents/Financial%20Documents/Budget%20Documents/Zephyr%20Lakes%20FY%202027%20Adopted%20Budget%2011.2.2026.pdf,,2026-12-01,NH,FY 2027 Adopted Budget posted
+fl-301987,audit_online,fail,https://www.zephyrlakescdd.org/finances,,2026-12-01,NH,Newest audit posted is FY 2024; no FY2025 audit
+fl-301987,minutes,pass,https://www.zephyrlakescdd.org/files/documents/Meeting%20Documents/Agendas/FY%202027/ZPHYR_AGEND_BoardMeeting_2026-11-02.pdf,,2026-12-01,NH,"Agenda for Nov 2, 2026 meeting posted"
+fl-301987,records_contact,pass,https://www.zephyrlakescdd.org/request-records,,2026-12-01,NH,Public records request page and request form posted
+fl-301625,website,pass,https://zephyrridgecdd.org,,2026-12-01,NH,Zephyr Ridge CDD official site
+fl-301625,budget,pass,https://www.zephyrridgecdd.org/documents/16973/download,,2026-12-01,NH,FY 2026-2027 Adopted Budget posted
+fl-301625,audit_online,partial,https://www.zephyrridgecdd.org/documents,,2026-12-01,NH,FY 2025 and FY 2024 audits posted; FY 2023 audit missing (jumps from 2022 to 2024)
+fl-301625,minutes,pass,https://www.zephyrridgecdd.org/documents/23190/download,,2026-12-01,NH,"Agenda for Nov 23, 2026 meeting posted"
+fl-301625,records_contact,fail,https://www.zephyrridgecdd.org/contacts,,2026-12-01,NH,"No records request page, form or custodian; only generic email privacy notice"
