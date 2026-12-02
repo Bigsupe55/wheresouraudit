@@ -967,12 +967,12 @@ me-town-mars-hill,minutes,fail,https://www.marshillmaine.org/page.php?slug=plann
 me-town-mars-hill,records_contact,fail,https://www.marshillmaine.org/,,2026-11-26,NH,No records or FOAA contact
 me-town-marshfield,website,pass,https://www.marshfieldmaine.gov/,,2026-11-26,NH,Town of Marshfield official site
 me-town-marshfield,budget,fail,https://www.marshfieldmaine.gov/,,2026-12-02,NH,"Site has no budget, town meeting results or minutes posted (read by a person)"
-me-town-marshfield,audit_online,fail,https://www.marshfieldmaine.gov/,,2026-11-26,NH,Site loads by script (Wix); nothing readable (waiting on a person to look)
+me-town-marshfield,audit_online,fail,https://www.marshfieldmaine.gov/,,2026-12-02,NH,Site posts tax commitments and maps but no audits or town reports (read by a person)
 me-town-marshfield,minutes,fail,https://www.marshfieldmaine.gov/,,2026-12-02,NH,Site lists a meeting schedule but no agendas or minutes (read by a person)
 me-town-marshfield,records_contact,fail,https://www.marshfieldmaine.gov/,,2026-12-02,NH,Site gives only a general town office email; nothing on records requests (read by a person)
 me-town-medway,website,pass,https://www.medwaymaine.org/,,2026-11-26,NH,Town of Medway official site
 me-town-medway,budget,fail,https://www.medwaymaine.org/,,2026-12-02,NH,"Site has no budget, town meeting results or minutes posted (read by a person)"
-me-town-medway,audit_online,fail,https://www.medwaymaine.org/,,2026-11-26,NH,Site loads by script; nothing readable (waiting on a person to look)
+me-town-medway,audit_online,fail,https://www.medwaymaine.org/,,2026-12-02,NH,Site posts no audits or town reports (read by a person)
 me-town-medway,minutes,fail,https://www.medwaymaine.org/,,2026-12-02,NH,Select Board page says meetings stream on Facebook; no agendas or minutes posted (read by a person)
 me-town-medway,records_contact,fail,https://www.medwaymaine.org/,,2026-12-02,NH,Policies page has no records access policy; only a general info email (read by a person)
 me-town-mercer,website,pass,https://www.mercermaine.com/,,2026-11-26,NH,Town of Mercer official site
@@ -1267,7 +1267,7 @@ me-town-pittston,minutes,pass,https://towncloud.io/go/pittston-me/agendas/211,,2
 me-town-pittston,records_contact,fail,https://www.pittstonmaine.gov/,,2026-11-28,NH,No records or FOAA contact
 me-town-plymouth,website,pass,https://townofplymouthmaine.com/,,2026-11-28,NH,Town of Plymouth official site
 me-town-plymouth,budget,fail,https://townofplymouthmaine.com/,,2026-12-02,NH,"Site has no budget, town meeting results or minutes posted (read by a person)"
-me-town-plymouth,audit_online,fail,https://townofplymouthmaine.com/,,2026-11-28,NH,Site content loads by script and could not be read (waiting on a person to look)
+me-town-plymouth,audit_online,fail,https://townofplymouthmaine.com/,,2026-12-02,NH,Site posts no audits or town reports (read by a person)
 me-town-plymouth,minutes,fail,https://townofplymouthmaine.com/,,2026-12-02,NH,Site gives the meeting schedule but no agendas or minutes (read by a person)
 me-town-plymouth,records_contact,fail,https://townofplymouthmaine.com/,,2026-12-02,NH,Site covers vital records only; nothing on public records requests (read by a person)
 me-town-porter,website,pass,http://www.portermaine.org,,2026-11-28,NH,Town of Porter official site
@@ -1812,7 +1812,7 @@ me-town-east-millinocket,minutes,pass,http://admin.phdcon.com/news/userfiles/140
 me-town-east-millinocket,records_contact,fail,https://www.eastmillinocket.org/,,2026-11-29,NH,No records request contact or form found
 me-town-edgecomb,website,pass,https://www.edgecomb.org/,,2026-11-29,NH,"Town of Edgecomb official site (Munibit; override added, no site was listed)"
 me-town-edgecomb,budget,fail,https://www.edgecomb.org/agendasandminutes,,2026-12-02,NH,Town meeting minutes posted only for 2024; no adopted FY2026-27 budget found (read by a person)
-me-town-edgecomb,audit_online,fail,https://www.edgecomb.org/annualtownreports,,2026-11-29,NH,Annual reports FY2023 to FY2025 listed but load by script; Clerk page sends audits to the state site; state shows FY2025 overdue (waiting on a person to look)
+me-town-edgecomb,audit_online,fail,https://www.edgecomb.org/annualtownreports,,2026-12-02,NH,"Report for the year ending June 30, 2025 says the auditor is still working on the audit and copies will be at the Town Office; no audit posted (read by a person)"
 me-town-edgecomb,minutes,pass,https://www.edgecomb.org/agendasandminutes,,2026-11-29,NH,"Select board minutes dated October 13, 2026 (2026 minutes folder)"
 me-town-edgecomb,records_contact,fail,https://www.edgecomb.org/townclerktreasurer,,2026-11-29,NH,Clerk page covers vital records only; no public records contact
 me-city-hallowell,website,pass,https://hallowell.govoffice.com/,,2026-11-29,NH,"City of Hallowell official site (override added, no site was listed)"
@@ -2017,7 +2017,7 @@ me-town-frye-island,minutes,pass,https://www.fryeislandtown.org/meetings/recent,
 me-town-frye-island,records_contact,fail,https://www.fryeislandtown.org/town-office-clerk,,2026-11-29,NH,No records request contact or form found
 me-town-manchester,website,pass,https://www.manchesterme.org/,,2026-11-29,NH,"Town of Manchester official site (listed manchester.govoffice2.com has a broken certificate; behind a Cloudflare check, graded in the browser)"
 me-town-manchester,budget,fail,https://www.manchesterme.org/node/1526,,2026-11-29,NH,No 2026 town meeting results or adopted FY2026-27 budget found
-me-town-manchester,audit_online,fail,https://www.manchesterme.org/media/4556,,2026-11-29,NH,Town reports 2023 to 2025 posted but could not be opened by script to check for audits; no standalone audits (waiting on a person to look)
+me-town-manchester,audit_online,fail,https://www.manchesterme.org/media/4556,,2026-12-02,NH,"Town report for FY ending June 30, 2025 lists an Auditor's Report section, but those pages are images that could not be read in the browser (waiting on a person to look)"
 me-town-manchester,minutes,pass,https://www.manchesterme.org/meetings/recent,,2026-11-29,NH,"Recent meetings list through November 24, 2026"
 me-town-manchester,records_contact,fail,https://www.manchesterme.org/Town-Clerk,,2026-11-29,NH,No records request contact or form found
 me-city-bath,website,pass,https://www.cityofbathmaine.gov/,https://web.archive.org/web/20261201001629/https://www.cityofbathmaine.gov/Home,2026-11-29,NH,City of Bath official site (listed cityofbath.com is now a domain for sale; override added)
@@ -2522,7 +2522,7 @@ fl-200010,minutes,pass,https://townofastatula.com/docs/wp-content/uploads/2026/1
 fl-200010,records_contact,pass,https://townofastatula.com/docs/clerk/,https://web.archive.org/web/20261201014355/https://townofastatula.com/docs/clerk/,2026-11-29,NH,Clerk's Office page names the Custodian of Public Records
 fl-200011,website,pass,http://www.coab.us,https://web.archive.org/web/20261201014713/http://www.coab.us/,2026-11-29,NH,City of Atlantic Beach official site
 fl-200011,budget,pass,https://www.coab.us/DocumentCenter/View/19932/FY-2026-27-Adopted-Budget,https://web.archive.org/web/20261201015141/https://www.coab.us/DocumentCenter/View/19932/FY-2026-27-Adopted-Budget,2026-11-29,NH,FY 2026-27 adopted budget posted
-fl-200011,audit_online,fail,https://weblink.coab.us/WebLink8/Browse.aspx?startid=402,,2026-11-29,NH,"Annual Financial Report page points to the city's Laserfiche WebLink archive, which did not load on 2026-11-29 (waiting on a person to look)"
+fl-200011,audit_online,fail,https://weblink.coab.us/WebLink8/Browse.aspx?startid=402,,2026-12-02,NH,"Annual Financial Report page links only to the city's Laserfiche WebLink archive, which still did not load on 2026-12-02 (also down 2026-11-29) (waiting on a person to look)"
 fl-200011,minutes,pass,https://atlanticbeachfl.new.swagit.com/videos/408562/agenda,https://web.archive.org/web/20261201015331/https://swagit-attachments.granicus.com/uploads/video/agenda_file/408562/11-12_AB_Police.pdf,2026-11-29,NH,"Meeting agendas linked from the site through November 12, 2026 (Swagit)"
 fl-200011,records_contact,pass,https://www.coab.us/21/Public-Records,https://web.archive.org/web/20261201015728/https://www.coab.us/21/Public-Records,2026-11-29,NH,Public Records page posts the notice naming the City Clerk as custodian of public records
 fl-200012,website,pass,http://www.atlantisfl.gov,https://web.archive.org/web/20261201020148/https://www.atlantisfl.gov/,2026-11-29,NH,City of Atlantis official site
