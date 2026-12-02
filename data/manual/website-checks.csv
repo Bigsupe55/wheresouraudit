@@ -9458,3 +9458,8 @@ fl-300006,budget,pass,https://lf.clayutility.org/WebLink/DocView.aspx?id=6795&db
 fl-300006,audit_online,fail,https://lf.clayutility.org/WebLink/Browse.aspx?id=3409&dbid=0&repo=Weblink,,2026-12-02,NH,Newest audited financial statements posted are FY 23/24; FY2025 (latest due) missing
 fl-300006,minutes,pass,https://lf.clayutility.org/WebLink/DocView.aspx?dbid=0&id=6909,,2026-12-02,NH,"Regular board agenda for Dec 1, 2026 posted with Nov 17, 2026 minutes"
 fl-300006,records_contact,pass,https://clayutility.org/about-us/public-records-request/,,2026-12-02,NH,Public Records Request page with a request form
+me-town-benton,website,pass,https://www.bentonmaine.info/,,2026-12-02,NH,Town of Benton official site
+me-town-benton,budget,fail,https://www.bentonmaine.info/,,2026-12-02,NH,"No budget, town report or town meeting results posted; June 9, 2026 results cover officer elections and the school budget only"
+me-town-benton,audit_online,fail,https://www.bentonmaine.info/,,2026-12-02,NH,No audits or annual town reports posted
+me-town-benton,minutes,pass,https://www.bentonmaine.info/home/news/public-hearing-being-conducted-select-board-monday-november-30-2026-530-pm-benton-town,,2026-12-02,NH,"Select Board public hearing notice for Nov 30, 2026 lists the items to be taken up; the meeting list entries carry no agendas or minutes (close call)"
+me-town-benton,records_contact,fail,https://www.bentonmaine.info/town-clerk,,2026-12-02,NH,"Town Clerk page covers vital records only; no records request contact, email or form"
