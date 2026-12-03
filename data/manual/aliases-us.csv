@@ -146,3 +146,15 @@ FL,City of LaBelle,161632,NH,2026-11-24,LaBelle/La Belle spacing; same city and 
 NY,"Town of DeWitt, New York",186686,NH,2026-11-24,DeWitt/De Witt spacing; same city and ZIP
 MI,Haring Charter Township,106603,NH,2026-11-24,charter township word order; same city and ZIP
 IL,CITY OF CARTERSVILLE,162698,NH,2026-11-24,typo Cartersville/Carterville; same city and ZIP
+OH,PERRY TOWNSHIP,111007,NH,2026-12-02,"tie: Massillon ZIPs fall in Stark per Census; Shelby candidate looks misplaced; FAC city, ZIP and EIN checked 2026-12-02"
+DE,City of Rehoboth,124153,NH,2026-12-02,"Census name adds Beach; same ZIP 19971; only Rehoboth in DE; FAC city, ZIP and EIN checked 2026-12-02"
+VA,TOWN OF BLACKSTONE MUNICIPAL BUILDING,209702,NH,2026-12-02,"Municipal Building suffix; same city and ZIP; FAC city, ZIP and EIN checked 2026-12-02"
+PA,KEATING TOWNSHIP,133830,NH,2026-12-02,"tie: Smethport ZIP units are all McKean per Census; other candidate is Potter; FAC city, ZIP and EIN checked 2026-12-02"
+MI,TOWNSHIP OF NOTTAWA,167053,NH,2026-12-02,"tie: Mt Pleasant ZIP units are mostly Isabella per Census; other is St Joseph; FAC city, ZIP and EIN checked 2026-12-02"
+AR,"City of Texarkana, Arkansas",100413,NH,2026-12-02,"Census STATE column says TX but FIPS_STATE 05 is Arkansas; Miller County; same city; FAC city, ZIP and EIN checked 2026-12-02"
+PA,Middletown Township,133754,NH,2026-12-02,"tie: Media ZIP units are all Delaware County per Census; FAC city, ZIP and EIN checked 2026-12-02"
+AR,"City of Beebe, Arkansas, American Rescue Plan Fund",122936,NH,2026-12-02,"American Rescue Plan Fund suffix; same city and ZIP; FAC city, ZIP and EIN checked 2026-12-02"
+NJ,TOWNSHIP OF FAIRFIELD,170278,NH,2026-12-02,"tie: Bridgeton ZIP units are all Cumberland per Census; other is Essex; FAC city, ZIP and EIN checked 2026-12-02"
+WV,Town of Gransville,176968,NH,2026-12-02,"typo Gransville/Grantsville; same city; ZIP differs; FAC city, ZIP and EIN checked 2026-12-02"
+AR,City of Highfill Federal Funds,160899,NH,2026-12-02,"Federal Funds suffix; City vs Town; same ZIP; FAC city, ZIP and EIN checked 2026-12-02"
+TN,"City of Honenwald, TN",202592,NH,2026-12-02,"typo Honenwald/Hohenwald; same city; ZIP differs; FAC city, ZIP and EIN checked 2026-12-02"
