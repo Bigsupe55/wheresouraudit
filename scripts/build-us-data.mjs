@@ -71,6 +71,21 @@ for (const r of fac) {
   if (!auditees.has(k)) auditees.set(k, []);
   auditees.get(k).push(r);
 }
+// A department, district or outside group that files under a government's EIN is its own auditee: its audit
+// must not stand in for the government's own (e.g. an aviation department under a county's EIN). Split only
+// groups that hold both kinds; a group of agency filings alone stays one auditee.
+// Names that still mean the government itself despite an agency word ("ST CHARLES PARISH COUNCIL",
+// "FAUQUIER COUNTY GOVERNMENT AND PUBLIC SCHOOLS", "POPE COUNTY DEPARTMENT OF GRANTS AND FEDERAL FUNDS").
+const GOV_ITSELF = /\b(GOVERNMENT|FEDERAL FUNDS|GRANTS|(PARISH|COUNTY|CITY|TOWN|VILLAGE|BOROUGH|TOWNSHIP) COUNCIL)\b/;
+const isAgency = name => { const c = clean(name); return !GOV_ITSELF.test(c) && NOT_GENERAL.test(c.replace(/ FISCAL COURT$/, "")); };
+// Rebuilt in the original order (the split part right after its parent) so page addresses stay stable.
+for (const [k, rows] of [...auditees]) {
+  auditees.delete(k);
+  const agencyRows = rows.filter(r => isAgency(r.auditee_name));
+  if (!agencyRows.length || agencyRows.length === rows.length) { auditees.set(k, rows); continue; }
+  auditees.set(k, rows.filter(r => !isAgency(r.auditee_name)));
+  auditees.set(`${k}|agency`, agencyRows);
+}
 
 function rollWeekend(isoDate) {
   const d = new Date(isoDate + "T00:00:00Z");
@@ -96,15 +111,26 @@ const matched = new Map(); // census id -> auditee rows
 const byCensusId = new Map(census.map(c => [c.CENSUS_ID_PID6, c]));
 // Matches a person confirmed (state, FAC name, Census id). Proposals in data/review/alias-proposals.csv go here only after review.
 const aliasFile = p("data", "manual", "aliases-us.csv");
-const aliasUS = new Map(fs.existsSync(aliasFile) ? csvObjects(readText(aliasFile)).map(r => [`${r.state}|${r.fac_name.trim().toUpperCase()}`, r.census_id]) : []);
+// An alias with an EIN applies only to that filer; without one it applies to every filer with that name in the state.
+const aliasUS = new Map();
+if (fs.existsSync(aliasFile)) for (const r of csvObjects(readText(aliasFile))) {
+  const k = `${r.state}|${r.fac_name.trim().toUpperCase()}`;
+  aliasUS.set(k, [...(aliasUS.get(k) || []), { id: r.census_id, ein: (r.ein || "").trim() }]);
+}
+const aliased = new Set();
+const aliasFor = (state, name, ein) => {
+  const list = aliasUS.get(`${state}|${name.trim().toUpperCase()}`) || [];
+  return (list.find(a => a.ein && a.ein === ein) || list.find(a => !a.ein))?.id;
+};
 const facOnly = [];
 const unmatched = [];
 for (const [k, rows] of auditees) {
   const state = k.split("|")[0];
   const latest = rows.slice().sort((a, b) => a.audit_year.localeCompare(b.audit_year)).pop();
   // A person-approved alias (data/manual/aliases-us.csv) wins over the name rules.
-  const alias = aliasUS.get(`${state}|${latest.auditee_name.trim().toUpperCase()}`);
+  const alias = aliasFor(state, latest.auditee_name, latest.auditee_ein);
   if (alias && byCensusId.has(alias)) {
+    aliased.add(alias);
     if (!matched.has(alias)) matched.set(alias, []);
     matched.get(alias).push(...rows);
     continue;
@@ -167,6 +193,9 @@ function entityFrom({ state, id, name, typeLabel, county, pop, web, years, fips 
 }
 const entities = [];
 const used = new Set();
+// Guard: a unit reached through an alias should get audits from one filer (UEI). Two means the alias caught another government.
+const mixed = [...matched].filter(([id]) => aliased.has(id)).filter(([, rs]) => new Set(rs.map(r => r.auditee_uei).filter(u => u && u !== "GSA_MIGRATION")).size > 1);
+if (mixed.length) console.log(`WARNING: ${mixed.length} Census units get audits from more than one UEI: ${mixed.slice(0, 8).map(([id, rs]) => `${id} (${[...new Set(rs.map(r => r.auditee_name))].join(" / ")})`).join("; ")}`);
 const mkId = (state, name) => { let s = `${state.toLowerCase()}-${slug(name)}`; let i = 2; while (used.has(s)) s = `${state.toLowerCase()}-${slug(name)}-${i++}`; used.add(s); return s; };
 // Same name twice in a state (many Ohio townships): put the county in the address instead of a number.
 const nameCount = new Map();

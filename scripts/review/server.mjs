@@ -41,13 +41,19 @@ const send = (res, code, obj, type = "application/json") => { res.writeHead(code
 // ---------- Internet Archive queue: one Save Page Now request every 20 seconds ----------
 const aq = () => fs.existsSync(ARCHIVE_Q) ? readJSON(ARCHIVE_Q) : [];
 function enqueueArchive(url) { const q = aq(); if (!q.includes(url)) { q.push(url); writeJSON(ARCHIVE_Q, q); } }
+// Back off when the Internet Archive refuses connections or answers 5xx (not the URL's fault): wait 20s, 40s, ... up to 1 hour.
+let archiveFails = 0, archiveNext = 0;
+const archiveBackoff = why => { archiveFails++; const wait = Math.min(20000 * 2 ** archiveFails, 3600000); archiveNext = Date.now() + wait; console.log(`archive: ${why}; pausing ${Math.round(wait / 60000)} min`); };
 async function archiveOne() {
+  if (Date.now() < archiveNext) return;
   const q = aq(); if (!q.length) return;
   const url = q[0];
   try {
     const res = await fetch(`https://web.archive.org/save/${url}`, { redirect: "follow", headers: { "User-Agent": "WheresOurAudit-review/0.1 (+https://wheresouraudit.pages.dev)" } });
     const snap = /web\.archive\.org\/web\/\d{14}/.test(res.url) ? res.url : (res.headers.get("content-location") ? `https://web.archive.org${res.headers.get("content-location")}` : null);
+    if (!snap && res.status >= 500) return archiveBackoff(`HTTP ${res.status} from the archive`);
     if (snap) {
+      archiveFails = 0;
       const rows = readChecks();
       for (const r of rows) if (r.url === url && !r.archive_url) r.archive_url = snap;
       writeChecks(rows);
@@ -55,9 +61,9 @@ async function archiveOne() {
       if (off.some(r => r.url === url && !r.archive_url)) { for (const r of off) if (r.url === url && !r.archive_url) r.archive_url = snap; writeOfficials(off); }
       writeJSON(ARCHIVE_Q, aq().filter(u => u !== url));
       console.log(`archived ${url} -> ${snap}`);
-    } else if (res.status === 429) console.log("archive: rate limited, will retry");
+    } else if (res.status === 429) archiveBackoff("rate limited");
     else { console.log(`archive: no snapshot for ${url} (HTTP ${res.status}), moving to the back of the queue`); writeJSON(ARCHIVE_Q, [...aq().filter(u => u !== url), url]); }
-  } catch (e) { console.log(`archive error ${e.message}`); }
+  } catch (e) { archiveBackoff(`error ${e.message}`); }
 }
 if (process.env.REVIEW_NO_ARCHIVE) console.log("archiving is OFF (REVIEW_NO_ARCHIVE set): passes are queued but not sent");
 else setInterval(archiveOne, 20000);

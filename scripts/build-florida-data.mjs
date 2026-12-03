@@ -96,6 +96,10 @@ const districtList = new Map();
 if (fs.existsSync(p("data", "reference", "fl-district-list.csv"))) for (const r of csvObjects(readText(p("data", "reference", "fl-district-list.csv")))) {
   const k = placeKey(r.district); districtList.set(k, districtList.has(k) ? null : r); // null marks a duplicate name: never attach
 }
+// Hand-checked links from a DFS district name to a FloridaCommerce list row (typos and extra words), by commerce_id.
+const districtById = new Map([...districtList.values()].filter(Boolean).map(r => [r.commerce_id, r]));
+const districtAlias = new Map(manual("aliases-fl-districts.csv").map(r => [placeKey(r.dfs_name), r.commerce_id]));
+const districtFor = n => districtAlias.has(placeKey(n)) ? districtById.get(districtAlias.get(placeKey(n))) || null : districtList.get(placeKey(n));
 
 const agRows = fs.readdirSync(p("data", "reference")).filter(f => /^fl-auditor-general-[\d-]+\.csv$/.test(f)).flatMap(f => csvObjects(readText(p("data", "reference", f))));
 const agKey = s => String(s).toLowerCase().replace(/,\s*(the\s+)?(town|city|village|villages)\s+of\b.*$/, "").replace(/[^a-z0-9]/g, "");
@@ -198,7 +202,7 @@ for (const raw of byId.values()) {
   usedSlugs.add(`${typeSlug}/${s}`);
   const place = type === "city" ? countyOf(baseName) : null;
   // Districts: county and dependent status from FloridaCommerce's official list, matched by exact name.
-  const dl = (type === "district" || type === "other") ? districtList.get(placeKey(baseName)) : null;
+  const dl = (type === "district" || type === "other") ? districtFor(baseName) : null;
   const dCounties = dl ? dl.counties.split(/,\s*/).filter(Boolean) : [];
   const county = type === "county" ? baseName : place?.county || (dCounties.length === 1 ? dCounties[0].replace(/^St\.? /, "St. ") : null);
   const district = dl ? { commerceId: dl.commerce_id, dependent: dl.status === "Dependent", counties: dCounties, parentName: dl.status === "Dependent" ? dl.local_governing_authority : null, purpose: dl.special_purpose } : null;
@@ -214,7 +218,7 @@ for (const raw of byId.values()) {
     contact: (() => {
       const ck = type === "county" ? clerks.get(baseName.toLowerCase().replace(/^st\.? /, "st. ")) : null;
       return ck
-        ? { office: `${ck.office}, ${name}`, detail: `${ck.address} · ${ck.phone}`, source: "Florida Court Clerks and Comptrollers directory" }
+        ? { office: `${ck.office}, ${name}`, detail: `${ck.address} · ${ck.phone}`, source: /flclerks\.com/.test(ck.source) ? "Florida Court Clerks and Comptrollers directory" : "Clerk's own website" }
         : { office: `Records custodian, ${name}`, detail: "Florida asks every agency to post its records contact on its website (s.119.12(2), Florida Statutes). Look there first.", source: null };
     })(),
     jlac: J.length > 0, sourcePage: HUMAN_PAGE,
