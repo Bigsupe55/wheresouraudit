@@ -11139,3 +11139,283 @@ fl-302525,budget,pass,https://regal-villagecdd.net/documents,,2026-12-06,NH,Adop
 fl-302525,audit_online,fail,https://regal-villagecdd.net/documents,,2026-12-06,NH,No audits on site; page only links to the Florida Auditor General site.
 fl-302525,minutes,pass,https://regal-villagecdd.net/documents,,2026-12-06,NH,Agenda dated 2026-11-03 posted; newest minutes 2026-06-04.
 fl-302525,records_contact,fail,https://regal-villagecdd.net/contact,,2026-12-06,NH,"Only the standard e-mail public records notice and a general info email, phone and mail address; no records custodian named."
+fl-302219,website,pass,https://saddlecreekpreservecdd.com,,2026-12-06,NH,Own site (listed domain does not resolve; district uses saddlecreekpreservecdd.com).
+fl-302219,budget,pass,http://saddlecreekpreservecdd.com/wp-content/uploads/2026/08/scp-fy2027-adopted-budget.pdf,,2026-12-06,NH,FY2027 adopted budget posted (Aug 2026).
+fl-302219,audit_online,fail,http://saddlecreekpreservecdd.com/finances/,,2026-12-06,NH,No audits on site; Finances page only links to the Florida Auditor General and DFS.
+fl-302219,minutes,pass,http://saddlecreekpreservecdd.com/documents/,,2026-12-06,NH,"Minutes and agenda packets posted; newest minutes 2026-10-27, newest agenda packet 2026-12-11."
+fl-302219,records_contact,pass,http://saddlecreekpreservecdd.com/contacts/,,2026-12-06,NH,"Public records requests go to District Management (Vesta District Services), email publicrecords@vestapropertyservices.com, with address and phone."
+fl-302422,website,pass,https://silverlakecdd.net,,2026-12-06,NH,Own site (listed silverlakedd.net does not resolve; district uses silverlakecdd.net).
+fl-302422,budget,pass,https://silverlakecdd.net/_assets/documents/fy-2027/2027-SCDD-budget.pdf,,2026-12-06,NH,FY2027 adopted budget posted.
+fl-302422,audit_online,fail,https://silverlakecdd.net/documents,,2026-12-06,NH,No audits on site; only a link to the Florida Auditor General.
+fl-302422,minutes,pass,https://silverlakecdd.net/documents,,2026-12-06,NH,Newest minutes 2026-08-03; newest agenda 2026-11-02.
+fl-302422,records_contact,fail,https://silverlakecdd.net/documents,,2026-12-06,NH,"Only a general info email, phone and address plus the standard email public records notice; no records custodian named."
+fl-301402,website,pass,https://www.southbaycdd.org,,2026-12-06,NH,Own site (listed sbaycdd.org does not resolve; district uses southbaycdd.org).
+fl-301402,budget,pass,https://www.southbaycdd.org/documents/18586/download,,2026-12-06,NH,FY2027 adopted budget posted (page dated 2026-08-04).
+fl-301402,audit_online,partial,https://www.southbaycdd.org/p/1183,,2026-12-06,NH,FY2025 audit report posted; FY2024 and FY2023 audits are not on site (only audit listed).
+fl-301402,minutes,pass,https://www.southbaycdd.org/documents,,2026-12-06,NH,Newest minutes 2026-09-09; newest agenda package 2026-12-02.
+fl-301402,records_contact,fail,https://www.southbaycdd.org/contacts/30101,,2026-12-06,NH,"Only the district manager office contact shown; no records custodian, records email or request form seen"
+fl-302527,website,pass,https://southpointeofmanateecountycdd.net,,2026-12-06,NH,Own site found by search (no site was listed).
+fl-302527,budget,pass,https://southpointeofmanateecountycdd.net/documents,,2026-12-06,NH,FY2027 adopted budget posted (2027-SOMCCDD-budget.pdf).
+fl-302527,audit_online,fail,https://southpointeofmanateecountycdd.net/documents,,2026-12-06,NH,No audits on site.
+fl-302527,minutes,pass,https://southpointeofmanateecountycdd.net/documents,,2026-12-06,NH,Newest minutes 2026-06-10; newest agenda 2026-11-03.
+fl-302527,records_contact,fail,https://southpointeofmanateecountycdd.net/documents,,2026-12-06,NH,"Only general info email, phone and address plus standard email public records notice; no records custodian named."
+fl-301832,website,fail,,,2026-12-06,NH,No official website found
+fl-301832,budget,fail,,,2026-12-06,NH,No website
+fl-301832,audit_online,fail,,,2026-12-06,NH,No website
+fl-301832,minutes,fail,,,2026-12-06,NH,No website
+fl-301832,records_contact,fail,,,2026-12-06,NH,No website
+fl-301412,website,fail,,,2026-12-06,NH,No official website found
+fl-301412,budget,fail,,,2026-12-06,NH,No website
+fl-301412,audit_online,fail,,,2026-12-06,NH,No website
+fl-301412,minutes,fail,,,2026-12-06,NH,No website
+fl-301412,records_contact,fail,,,2026-12-06,NH,No website
+fl-302564,website,fail,,,2026-12-06,NH,No official website found
+fl-302564,budget,fail,,,2026-12-06,NH,No website
+fl-302564,audit_online,fail,,,2026-12-06,NH,No website
+fl-302564,minutes,fail,,,2026-12-06,NH,No website
+fl-302564,records_contact,fail,,,2026-12-06,NH,No website
+fl-301545,website,pass,http://www.3riverslibrary.com,,2026-12-06,NH,Own site; loads over http only (https refuses connection from our tools).
+fl-301545,budget,pass,http://3riverslibrary.com/docs/budget-26-27.html,,2026-12-06,NH,FY2026-27 adopted budget posted.
+fl-301545,audit_online,partial,https://s3.us-east-1.amazonaws.com/3r.site/audit-2025.pdf,,2026-12-06,NH,FY2025 audit posted on site; FY2024 and FY2023 not on site (older audits only via Florida Auditor General link).
+fl-301545,minutes,pass,http://www.3riverslibrary.com,,2026-12-06,NH,Newest minutes 2026-03-12 meeting; newest board packet 2026-09-10.
+fl-301545,records_contact,fail,http://www.3riverslibrary.com,,2026-12-06,NH,Only general contact and a tech email for past documents; no records custodian or records request process named.
+fl-300294,website,pass,https://ticefire.gov,,2026-12-06,NH,Own site (listed TiceFire.com redirects to ticefire.gov).
+fl-300294,budget,pass,https://ticefire.gov/wp-content/uploads/2026/09/2026-27-Final-Budget-rem.pdf,,2026-12-06,NH,FY2026-27 final (adopted) budget posted Sep 2026.
+fl-300294,audit_online,pass,https://ticefire.gov/financials/,,2026-12-06,NH,"Audits for years ended Sep 30, 2025, 2024 and 2023 posted (independent auditors reports, read)"
+fl-300294,minutes,pass,https://ticefire.gov/meetings/,,2026-12-06,NH,Newest minutes September 2026 meeting; newest agenda December 2026.
+fl-300294,records_contact,fail,https://ticefire.gov/public-record-requests/,,2026-12-06,NH,"Page covers only fire and rescue incident report requests by mail, phone or in person; no records custodian or records email named, plus the standard email notice."
+fl-302121,website,pass,https://timbercreekcdd.com,,2026-12-06,NH,Own site (listed site loads; managed by Rizzetta).
+fl-302121,budget,pass,https://www.timbercreekcdd.com/files/documents/Financial%20Documents/FY2026/FY%202026-2027%202026-08-12%20-%20Timber%20Creek%20CDD%20-%20Adopted%20Budget%20Package.pdf,,2026-12-06,NH,FY2026-27 adopted budget package dated 2026-08-12.
+fl-302121,audit_online,fail,https://www.timbercreekcdd.com/documents,,2026-12-06,NH,No audits on site; Documents page only links to the Florida Auditor General and DFS.
+fl-302121,minutes,pass,https://www.timbercreekcdd.com/documents,,2026-12-06,NH,Newest minutes 2026-10-21; newest agenda 2026-12-02.
+fl-302121,records_contact,fail,https://timbercreekcdd.com,,2026-12-06,NH,"Only the district manager office contact shown; no records custodian, records email or request form seen"
+fl-302252,website,pass,https://Timbercreeksouthwestcdd.org,,2026-12-06,NH,Own site (listed site loads; managed by PFM).
+fl-302252,budget,pass,http://JimWardCDD.com/Files/TCS_-_ADOPTED_Budget_-_FY_2027_-_06_18_2026.pdf,,2026-12-06,NH,"FY2027 adopted budget dated 2026-06-18, linked from the district site."
+fl-302252,audit_online,pass,https://Timbercreeksouthwestcdd.org/links-25-26.php,,2026-12-06,NH,"Audited statements for FY2025, FY2024 and FY2023 posted on the district's fiscal year pages (FY2023 file sits on the 2022-23 page, labeled 2023)."
+fl-302252,minutes,pass,https://Timbercreeksouthwestcdd.org/links-25-26.php,,2026-12-06,NH,Newest minutes 2026-06-18; newest agenda 2026-11-19.
+fl-302252,records_contact,fail,https://Timbercreeksouthwestcdd.org/Contact.php,,2026-12-06,NH,"Only the district manager office contact shown; no records custodian, records email or request form seen"
+fl-302428,website,pass,https://lakelizziecdd.com,,2026-12-06,NH,Own site found by search (county directory lists it); not listed in state data
+fl-302428,budget,pass,https://lakelizziecdd.com/wp-content/uploads/2026/08/LL-Adopted-Budget-FY27.pdf,,2026-12-06,NH,Adopted FY2027 budget posted (Aug 2026)
+fl-302428,audit_online,pass,https://lakelizziecdd.com/documents/,,2026-12-06,NH,"FY2025, FY2024 and FY2023 audits posted (2025-FINAL-REPORT file for FY2025)"
+fl-302428,minutes,pass,https://lakelizziecdd.com/wp-content/uploads/2026/11/LL_110426_Agenda.pdf,,2026-12-06,NH,Newest agenda 2026-11-04; minutes of 2026-10-07 also posted
+fl-302428,records_contact,pass,https://lakelizziecdd.com/information/,,2026-12-06,NH,"Names Governmental Management Services - Central Florida as records custodian with address, phone and records request email"
+fl-300297,website,fail,,,2026-12-06,NH,No official website found
+fl-300297,budget,fail,,,2026-12-06,NH,No website
+fl-300297,audit_online,fail,,,2026-12-06,NH,No website
+fl-300297,minutes,fail,,,2026-12-06,NH,No website
+fl-300297,records_contact,fail,,,2026-12-06,NH,No website
+fl-302290,website,pass,https://ltcranchwestcdd.org,,2026-12-06,NH,Own site; listed site loads
+fl-302290,budget,pass,https://ltcranchwestcdd.org/documents,,2026-12-06,NH,LTC Ranch West CDD Adopted Budget FY 26-27 (Final) posted (Aug 2026)
+fl-302290,audit_online,fail,https://ltcranchwestcdd.org/documents,,2026-12-06,NH,"Newest audit on site is FY2024 (with FY2023, FY2022, FY2021); FY2025 audit not posted"
+fl-302290,minutes,pass,https://ltcranchwestcdd.org/meetings,,2026-12-06,NH,Newest agenda 2026-11-09 (landowners meeting); 2026-10-05 special meeting agenda also posted; no minutes seen
+fl-302290,records_contact,fail,https://ltcranchwestcdd.org/contacts,,2026-12-06,NH,"Only the district manager office contact shown; no records custodian, records email or request form seen"
+fl-302187,website,pass,https://lynwoodcdd.org,,2026-12-06,NH,Own site; listed site loads
+fl-302187,budget,pass,https://lynwoodcdd.org/documents,,2026-12-06,NH,FY 2026-2027 Lynwood CDD Adopted Budget Pkg posted
+fl-302187,audit_online,pass,https://lynwoodcdd.org/documents,,2026-12-06,NH,"FY2025 (Final Audit Report, posted Sep 2026), 2024 and 2023 audits posted (also 2022)"
+fl-302187,minutes,pass,https://lynwoodcdd.org/documents,,2026-12-06,NH,Newest agenda 2026-12-11; newest minutes 2026-10-09
+fl-302187,records_contact,fail,https://lynwoodcdd.org/contacts,,2026-12-06,NH,"Only the district manager office contact shown; no records custodian, records email or request form seen"
+fl-301628,website,pass,https://madeiracdd.org,,2026-12-06,NH,Own site; listed site loads
+fl-301628,budget,pass,https://madeiracdd.org/documents,,2026-12-06,NH,FY 2026-2027 Madeira CDD Adopted Budget posted (adopted 2026-08-25)
+fl-301628,audit_online,fail,https://madeiracdd.org/documents,,2026-12-06,NH,No audits on site; page only points to the Florida Auditor General
+fl-301628,minutes,pass,https://madeiracdd.org/documents,,2026-12-06,NH,Newest agenda 2026-12-01 (revised final agenda); approved minutes folder is empty
+fl-301628,records_contact,pass,https://madeiracdd.org/request-records,,2026-12-06,NH,Request Records and contacts pages list Rizzetta & Company as Agency Custodian of Public Records with email
+fl-301483,website,pass,https://magnoliawestcdd.org,,2026-12-06,NH,Own site; listed site loads
+fl-301483,budget,pass,https://magnoliawestcdd.org/documents,,2026-12-06,NH,FY 2026-2027 Magnolia West CDD Adopted Budget posted
+fl-301483,audit_online,fail,https://magnoliawestcdd.org/documents,,2026-12-06,NH,No audits on site; page only points to the Florida Auditor General
+fl-301483,minutes,pass,https://magnoliawestcdd.org/meetings,,2026-12-06,NH,Newest agenda 2026-11-03 (final agenda); no approved minutes seen
+fl-301483,records_contact,pass,https://magnoliawestcdd.org/contacts,,2026-12-06,NH,Contacts page lists Rizzetta & Company as Agency Custodian of Public Records with address and email
+fl-301704,website,pass,https://mandaringrovescdd.org,,2026-12-06,NH,Own site found by search (listed mandaringrovecdd.org does not resolve)
+fl-301704,budget,pass,https://mandaringrovescdd.org/p/338,,2026-12-06,NH,"2026-2027 Mandarin Grove CDD Adopted Budget posted (Aug 20, 2026)"
+fl-301704,audit_online,fail,https://mandaringrovescdd.org/p/338,,2026-12-06,NH,Newest audit on site is FY2024 (with FY2023); FY2025 audit not posted
+fl-301704,minutes,pass,https://mandaringrovescdd.org/documents/24468/download,,2026-12-06,NH,"Newest agenda 2026-12-11 (posted Dec 4, 2026); newest minutes posted are 2025-05-29"
+fl-301704,records_contact,fail,https://mandaringrovescdd.org/contacts,,2026-12-06,NH,"Only the district manager office contact shown; no records custodian, records email or request form seen"
+fl-301144,website,pass,https://mapleridgecdd.com,,2026-12-06,NH,Own site; listed site loads
+fl-301144,budget,pass,https://mapleridgecdd.com/finances,,2026-12-06,NH,FY 2027 Maple Ridge Adopted Budget posted (Sep 2026)
+fl-301144,audit_online,fail,https://mapleridgecdd.com/finances,,2026-12-06,NH,No audits on site; page only points to the Florida DFS and Auditor General
+fl-301144,minutes,pass,https://mapleridgecdd.com/documents,,2026-12-06,NH,Newest agenda 2026-11-09 (agenda page); no minutes seen
+fl-301144,records_contact,pass,https://mapleridgecdd.com/request-records,,2026-12-06,NH,Request Records page names Inframark Community Management Services with a Public Records Request email
+fl-300869,website,fail,,,2026-12-06,NH,No official website found
+fl-300869,budget,fail,,,2026-12-06,NH,No website
+fl-300869,audit_online,fail,,,2026-12-06,NH,No website
+fl-300869,minutes,fail,,,2026-12-06,NH,No website
+fl-300869,records_contact,fail,,,2026-12-06,NH,No website
+fl-300657,website,fail,,,2026-12-06,NH,No official website found
+fl-300657,budget,fail,,,2026-12-06,NH,No website
+fl-300657,audit_online,fail,,,2026-12-06,NH,No website
+fl-300657,minutes,fail,,,2026-12-06,NH,No website
+fl-300657,records_contact,fail,,,2026-12-06,NH,No website
+fl-301817,website,fail,,,2026-12-06,NH,No official website found
+fl-301817,budget,fail,,,2026-12-06,NH,No website
+fl-301817,audit_online,fail,,,2026-12-06,NH,No website
+fl-301817,minutes,fail,,,2026-12-06,NH,No website
+fl-301817,records_contact,fail,,,2026-12-06,NH,No website
+fl-301867,website,fail,,,2026-12-06,NH,No official website found
+fl-301867,budget,fail,,,2026-12-06,NH,No website
+fl-301867,audit_online,fail,,,2026-12-06,NH,No website
+fl-301867,minutes,fail,,,2026-12-06,NH,No website
+fl-301867,records_contact,fail,,,2026-12-06,NH,No website
+fl-302266,website,pass,https://newfieldcdd.org,,2026-12-06,NH,Own site; listed www.newfieldcdd.org does not resolve but the root domain loads in WebFetch
+fl-302266,budget,pass,https://newfieldcdd.org/wp-content/uploads/2026/07/NFD-Final-Budget-2026-2027.pdf,,2026-12-06,NH,Final Budget 2026-2027 posted (Jul 2026)
+fl-302266,audit_online,pass,https://newfieldcdd.org/financial/,,2026-12-06,NH,"FY2025, FY2024 and FY2023 audit reports posted (also FY2022, FY2021)"
+fl-302266,minutes,pass,https://newfieldcdd.org/documents/,,2026-12-06,NH,Newest meeting book (agenda package) dated 2026-12-09; 2026-11-30 landowners and 2026-10-29 board books also posted
+fl-302266,records_contact,fail,https://newfieldcdd.org/contact/,,2026-12-06,NH,"Only the district manager office contact shown; no records custodian, records email or request form seen"
+fl-302353,website,pass,https://normandycdd.org,,2026-12-06,NH,Own site found by search (listed normandycdd.com does not resolve)
+fl-302353,budget,pass,https://normandycdd.org/finances,,2026-12-06,NH,FY 2027 Final Adopted Budget posted (Aug 2026)
+fl-302353,audit_online,fail,https://normandycdd.org/finances,,2026-12-06,NH,Newest audit on site is FY2024; FY2025 audit not posted; documents page only points to the Auditor General
+fl-302353,minutes,pass,https://normandycdd.org/documents,,2026-12-06,NH,Newest agenda 2026-11-03 (landowners meeting); board agenda 2026-09-25 also posted; no minutes seen
+fl-302353,records_contact,pass,https://normandycdd.org/request-records,,2026-12-06,NH,Request Records page names the district records custodian and has a public records request form
+fl-301420,website,pass,https://www.towncenteratpalmcoast.org/,,2026-12-06,NH,Own site on Inframark template.
+fl-301420,budget,pass,https://www.towncenteratpalmcoast.org/files/documents/Financial%20Documents/FY2027/FY%202027%20Town%20Center%20at%20Palm%20Coast%20Adopted%20Budget.pdf,,2026-12-06,NH,"FY2027 Adopted Budget posted July 28, 2026."
+fl-301420,audit_online,fail,https://www.towncenteratpalmcoast.org/finances,,2026-12-06,NH,No audits on site; Finances and Documents pages hold budgets only and link to the Auditor General.
+fl-301420,minutes,pass,https://www.towncenteratpalmcoast.org/files/documents/Board%20Documents/Agendas/2026-2027/2026-11-20%20TOWN%20CENTER%20AT%20PALM%20COAST%20CDD%20AGENDA%20PACKAGE.pdf,,2026-12-06,NH,Newest agenda package dated 2026-11-20; no minutes listed.
+fl-301420,records_contact,pass,https://www.towncenteratpalmcoast.org/meetings,,2026-12-06,NH,"Public records requests go to PublicRecords@inframark.com (Inframark IMS, Celebration); no named custodian."
+fl-302042,website,pass,https://www.townofkindredcdd.org/,,2026-12-06,NH,Own site on Rizzetta template.
+fl-302042,budget,pass,https://www.townofkindredcdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY%2026-27/Town%20of%20Kindred%20CDD%20FY%202026-2027%20Adopted%20Budget%20(Final%20V.1).pdf,,2026-12-06,NH,"FY 2026-2027 Adopted Budget (Final V.1) posted August 3, 2026."
+fl-302042,audit_online,fail,https://www.townofkindredcdd.org/documents,,2026-12-06,NH,"Newest audit on site is FY2024 (posted March 2, 2026); FY2025 audit not posted."
+fl-302042,minutes,pass,https://www.townofkindredcdd.org/meetings,,2026-12-06,NH,"Newest agenda dated Nov 12, 2026 (Final Agenda); no minutes listed."
+fl-302042,records_contact,pass,https://www.townofkindredcdd.org/contacts,,2026-12-06,NH,"Contacts page names the District Manager (Rizzetta and Company) as the agency's custodian of public records, with email."
+fl-301835,website,fail,,,2026-12-06,NH,No official website found
+fl-301835,budget,fail,,,2026-12-06,NH,No website
+fl-301835,audit_online,fail,,,2026-12-06,NH,No website
+fl-301835,minutes,fail,,,2026-12-06,NH,No website
+fl-301835,records_contact,fail,,,2026-12-06,NH,No website
+fl-300529,website,fail,,,2026-12-06,NH,No official website found
+fl-300529,budget,fail,,,2026-12-06,NH,No website
+fl-300529,audit_online,fail,,,2026-12-06,NH,No website
+fl-300529,minutes,fail,,,2026-12-06,NH,No website
+fl-300529,records_contact,fail,,,2026-12-06,NH,No website
+fl-302090,website,pass,https://twolakescdd.org/,,2026-12-06,NH,Own site (listed www host does not resolve; twolakescdd.org works).
+fl-302090,budget,pass,https://twolakescdd.org/wp-content/uploads/2026/07/TL-Final-Budget-2026-2027.pdf,,2026-12-06,NH,TL Final Budget 2026-2027 posted July 2026.
+fl-302090,audit_online,pass,https://twolakescdd.org/financial/,,2026-12-06,NH,"FY2025, FY2024 and FY2023 final audit reports posted (2025 report posted June 2026)."
+fl-302090,minutes,pass,https://twolakescdd.org/wp-content/uploads/2026/11/TL-2026-11-30-Special-Board-Mtg.-Book.pdf,,2026-12-06,NH,"Board meeting books (agenda packages) newest dated Nov 30, 2026; no minutes listed."
+fl-302090,records_contact,fail,https://twolakescdd.org/contact/,,2026-12-06,NH,"Names the district manager (SDS) as contact but no records custodian, records email or request form."
+fl-301926,website,pass,https://utopiacdd.org/,,2026-12-06,NH,Own site on SDS template (listed utopiaofmarion.com does not resolve).
+fl-301926,budget,fail,https://utopiacdd.org/financial/,,2026-12-06,NH,Newest budget on site is FY2021-22 Final Budget (posted Jan 2022); no FY2026-27.
+fl-301926,audit_online,fail,https://utopiacdd.org/financial/,,2026-12-06,NH,No audits on site.
+fl-301926,minutes,fail,https://utopiacdd.org/documents/,,2026-12-06,NH,"Newest meeting book dated July 11, 2022; none since."
+fl-301926,records_contact,fail,https://utopiacdd.org/contact/,,2026-12-06,NH,"Only the district manager (Special District Services) office address and phone; no records custodian, records email or form."
+fl-301197,website,fail,,,2026-12-06,NH,No official website found
+fl-301197,budget,fail,,,2026-12-06,NH,No website
+fl-301197,audit_online,fail,,,2026-12-06,NH,No website
+fl-301197,minutes,fail,,,2026-12-06,NH,No website
+fl-301197,records_contact,fail,,,2026-12-06,NH,No website
+fl-301521,website,pass,https://www.watergrasswesleychapelcdd.org/,,2026-12-06,NH,"Own site on Inframark template (differs from listed watergrasscdd.org, which does not resolve)."
+fl-301521,budget,pass,https://www.watergrasswesleychapelcdd.org/files/documents/Financial%20Documents/FY2027/FY%202027%20Watergrass%20I%20CDD%20-%20Adopted%20Budget%2008-20-26.pdf,,2026-12-06,NH,"FY2027 Adopted Budget (08-20-26) posted Aug 28, 2026."
+fl-301521,audit_online,fail,https://www.watergrasswesleychapelcdd.org/finances,,2026-12-06,NH,Newest audit on site is FY2019; FY2025 not posted; links to Auditor General only.
+fl-301521,minutes,pass,https://www.watergrasswesleychapelcdd.org/files/documents/Board%20Documents/Agendas/2026-2027/2026-11-19%20WaterGrass%20I%20CDD%20Final%20Agenda%20Package.pdf,,2026-12-06,NH,Newest agenda package dated 2026-11-19; no minutes listed.
+fl-301521,records_contact,pass,https://www.watergrasswesleychapelcdd.org/meetings,,2026-12-06,NH,"Public records requests go to PublicRecords@inframark.com (Inframark, Tampa); no named custodian."
+fl-302474,website,pass,https://waypointecdd.com/,,2026-12-06,NH,"Own site (Wrathell, Hunt and Associates template); created by Volusia County Ordinance 2022-11."
+fl-302474,budget,pass,https://waypointecdd.com/_assets/documents/fy-2027/2027-WCDD-budget.pdf,,2026-12-06,NH,FY2027 Adopted Budget posted.
+fl-302474,audit_online,fail,https://www.waypointecdd.com/documents,,2026-12-06,NH,"No audits on site; Documents page lists budgets, agendas and minutes only."
+fl-302474,minutes,pass,https://waypointecdd.com/_assets/documents/fy-2027/2026-11-03-WCDD-agenda-lo.pdf,,2026-12-06,NH,"Newest agenda Nov 3, 2026 (landowners meeting); newest minutes May 12, 2026."
+fl-302474,records_contact,fail,https://www.waypointecdd.com/contact,,2026-12-06,NH,"Only the district manager (Wrathell, Hunt and Associates) phone and general info@ email plus the standard public-records email notice; no records custodian or request form."
+fl-302426,website,pass,https://westwoodofpascocdd.net/,,2026-12-06,NH,Own site (Wrathell template); listed westwoodofpascocdd.ney is a typo for .net.
+fl-302426,budget,pass,https://westwoodofpascocdd.net/_assets/documents/fy-2027/2027-WOPCDD-budget.pdf,,2026-12-06,NH,Adopted Budget for Fiscal Year 2027 posted.
+fl-302426,audit_online,fail,https://westwoodofpascocdd.net/documents,,2026-12-06,NH,No audits on site; Documents page only links to the Auditor General.
+fl-302426,minutes,pass,https://westwoodofpascocdd.net/_assets/documents/fy-2027/2026-11-03-WOPCDD-agenda-lo.pdf,,2026-12-06,NH,"Newest agenda Nov 3, 2026 (landowners meeting); newest minutes May 27, 2026."
+fl-302426,records_contact,fail,https://westwoodofpascocdd.net/contact,,2026-12-06,NH,"Only district manager (Wrathell, Hunt and Associates) phone, general info@ email and the standard public-records email notice; no custodian or request form."
+fl-302439,website,pass,https://hicksditchcdd.com/,,2026-12-06,NH,Own site (none was listed).
+fl-302439,budget,pass,https://hicksditchcdd.com/wp-content/uploads/2026/08/FY2027-Adopted-Budget-HD.pdf,,2026-12-06,NH,FY2027 Adopted Budget posted Aug 2026.
+fl-302439,audit_online,pass,https://hicksditchcdd.com/documents/,,2026-12-06,NH,"FY2025, FY2024 and FY2023 audit reports posted (FY2025 posted June 2026)."
+fl-302439,minutes,pass,https://hicksditchcdd.com/wp-content/uploads/2026/10/HD_102826_Agenda-1.pdf,,2026-12-06,NH,"Newest agenda Oct 28, 2026; newest minutes Apr 22, 2026."
+fl-302439,records_contact,fail,https://hicksditchcdd.com/information/,,2026-12-06,NH,"Only the district manager (Governmental Management Services) address, phone and email plus the standard email public-records notice; no custodian or request form named. Close call."
+fl-301383,website,pass,https://keystonegrovelakessdd.com/,,2026-12-06,NH,Own site (none was listed).
+fl-301383,budget,fail,https://keystonegrovelakessdd.com/,,2026-12-06,NH,Newest budget on site is FY20; no FY2026-27.
+fl-301383,audit_online,fail,https://keystonegrovelakessdd.com/,,2026-12-06,NH,No audits on site; only an FY18 financial statement.
+fl-301383,minutes,fail,https://keystonegrovelakessdd.com/,,2026-12-06,NH,No agendas or minutes posted; Notices page says Coming Soon.
+fl-301383,records_contact,fail,https://keystonegrovelakessdd.com/,,2026-12-06,NH,"Only a PO Box mailing address; no records custodian, email or request form."
+fl-300810,website,pass,https://keystoneairport.com/,,2026-12-06,NH,Own site (listed www host fails TLS; keystoneairport.com loads).
+fl-300810,budget,fail,https://keystoneairport.com/,,2026-12-06,NH,No budget on site; only a 2016 special meeting minutes file mentions budget approval.
+fl-300810,audit_online,fail,https://keystoneairport.com/,,2026-12-06,NH,No audits on site.
+fl-300810,minutes,pass,https://keystoneairport.com/wp-content/uploads/2026/12/Board-Mtg-Agenda-12.26.pdf,,2026-12-06,NH,"Newest agenda is for the Dec 8, 2026 special board meeting; Minutes page lists no dated minutes."
+fl-300810,records_contact,pass,https://keystoneairport.com/minutes/,,2026-12-06,NH,"Minutes page names the Airport Manager as designated Custodian of Public Records, with phone (352) 473-0031."
+fl-300421,website,pass,https://eastlakeoakscdd.com/cdd.html,,2026-12-06,NH,Own CDD page with district documents on eastlakeoakscdd.com (listed cdddocs.org does not resolve)
+fl-300421,budget,pass,https://eastlakeoakscdd.com/pdf/eastlake-oaks_FY2027_adopted-budget.pdf,,2026-12-06,NH,FY 2027 Adopted Budget posted
+fl-300421,audit_online,fail,https://eastlakeoakscdd.com/cdd.html,,2026-12-06,NH,No audits on site
+fl-300421,minutes,pass,https://eastlakeoakscdd.com/pdf/2026-12-10_eastlake-oaks_agenda-package.pdf,,2026-12-06,NH,Agenda package dated 2026-12-10 posted; newest executed minutes 2025-12-11
+fl-300421,records_contact,pass,https://eastlakeoakscdd.com/cdd.html,,2026-12-06,NH,Public records email PublicRecords@inframark.com (Inframark) listed with 'Public Records Request' link
+fl-302249,website,pass,https://everlandscdd.org/,,2026-12-06,NH,"Own site everlandscdd.org (listed site, loads)"
+fl-302249,budget,pass,https://everlandscdd.org/wp-content/uploads/2026/07/EVR-Final-Budget-2026-2027.pdf,,2026-12-06,NH,Final Budget 2026-2027 posted July 2026
+fl-302249,audit_online,pass,https://everlandscdd.org/wp-content/uploads/2026/06/2025-FINAL-REPORT-EVERLANDS-CDD.pdf,,2026-12-06,NH,"FY2025, FY2024 and FY2023 audit reports posted (independent auditor's report, year ended Sep 30, 2025 confirmed)"
+fl-302249,minutes,pass,https://everlandscdd.org/wp-content/uploads/2026/10/EVR-2026-10-09-Special-Board-Meeting-Book.pdf,,2026-12-06,NH,"Board meeting books posted; newest 2026-12-11 (Dec 11 regular meeting book), newest held 2026-10-09"
+fl-302249,records_contact,fail,https://everlandscdd.org/contact/,,2026-12-06,NH,"Only the district manager office contact shown; no records custodian, records email or request form seen"
+fl-300016,website,fail,,,2026-12-06,NH,No official website found
+fl-300016,budget,fail,,,2026-12-06,NH,No website
+fl-300016,audit_online,fail,,,2026-12-06,NH,No website
+fl-300016,minutes,fail,,,2026-12-06,NH,No website
+fl-300016,records_contact,fail,,,2026-12-06,NH,No website
+fl-302215,website,pass,https://www.forestlakecdd.org/,,2026-12-06,NH,Own site forestlakecdd.org (listed .com did not resolve; .org found via search)
+fl-302215,budget,fail,https://www.forestlakecdd.org/finances,,2026-12-06,NH,Newest budget on site is Fiscal Year 2026 Adopted Budget assessment chart; no FY2027 budget
+fl-302215,audit_online,fail,https://www.forestlakecdd.org/finances,,2026-12-06,NH,No audits on site
+fl-302215,minutes,pass,https://www.forestlakecdd.org/,,2026-12-06,NH,Regular meeting document dated 2026-12-10 posted on home page (newest seen)
+fl-302215,records_contact,fail,https://www.forestlakecdd.org/contacts,,2026-12-06,NH,Only standard public records email notice and general district office address/phone; no records custodian named
+fl-300178,website,pass,https://www.weemsmemorial.com/,,2026-12-06,NH,"Own site weemsmemorial.com (none listed; found by probing, page title George E. Weems Memorial Hospital)"
+fl-300178,budget,fail,https://www.weemsmemorial.com/governing-board-meetings/,,2026-12-06,NH,No budget found on site (searched site and media library)
+fl-300178,audit_online,fail,https://www.weemsmemorial.com/governing-board-meetings/,,2026-12-06,NH,No audits on site
+fl-300178,minutes,pass,https://www.weemsmemorial.com/wp-content/uploads/2026/08/8.27.2026-Governing-Board-Agenda.pdf,,2026-12-06,NH,Governing board agenda dated 2026-08-27 posted; minutes 2026-05-28
+fl-300178,records_contact,pass,https://www.weemsmemorial.com/public-records-request/,,2026-12-06,NH,Public records request page with online request form
+fl-300430,website,pass,https://www.goldenlakescdd.org/,,2026-12-06,NH,Own site goldenlakescdd.org (listed site redirects to www)
+fl-300430,budget,pass,https://www.goldenlakescdd.org/files/documents/Financial Documents/FY2027/FY 2027  Golden Lakes Adopted Budget Excl Golf Course.pdf,,2026-12-06,NH,FY2027 Adopted Budget posted
+fl-300430,audit_online,fail,https://www.goldenlakescdd.org/finances,,2026-12-06,NH,FY2025 audit not posted; newest audit report on site is FY2024 Final Report (FY2023 not seen)
+fl-300430,minutes,pass,https://www.goldenlakescdd.org/files/documents/Board Documents/Agendas/2026-2027/2026-11-02 Golden Lakes CDD Final Agenda.pdf,,2026-12-06,NH,Agenda dated 2026-11-02 posted; minutes through 2026-05-04
+fl-300430,records_contact,pass,https://www.goldenlakescdd.org/contacts,,2026-12-06,NH,Public records email PublicRecords@inframark.com (Inframark) listed
+fl-301470,website,pass,https://www.gramercyfarmscdd.org/,,2026-12-06,NH,"Own site gramercyfarmscdd.org (listed site, redirects to www)"
+fl-301470,budget,pass,https://www.gramercyfarmscdd.org/files/documents/Financial Documents/Budget Documents/FY 26-27/2026-06-22-Gramercy Farms CDD FY 26-27 Adopted Budget.pdf,,2026-12-06,NH,FY 26-27 Adopted Budget posted
+fl-301470,audit_online,fail,https://www.gramercyfarmscdd.org/files/documents/Financial Documents/Audit/Gramercy Farms CDD 2024 Audit Report.pdf,,2026-12-06,NH,FY2025 audit not posted; newest audit on site is FY2024 (FY2020 to FY2024 posted)
+fl-301470,minutes,pass,https://www.gramercyfarmscdd.org/files/documents/Board Documents/Agendas/2026-2027/2026-11-20 Gramercy Farms CDD - Final Agenda....pdf,,2026-12-06,NH,Agenda dated 2026-11-20 posted
+fl-301470,records_contact,pass,https://www.gramercyfarmscdd.org/contacts,,2026-12-06,NH,Contacts page names Rizzetta & Company district manager as Agency's Custodian of Public Records with email
+fl-301306,website,pass,https://www.grandhamptoncdd.org/,,2026-12-06,NH,"Own site grandhamptoncdd.org (listed site, redirects to www)"
+fl-301306,budget,pass,https://www.grandhamptoncdd.org/files/documents/Financial Documents/Budget Documents/FY 2026-2027/FY 2026-2027 Grand Hampton CDD Adopted Budget Assessment Chart.pdf,,2026-12-06,NH,Close call: FY 2026-2027 Adopted Budget Assessment Chart shows 2026/2027 O&M budget amounts; full budget document not seen
+fl-301306,audit_online,fail,https://www.grandhamptoncdd.org/finances,,2026-12-06,NH,No audits on site
+fl-301306,minutes,fail,https://www.grandhamptoncdd.org/meetings,,2026-12-06,NH,No agendas or minutes dated after 2025-12-06; newest agenda seen 2023-07-06 (calendar lists only future meeting dates)
+fl-301306,records_contact,fail,https://www.grandhamptoncdd.org/contacts,,2026-12-06,NH,"Only the district manager office contact shown; no records custodian, records email or request form seen"
+fl-302682,website,pass,https://www.gmx-way.com/,,2026-12-06,NH,Own site gmx-way.com (none listed; found via search)
+fl-302682,budget,pass,https://www.gmx-way.com/pdf/Fiscal Year (FY 2027) Annual Budget and FY 2027-2031 Work Program.pdf,,2026-12-06,NH,"FY 2027 Annual Budget and Work Program posted (fiscal year July 2026 to June 2027); board budget workshop June 2, 2026"
+fl-302682,audit_online,pass,https://www.gmx-way.com/investor-relations/reports,,2026-12-06,NH,"ACFRs with independent auditor's report for FY2025 (year ended Jun 30, 2025), FY2024 and FY2023 posted"
+fl-302682,minutes,pass,https://www.gmx-way.com/governing-board/meeting-supplementals/2026,,2026-12-06,NH,Governing board agenda package dated 2026-11-03 posted; minutes 2026-08-11
+fl-302682,records_contact,pass,https://www.gmx-way.com/public-records-request,,2026-12-06,NH,"Public Records Custodian named with request form and email, phone options"
+fl-300192,website,fail,,,2026-12-06,NH,No official website found
+fl-300192,budget,fail,,,2026-12-06,NH,No website
+fl-300192,audit_online,fail,,,2026-12-06,NH,No website
+fl-300192,minutes,fail,,,2026-12-06,NH,No website
+fl-300192,records_contact,fail,,,2026-12-06,NH,No website
+fl-301793,website,fail,,,2026-12-06,NH,No official website found
+fl-301793,budget,fail,,,2026-12-06,NH,No website
+fl-301793,audit_online,fail,,,2026-12-06,NH,No website
+fl-301793,minutes,fail,,,2026-12-06,NH,No website
+fl-301793,records_contact,fail,,,2026-12-06,NH,No website
+fl-301685,website,fail,,,2026-12-06,NH,No official website found
+fl-301685,budget,fail,,,2026-12-06,NH,No website
+fl-301685,audit_online,fail,,,2026-12-06,NH,No website
+fl-301685,minutes,fail,,,2026-12-06,NH,No website
+fl-301685,records_contact,fail,,,2026-12-06,NH,No website
+fl-300536,website,pass,https://clayhfa.com/,,2026-12-06,NH,Own site clayhfa.com (none listed in data)
+fl-300536,budget,pass,https://clayhfa.com/wp-content/uploads/2026/10/Budget-2026-2027.pdf,,2026-12-06,NH,Close call: Budget 2026-2027 posted Oct 2026 after Proposed Budget 2026-2027 in Sep 2026; not labeled adopted
+fl-300536,audit_online,fail,https://clayhfa.com/wp-content/uploads/2025/02/Clay-HFA-Report-Draft-2024.pdf,,2026-12-06,NH,FY2025 audit not posted; newest audit-type file is a 2024 report marked draft (Feb 2025); FY2022 audit posted Feb 2023
+fl-300536,minutes,pass,https://clayhfa.com/wp-content/uploads/2026/11/Agenda-Nov-2026-CLAY.pdf,,2026-12-06,NH,"Agenda dated Nov 2026 posted; Oct 22, 2026 agenda/minutes package"
+fl-300536,records_contact,fail,https://clayhfa.com/contact-us/,,2026-12-06,NH,"Only PO Box, phone, registered agent and a general contact form; no records custodian named"
+fl-301812,website,fail,,,2026-12-06,NH,No official website found
+fl-301812,budget,fail,,,2026-12-06,NH,No website
+fl-301812,audit_online,fail,,,2026-12-06,NH,No website
+fl-301812,minutes,fail,,,2026-12-06,NH,No website
+fl-301812,records_contact,fail,,,2026-12-06,NH,No website
+fl-301380,website,fail,,,2026-12-06,NH,No official website found
+fl-301380,budget,fail,,,2026-12-06,NH,No website
+fl-301380,audit_online,fail,,,2026-12-06,NH,No website
+fl-301380,minutes,fail,,,2026-12-06,NH,No website
+fl-301380,records_contact,fail,,,2026-12-06,NH,No website
+fl-301477,website,pass,https://www.lakeashton2cdd.org/,,2026-12-06,NH,Own site lakeashton2cdd.org (listed .com refused connections; .org found)
+fl-301477,budget,pass,https://www.lakeashton2cdd.org/documents/18765/download,,2026-12-06,NH,FY 2027 Adopted Budget (title page confirms Adopted)
+fl-301477,audit_online,pass,https://www.lakeashton2cdd.org/documents,,2026-12-06,NH,"Audits FY2025, FY2024, FY2023 posted (FY2011 to FY2025 listed)"
+fl-301477,minutes,pass,https://www.lakeashton2cdd.org/documents/24465/download,,2026-12-06,NH,Minutes dated 2026-10-15 and agenda package 2026-11-19 posted
+fl-301477,records_contact,pass,https://www.lakeashton2cdd.org/contacts,,2026-12-06,NH,"Names district manager firm Governmental Management Services-Tampa with address, email and phone; page also has a FOIA section"
+fl-301853,website,pass,https://lakebeluthahatchee.org/,,2026-12-06,NH,Own site lakebeluthahatchee.org (listed site; certificate expired but page loads)
+fl-301853,budget,fail,https://lakebeluthahatchee.org/index.html,,2026-12-06,NH,No budget on site; only 2014 and 2015 revenue pages
+fl-301853,audit_online,fail,https://lakebeluthahatchee.org/revenue.html,,2026-12-06,NH,No audits on site; newest financial item is a 2015 revenue page
+fl-301853,minutes,fail,https://lakebeluthahatchee.org/index.html,,2026-12-06,NH,No agendas or minutes on site
+fl-301853,records_contact,fail,https://lakebeluthahatchee.org/contact.html,,2026-12-06,NH,Only governing board member emails and phone; no records custodian or request process
+fl-302326,website,pass,https://www.lakehideawaycdd.com/,,2026-12-06,NH,Own site lakehideawaycdd.com (none listed; found by probing)
+fl-302326,budget,pass,https://www.lakehideawaycdd.com/files/documents/Financial Documents/Budget Documents/FY 2027 Adopted Budget.pdf,,2026-12-06,NH,FY 2027 Adopted Budget posted
+fl-302326,audit_online,fail,https://www.lakehideawaycdd.com/finances,,2026-12-06,NH,FY2025 audit not posted; newest audit on site is FY2024 Audited Financial Statements
+fl-302326,minutes,pass,https://www.lakehideawaycdd.com/files/documents/Meeting Documents/Agendas/FY 2027/2026-11-20 Lake Hideaway CDD Agenda v2.pdf,,2026-12-06,NH,Agenda dated 2026-11-20 posted
+fl-302326,records_contact,fail,https://www.lakehideawaycdd.com/contacts,,2026-12-06,NH,Only standard public records email notice and general district office address and email; no records custodian named
