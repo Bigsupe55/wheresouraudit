@@ -26,7 +26,9 @@ const OFF_HEAD = ["state", "entity_id", "role", "name", "decision", "url", "arch
 const readOfficials = () => fs.existsSync(OFFICIALS) ? csvObjects(readText(OFFICIALS)) : [];
 const writeOfficials = rows => fs.writeFileSync(OFFICIALS, toCSV([OFF_HEAD, ...rows.map(r => OFF_HEAD.map(h => r[h] ?? ""))]));
 const readChecks = () => fs.existsSync(CHECKS) ? csvObjects(readText(CHECKS)) : [];
-const writeChecks = rows => fs.writeFileSync(CHECKS, toCSV([HEAD, ...rows.map(r => HEAD.map(h => r[h] ?? ""))]));
+// Windows can briefly lock the file while a build reads it: retry for up to about 5 seconds before giving up.
+const writeRetry = (file, text) => { for (let i = 0; ; i++) { try { return fs.writeFileSync(file, text); } catch (e) { if (i >= 50 || !["UNKNOWN", "EBUSY", "EPERM"].includes(e.code)) throw e; Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 100); } } };
+const writeChecks = rows => writeRetry(CHECKS, toCSV([HEAD, ...rows.map(r => HEAD.map(h => r[h] ?? ""))]));
 const queue = () => {
   const q = readJSON(p("data", "review", "queue.json")).queue;
   if (fs.existsSync(OVERRIDES)) { const ov = new Map(csvObjects(readText(OVERRIDES)).map(r => [r.entity_id, r.website])); for (const e of q) if (ov.has(e.id)) { e.website = ov.get(e.id) || null; e.websiteSource = "entered by reviewer"; } }
