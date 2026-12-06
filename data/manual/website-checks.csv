@@ -11419,3 +11419,53 @@ fl-302326,budget,pass,https://www.lakehideawaycdd.com/files/documents/Financial 
 fl-302326,audit_online,fail,https://www.lakehideawaycdd.com/finances,,2026-12-06,NH,FY2025 audit not posted; newest audit on site is FY2024 Audited Financial Statements
 fl-302326,minutes,pass,https://www.lakehideawaycdd.com/files/documents/Meeting Documents/Agendas/FY 2027/2026-11-20 Lake Hideaway CDD Agenda v2.pdf,,2026-12-06,NH,Agenda dated 2026-11-20 posted
 fl-302326,records_contact,fail,https://www.lakehideawaycdd.com/contacts,,2026-12-06,NH,Only standard public records email notice and general district office address and email; no records custodian named
+fl-302331,website,pass,https://longleafpinecdd.com,,2026-12-06,NH,Own site found by search; not listed in state data
+fl-302331,budget,pass,https://longleafpinecdd.com/wp-content/uploads/2026/07/longleaf-pine-fy-2027-om-adopted-budget-package-website.pdf,,2026-12-06,NH,"FY2027 O&M adopted budget package posted (Jul 2026), plus debt service adopted package"
+fl-302331,audit_online,partial,https://longleafpinecdd.com/wp-content/uploads/2026/07/2025-final-report-longleaf-pine-cdd-1.pdf,,2026-12-06,NH,"Audits for years ended Sep 30, 2025 and 2024 posted (read); no FY2023 audit found in the site media library"
+fl-302331,minutes,pass,https://longleafpinecdd.com/wp-content/uploads/2026/11/longleaf-pine-agenda-11.12.26-loe.pdf,,2026-12-06,NH,Newest agenda 2026-11-12; board minutes of 2026-04-16 also posted
+fl-302331,records_contact,pass,https://longleafpinecdd.com/,,2026-12-06,NH,Names PFM Management Services as district records custodian with records request email (home page)
+fl-301389,website,pass,https://middlevillagecdd.com,,2026-12-06,NH,Own site found by search; not listed in state data
+fl-301389,budget,pass,https://middlevillagecdd.com/wp-content/uploads/2026/09/fy-2027-budget.pdf,,2026-12-06,NH,Adopted FY2027 budget posted (Sep 2026)
+fl-301389,audit_online,pass,https://middlevillagecdd.com/wp-content/uploads/2026/04/2025-final-report-middle-village-cdd.pdf,,2026-12-06,NH,"Audits for FY2025 (year ended Sep 30, 2025, read), FY2024 and FY2023 (fy-2024-audit, fy-2023-audit) posted"
+fl-301389,minutes,pass,https://middlevillagecdd.com/wp-content/uploads/2026/11/minutes-10-12-26.pdf,,2026-12-06,NH,Newest agenda 2026-11-09; minutes of 2026-10-12 posted
+fl-301389,records_contact,pass,https://middlevillagecdd.com/,,2026-12-06,NH,Names Governmental Management Services - North Florida as records custodian (home page)
+fl-302230,website,pass,https://riversedge3cdd.com,,2026-12-06,NH,Own CDD site (GMS-run).
+fl-302230,budget,pass,https://riversedge3cdd.com/wp-content/uploads/2026/09/fy27-adopted-budget.pdf,,2026-12-06,NH,FY2027 adopted budget posted (Sep 2026)
+fl-302230,audit_online,pass,https://riversedge3cdd.com/wp-content/uploads/2026/06/2025-final-report-rivers-edge-iii-cdd.pdf,,2026-12-06,NH,"Audits for FY2025 (year ended Sep 30, 2025, read), FY2024 and FY2023 (fy-2024-audit-report, fy-2023-audit-report) posted"
+fl-302230,minutes,pass,https://riversedge3cdd.com/wp-content/uploads/2026/10/11.04.26-agenda-lo.pdf,,2026-12-06,NH,Agenda for 2026-11-04 meeting posted
+fl-302230,records_contact,pass,https://riversedge3cdd.com/,,2026-12-06,NH,"Governmental Management Services named custodian of public records with address, phone and email (home page)"
+fl-301274,website,pass,https://www.seopwcra.com/,,2026-12-06,NH,Own site (seopwcra.com); listed miamicra.com page was a 404 and links to this site
+fl-301274,budget,fail,https://www.seopwcra.com/resources,,2026-12-06,NH,"No FY2027 budget posted on the resources page; only financial statements, agendas, annual reports and legal documents"
+fl-301274,audit_online,pass,https://www.seopwcra.com/resources,,2026-12-06,NH,"Financial statements for years ended 9-30-2025, 2024 and 2023 posted (file names), plus a 2024 audit results letter"
+fl-301274,minutes,pass,https://www.seopwcra.com/resources,,2026-12-06,NH,"Board meeting agendas posted, newest dated 12-10-26 (posted Dec 3, 2026); agendas only, no minutes seen"
+fl-301274,records_contact,pass,https://www.seopwcra.com/resources,,2026-12-06,NH,Public Records Request section gives publicrecords@ office email (City of Miami records office)
+fl-300317,website,pass,https://www.smfr.com/,,2026-12-06,NH,Own site (CivicPlus); loads in browser
+fl-300317,budget,fail,https://www.smfr.com/administration/page/budgets,,2026-12-06,NH,"FY2026-27 section has an ""FY26 Adopted Budget"" link, but it serves the same file as the proposed link (titled 2026-2027 Draft, created Sep 9, 2026); no adopted FY2027 budget posted"
+fl-300317,audit_online,fail,https://www.smfr.com/administration/page/budgets,,2026-12-06,NH,No audit reports on site; State Audits section only links to the Florida Auditor General page
+fl-300317,minutes,pass,https://www.smfr.com/meetings/recent,,2026-12-06,NH,"Recent Meetings lists commission meetings with agenda files; newest commission agenda Sep 17, 2026 (pension trustee file Nov 10, 2026)"
+fl-300317,records_contact,pass,https://www.smfr.com/administration/page/public-records-custodian,,2026-12-06,NH,"Public Records Custodian page names a custodian (Executive Management Assistant) with address, phone and email"
+fl-300041,website,pass,https://www.swfwmd.state.fl.us/,,2026-12-06,NH,Own site (watermatters.org redirects here)
+fl-300041,budget,pass,https://www.swfwmd.state.fl.us/business/finance/budget,,2026-12-06,NH,"Fiscal Year 2026-27 Final Annual Service Budget (October 2, 2026) posted"
+fl-300041,audit_online,partial,https://www.swfwmd.state.fl.us/business/finance/financial-statements,,2026-12-06,NH,"Annual Comprehensive Financial Reports for years ended Sep 30, 2025 and Sep 30, 2024 posted; year ended Sep 30, 2023 not on the page"
+fl-300041,minutes,pass,https://www.swfwmd.state.fl.us/about/about-the-district/governing-board/governing-board,,2026-12-06,NH,"Governing Board agendas and notebooks posted, newest agenda Dec 15, 2026 meeting; minutes of Oct 27, 2026 meeting posted"
+fl-300041,records_contact,pass,https://www.swfwmd.state.fl.us/about/contact-us/public-records-request,,2026-12-06,NH,Public Records Request page names the District's designated Custodian of Public Records and gives request instructions
+fl-300445,website,pass,https://sa-airport.com/,,2026-12-06,NH,Own site (flynf.com redirects to sa-airport.com)
+fl-300445,budget,pass,https://sa-airport.com/wp-content/uploads/2026/10/SGJ_Adopted_Budget_FY_26-27.pdf,,2026-12-06,NH,Adopted Budget FY 26-27 posted on the Annual Budgets & Audit Reports page
+fl-300445,audit_online,pass,https://sa-airport.com/document-library/annual-budgets-audit-reports/,,2026-12-06,NH,"Annual audit reports for FY 2024-2025, 2023-2024 and 2022-2023 posted (year ended not opened)"
+fl-300445,minutes,pass,https://sa-airport.com/document-library/meeting-agendas-minutes/,,2026-12-06,NH,"Board and committee agendas posted, newest Dec 9, 2026 board meeting agenda"
+fl-300445,records_contact,pass,https://sa-airport.com/public-records-request/,,2026-12-06,NH,Dedicated Public Records Request page linked from the Contact page
+fl-301415,website,pass,https://www.suncoastcdd.com/,,2026-12-06,NH,Own site is suncoastcdd.com; listed suncoastcdd.org is a parked GoDaddy page
+fl-301415,budget,pass,https://www.suncoastcdd.com/finances,,2026-12-06,NH,"FY 2026-2027 Adopted Final Budget (Aug 14, 2026) posted"
+fl-301415,audit_online,fail,https://www.suncoastcdd.com/finances,,2026-12-06,NH,Newest audit on site is FY2024 (FY 2024 Audited Financials); FY2025 audit not posted
+fl-301415,minutes,pass,https://www.suncoastcdd.com/meetings,,2026-12-06,NH,"Final agendas posted, newest Dec 9, 2026 (also Nov 11, 2026)"
+fl-301415,records_contact,fail,https://www.suncoastcdd.com/contacts,,2026-12-06,NH,"Only the district manager general contact and standard e-mail notice; no records custodian, records email or request form seen"
+fl-301192,website,pass,https://www.meadowpointe3.org/,,2026-12-06,NH,Current own site is meadowpointe3.org; listed meadowpointe3cdd.org has a certificate for another address and meadowpointe3cdd.vglobaltech.com returns 403 (old site)
+fl-301192,budget,pass,https://www.meadowpointe3.org/documents,,2026-12-06,NH,FY 2026-2027 Adopted Budget and Adopted Budget Assessment Chart posted under Financial Documents
+fl-301192,audit_online,fail,https://www.meadowpointe3.org/documents,,2026-12-06,NH,Audit folder holds only FY2021 and FY2022 audits; FY2025 not posted
+fl-301192,minutes,pass,https://www.meadowpointe3.org/meetings,,2026-12-06,NH,"Final agendas posted, newest Nov 18, 2026 (also Oct 21, 2026)"
+fl-301192,records_contact,fail,https://www.meadowpointe3.org/contacts,,2026-12-06,NH,"Only the district manager general contact and standard e-mail notice; no records custodian, records email or request form seen"
+fl-302529,website,pass,http://victoryparkcdd.com/,,2026-12-06,NH,Own site loads over plain http; https gives a TLS handshake error (site owner issue)
+fl-302529,budget,fail,http://victoryparkcdd.com/#publicrecords,,2026-12-06,NH,Newest budget posted is FY 2025-2026 preliminary; no FY 2026-2027 budget
+fl-302529,audit_online,fail,http://victoryparkcdd.com/#publicrecords,,2026-12-06,NH,"Only one audit posted (2024 Final Report); newest audit year found is FY2024, FY2025 missing"
+fl-302529,minutes,fail,http://victoryparkcdd.com/#publicrecords,,2026-12-06,NH,"Newest agenda posted is Aug 12, 2025; nothing dated on or after Dec 6, 2025"
+fl-302529,records_contact,fail,http://victoryparkcdd.com/#contactinfo,,2026-12-06,NH,"Only the district manager general contact and standard public records e-mail notice; no records custodian, records email or request form seen"

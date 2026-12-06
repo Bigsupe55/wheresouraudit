@@ -225887,22 +225887,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302331",
+          "item": "website",
+          "result": "pass",
+          "url": "https://longleafpinecdd.com",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Own site found by search; not listed in state data"
+        },
+        "budget": {
+          "entity_id": "fl-302331",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://longleafpinecdd.com/wp-content/uploads/2026/07/longleaf-pine-fy-2027-om-adopted-budget-package-website.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 O&M adopted budget package posted (Jul 2026), plus debt service adopted package"
+        },
+        "audit_online": {
+          "entity_id": "fl-302331",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://longleafpinecdd.com/wp-content/uploads/2026/07/2025-final-report-longleaf-pine-cdd-1.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits for years ended Sep 30, 2025 and 2024 posted (read); no FY2023 audit found in the site media library"
+        },
+        "minutes": {
+          "entity_id": "fl-302331",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://longleafpinecdd.com/wp-content/uploads/2026/11/longleaf-pine-agenda-11.12.26-loe.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Newest agenda 2026-11-12; board minutes of 2026-04-16 also posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-302331",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://longleafpinecdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Names PFM Management Services as district records custodian with records request email (home page)"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -239803,22 +239848,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301192",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.meadowpointe3.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Current own site is meadowpointe3.org; listed meadowpointe3cdd.org has a certificate for another address and meadowpointe3cdd.vglobaltech.com returns 403 (old site)"
+        },
+        "budget": {
+          "entity_id": "fl-301192",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.meadowpointe3.org/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY 2026-2027 Adopted Budget and Adopted Budget Assessment Chart posted under Financial Documents"
+        },
+        "audit_online": {
+          "entity_id": "fl-301192",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.meadowpointe3.org/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audit folder holds only FY2021 and FY2022 audits; FY2025 not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301192",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.meadowpointe3.org/meetings",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Final agendas posted, newest Nov 18, 2026 (also Oct 21, 2026)"
+        },
+        "records_contact": {
+          "entity_id": "fl-301192",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.meadowpointe3.org/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only the district manager general contact and standard e-mail notice; no records custodian, records email or request form seen"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -246711,22 +246801,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301389",
+          "item": "website",
+          "result": "pass",
+          "url": "https://middlevillagecdd.com",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Own site found by search; not listed in state data"
+        },
+        "budget": {
+          "entity_id": "fl-301389",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://middlevillagecdd.com/wp-content/uploads/2026/09/fy-2027-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Adopted FY2027 budget posted (Sep 2026)"
+        },
+        "audit_online": {
+          "entity_id": "fl-301389",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://middlevillagecdd.com/wp-content/uploads/2026/04/2025-final-report-middle-village-cdd.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits for FY2025 (year ended Sep 30, 2025, read), FY2024 and FY2023 (fy-2024-audit, fy-2023-audit) posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301389",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://middlevillagecdd.com/wp-content/uploads/2026/11/minutes-10-12-26.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Newest agenda 2026-11-09; minutes of 2026-10-12 posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-301389",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://middlevillagecdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Names Governmental Management Services - North Florida as records custodian (home page)"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -325045,22 +325180,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302230",
+          "item": "website",
+          "result": "pass",
+          "url": "https://riversedge3cdd.com",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Own CDD site (GMS-run)."
+        },
+        "budget": {
+          "entity_id": "fl-302230",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://riversedge3cdd.com/wp-content/uploads/2026/09/fy27-adopted-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget posted (Sep 2026)"
+        },
+        "audit_online": {
+          "entity_id": "fl-302230",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://riversedge3cdd.com/wp-content/uploads/2026/06/2025-final-report-rivers-edge-iii-cdd.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits for FY2025 (year ended Sep 30, 2025, read), FY2024 and FY2023 (fy-2024-audit-report, fy-2023-audit-report) posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302230",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://riversedge3cdd.com/wp-content/uploads/2026/10/11.04.26-agenda-lo.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda for 2026-11-04 meeting posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-302230",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://riversedge3cdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Governmental Management Services named custodian of public records with address, phone and email (home page)"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -350906,22 +351086,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301274",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.seopwcra.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Own site (seopwcra.com); listed miamicra.com page was a 404 and links to this site"
+        },
+        "budget": {
+          "entity_id": "fl-301274",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.seopwcra.com/resources",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No FY2027 budget posted on the resources page; only financial statements, agendas, annual reports and legal documents"
+        },
+        "audit_online": {
+          "entity_id": "fl-301274",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.seopwcra.com/resources",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Financial statements for years ended 9-30-2025, 2024 and 2023 posted (file names), plus a 2024 audit results letter"
+        },
+        "minutes": {
+          "entity_id": "fl-301274",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.seopwcra.com/resources",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agendas posted, newest dated 12-10-26 (posted Dec 3, 2026); agendas only, no minutes seen"
+        },
+        "records_contact": {
+          "entity_id": "fl-301274",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.seopwcra.com/resources",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public Records Request section gives publicrecords@ office email (City of Miami records office)"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -353521,22 +353746,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300317",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.smfr.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Own site (CivicPlus); loads in browser"
+        },
+        "budget": {
+          "entity_id": "fl-300317",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.smfr.com/administration/page/budgets",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2026-27 section has an \"FY26 Adopted Budget\" link, but it serves the same file as the proposed link (titled 2026-2027 Draft, created Sep 9, 2026); no adopted FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-300317",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.smfr.com/administration/page/budgets",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit reports on site; State Audits section only links to the Florida Auditor General page"
+        },
+        "minutes": {
+          "entity_id": "fl-300317",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.smfr.com/meetings/recent",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Recent Meetings lists commission meetings with agenda files; newest commission agenda Sep 17, 2026 (pension trustee file Nov 10, 2026)"
+        },
+        "records_contact": {
+          "entity_id": "fl-300317",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.smfr.com/administration/page/public-records-custodian",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public Records Custodian page names a custodian (Executive Management Assistant) with address, phone and email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -354442,22 +354712,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300041",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.swfwmd.state.fl.us/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Own site (watermatters.org redirects here)"
+        },
+        "budget": {
+          "entity_id": "fl-300041",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.swfwmd.state.fl.us/business/finance/budget",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Fiscal Year 2026-27 Final Annual Service Budget (October 2, 2026) posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-300041",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.swfwmd.state.fl.us/business/finance/financial-statements",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Annual Comprehensive Financial Reports for years ended Sep 30, 2025 and Sep 30, 2024 posted; year ended Sep 30, 2023 not on the page"
+        },
+        "minutes": {
+          "entity_id": "fl-300041",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.swfwmd.state.fl.us/about/about-the-district/governing-board/governing-board",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Governing Board agendas and notebooks posted, newest agenda Dec 15, 2026 meeting; minutes of Oct 27, 2026 meeting posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-300041",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.swfwmd.state.fl.us/about/contact-us/public-records-request",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public Records Request page names the District's designated Custodian of Public Records and gives request instructions"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -359687,22 +360002,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 87,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300445",
+          "item": "website",
+          "result": "pass",
+          "url": "https://sa-airport.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Own site (flynf.com redirects to sa-airport.com)"
+        },
+        "budget": {
+          "entity_id": "fl-300445",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://sa-airport.com/wp-content/uploads/2026/10/SGJ_Adopted_Budget_FY_26-27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Adopted Budget FY 26-27 posted on the Annual Budgets & Audit Reports page"
+        },
+        "audit_online": {
+          "entity_id": "fl-300445",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://sa-airport.com/document-library/annual-budgets-audit-reports/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Annual audit reports for FY 2024-2025, 2023-2024 and 2022-2023 posted (year ended not opened)"
+        },
+        "minutes": {
+          "entity_id": "fl-300445",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://sa-airport.com/document-library/meeting-agendas-minutes/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board and committee agendas posted, newest Dec 9, 2026 board meeting agenda"
+        },
+        "records_contact": {
+          "entity_id": "fl-300445",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://sa-airport.com/public-records-request/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Dedicated Public Records Request page linked from the Contact page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -369922,22 +370282,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 72,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301415",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.suncoastcdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Own site is suncoastcdd.com; listed suncoastcdd.org is a parked GoDaddy page"
+        },
+        "budget": {
+          "entity_id": "fl-301415",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.suncoastcdd.com/finances",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY 2026-2027 Adopted Final Budget (Aug 14, 2026) posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-301415",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.suncoastcdd.com/finances",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Newest audit on site is FY2024 (FY 2024 Audited Financials); FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301415",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.suncoastcdd.com/meetings",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Final agendas posted, newest Dec 9, 2026 (also Nov 11, 2026)"
+        },
+        "records_contact": {
+          "entity_id": "fl-301415",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.suncoastcdd.com/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only the district manager general contact and standard e-mail notice; no records custodian, records email or request form seen"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -404951,22 +405356,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302529",
+          "item": "website",
+          "result": "pass",
+          "url": "http://victoryparkcdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Own site loads over plain http; https gives a TLS handshake error (site owner issue)"
+        },
+        "budget": {
+          "entity_id": "fl-302529",
+          "item": "budget",
+          "result": "fail",
+          "url": "http://victoryparkcdd.com/#publicrecords",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Newest budget posted is FY 2025-2026 preliminary; no FY 2026-2027 budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302529",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "http://victoryparkcdd.com/#publicrecords",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only one audit posted (2024 Final Report); newest audit year found is FY2024, FY2025 missing"
+        },
+        "minutes": {
+          "entity_id": "fl-302529",
+          "item": "minutes",
+          "result": "fail",
+          "url": "http://victoryparkcdd.com/#publicrecords",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Newest agenda posted is Aug 12, 2025; nothing dated on or after Dec 6, 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-302529",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "http://victoryparkcdd.com/#contactinfo",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only the district manager general contact and standard public records e-mail notice; no records custodian, records email or request form seen"
+        }
       },
       "letter": {
         "fy": "2025",
