@@ -143908,22 +143908,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302536",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.gasworxcdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302536",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.gasworxcdd.com/files/documents/Financial%20Documents/Budgets/FY%202027%20-%20Gas%20Work%20Final%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 final budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302536",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.gasworxcdd.com/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2024 and FY2025 due"
+        },
+        "minutes": {
+          "entity_id": "fl-302536",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.gasworxcdd.com/files/documents/Board%20Documents/Agendas/2025-2026/2026-08-17%20Gas%20Worx%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Aug 17, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302536",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.gasworxcdd.com/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -147783,22 +147828,67 @@
       "pts": [
         20,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302570",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.gracegrovescdd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302570",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.gracegrovescdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY%202026-2027%20%202026-7-13%20Grace%20Groves%20CDD%20Adopted%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY 2026-2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302570",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.gracegrovescdd.org/files/documents/Financial%20Documents/Audit/FY%202024-2025%20Grace%20Groves%20CDD%20Final%20Audit%20Report%20executed.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 and FY2024 audits posted (all years due; ruling 3)"
+        },
+        "minutes": {
+          "entity_id": "fl-302570",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.gracegrovescdd.org/files/documents/Board%20Documents/Agendas/2026-2027/2026-11-03%20-%20Grace%20Groves%20CDD%20-%20LO%20Meeting%20Final%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Nov 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302570",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.gracegrovescdd.org/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -185669,22 +185759,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302571",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.ibislandingcdd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302571",
+          "item": "budget",
+          "result": "pass",
+          "url": "http://JimWardCDD.com/Files/IBL_-_ADOPTED_Budget_-_FY_2027_-_04_16_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302571",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "http://JimWardCDD.com/Files/2025_FINAL_REPORT_-_IBIS_LANDING_CDD.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 audit posted; FY2024 missing (two years due; ruling 3)"
+        },
+        "minutes": {
+          "entity_id": "fl-302571",
+          "item": "minutes",
+          "result": "pass",
+          "url": "http://jimwardcdd.com/Files/IBL_-_Agenda_11_03_2026_-_Complete.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Nov 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302571",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.ibislandingcdd.org/contact.php",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager named with office address"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -201320,22 +201455,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302520",
+          "item": "website",
+          "result": "pass",
+          "url": "https://keplerroadcdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302520",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://keplerroadcdd.com/wp-content/uploads/2026/09/KR-FY2027-Adopted-Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302520",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://keplerroadcdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2024 and FY2025 due"
+        },
+        "minutes": {
+          "entity_id": "fl-302520",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://keplerroadcdd.com/wp-content/uploads/2026/09/KR_091426_Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Sep 14, 2026 (Sep 24 also posted)"
+        },
+        "records_contact": {
+          "entity_id": "fl-302520",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://keplerroadcdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records custodian notice with contact"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -204299,22 +204479,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302668",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.kingstononecdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302668",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.kingstononecdd.com/files/documents/Financial%20Documents/Budgets/FY%202027%20Kingston%20One%20Final%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 final budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302668",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.kingstononecdd.com/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2024 and FY2025 due"
+        },
+        "minutes": {
+          "entity_id": "fl-302668",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.kingstononecdd.com/files/documents/Board%20Documents/Agenda%20Packages/2025-2026/2026-02-27%20Kingston%20One%20Agenda%20Package.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda package Feb 27, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302668",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.kingstononecdd.com/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -222736,22 +222961,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 30,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302546",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.lecantopreservecdd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302546",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.lecantopreservecdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY%202026-2027%20Lecanto%20Preserve%20CDD%20Adopted%20Budget%20(1).pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY 2026-2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302546",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.lecantopreservecdd.org/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2024 and FY2025 due"
+        },
+        "minutes": {
+          "entity_id": "fl-302546",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.lecantopreservecdd.org/files/documents/Board%20Documents/Agendas/2026-2027/2026-11-03%20Lecanto%20Preserve%20CDD%20LO%20FInal%20Agenda%20Draft.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Nov 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302546",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.lecantopreservecdd.org/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -273532,22 +273802,67 @@
       "pts": [
         40,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302650",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.northridgecdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302650",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.northridgecdd.com/files/documents/Financial%20Documents/Budgets/FY2027%20Northridge%20Final%20Revised%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 final revised budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302650",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.northridgecdd.com/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit posted; FY2025 (the only year due) missing"
+        },
+        "minutes": {
+          "entity_id": "fl-302650",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.northridgecdd.com/files/documents/Board%20Documents/Agendas/2026-2027/2026-11-09%20UPDATED%20Northridge%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Nov 9, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302650",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.northridgecdd.com/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -302696,22 +303011,67 @@
       "pts": [
         20,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302582",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.parrishnorthcdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302582",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.parrishnorthcdd.com/files/documents/Financial%20Documents/Budget%20Documents/FY%202027%20Parrish%20North%20CDD%20Final%20Adopted%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 final adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302582",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.parrishnorthcdd.com/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit posted; FY2025 (the only year due) missing"
+        },
+        "minutes": {
+          "entity_id": "fl-302582",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.parrishnorthcdd.com/files/documents/Board%20Documents/Agendas/2025-2026/2026-08-20%20Parrish%20North%20CDD%20Agenda%20Package%20(002).pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda package Aug 20, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302582",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.parrishnorthcdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District managers named with office phone"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -335777,22 +336137,67 @@
       "pts": [
         20,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302630",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.sagebrushcdd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302630",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.sagebrushcdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY%202026-2027%20Sagebrush%20CDD%20%20Adopted%20Budget%20-%20UPDATED.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY 2026-2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302630",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.sagebrushcdd.org/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit posted; FY2025 (the only year due) missing"
+        },
+        "minutes": {
+          "entity_id": "fl-302630",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.sagebrushcdd.org/files/documents/Board%20Documents/2026-2027/2026-12-08-%20SageBrush%20Final%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Dec 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302630",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.sagebrushcdd.org/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -419846,22 +420251,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302601",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.vistawalkcdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302601",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.vistawalkcdd.com/files/documents/Financial%20Documents/Budgets/FY%202027%20Vista%20Walk%20Final%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 final budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302601",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.vistawalkcdd.com/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2024 and FY2025 due"
+        },
+        "minutes": {
+          "entity_id": "fl-302601",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.vistawalkcdd.com/files/documents/Board%20Documents/Agendas/2025-2026/2026-09-08%20Vista%20Walk%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Sep 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302601",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.vistawalkcdd.com/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -424121,22 +424571,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 57,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301520",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.watersedgecdd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-301520",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.watersedgecdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY%202026-2027%20Waters%20Edge%20CDD%20Adopted%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY 2026-2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-301520",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.watersedgecdd.org/files/documents/Financial%20Documents/Audit/2020%20Waters%20Edge%20CDD%20Pasco%20County%20Financial%20Report.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audit folder ends with 2019 and 2020 reports; FY2023 to FY2025 not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301520",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.watersedgecdd.org/files/documents/Board%20Documents/Agendas/2026-2027/2026-11-19-%20Waters%20Edge%20CDD%20-%20Revised%20Final%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Nov 19, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301520",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.watersedgecdd.org/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -429620,22 +430115,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302581",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.westlakecdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302581",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.westlakecdd.com/files/documents/Financial%20Documents/Adopted%20Budgets/FY%202027%20West%20Lake%20Final%20Adopted%20Operating%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 final adopted operating budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302581",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.westlakecdd.com/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2024 and FY2025 due"
+        },
+        "minutes": {
+          "entity_id": "fl-302581",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.westlakecdd.com/files/documents/Board%20Documents/Agenda%20Package/2025-2026/2026-09-09%20West%20Lake%20Agenda%20Package.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda package Sep 9, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302581",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.westlakecdd.com/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
