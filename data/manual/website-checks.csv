@@ -11754,3 +11754,18 @@ fl-301440,budget,pass,https://www.cityoflynnhaven.gov/DocumentCenter/View/5091/F
 fl-301440,audit_online,partial,https://cityoflynnhaven.com/DocumentCenter/View/4741/Lynn-Haven-2025-Financial-Statements,,2026-12-06,NH,CRA reported in city statements; city audit set has one due year missing; graded on parent site (ruling 1)
 fl-301440,minutes,pass,https://www.cityoflynnhaven.gov/AgendaCenter/ViewFile/Agenda/_05262026-1335,,2026-12-06,NH,"CRA Board agenda May 26, 2026; graded on parent site (ruling 1)"
 fl-301440,records_contact,pass,https://www.cityoflynnhaven.gov/346/Public-Records-Request,,2026-12-06,NH,City public records request page; graded on parent site (ruling 1)
+fl-200040,website,pass,https://www.brinybreezes.us/town-council-meeting-notices-agendas/,,2026-12-06,NH,Town notices and agendas are posted on the Briny Breezes Inc. community site (the town's old domain no longer resolves); CLOSE CALL
+fl-200040,budget,fail,https://www.brinybreezes.us/editor_upload/File/Agenda%20Sept%202026%20Final%20budget.pdf,,2026-12-06,NH,Only the FY2026/2027 final budget hearing agenda is posted; no adopted budget
+fl-200040,audit_online,fail,,,2026-12-06,NH,No town audit posted; site financials are behind a member login
+fl-200040,minutes,pass,https://www.brinybreezes.us/editor_upload/File/Agenda%20October%2022%202026%20(1).pdf,,2026-12-06,NH,"Town Council agenda Oct 22, 2026"
+fl-200040,records_contact,fail,https://www.brinybreezes.us/editor_upload/File/Town%20of%20Briny%20Breezes%20Officials%202026.pdf,,2026-12-06,NH,"Officials sheet gives office hours only; no records contact, email or form"
+fl-200135,website,pass,https://www.gulf-stream.org/,,2026-12-06,NH,Town site
+fl-200135,budget,fail,https://www.gulf-stream.org/wp-content/uploads/2026/10/09-23-2026-Final-Budget-Hearing.pdf,,2026-12-06,NH,FY2027 final budget hearing packet is a scan showing proposed figures; no adopted budget confirmed (waiting on a person to look)
+fl-200135,audit_online,fail,https://portal.laserfiche.com/Portal/Browse.aspx?id=32&repo=r-430100cc,,2026-12-06,NH,Records portal audit folder ends with the 2021 AFR; FY2023 to FY2025 not posted
+fl-200135,minutes,pass,https://portal.laserfiche.com/Portal/Browse.aspx?id=223480&repo=r-430100cc,,2026-12-06,NH,"Town Commission agenda with back-up Nov 13, 2026 in the town records portal"
+fl-200135,records_contact,pass,https://www.gulf-stream.org/contact/town-contact/,,2026-12-06,NH,Town Clerk listed with email
+fl-200302,website,pass,https://www.cityofperry.net/,,2026-12-06,NH,City site
+fl-200302,budget,pass,https://www.cityofperry.net/media/1196,,2026-12-06,NH,City of Perry FY 26-27 final budget
+fl-200302,audit_online,fail,https://www.cityofperry.net/finance-department/page/public-financial-records-city-perry-florida,,2026-12-06,NH,Only a 2025 annual financial report is posted; FY2024 and FY2023 audits missing
+fl-200302,minutes,pass,https://www.cityofperry.net/meetings/recent,,2026-12-06,NH,"City Council meeting Nov 10, 2026 with agenda"
+fl-200302,records_contact,fail,https://www.cityofperry.net/Administration,,2026-12-06,NH,"No public records contact, email or form found"

@@ -40281,22 +40281,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-200040",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.brinybreezes.us/town-council-meeting-notices-agendas/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Town notices and agendas are posted on the Briny Breezes Inc. community site (the town's old domain no longer resolves); CLOSE CALL"
+        },
+        "budget": {
+          "entity_id": "fl-200040",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.brinybreezes.us/editor_upload/File/Agenda%20Sept%202026%20Final%20budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only the FY2026/2027 final budget hearing agenda is posted; no adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-200040",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No town audit posted; site financials are behind a member login"
+        },
+        "minutes": {
+          "entity_id": "fl-200040",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.brinybreezes.us/editor_upload/File/Agenda%20October%2022%202026%20(1).pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Town Council agenda Oct 22, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-200040",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.brinybreezes.us/editor_upload/File/Town%20of%20Briny%20Breezes%20Officials%202026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Officials sheet gives office hours only; no records contact, email or form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -155035,22 +155080,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 40,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-200135",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.gulf-stream.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "fl-200135",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.gulf-stream.org/wp-content/uploads/2026/10/09-23-2026-Final-Budget-Hearing.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 final budget hearing packet is a scan showing proposed figures; no adopted budget confirmed (waiting on a person to look)"
+        },
+        "audit_online": {
+          "entity_id": "fl-200135",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://portal.laserfiche.com/Portal/Browse.aspx?id=32&repo=r-430100cc",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Records portal audit folder ends with the 2021 AFR; FY2023 to FY2025 not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-200135",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://portal.laserfiche.com/Portal/Browse.aspx?id=223480&repo=r-430100cc",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Town Commission agenda with back-up Nov 13, 2026 in the town records portal"
+        },
+        "records_contact": {
+          "entity_id": "fl-200135",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.gulf-stream.org/contact/town-contact/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Town Clerk listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -307048,22 +307138,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 52,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-200302",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofperry.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City site"
+        },
+        "budget": {
+          "entity_id": "fl-200302",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityofperry.net/media/1196",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City of Perry FY 26-27 final budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-200302",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.cityofperry.net/finance-department/page/public-financial-records-city-perry-florida",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only a 2025 annual financial report is posted; FY2024 and FY2023 audits missing"
+        },
+        "minutes": {
+          "entity_id": "fl-200302",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.cityofperry.net/meetings/recent",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City Council meeting Nov 10, 2026 with agenda"
+        },
+        "records_contact": {
+          "entity_id": "fl-200302",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.cityofperry.net/Administration",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No public records contact, email or form found"
+        }
       },
       "letter": {
         "fy": "2025",
