@@ -1791,22 +1791,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300750",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofalachua.com/373/Community-Redevelopment-Agency-CRA-CRA-A",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on City of Alachua site"
+        },
+        "budget": {
+          "entity_id": "fl-300750",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityofalachua.com/DocumentCenter/View/2461",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2027 final budget includes CRA fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-300750",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.cityofalachua.com/201/Budgets-Reports",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023, FY2024, FY2025 posted; CRA fund included"
+        },
+        "minutes": {
+          "entity_id": "fl-300750",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://alachuafl.api.civicclerk.com/v1/Events/867",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA Board meeting agenda Nov 9, 2026 in CivicClerk (separate CRA board)"
+        },
+        "records_contact": {
+          "entity_id": "fl-300750",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofalachua.com/373/Community-Redevelopment-Agency-CRA-CRA-A",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request portal linked; CRA contact form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -11406,22 +11451,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 88,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300951",
+          "item": "website",
+          "result": "pass",
+          "url": "https://auburndalefl.com/cra/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on City of Auburndale site"
+        },
+        "budget": {
+          "entity_id": "fl-300951",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://auburndalefl.com/wp-content/uploads/2026/10/1-FINAL-APPROVED-COA-FY2027-BUDGET-BOOK.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 approved city budget includes CRA fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-300951",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://auburndalefl.com/cra/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 CRA audit and FY2025, FY2024 city audits posted; FY2023 audit not found"
+        },
+        "minutes": {
+          "entity_id": "fl-300951",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://auburndalefl.com/wp-content/uploads/2026/11/CRA-Agenda-11-16-2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA agenda Nov 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300951",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://auburndalefl.com/wp-content/uploads/2023/07/Requesting-Inspection-or-Copying-of-Public-Records-7-31-23.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request form; CRA email listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -17709,22 +17799,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 63,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300952",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofbartow.net/285/Community-Redevelopment-Agency-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-300952",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.cityofbartow.net/285/Community-Redevelopment-Agency-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only FY2025-26 CRA budget posted; no FY2027 CRA budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300952",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.cityofbartow.net/285/Community-Redevelopment-Agency-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA audits for FY2023, FY2024 and FY2025 posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300952",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.cityofbartow.net/AgendaCenter/Community-Redevelopment-Agency-12",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA regular meeting agenda Dec 2, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300952",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofbartow.net/165/City-Clerk---Public-Records",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City Clerk public records page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -18970,22 +19105,67 @@
       "pts": [
         0,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 32,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300065",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.baycountyfl.gov/575/bay-county-law-library",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Law Library page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300065",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.baycountyfl.gov/DocumentCenter/View/21091/FY-2027-Final-Budget-Detailed-Revenues-and-Expenditures",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 final county budget shows Law Library fund lines"
+        },
+        "audit_online": {
+          "entity_id": "fl-300065",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.baycountyfl.gov/575/bay-county-law-library",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only a link to the Florida Auditor General record search"
+        },
+        "minutes": {
+          "entity_id": "fl-300065",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.baycountyfl.gov/575/bay-county-law-library",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No Law Library board agendas or minutes posted; county meetings not counted"
+        },
+        "records_contact": {
+          "entity_id": "fl-300065",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.baycountyfl.gov/575/bay-county-law-library",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email for registered agent and county public records request portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -26096,22 +26276,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302565",
+          "item": "website",
+          "result": "pass",
+          "url": "https://bellehavencdd.net",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-302565",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://bellehavencdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Adopted Budget for Fiscal Year 2027"
+        },
+        "audit_online": {
+          "entity_id": "fl-302565",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://bellehavencdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only link to Florida Auditor General; no audit posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302565",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://bellehavencdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Regular meeting agenda and minutes May 14, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302565",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://bellehavencdd.net/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District email address"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -29779,22 +30004,67 @@
       "pts": [
         40,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302631",
+          "item": "website",
+          "result": "pass",
+          "url": "https://blackwellcdd.net",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-302631",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://blackwellcdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Adopted Budget for Fiscal Year 2027"
+        },
+        "audit_online": {
+          "entity_id": "fl-302631",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://blackwellcdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No FY2025 audit posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302631",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://blackwellcdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Regular meeting agenda and minutes Jun 11, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302631",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://blackwellcdd.net/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District email address"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -35471,22 +35741,67 @@
       "pts": [
         40,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302625",
+          "item": "website",
+          "result": "pass",
+          "url": "https://braddocklakescdd.net",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-302625",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://braddocklakescdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Adopted Budget for Fiscal Year 2027"
+        },
+        "audit_online": {
+          "entity_id": "fl-302625",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://braddocklakescdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No FY2025 audit posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302625",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://braddocklakescdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Regular meeting agenda and minutes Jul 15, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302625",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://braddocklakescdd.net/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District email address"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -45825,22 +46140,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302511",
+          "item": "website",
+          "result": "pass",
+          "url": "http://cabotcitrusfarmscdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website loads over http; https fails TLS"
+        },
+        "budget": {
+          "entity_id": "fl-302511",
+          "item": "budget",
+          "result": "pass",
+          "url": "http://cabotcitrusfarmscdd.com/wp-content/uploads/2026/08/cabot-citrus-farms-fy2027-adopted-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302511",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "http://cabotcitrusfarmscdd.com/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only a link to Florida Auditor General; no audit posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302511",
+          "item": "minutes",
+          "result": "pass",
+          "url": "http://cabotcitrusfarmscdd.com/wp-content/uploads/2026/10/2026-11-04-ccf-draft-agenda-packet.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda packet Nov 4, 2026; minutes Aug 12, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302511",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "http://cabotcitrusfarmscdd.com/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records email address listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -61320,22 +61680,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301526",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.charlottecountyfl.gov/cra/charlotte-harbor/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Charlotte Harbor CRA page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-301526",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.charlottecountyfl.gov/file/1002/Charlotte-Harbor-CRA-FY26-FY7-Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Two year CRA budget FY2026 adopted, FY2027 approved (version dated 10/15/2025)"
+        },
+        "audit_online": {
+          "entity_id": "fl-301526",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.charlottecountyfl.gov/cra/charlotte-harbor/annual-reports.stml",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only annual reports posted; no audited statements or county ACFR found on site"
+        },
+        "minutes": {
+          "entity_id": "fl-301526",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.charlottecountyfl.gov/file/1103/11052026-pre.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County Commission pre-agenda Nov 5, 2026; page says commissioners sit ex-officio as CRA board"
+        },
+        "records_contact": {
+          "entity_id": "fl-301526",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.charlottecountyfl.gov/cra/charlotte-harbor/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request instructions and contact page"
+        }
       },
       "letter": {
         "fy": "2025",

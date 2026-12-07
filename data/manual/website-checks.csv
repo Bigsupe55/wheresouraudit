@@ -12488,3 +12488,48 @@ fl-302639,budget,pass,https://www.greencovesprings.com/DocumentCenter/View/2924/
 fl-302639,audit_online,partial,https://www.greencovesprings.com/Archive.aspx?ADID=64,,2026-12-06,NH,FY2025 city audit posted with CRA fund; FY2024 and FY2023 city audits posted but do not show a CRA fund
 fl-302639,minutes,fail,https://www.greencovesprings.com/163/Meeting-Agendas,,2026-12-06,NH,"CRA meetings on calendar (Jul 16, 2026) but no agenda or minutes document posted"
 fl-302639,records_contact,pass,https://www.greencovesprings.com/159/City-Clerk,,2026-12-06,NH,City Clerk public records request portal
+fl-302511,website,pass,http://cabotcitrusfarmscdd.com/,,2026-12-06,NH,District website loads over http; https fails TLS
+fl-302511,budget,pass,http://cabotcitrusfarmscdd.com/wp-content/uploads/2026/08/cabot-citrus-farms-fy2027-adopted-budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-302511,audit_online,fail,http://cabotcitrusfarmscdd.com/documents,,2026-12-06,NH,Only a link to Florida Auditor General; no audit posted
+fl-302511,minutes,pass,http://cabotcitrusfarmscdd.com/wp-content/uploads/2026/10/2026-11-04-ccf-draft-agenda-packet.pdf,,2026-12-06,NH,"Board meeting agenda packet Nov 4, 2026; minutes Aug 12, 2026"
+fl-302511,records_contact,pass,http://cabotcitrusfarmscdd.com/contacts,,2026-12-06,NH,Public records email address listed
+fl-300952,website,pass,https://www.cityofbartow.net/285/Community-Redevelopment-Agency-CRA,,2026-12-06,NH,CRA page on city site
+fl-300952,budget,fail,https://www.cityofbartow.net/285/Community-Redevelopment-Agency-CRA,,2026-12-06,NH,Only FY2025-26 CRA budget posted; no FY2027 CRA budget
+fl-300952,audit_online,pass,https://www.cityofbartow.net/285/Community-Redevelopment-Agency-CRA,,2026-12-06,NH,"CRA audits for FY2023, FY2024 and FY2025 posted"
+fl-300952,minutes,pass,https://www.cityofbartow.net/AgendaCenter/Community-Redevelopment-Agency-12,,2026-12-06,NH,"CRA regular meeting agenda Dec 2, 2026"
+fl-300952,records_contact,pass,https://www.cityofbartow.net/165/City-Clerk---Public-Records,,2026-12-06,NH,City Clerk public records page
+fl-300065,website,pass,https://www.baycountyfl.gov/575/bay-county-law-library,,2026-12-06,NH,Law Library page on county site
+fl-300065,budget,pass,https://www.baycountyfl.gov/DocumentCenter/View/21091/FY-2027-Final-Budget-Detailed-Revenues-and-Expenditures,,2026-12-06,NH,FY2027 final county budget shows Law Library fund lines
+fl-300065,audit_online,fail,https://www.baycountyfl.gov/575/bay-county-law-library,,2026-12-06,NH,Only a link to the Florida Auditor General record search
+fl-300065,minutes,fail,https://www.baycountyfl.gov/575/bay-county-law-library,,2026-12-06,NH,No Law Library board agendas or minutes posted; county meetings not counted
+fl-300065,records_contact,pass,https://www.baycountyfl.gov/575/bay-county-law-library,,2026-12-06,NH,Email for registered agent and county public records request portal
+fl-302565,website,pass,https://bellehavencdd.net,,2026-12-06,NH,District website
+fl-302565,budget,pass,https://bellehavencdd.net/documents,,2026-12-06,NH,Adopted Budget for Fiscal Year 2027
+fl-302565,audit_online,fail,https://bellehavencdd.net/documents,,2026-12-06,NH,Only link to Florida Auditor General; no audit posted
+fl-302565,minutes,pass,https://bellehavencdd.net/documents,,2026-12-06,NH,"Regular meeting agenda and minutes May 14, 2026"
+fl-302565,records_contact,pass,https://bellehavencdd.net/contact,,2026-12-06,NH,District email address
+fl-302631,website,pass,https://blackwellcdd.net,,2026-12-06,NH,District website
+fl-302631,budget,pass,https://blackwellcdd.net/documents,,2026-12-06,NH,Adopted Budget for Fiscal Year 2027
+fl-302631,audit_online,fail,https://blackwellcdd.net/documents,,2026-12-06,NH,No FY2025 audit posted
+fl-302631,minutes,pass,https://blackwellcdd.net/documents,,2026-12-06,NH,"Regular meeting agenda and minutes Jun 11, 2026"
+fl-302631,records_contact,pass,https://blackwellcdd.net/contact,,2026-12-06,NH,District email address
+fl-302625,website,pass,https://braddocklakescdd.net,,2026-12-06,NH,District website
+fl-302625,budget,pass,https://braddocklakescdd.net/documents,,2026-12-06,NH,Adopted Budget for Fiscal Year 2027
+fl-302625,audit_online,fail,https://braddocklakescdd.net/documents,,2026-12-06,NH,No FY2025 audit posted
+fl-302625,minutes,pass,https://braddocklakescdd.net/documents,,2026-12-06,NH,"Regular meeting agenda and minutes Jul 15, 2026"
+fl-302625,records_contact,pass,https://braddocklakescdd.net/contact,,2026-12-06,NH,District email address
+fl-301526,website,pass,https://www.charlottecountyfl.gov/cra/charlotte-harbor/,,2026-12-06,NH,Charlotte Harbor CRA page on county site
+fl-301526,budget,pass,https://www.charlottecountyfl.gov/file/1002/Charlotte-Harbor-CRA-FY26-FY7-Budget.pdf,,2026-12-06,NH,"Two year CRA budget FY2026 adopted, FY2027 approved (version dated 10/15/2025)"
+fl-301526,audit_online,fail,https://www.charlottecountyfl.gov/cra/charlotte-harbor/annual-reports.stml,,2026-12-06,NH,Only annual reports posted; no audited statements or county ACFR found on site
+fl-301526,minutes,pass,https://www.charlottecountyfl.gov/file/1103/11052026-pre.pdf,,2026-12-06,NH,"County Commission pre-agenda Nov 5, 2026; page says commissioners sit ex-officio as CRA board"
+fl-301526,records_contact,pass,https://www.charlottecountyfl.gov/cra/charlotte-harbor/,,2026-12-06,NH,Public records request instructions and contact page
+fl-300750,website,pass,https://www.cityofalachua.com/373/Community-Redevelopment-Agency-CRA-CRA-A,,2026-12-06,NH,CRA page on City of Alachua site
+fl-300750,budget,pass,https://www.cityofalachua.com/DocumentCenter/View/2461,,2026-12-06,NH,City FY2027 final budget includes CRA fund
+fl-300750,audit_online,pass,https://www.cityofalachua.com/201/Budgets-Reports,,2026-12-06,NH,"City ACFRs FY2023, FY2024, FY2025 posted; CRA fund included"
+fl-300750,minutes,pass,https://alachuafl.api.civicclerk.com/v1/Events/867,,2026-12-06,NH,"CRA Board meeting agenda Nov 9, 2026 in CivicClerk (separate CRA board)"
+fl-300750,records_contact,pass,https://www.cityofalachua.com/373/Community-Redevelopment-Agency-CRA-CRA-A,,2026-12-06,NH,Public records request portal linked; CRA contact form
+fl-300951,website,pass,https://auburndalefl.com/cra/,,2026-12-06,NH,CRA page on City of Auburndale site
+fl-300951,budget,pass,https://auburndalefl.com/wp-content/uploads/2026/10/1-FINAL-APPROVED-COA-FY2027-BUDGET-BOOK.pdf,,2026-12-06,NH,FY2027 approved city budget includes CRA fund
+fl-300951,audit_online,partial,https://auburndalefl.com/cra/,,2026-12-06,NH,"FY2025 CRA audit and FY2025, FY2024 city audits posted; FY2023 audit not found"
+fl-300951,minutes,pass,https://auburndalefl.com/wp-content/uploads/2026/11/CRA-Agenda-11-16-2026.pdf,,2026-12-06,NH,"CRA agenda Nov 16, 2026"
+fl-300951,records_contact,pass,https://auburndalefl.com/wp-content/uploads/2023/07/Requesting-Inspection-or-Copying-of-Public-Records-7-31-23.pdf,,2026-12-06,NH,Public records request form; CRA email listed
