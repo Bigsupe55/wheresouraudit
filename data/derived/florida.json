@@ -806,22 +806,67 @@
       "pts": [
         20,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302629",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.acaciafieldscdd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302629",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.acaciafieldscdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY%202026-2027/FY%202026-2027%20Acacia%20Fields%20CDD%20Adopted%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY 2026-2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302629",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.acaciafieldscdd.org/files/documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit posted; FY2025 (the only year due) missing"
+        },
+        "minutes": {
+          "entity_id": "fl-302629",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.acaciafieldscdd.org/files/documents/Board%20Documents/Agendas/2026-2027/2026-12-08%20Acacia%20Fields%20CDD%20Meeting%20-%20Final%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Dec 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302629",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.acaciafieldscdd.org/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -898,22 +943,67 @@
       "pts": [
         20,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302661",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.acaciagrovecdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302661",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.acaciagrovecdd.com/_files/ugd/f2bee9_fcda0c7269dc47a8919f032127b1a133.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302661",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.acaciagrovecdd.com/auditbudgets",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audit/Budgets page lists budgets only; FY2025 audit (the only year due) not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302661",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.acaciagrovecdd.com/_files/ugd/f2bee9_0dee0dfcca0d445bb6b95ee16992ef39.rtf?dn=12-4-26%20Updated%20Revised%20Acacia%20Grove%20Agenda.rtf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Dec 4, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302661",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.acaciagrovecdd.com/contact-us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Management office email and phone for records"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -10935,22 +11025,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302542",
+          "item": "website",
+          "result": "pass",
+          "url": "https://auburnlakescdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302542",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://auburnlakescdd.com/wp-content/uploads/2026/07/FY2027-Adopted-Budget-ABL.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302542",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://auburnlakescdd.com/documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2024 and FY2025 due"
+        },
+        "minutes": {
+          "entity_id": "fl-302542",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://auburnlakescdd.com/wp-content/uploads/2026/10/AUBL_LOE-and-BOS_110326_AgendaPkg.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda package Nov 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302542",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://auburnlakescdd.com/documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records custodian named with address, phone and email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -11582,22 +11717,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302508",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.auroraoakscdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302508",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.auroraoakscdd.com/files/documents/Financial%20Documents/Budget%20Documents/FY%202027%20Aurora%20Oaks%20FInal%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 final budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302508",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.auroraoakscdd.com/files/documents/Financial%20Documents/Audit/FY2025%20Aurora%20Oaks%20Audit%20Report.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 and FY2024 audits posted (all years due; ruling 3)"
+        },
+        "minutes": {
+          "entity_id": "fl-302508",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.auroraoakscdd.com/files/documents/Board%20Documents/Agendas/2026-2027/2026-11-12%20Aurora%20Oaks%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Nov 12, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302508",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.auroraoakscdd.com/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -27648,22 +27828,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302510",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.berrybay2cdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302510",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.berrybay2cdd.com/files/documents/Financial%20Documents/Budget%20Documents/FY%202027%20Berry%20Bay%20II%20Adopted%20Budget%20-%20Final.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302510",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.berrybay2cdd.com/files/documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted (only a link to the Auditor General); FY2024 and FY2025 due"
+        },
+        "minutes": {
+          "entity_id": "fl-302510",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.berrybay2cdd.com/files/documents/Board%20Documents/Agendas/2026-2027/2026-12-03%20Berry%20Bay%20II%20Agenda%20Package_compressed.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda package Dec 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302510",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.berrybay2cdd.com/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -122492,22 +122717,67 @@
       "pts": [
         20,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302519",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.emeraldcreekcdd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302519",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.emeraldcreekcdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY%202026-2027%20Emerald%20Creek%20CDD%20Adopted%20Final%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY 2026-2027 adopted final budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302519",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.emeraldcreekcdd.org/files/documents/Financial%20Documents/Audit/2025%20Final%20Adit%20-Emerald%20Creek%20CDD.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 audit posted; FY2024 missing (two years due; ruling 3)"
+        },
+        "minutes": {
+          "entity_id": "fl-302519",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.emeraldcreekcdd.org/files/documents/Board%20Documents/Agendas/2026-2027/2026-12-03%20Emerald%20Creek%20CDD%20-%20Final%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Dec 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302519",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.emeraldcreekcdd.org/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager listed with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -126268,22 +126538,67 @@
       "pts": [
         40,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302637",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.esplanadeatwellenparkcdd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302637",
+          "item": "budget",
+          "result": "pass",
+          "url": "http://JimWardCDD.com/Files/EWP_-_ADOPTED_BUDGET_FY_2027_-_Final_-_06_09_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302637",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.esplanadeatwellenparkcdd.org/links-25-26.php",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only unaudited monthly statements posted; FY2025 audit (only year due) missing"
+        },
+        "minutes": {
+          "entity_id": "fl-302637",
+          "item": "minutes",
+          "result": "pass",
+          "url": "http://jimwardcdd.com/Files/EWP_-_Agenda_12_08_2026_-_Complete.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Dec 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302637",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.esplanadeatwellenparkcdd.org/contact.php",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager named with office address"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -131101,22 +131416,67 @@
       "pts": [
         40,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302593",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.firethorncdd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302593",
+          "item": "budget",
+          "result": "pass",
+          "url": "http://JimWardCDD.com/Files/FRN_-_ADOPTED_Budget_-_FY_2027_-_04_02_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302593",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "http://JimWardCDD.com/Files/2025_FINAL_REPORT_-_FIRETHORN_CDD.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 audited financial statements posted (only year due; ruling 3)"
+        },
+        "minutes": {
+          "entity_id": "fl-302593",
+          "item": "minutes",
+          "result": "pass",
+          "url": "http://jimwardcdd.com/Files/FRN_-_Agenda_12_03_2026_Complete_V2.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Agenda Dec 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302593",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.firethorncdd.org/contact.php",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager named with office address"
+        }
       },
       "letter": {
         "fy": "2025",
