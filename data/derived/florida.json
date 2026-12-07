@@ -84050,22 +84050,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301119",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.southdaytona.org/Archive.aspx?AMID=38",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City site CRA financial statements and annual report page"
+        },
+        "budget": {
+          "entity_id": "fl-301119",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.southdaytona.org/ArchiveCenter/ViewFile/Item/120",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2026-2027 city budget adopted by resolution, shows Redevelopment fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301119",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.southdaytona.org/Archive.aspx?AMID=38",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA audited financial statements FY2025 and FY2024 posted; FY2023 covered by city FY2023 ACFR and CRA annual report"
+        },
+        "minutes": {
+          "entity_id": "fl-301119",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.southdaytona.org/AgendaCenter",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City Council (also the CRA governing board) agenda Nov 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301119",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://southdaytona.justfoia.com/publicportal/home/track",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -84189,22 +84234,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 57,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301237",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.templeterrace.gov/193/Redevelopment",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City Redevelopment page with CRA documents"
+        },
+        "budget": {
+          "entity_id": "fl-301237",
+          "item": "budget",
+          "result": "partial",
+          "url": "https://www.templeterrace.gov/Archive.aspx?AMID=40",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 tentative budget Aug 2026 posted; final FY2027 budget not posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-301237",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.templeterrace.gov/Archive.aspx?AMID=40",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 CRA financial report, FY2024 CRA financial statements, FY2023 city ACFR posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301237",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.templeterrace.gov/Archive.aspx?AMID=56",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting Sep 1, 2026 posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-301237",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.templeterrace.gov/193/Redevelopment",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email contact listed on CRA page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -84340,22 +84430,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 87,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301156",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.umatillafl.org/166/Community-Redevelopment-Agency",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City CRA page"
+        },
+        "budget": {
+          "entity_id": "fl-301156",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.umatillafl.org/DocumentCenter/View/576/FY-2026-2027-Adopted-Budget",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted city budget includes Community Redevelopment Fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301156",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.umatillafl.org/210/Annual-Comprehensive-Financial-Reports",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023 to FY2025 posted and include CRA fund"
+        },
+        "minutes": {
+          "entity_id": "fl-301156",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.umatillafl.org/286/Agendas-Minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting agenda Dec 1, 2026 (CivicClerk portal)"
+        },
+        "records_contact": {
+          "entity_id": "fl-301156",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.umatillafl.org/186/Public-Records-Requests",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request page and portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -84503,22 +84638,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301201",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.mywinterhaven.com/311/Community-Redevelopment-Agency-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City CRA page"
+        },
+        "budget": {
+          "entity_id": "fl-301201",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.mywinterhaven.com/DocumentCenter/View/3234/City-of-Winter-Haven-FY27-Budget-Book",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 city budget book includes CRA"
+        },
+        "audit_online": {
+          "entity_id": "fl-301201",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.mywinterhaven.com/DocumentCenter/View/2898/City-of-Winter-Haven-Annual-Comprehensive-Financial-Report-FY-2025",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023 to FY2025 posted and include CRA"
+        },
+        "minutes": {
+          "entity_id": "fl-301201",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://winterhaven-fl.granicus.com/ViewPublisher.php?view_id=1",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA Board agenda Sep 28, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301201",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.mywinterhaven.com/248/Public-Records-Requests",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request page and portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -84654,22 +84834,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 83,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301536",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cincobayou.com/community-redevelopment-agency/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Town CRA page"
+        },
+        "budget": {
+          "entity_id": "fl-301536",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://cincobayou.com/documents/download-info/cra-general-budget_fy-2026-2027/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA FY2026-2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-301536",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cincobayou.com/documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit or financial statements found on town site (searched documents and site search)"
+        },
+        "minutes": {
+          "entity_id": "fl-301536",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://cincobayou.com/agenda/cra-special-meeting-october-28-2026/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA special meeting agenda Oct 28, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301536",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://cincobayou.com/community-redevelopment-agency/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records liaison named with email address"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -101240,22 +101465,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301849",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.daniabeachcra.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA website"
+        },
+        "budget": {
+          "entity_id": "fl-301849",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.daniabeachcra.org/sites/default/files/pdf/meeting-minutes/CRA%20Budget%20Book%20FY%202027%20%20-%20FINAL.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 CRA adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-301849",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.daniabeachcra.org/audits",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024, FY2025 CRA audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301849",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.daniabeachfl.gov/agendas-minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA Board agenda and minutes Sep 14, 2026; agenda Dec 7, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301849",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.daniabeachcra.org/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA email address and contact page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -102472,22 +102742,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300989",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.daytonabeach.gov/794/Community-Redevelopment-Agency-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City CRA page"
+        },
+        "budget": {
+          "entity_id": "fl-300989",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.daytonabeach.gov/Archive.aspx?ADID=8023",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2026-2027 adopted city budget summary shows redevelopment funds; separate FY2027 CRA budget not yet posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-300989",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.daytonabeach.gov/Archive.aspx?AMID=68",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023 to FY2025 posted and include CRA as component unit"
+        },
+        "minutes": {
+          "entity_id": "fl-300989",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://codb.civicweb.net/Portal/MeetingTypeList.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting Nov 4, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300989",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://daytonabeachfl.justfoia.com/publicportal/home/track",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -102611,22 +102926,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300990",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.daytonabeach.gov/386/Downtown-Development-Authority",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "DDA page on City of Daytona Beach site"
+        },
+        "budget": {
+          "entity_id": "fl-300990",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.daytonabeach.gov/Archive.aspx?ADID=8023",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2027 adopted budget summary lists Downtown Development Authority fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-300990",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.daytonabeach.gov/Archive.aspx?AMID=68",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 city ACFRs posted; each includes the DDA as a component unit"
+        },
+        "minutes": {
+          "entity_id": "fl-300990",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.daytonabeach.gov/Archive.aspx?AMID=57",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Newest DDA agenda Jan 9, 2025; newest minutes Dec 12, 2024"
+        },
+        "records_contact": {
+          "entity_id": "fl-300990",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://daytonabeachfl.justfoia.com/publicportal/home/track",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City public records portal and City Clerk email on site"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -104454,22 +104814,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 63,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301239",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.deerfield-beach.com/452/Community-Redevelopment-Agency-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-301239",
+          "item": "budget",
+          "result": "partial",
+          "url": "https://www.deerfield-beach.com/1221/CRA-Annual-Budgets",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA budget page labels an approved FY2027 budget but the link opens an FY25 proposed file; city FY27 Budget in Brief (proposed) shows the CRA fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301239",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.deerfield-beach.com/DocumentCenter/View/21509/FY2025-ACFR",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025, FY2024, FY2023 city ACFRs include the CRA; separate FY2024 CRA audit also posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301239",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://deerfieldbeachfl.portal.civicclerk.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA Board agenda and minutes on CivicClerk, meetings Aug to Nov 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301239",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.deerfield-beach.com/1617/Public-Records-Requests",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records requests page and CRA email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -105056,22 +105461,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 72,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302154",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.defuniaksprings.net/1251/Community-Redevelopment-Agency-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-302154",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.defuniaksprings.net/1251/Community-Redevelopment-Agency-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Newest posted is FY2025/2026 adopted CRA budget; no FY2027 budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302154",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.defuniaksprings.net/DocumentCenter/View/26252/04583AR25-Final-City-of-DeFuniak-Springs-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025, FY2024 and FY2023 CRA audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302154",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.defuniaksprings.net/1568/Agenda-Center-2026",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Newest CRA minutes Nov 19, 2025; 2026 agenda center lists meetings with no documents"
+        },
+        "records_contact": {
+          "entity_id": "fl-302154",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.defuniaksprings.net/1205/Public-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -108653,22 +109103,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        5,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300010",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/disston-island-conservancy-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on shared water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300010",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/disston-island-conservancy-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Newest budget posted is FY2025-2026; no FY2026-2027 budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300010",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/feb/2025-audit-disston-island-conservancy-district.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 and FY2024 audits posted; FY2023 audit link returns not found"
+        },
+        "minutes": {
+          "entity_id": "fl-300010",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/Nov/Regular-Board-Meeting-Agenda-DICD.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Nov 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300010",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/disston-island-conservancy-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email field blank; only phone and mailing address listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -111167,22 +111662,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301971",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.belleviewfl.org/155/Downtown-Community-Redevelopment-Area-CR",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-301971",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.belleviewfl.org/DocumentCenter/View/5025/2027-Budget-Amended-R-26-15",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted city budget includes Community Redevelopment Fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301971",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.belleviewfl.org/DocumentCenter/View/4968/2025-belleview",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 city ACFR includes the CRA; FY2024 and FY2023 CRA audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301971",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.belleviewfl.org/AgendaCenter",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No CRA agenda or minutes found dated after Dec 2025; Agenda Center loads by script so could not list it"
+        },
+        "records_contact": {
+          "entity_id": "fl-301971",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.belleviewfl.org/FormCenter/City-Clerk-6/Public-Records-Request-Form-53",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -118244,22 +118784,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 83,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301219",
+          "item": "website",
+          "result": "pass",
+          "url": "https://eastlakeparksdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-301219",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://eastlakeparksdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY27 approved budget posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-301219",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://eastlakeparksdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Site only points to the state CFO site for financial reports; no audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301219",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://eastlakeparksdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY27 budget hearing minutes posted (2026); regular minutes by request only"
+        },
+        "records_contact": {
+          "entity_id": "fl-301219",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://eastlakeparksdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact email listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -120927,22 +121512,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301220",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.port-orange.org/344/Eastport-Business-Center-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Eastport Business Center CRA page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-301220",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.port-orange.org/DocumentCenter/View/19126/Eastport-Business-Center-CRA-FY27-Adopted-Budget",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted CRA budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-301220",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.port-orange.org/Archive.aspx?ADID=2603",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 city ACFR includes Eastport CRA; FY2024 and FY2023 CRA audits posted on CRA page"
+        },
+        "minutes": {
+          "entity_id": "fl-301220",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.port-orange.org/776/Agendas-and-Minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No Eastport CRA agendas or minutes found in last 12 months; only City Council and advisory boards in the portal"
+        },
+        "records_contact": {
+          "entity_id": "fl-301220",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://portorangefl.justfoia.com/publicportal/home/newrequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -127116,22 +127746,58 @@
       "pts": [
         40,
         20,
+        10,
+        10,
         null,
-        null,
-        null,
-        null,
-        null
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
+        "website": {
+          "entity_id": "fl-300166",
+          "item": "website",
+          "result": "pass",
+          "url": "https://escambiasoilandwater.specialdistrict.org",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-300166",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://escambiasoilandwater.specialdistrict.org/budget-fy-26-27",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY26/27 budget page posted; approved at Oct 21, 2026 meeting per minutes"
+        },
         "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "minutes": {
+          "entity_id": "fl-300166",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://escambiasoilandwater.specialdistrict.org/files/d4788c150/November+18%2C+2026+Agenda.docx",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Nov 18, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300166",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://escambiasoilandwater.specialdistrict.org/contact-us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -129127,22 +129793,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 77,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300014",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/everglades-agricultural-area-environmental-protection-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on shared water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300014",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/July/EAAEPD-2026-27-Adopted-Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300014",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/everglades-agricultural-area-environmental-protection-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audit Report links only to the Florida Auditor General; no audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300014",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/July/EAAEPD-Sept-2026-Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Sep 11, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300014",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/everglades-agricultural-area-environmental-protection-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email address listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -132526,22 +133237,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301123",
+          "item": "website",
+          "result": "pass",
+          "url": "https://fcwdconsortium.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Listed wordpress site is gone; current district site is fcwdconsortium.com"
+        },
+        "budget": {
+          "entity_id": "fl-301123",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://fcwdconsortium.com/wp-content/uploads/2026/09/FY-26-27-FCWD-CONSORTIUM-BUDGET.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2026-2027 consortium budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-301123",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://fcwdconsortium.com/current-audit-and-budget/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Newest consortium audit posted is FY2024; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301123",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://fcwdconsortium.com/2026/10/09/october-15-2026-first-coast-workforce-development-consortium-meeting/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Meeting notice and agenda for Oct 15, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301123",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://fcwdconsortium.com/fcwd-consortium-meetings/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact email listed for consortium"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -134409,22 +135165,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301305",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.osceolaschools.net/23019_4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on School District of Osceola County site"
+        },
+        "budget": {
+          "entity_id": "fl-301305",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://files.smartsites.parentsquare.com/5825/26-27_final_budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2026-27 final budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-301305",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://files.smartsites.parentsquare.com/5825/flora_ridge_efbd_--_2025_audited_financial_statements.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025, FY2024 and FY2023 audited statements posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301305",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://files.smartsites.parentsquare.com/5825/frefbd_agenda_2026_08_06_packet.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda packet Aug 6, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301305",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://osceolaschools.net/105130_2",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "School District public records request page linked from site"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -136800,22 +137601,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302117",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.flcpace.org",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Listed flpace.org is a different trade group; district site is flcpace.org"
+        },
+        "budget": {
+          "entity_id": "fl-302117",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.flcpace.org/_files/ugd/072b7f_ccfd97d9fc404226951f03190a903989.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2026-27 approved budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302117",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.flcpace.org",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; only a link to state Annual Financial Report site"
+        },
+        "minutes": {
+          "entity_id": "fl-302117",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.flcpace.org/notices-fred",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting notice and agenda Dec 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302117",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.flcpace.org/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact email listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -139843,22 +140689,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300881",
+          "item": "website",
+          "result": "pass",
+          "url": "https://fortmyerscra.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Fort Myers CRA website"
+        },
+        "budget": {
+          "entity_id": "fl-300881",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://fortmyerscra.com/wp-content/uploads/2026/09/Resolution-No.-2026-10-Adopting-FY2026-2027-Downtown-Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Resolutions adopting FY2026-2027 budgets for CRA areas (Sept 2026)"
+        },
+        "audit_online": {
+          "entity_id": "fl-300881",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://fortmyerscra.com/audited-financials/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025, FY2024 and FY2023 CRA audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300881",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://cityftmyers.granicus.com/ViewPublisher.php?view_id=1",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA Advisory Board agenda and minutes Nov 4, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300881",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://fortmyerscra.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact Us email on site"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -142117,22 +143008,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300177",
+          "item": "website",
+          "result": "pass",
+          "url": "https://franklinsoilandwater.specialdistrict.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Listed address returns not found; working site is franklinsoilandwater.specialdistrict.org"
+        },
+        "budget": {
+          "entity_id": "fl-300177",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://franklinsoilandwater.specialdistrict.org/financials",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only a ledger sheet; tentative and final adopted budget lines are empty"
+        },
+        "audit_online": {
+          "entity_id": "fl-300177",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://franklinsoilandwater.specialdistrict.org/financials",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; only a link to state financial reporting site"
+        },
+        "minutes": {
+          "entity_id": "fl-300177",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://franklinsoilandwater.specialdistrict.org/district-meetings",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Oct 15, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300177",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://franklinsoilandwater.specialdistrict.org/contact-us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -146864,22 +147800,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 77,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300384",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/gladeview-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on shared water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300384",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/July/Gladeview-2026-27-Adopted-Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300384",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/gladeview-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audit Report links only to the Florida Auditor General; no audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300384",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/GVWCD-Agenda-12_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Dec 18, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300384",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/gladeview-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email address listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -175131,22 +176112,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 77,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300386",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/highland-glades-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on shared water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300386",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/July/Highland-Glades-2026-27-Adopted-Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300386",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/highland-glades-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audit Report links only to the Florida Auditor General; no audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300386",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/July/Highland-Glades-Sept-2026-Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Sep 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300386",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/highland-glades-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email address listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -192402,22 +193428,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300364",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.idrivedistrict.com/district-info/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Listed iridetrolley.com does not load; district site is idrivedistrict.com"
+        },
+        "budget": {
+          "entity_id": "fl-300364",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.idrivedistrict.com/district-info/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only FY2026 budget posted; no FY2027 budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300364",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.idrivedistrict.com/editorFiles/IDBID%20FY25%20Audit%20Report%20final.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 audit posted; FY2024 and FY2023 audits not found on site"
+        },
+        "minutes": {
+          "entity_id": "fl-300364",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.idrivedistrict.com/district-info/board-meeting-information.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Advisory board meeting minutes Nov 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300364",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.idrivedistrict.com/district-info/public-record-request.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public record request page with email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -262845,22 +263916,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300340",
+          "item": "website",
+          "result": "pass",
+          "url": "https://nswcd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Listed blogspot site is a stale 2016 stub; current site is nswcd.com"
+        },
+        "budget": {
+          "entity_id": "fl-300340",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://nswcd.com/budget-and-financials/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Financial reports not posted; site says under maintenance"
+        },
+        "audit_online": {
+          "entity_id": "fl-300340",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://nswcd.com/budget-and-financials/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300340",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://nswcd.com/wp-content/uploads/2026/09/nswcd-minutes-2026-07-06.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board minutes July 6, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300340",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://nswcd.com/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact email listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -269454,22 +270570,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302548",
+          "item": "website",
+          "result": "pass",
+          "url": "https://nfwua.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-302548",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://nfwua.org/wp-content/uploads/NFWUA-FY-2026-2027-Final-Budget-Approved-9-28-2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 final budget approved Sep 28, 2026"
+        },
+        "audit_online": {
+          "entity_id": "fl-302548",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://nfwua.org/wp-content/uploads/Financial-Audit-Fiscal-Year-2024-2025.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 audit posted; FY2024 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302548",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://nfwua.org/wp-content/uploads/11-16-2026-Board-Meeting-Agenda-with-Supporting-Documents-Ver-2.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Nov 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302548",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://nfwua.org/budget/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact email listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -292236,22 +293397,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300393",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/pahokee-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on shared water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300393",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/august/PWCD-fy27-adopted-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300393",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/pahokee-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audit Report links only to the Florida Auditor General; no audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300393",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/PWCD-Agenda-12_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Dec 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300393",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/pahokee-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email address listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -307599,22 +308805,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300397",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/pelican-lake-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on shared water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300397",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/august/PLWCD-fy27-adopted-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300397",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/pelican-lake-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audit Report links only to the Florida Auditor General; no audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300397",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/PLWCD-Agenda-12_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Dec 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300397",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/pelican-lake-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email address listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -309033,22 +310284,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 73,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300168",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawesteda.com/pedc-board-materials",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page with board materials and notices"
+        },
+        "budget": {
+          "entity_id": "fl-300168",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.floridawesteda.com/pedc-board-materials",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-300168",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawesteda.com/pedc-board-materials",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audited financial statements posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300168",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawesteda.com/wp-content/uploads/2026/10/PEDC_AGENDA_-10.27.26.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board agenda Oct 27, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300168",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawesteda.com/contact/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact email listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -325242,22 +326538,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 67,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300440",
+          "item": "website",
+          "result": "pass",
+          "url": "https://swcd.putnam-fl.com",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-300440",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://swcd.putnam-fl.com/?page_id=8",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only a tentative budget figure on About page; no FY2027 budget document"
+        },
+        "audit_online": {
+          "entity_id": "fl-300440",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://swcd.putnam-fl.com/?page_id=16",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; link only to state AFR page"
+        },
+        "minutes": {
+          "entity_id": "fl-300440",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://swcd.putnam-fl.com/wp-content/uploads/2026/10/PSWCD_October_15_2026_Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board agenda Oct 15, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300440",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://swcd.putnam-fl.com/?page_id=10",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact email listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -331103,22 +332444,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 62,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300208",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/ridge-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300208",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/ridge-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest budget posted is FY2026 adopted; no FY2027"
+        },
+        "audit_online": {
+          "entity_id": "fl-300208",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/ridge-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; link only to state AFR"
+        },
+        "minutes": {
+          "entity_id": "fl-300208",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/ridge-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest agenda posted is Dec 2, 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-300208",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/ridge-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email address listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -331605,22 +332991,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        5,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300035",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/ritta-drainage-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300035",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/ritta-drainage-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest budget posted is FY2026 adopted; no FY2027"
+        },
+        "audit_online": {
+          "entity_id": "fl-300035",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/feb/2025-audit-ritta-drainage-district.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 and FY2024 audits posted; FY2023 audit link returns not found"
+        },
+        "minutes": {
+          "entity_id": "fl-300035",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/Nov/Regular-Board-Meeting-Agenda-RDD.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Nov 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300035",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/ritta-drainage-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email field blank; only phone and postal address"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -349683,22 +351114,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 77,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300403",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/shawano-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300403",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/July/Shawano-2026-27-Adopted-Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300403",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/shawano-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; link only to Auditor General"
+        },
+        "minutes": {
+          "entity_id": "fl-300403",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/SHWCD-Agenda-12_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board agenda Dec 18, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300403",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/shawano-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email address listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -355049,22 +356525,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300108",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.sbdd.org",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-300108",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.sbdd.org/wp-content/uploads/2026/11/SBDD-Resolution-2026-09-Approval-for-Budget-for-FY-2026-2027.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 approved budget resolution"
+        },
+        "audit_online": {
+          "entity_id": "fl-300108",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.sbdd.org/wp-content/uploads/2026/11/SBDD-2025-Audit-Report.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025, FY2024 and FY2023 audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300108",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.sbdd.org/wp-content/uploads/2026/11/NOVEMBER-AGENDA-2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board agenda Nov 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300108",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.sbdd.org/public-records-request/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -356213,22 +357734,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300038",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/south-florida-conservancy-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300038",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/august/SFCD-fy27-adopted-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300038",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/south-florida-conservancy-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; link only to Auditor General"
+        },
+        "minutes": {
+          "entity_id": "fl-300038",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/SFCD-Agenda-12_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board agenda Dec 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300038",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/south-florida-conservancy-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager email listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -358854,22 +360420,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300406",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/south-shore-drainage-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300406",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/august/SSDD-fy27-adopted-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300406",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/south-shore-drainage-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; link only to Auditor General"
+        },
+        "minutes": {
+          "entity_id": "fl-300406",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/SSDD-Agenda-12_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board agenda Dec 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300406",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/south-shore-drainage-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District Manager email listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -404069,22 +405680,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300331",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/troup-indiantown-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on water control districts site"
+        },
+        "budget": {
+          "entity_id": "fl-300331",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/July/Troup-2026-27-Adopted-Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300331",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.floridawatercontroldistricts.org/troup-indiantown-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; link only to Auditor General"
+        },
+        "minutes": {
+          "entity_id": "fl-300331",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/florida_waters/2026/may/Troup-Indiantown-3-Agendas-bsm-June-16.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board agenda June 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300331",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.floridawatercontroldistricts.org/troup-indiantown-water-control-district.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Email address listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -428705,22 +430361,67 @@
       "pts": [
         20,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302677",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.waterlinsd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website with documents page"
+        },
+        "budget": {
+          "entity_id": "fl-302677",
+          "item": "budget",
+          "result": "partial",
+          "url": "https://www.waterlinsd.com/documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 proposed budget posted; adopted FY2027 budget not posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-302677",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.waterlinsd.com/documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits section only links to Florida Auditor General; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302677",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.waterlinsd.com/documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Dec 2, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302677",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.waterlinsd.com/documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records notice names records custodian with email address"
+        }
       },
       "letter": {
         "fy": "2025",

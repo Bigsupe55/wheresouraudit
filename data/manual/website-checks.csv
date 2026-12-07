@@ -12164,3 +12164,192 @@ fl-300359,budget,pass,https://img1.wsimg.com/blobby/go/a406bb18-f0e5-41fc-8d3f-b
 fl-300359,audit_online,fail,https://img1.wsimg.com/blobby/go/a406bb18-f0e5-41fc-8d3f-beaf25b19413/downloads/Audit%20Report%20FY%20End%202023.pdf?ver=1793220966525,,2026-12-06,NH,Latest audit posted is FY2023; FY2024 and FY2025 missing
 fl-300359,minutes,pass,https://img1.wsimg.com/blobby/go/a406bb18-f0e5-41fc-8d3f-beaf25b19413/downloads/ae274232-5df5-4d13-8347-91093ddbcc0c/Meeting%20Minutes%202026.docx?ver=1793220967820,,2026-12-06,NH,"Meeting minutes Sep 23, 2026 (Word file)"
 fl-300359,records_contact,pass,https://coquinawcd.com/records-request,,2026-12-06,NH,Records request page
+fl-300168,website,pass,https://www.floridawesteda.com/pedc-board-materials,,2026-12-06,NH,District page with board materials and notices
+fl-300168,budget,fail,https://www.floridawesteda.com/pedc-board-materials,,2026-12-06,NH,No FY2027 budget posted
+fl-300168,audit_online,fail,https://www.floridawesteda.com/pedc-board-materials,,2026-12-06,NH,No audited financial statements posted
+fl-300168,minutes,pass,https://www.floridawesteda.com/wp-content/uploads/2026/10/PEDC_AGENDA_-10.27.26.pdf,,2026-12-06,NH,"Board agenda Oct 27, 2026"
+fl-300168,records_contact,pass,https://www.floridawesteda.com/contact/,,2026-12-06,NH,Contact email listed
+fl-300440,website,pass,https://swcd.putnam-fl.com,,2026-12-06,NH,District website
+fl-300440,budget,fail,https://swcd.putnam-fl.com/?page_id=8,,2026-12-06,NH,Only a tentative budget figure on About page; no FY2027 budget document
+fl-300440,audit_online,fail,https://swcd.putnam-fl.com/?page_id=16,,2026-12-06,NH,No audits posted; link only to state AFR page
+fl-300440,minutes,pass,https://swcd.putnam-fl.com/wp-content/uploads/2026/10/PSWCD_October_15_2026_Agenda.pdf,,2026-12-06,NH,"Board agenda Oct 15, 2026"
+fl-300440,records_contact,pass,https://swcd.putnam-fl.com/?page_id=10,,2026-12-06,NH,Contact email listed
+fl-300208,website,pass,https://www.floridawatercontroldistricts.org/ridge-water-control-district.html,,2026-12-06,NH,District page on water control districts site
+fl-300208,budget,fail,https://www.floridawatercontroldistricts.org/ridge-water-control-district.html,,2026-12-06,NH,Latest budget posted is FY2026 adopted; no FY2027
+fl-300208,audit_online,fail,https://www.floridawatercontroldistricts.org/ridge-water-control-district.html,,2026-12-06,NH,No audits posted; link only to state AFR
+fl-300208,minutes,fail,https://www.floridawatercontroldistricts.org/ridge-water-control-district.html,,2026-12-06,NH,"Latest agenda posted is Dec 2, 2025"
+fl-300208,records_contact,pass,https://www.floridawatercontroldistricts.org/ridge-water-control-district.html,,2026-12-06,NH,Email address listed
+fl-300035,website,pass,https://www.floridawatercontroldistricts.org/ritta-drainage-district.html,,2026-12-06,NH,District page on water control districts site
+fl-300035,budget,fail,https://www.floridawatercontroldistricts.org/ritta-drainage-district.html,,2026-12-06,NH,Latest budget posted is FY2026 adopted; no FY2027
+fl-300035,audit_online,partial,https://www.floridawatercontroldistricts.org/florida_waters/2026/feb/2025-audit-ritta-drainage-district.pdf,,2026-12-06,NH,FY2025 and FY2024 audits posted; FY2023 audit link returns not found
+fl-300035,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/Nov/Regular-Board-Meeting-Agenda-RDD.pdf,,2026-12-06,NH,"Board meeting agenda Nov 10, 2026"
+fl-300035,records_contact,fail,https://www.floridawatercontroldistricts.org/ritta-drainage-district.html,,2026-12-06,NH,Email field blank; only phone and postal address
+fl-300403,website,pass,https://www.floridawatercontroldistricts.org/shawano-water-control-district.html,,2026-12-06,NH,District page on water control districts site
+fl-300403,budget,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/July/Shawano-2026-27-Adopted-Budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-300403,audit_online,fail,https://www.floridawatercontroldistricts.org/shawano-water-control-district.html,,2026-12-06,NH,No audits posted; link only to Auditor General
+fl-300403,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/SHWCD-Agenda-12_2026.pdf,,2026-12-06,NH,"Board agenda Dec 18, 2026"
+fl-300403,records_contact,pass,https://www.floridawatercontroldistricts.org/shawano-water-control-district.html,,2026-12-06,NH,Email address listed
+fl-300108,website,pass,https://www.sbdd.org,,2026-12-06,NH,District website
+fl-300108,budget,pass,https://www.sbdd.org/wp-content/uploads/2026/11/SBDD-Resolution-2026-09-Approval-for-Budget-for-FY-2026-2027.pdf,,2026-12-06,NH,FY2027 approved budget resolution
+fl-300108,audit_online,pass,https://www.sbdd.org/wp-content/uploads/2026/11/SBDD-2025-Audit-Report.pdf,,2026-12-06,NH,"FY2025, FY2024 and FY2023 audits posted"
+fl-300108,minutes,pass,https://www.sbdd.org/wp-content/uploads/2026/11/NOVEMBER-AGENDA-2026.pdf,,2026-12-06,NH,Board agenda Nov 2026
+fl-300108,records_contact,pass,https://www.sbdd.org/public-records-request/,,2026-12-06,NH,Public records request page
+fl-300038,website,pass,https://www.floridawatercontroldistricts.org/south-florida-conservancy-district.html,,2026-12-06,NH,District page on water control districts site
+fl-300038,budget,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/august/SFCD-fy27-adopted-budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-300038,audit_online,fail,https://www.floridawatercontroldistricts.org/south-florida-conservancy-district.html,,2026-12-06,NH,No audits posted; link only to Auditor General
+fl-300038,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/SFCD-Agenda-12_2026.pdf,,2026-12-06,NH,"Board agenda Dec 16, 2026"
+fl-300038,records_contact,pass,https://www.floridawatercontroldistricts.org/south-florida-conservancy-district.html,,2026-12-06,NH,District Manager email listed
+fl-300406,website,pass,https://www.floridawatercontroldistricts.org/south-shore-drainage-district.html,,2026-12-06,NH,District page on water control districts site
+fl-300406,budget,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/august/SSDD-fy27-adopted-budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-300406,audit_online,fail,https://www.floridawatercontroldistricts.org/south-shore-drainage-district.html,,2026-12-06,NH,No audits posted; link only to Auditor General
+fl-300406,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/SSDD-Agenda-12_2026.pdf,,2026-12-06,NH,"Board agenda Dec 16, 2026"
+fl-300406,records_contact,pass,https://www.floridawatercontroldistricts.org/south-shore-drainage-district.html,,2026-12-06,NH,District Manager email listed
+fl-300331,website,pass,https://www.floridawatercontroldistricts.org/troup-indiantown-water-control-district.html,,2026-12-06,NH,District page on water control districts site
+fl-300331,budget,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/July/Troup-2026-27-Adopted-Budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-300331,audit_online,fail,https://www.floridawatercontroldistricts.org/troup-indiantown-water-control-district.html,,2026-12-06,NH,No audits posted; link only to Auditor General
+fl-300331,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/may/Troup-Indiantown-3-Agendas-bsm-June-16.pdf,,2026-12-06,NH,"Board agenda June 16, 2026"
+fl-300331,records_contact,pass,https://www.floridawatercontroldistricts.org/troup-indiantown-water-control-district.html,,2026-12-06,NH,Email address listed
+fl-300010,website,pass,https://www.floridawatercontroldistricts.org/disston-island-conservancy-district.html,,2026-12-06,NH,District page on shared water control districts site
+fl-300010,budget,fail,https://www.floridawatercontroldistricts.org/disston-island-conservancy-district.html,,2026-12-06,NH,Newest budget posted is FY2025-2026; no FY2026-2027 budget
+fl-300010,audit_online,partial,https://www.floridawatercontroldistricts.org/florida_waters/2026/feb/2025-audit-disston-island-conservancy-district.pdf,,2026-12-06,NH,FY2025 and FY2024 audits posted; FY2023 audit link returns not found
+fl-300010,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/Nov/Regular-Board-Meeting-Agenda-DICD.pdf,,2026-12-06,NH,"Board meeting agenda Nov 10, 2026"
+fl-300010,records_contact,fail,https://www.floridawatercontroldistricts.org/disston-island-conservancy-district.html,,2026-12-06,NH,Email field blank; only phone and mailing address listed
+fl-300014,website,pass,https://www.floridawatercontroldistricts.org/everglades-agricultural-area-environmental-protection-district.html,,2026-12-06,NH,District page on shared water control districts site
+fl-300014,budget,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/July/EAAEPD-2026-27-Adopted-Budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-300014,audit_online,fail,https://www.floridawatercontroldistricts.org/everglades-agricultural-area-environmental-protection-district.html,,2026-12-06,NH,Audit Report links only to the Florida Auditor General; no audits posted
+fl-300014,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/July/EAAEPD-Sept-2026-Agenda.pdf,,2026-12-06,NH,"Board meeting agenda Sep 11, 2026"
+fl-300014,records_contact,pass,https://www.floridawatercontroldistricts.org/everglades-agricultural-area-environmental-protection-district.html,,2026-12-06,NH,Email address listed
+fl-301123,website,pass,https://fcwdconsortium.com/,,2026-12-06,NH,Listed wordpress site is gone; current district site is fcwdconsortium.com
+fl-301123,budget,pass,https://fcwdconsortium.com/wp-content/uploads/2026/09/FY-26-27-FCWD-CONSORTIUM-BUDGET.pdf,,2026-12-06,NH,FY2026-2027 consortium budget
+fl-301123,audit_online,fail,https://fcwdconsortium.com/current-audit-and-budget/,,2026-12-06,NH,Newest consortium audit posted is FY2024; FY2025 audit not posted
+fl-301123,minutes,pass,https://fcwdconsortium.com/2026/10/09/october-15-2026-first-coast-workforce-development-consortium-meeting/,,2026-12-06,NH,"Meeting notice and agenda for Oct 15, 2026"
+fl-301123,records_contact,pass,https://fcwdconsortium.com/fcwd-consortium-meetings/,,2026-12-06,NH,Contact email listed for consortium
+fl-302117,website,pass,https://www.flcpace.org,,2026-12-06,NH,Listed flpace.org is a different trade group; district site is flcpace.org
+fl-302117,budget,pass,https://www.flcpace.org/_files/ugd/072b7f_ccfd97d9fc404226951f03190a903989.pdf,,2026-12-06,NH,FY2026-27 approved budget
+fl-302117,audit_online,fail,https://www.flcpace.org,,2026-12-06,NH,No audits posted; only a link to state Annual Financial Report site
+fl-302117,minutes,pass,https://www.flcpace.org/notices-fred,,2026-12-06,NH,"Board meeting notice and agenda Dec 10, 2026"
+fl-302117,records_contact,pass,https://www.flcpace.org/contact,,2026-12-06,NH,Contact email listed
+fl-300177,website,pass,https://franklinsoilandwater.specialdistrict.org/,,2026-12-06,NH,Listed address returns not found; working site is franklinsoilandwater.specialdistrict.org
+fl-300177,budget,fail,https://franklinsoilandwater.specialdistrict.org/financials,,2026-12-06,NH,Only a ledger sheet; tentative and final adopted budget lines are empty
+fl-300177,audit_online,fail,https://franklinsoilandwater.specialdistrict.org/financials,,2026-12-06,NH,No audits posted; only a link to state financial reporting site
+fl-300177,minutes,pass,https://franklinsoilandwater.specialdistrict.org/district-meetings,,2026-12-06,NH,"Board meeting agenda Oct 15, 2026"
+fl-300177,records_contact,pass,https://franklinsoilandwater.specialdistrict.org/contact-us,,2026-12-06,NH,Contact form
+fl-300384,website,pass,https://www.floridawatercontroldistricts.org/gladeview-water-control-district.html,,2026-12-06,NH,District page on shared water control districts site
+fl-300384,budget,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/July/Gladeview-2026-27-Adopted-Budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-300384,audit_online,fail,https://www.floridawatercontroldistricts.org/gladeview-water-control-district.html,,2026-12-06,NH,Audit Report links only to the Florida Auditor General; no audits posted
+fl-300384,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/GVWCD-Agenda-12_2026.pdf,,2026-12-06,NH,"Board meeting agenda Dec 18, 2026"
+fl-300384,records_contact,pass,https://www.floridawatercontroldistricts.org/gladeview-water-control-district.html,,2026-12-06,NH,Email address listed
+fl-300386,website,pass,https://www.floridawatercontroldistricts.org/highland-glades-water-control-district.html,,2026-12-06,NH,District page on shared water control districts site
+fl-300386,budget,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/July/Highland-Glades-2026-27-Adopted-Budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-300386,audit_online,fail,https://www.floridawatercontroldistricts.org/highland-glades-water-control-district.html,,2026-12-06,NH,Audit Report links only to the Florida Auditor General; no audits posted
+fl-300386,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/July/Highland-Glades-Sept-2026-Agenda.pdf,,2026-12-06,NH,Board meeting agenda Sep 2026
+fl-300386,records_contact,pass,https://www.floridawatercontroldistricts.org/highland-glades-water-control-district.html,,2026-12-06,NH,Email address listed
+fl-300364,website,pass,https://www.idrivedistrict.com/district-info/,,2026-12-06,NH,Listed iridetrolley.com does not load; district site is idrivedistrict.com
+fl-300364,budget,fail,https://www.idrivedistrict.com/district-info/,,2026-12-06,NH,Only FY2026 budget posted; no FY2027 budget
+fl-300364,audit_online,partial,https://www.idrivedistrict.com/editorFiles/IDBID%20FY25%20Audit%20Report%20final.pdf,,2026-12-06,NH,FY2025 audit posted; FY2024 and FY2023 audits not found on site
+fl-300364,minutes,pass,https://www.idrivedistrict.com/district-info/board-meeting-information.html,,2026-12-06,NH,"Advisory board meeting minutes Nov 10, 2026"
+fl-300364,records_contact,pass,https://www.idrivedistrict.com/district-info/public-record-request.html,,2026-12-06,NH,Public record request page with email
+fl-300340,website,pass,https://nswcd.com/,,2026-12-06,NH,Listed blogspot site is a stale 2016 stub; current site is nswcd.com
+fl-300340,budget,fail,https://nswcd.com/budget-and-financials/,,2026-12-06,NH,Financial reports not posted; site says under maintenance
+fl-300340,audit_online,fail,https://nswcd.com/budget-and-financials/,,2026-12-06,NH,No audits posted
+fl-300340,minutes,pass,https://nswcd.com/wp-content/uploads/2026/09/nswcd-minutes-2026-07-06.pdf,,2026-12-06,NH,"Board minutes July 6, 2026"
+fl-300340,records_contact,pass,https://nswcd.com/contact-us/,,2026-12-06,NH,Contact email listed
+fl-302548,website,pass,https://nfwua.org/,,2026-12-06,NH,District website
+fl-302548,budget,pass,https://nfwua.org/wp-content/uploads/NFWUA-FY-2026-2027-Final-Budget-Approved-9-28-2026.pdf,,2026-12-06,NH,"FY2027 final budget approved Sep 28, 2026"
+fl-302548,audit_online,partial,https://nfwua.org/wp-content/uploads/Financial-Audit-Fiscal-Year-2024-2025.pdf,,2026-12-06,NH,FY2025 audit posted; FY2024 audit not posted
+fl-302548,minutes,pass,https://nfwua.org/wp-content/uploads/11-16-2026-Board-Meeting-Agenda-with-Supporting-Documents-Ver-2.pdf,,2026-12-06,NH,"Board meeting agenda Nov 16, 2026"
+fl-302548,records_contact,pass,https://nfwua.org/budget/,,2026-12-06,NH,Contact email listed
+fl-300393,website,pass,https://www.floridawatercontroldistricts.org/pahokee-water-control-district.html,,2026-12-06,NH,District page on shared water control districts site
+fl-300393,budget,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/august/PWCD-fy27-adopted-budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-300393,audit_online,fail,https://www.floridawatercontroldistricts.org/pahokee-water-control-district.html,,2026-12-06,NH,Audit Report links only to the Florida Auditor General; no audits posted
+fl-300393,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/PWCD-Agenda-12_2026.pdf,,2026-12-06,NH,"Board meeting agenda Dec 16, 2026"
+fl-300393,records_contact,pass,https://www.floridawatercontroldistricts.org/pahokee-water-control-district.html,,2026-12-06,NH,Email address listed
+fl-300397,website,pass,https://www.floridawatercontroldistricts.org/pelican-lake-water-control-district.html,,2026-12-06,NH,District page on shared water control districts site
+fl-300397,budget,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/august/PLWCD-fy27-adopted-budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-300397,audit_online,fail,https://www.floridawatercontroldistricts.org/pelican-lake-water-control-district.html,,2026-12-06,NH,Audit Report links only to the Florida Auditor General; no audits posted
+fl-300397,minutes,pass,https://www.floridawatercontroldistricts.org/florida_waters/2026/dec/PLWCD-Agenda-12_2026.pdf,,2026-12-06,NH,"Board meeting agenda Dec 16, 2026"
+fl-300397,records_contact,pass,https://www.floridawatercontroldistricts.org/pelican-lake-water-control-district.html,,2026-12-06,NH,Email address listed
+fl-302677,website,pass,https://www.waterlinsd.com/,,2026-12-06,NH,District website with documents page
+fl-302677,budget,partial,https://www.waterlinsd.com/documents/,,2026-12-06,NH,FY2027 proposed budget posted; adopted FY2027 budget not posted
+fl-302677,audit_online,fail,https://www.waterlinsd.com/documents/,,2026-12-06,NH,Audits section only links to Florida Auditor General; FY2025 audit not posted
+fl-302677,minutes,pass,https://www.waterlinsd.com/documents/,,2026-12-06,NH,"Board meeting agenda Dec 2, 2026"
+fl-302677,records_contact,pass,https://www.waterlinsd.com/documents/,,2026-12-06,NH,Public records notice names records custodian with email address
+fl-301119,website,pass,https://www.southdaytona.org/Archive.aspx?AMID=38,,2026-12-06,NH,City site CRA financial statements and annual report page
+fl-301119,budget,pass,https://www.southdaytona.org/ArchiveCenter/ViewFile/Item/120,,2026-12-06,NH,"FY2026-2027 city budget adopted by resolution, shows Redevelopment fund"
+fl-301119,audit_online,pass,https://www.southdaytona.org/Archive.aspx?AMID=38,,2026-12-06,NH,CRA audited financial statements FY2025 and FY2024 posted; FY2023 covered by city FY2023 ACFR and CRA annual report
+fl-301119,minutes,pass,https://www.southdaytona.org/AgendaCenter,,2026-12-06,NH,"City Council (also the CRA governing board) agenda Nov 10, 2026"
+fl-301119,records_contact,pass,https://southdaytona.justfoia.com/publicportal/home/track,,2026-12-06,NH,Public records request portal
+fl-301237,website,pass,https://www.templeterrace.gov/193/Redevelopment,,2026-12-06,NH,City Redevelopment page with CRA documents
+fl-301237,budget,partial,https://www.templeterrace.gov/Archive.aspx?AMID=40,,2026-12-06,NH,FY2027 tentative budget Aug 2026 posted; final FY2027 budget not posted
+fl-301237,audit_online,pass,https://www.templeterrace.gov/Archive.aspx?AMID=40,,2026-12-06,NH,"FY2025 CRA financial report, FY2024 CRA financial statements, FY2023 city ACFR posted"
+fl-301237,minutes,pass,https://www.templeterrace.gov/Archive.aspx?AMID=56,,2026-12-06,NH,"CRA meeting Sep 1, 2026 posted"
+fl-301237,records_contact,pass,https://www.templeterrace.gov/193/Redevelopment,,2026-12-06,NH,Email contact listed on CRA page
+fl-301156,website,pass,https://www.umatillafl.org/166/Community-Redevelopment-Agency,,2026-12-06,NH,City CRA page
+fl-301156,budget,pass,https://www.umatillafl.org/DocumentCenter/View/576/FY-2026-2027-Adopted-Budget,,2026-12-06,NH,FY2027 adopted city budget includes Community Redevelopment Fund
+fl-301156,audit_online,pass,https://www.umatillafl.org/210/Annual-Comprehensive-Financial-Reports,,2026-12-06,NH,City ACFRs FY2023 to FY2025 posted and include CRA fund
+fl-301156,minutes,pass,https://www.umatillafl.org/286/Agendas-Minutes,,2026-12-06,NH,"CRA meeting agenda Dec 1, 2026 (CivicClerk portal)"
+fl-301156,records_contact,pass,https://www.umatillafl.org/186/Public-Records-Requests,,2026-12-06,NH,Public records request page and portal
+fl-301201,website,pass,https://www.mywinterhaven.com/311/Community-Redevelopment-Agency-CRA,,2026-12-06,NH,City CRA page
+fl-301201,budget,pass,https://www.mywinterhaven.com/DocumentCenter/View/3234/City-of-Winter-Haven-FY27-Budget-Book,,2026-12-06,NH,FY2027 city budget book includes CRA
+fl-301201,audit_online,pass,https://www.mywinterhaven.com/DocumentCenter/View/2898/City-of-Winter-Haven-Annual-Comprehensive-Financial-Report-FY-2025,,2026-12-06,NH,City ACFRs FY2023 to FY2025 posted and include CRA
+fl-301201,minutes,pass,https://winterhaven-fl.granicus.com/ViewPublisher.php?view_id=1,,2026-12-06,NH,"CRA Board agenda Sep 28, 2026"
+fl-301201,records_contact,pass,https://www.mywinterhaven.com/248/Public-Records-Requests,,2026-12-06,NH,Public records request page and portal
+fl-301536,website,pass,https://cincobayou.com/community-redevelopment-agency/,,2026-12-06,NH,Town CRA page
+fl-301536,budget,pass,https://cincobayou.com/documents/download-info/cra-general-budget_fy-2026-2027/,,2026-12-06,NH,CRA FY2026-2027 budget posted
+fl-301536,audit_online,fail,https://cincobayou.com/documents/,,2026-12-06,NH,No audit or financial statements found on town site (searched documents and site search)
+fl-301536,minutes,pass,https://cincobayou.com/agenda/cra-special-meeting-october-28-2026/,,2026-12-06,NH,"CRA special meeting agenda Oct 28, 2026"
+fl-301536,records_contact,pass,https://cincobayou.com/community-redevelopment-agency/,,2026-12-06,NH,Public records liaison named with email address
+fl-301849,website,pass,https://www.daniabeachcra.org/,,2026-12-06,NH,CRA website
+fl-301849,budget,pass,https://www.daniabeachcra.org/sites/default/files/pdf/meeting-minutes/CRA%20Budget%20Book%20FY%202027%20%20-%20FINAL.pdf,,2026-12-06,NH,FY2027 CRA adopted budget
+fl-301849,audit_online,pass,https://www.daniabeachcra.org/audits,,2026-12-06,NH,"FY2023, FY2024, FY2025 CRA audits posted"
+fl-301849,minutes,pass,https://www.daniabeachfl.gov/agendas-minutes,,2026-12-06,NH,"CRA Board agenda and minutes Sep 14, 2026; agenda Dec 7, 2026"
+fl-301849,records_contact,pass,https://www.daniabeachcra.org/contact,,2026-12-06,NH,CRA email address and contact page
+fl-300989,website,pass,https://www.daytonabeach.gov/794/Community-Redevelopment-Agency-CRA,,2026-12-06,NH,City CRA page
+fl-300989,budget,pass,https://www.daytonabeach.gov/Archive.aspx?ADID=8023,,2026-12-06,NH,FY2026-2027 adopted city budget summary shows redevelopment funds; separate FY2027 CRA budget not yet posted
+fl-300989,audit_online,pass,https://www.daytonabeach.gov/Archive.aspx?AMID=68,,2026-12-06,NH,City ACFRs FY2023 to FY2025 posted and include CRA as component unit
+fl-300989,minutes,pass,https://codb.civicweb.net/Portal/MeetingTypeList.aspx,,2026-12-06,NH,"CRA meeting Nov 4, 2026"
+fl-300989,records_contact,pass,https://daytonabeachfl.justfoia.com/publicportal/home/track,,2026-12-06,NH,Public records request portal
+fl-300990,website,pass,https://www.daytonabeach.gov/386/Downtown-Development-Authority,,2026-12-06,NH,DDA page on City of Daytona Beach site
+fl-300990,budget,pass,https://www.daytonabeach.gov/Archive.aspx?ADID=8023,,2026-12-06,NH,City FY2027 adopted budget summary lists Downtown Development Authority fund
+fl-300990,audit_online,pass,https://www.daytonabeach.gov/Archive.aspx?AMID=68,,2026-12-06,NH,"FY2023, FY2024 and FY2025 city ACFRs posted; each includes the DDA as a component unit"
+fl-300990,minutes,fail,https://www.daytonabeach.gov/Archive.aspx?AMID=57,,2026-12-06,NH,"Newest DDA agenda Jan 9, 2025; newest minutes Dec 12, 2024"
+fl-300990,records_contact,pass,https://daytonabeachfl.justfoia.com/publicportal/home/track,,2026-12-06,NH,City public records portal and City Clerk email on site
+fl-301239,website,pass,https://www.deerfield-beach.com/452/Community-Redevelopment-Agency-CRA,,2026-12-06,NH,CRA page on city site
+fl-301239,budget,partial,https://www.deerfield-beach.com/1221/CRA-Annual-Budgets,,2026-12-06,NH,CRA budget page labels an approved FY2027 budget but the link opens an FY25 proposed file; city FY27 Budget in Brief (proposed) shows the CRA fund
+fl-301239,audit_online,pass,https://www.deerfield-beach.com/DocumentCenter/View/21509/FY2025-ACFR,,2026-12-06,NH,"FY2025, FY2024, FY2023 city ACFRs include the CRA; separate FY2024 CRA audit also posted"
+fl-301239,minutes,pass,https://deerfieldbeachfl.portal.civicclerk.com/,,2026-12-06,NH,"CRA Board agenda and minutes on CivicClerk, meetings Aug to Nov 2026"
+fl-301239,records_contact,pass,https://www.deerfield-beach.com/1617/Public-Records-Requests,,2026-12-06,NH,Public records requests page and CRA email
+fl-302154,website,pass,https://www.defuniaksprings.net/1251/Community-Redevelopment-Agency-CRA,,2026-12-06,NH,CRA page on city site
+fl-302154,budget,fail,https://www.defuniaksprings.net/1251/Community-Redevelopment-Agency-CRA,,2026-12-06,NH,Newest posted is FY2025/2026 adopted CRA budget; no FY2027 budget
+fl-302154,audit_online,pass,https://www.defuniaksprings.net/DocumentCenter/View/26252/04583AR25-Final-City-of-DeFuniak-Springs-CRA,,2026-12-06,NH,"FY2025, FY2024 and FY2023 CRA audits posted"
+fl-302154,minutes,fail,https://www.defuniaksprings.net/1568/Agenda-Center-2026,,2026-12-06,NH,"Newest CRA minutes Nov 19, 2025; 2026 agenda center lists meetings with no documents"
+fl-302154,records_contact,pass,https://www.defuniaksprings.net/1205/Public-Records-Request,,2026-12-06,NH,Public records request page
+fl-301971,website,pass,https://www.belleviewfl.org/155/Downtown-Community-Redevelopment-Area-CR,,2026-12-06,NH,CRA page on city site
+fl-301971,budget,pass,https://www.belleviewfl.org/DocumentCenter/View/5025/2027-Budget-Amended-R-26-15,,2026-12-06,NH,FY2027 adopted city budget includes Community Redevelopment Fund
+fl-301971,audit_online,pass,https://www.belleviewfl.org/DocumentCenter/View/4968/2025-belleview,,2026-12-06,NH,FY2025 city ACFR includes the CRA; FY2024 and FY2023 CRA audits posted
+fl-301971,minutes,fail,https://www.belleviewfl.org/AgendaCenter,,2026-12-06,NH,No CRA agenda or minutes found dated after Dec 2025; Agenda Center loads by script so could not list it
+fl-301971,records_contact,pass,https://www.belleviewfl.org/FormCenter/City-Clerk-6/Public-Records-Request-Form-53,,2026-12-06,NH,Public records request form
+fl-301219,website,pass,https://eastlakeparksdd.com/,,2026-12-06,NH,District website
+fl-301219,budget,pass,https://eastlakeparksdd.com/,,2026-12-06,NH,FY27 approved budget posted
+fl-301219,audit_online,fail,https://eastlakeparksdd.com/,,2026-12-06,NH,Site only points to the state CFO site for financial reports; no audits posted
+fl-301219,minutes,pass,https://eastlakeparksdd.com/,,2026-12-06,NH,FY27 budget hearing minutes posted (2026); regular minutes by request only
+fl-301219,records_contact,pass,https://eastlakeparksdd.com/,,2026-12-06,NH,Contact email listed
+fl-301220,website,pass,https://www.port-orange.org/344/Eastport-Business-Center-CRA,,2026-12-06,NH,Eastport Business Center CRA page on city site
+fl-301220,budget,pass,https://www.port-orange.org/DocumentCenter/View/19126/Eastport-Business-Center-CRA-FY27-Adopted-Budget,,2026-12-06,NH,FY2027 adopted CRA budget
+fl-301220,audit_online,pass,https://www.port-orange.org/Archive.aspx?ADID=2603,,2026-12-06,NH,FY2025 city ACFR includes Eastport CRA; FY2024 and FY2023 CRA audits posted on CRA page
+fl-301220,minutes,fail,https://www.port-orange.org/776/Agendas-and-Minutes,,2026-12-06,NH,No Eastport CRA agendas or minutes found in last 12 months; only City Council and advisory boards in the portal
+fl-301220,records_contact,pass,https://portorangefl.justfoia.com/publicportal/home/newrequest,,2026-12-06,NH,Public records request portal
+fl-301305,website,pass,https://www.osceolaschools.net/23019_4,,2026-12-06,NH,District page on School District of Osceola County site
+fl-301305,budget,pass,https://files.smartsites.parentsquare.com/5825/26-27_final_budget.pdf,,2026-12-06,NH,FY2026-27 final budget
+fl-301305,audit_online,pass,https://files.smartsites.parentsquare.com/5825/flora_ridge_efbd_--_2025_audited_financial_statements.pdf,,2026-12-06,NH,"FY2025, FY2024 and FY2023 audited statements posted"
+fl-301305,minutes,pass,https://files.smartsites.parentsquare.com/5825/frefbd_agenda_2026_08_06_packet.pdf,,2026-12-06,NH,"Board meeting agenda packet Aug 6, 2026"
+fl-301305,records_contact,pass,https://osceolaschools.net/105130_2,,2026-12-06,NH,School District public records request page linked from site
+fl-300881,website,pass,https://fortmyerscra.com/,,2026-12-06,NH,Fort Myers CRA website
+fl-300881,budget,pass,https://fortmyerscra.com/wp-content/uploads/2026/09/Resolution-No.-2026-10-Adopting-FY2026-2027-Downtown-Budget.pdf,,2026-12-06,NH,Resolutions adopting FY2026-2027 budgets for CRA areas (Sept 2026)
+fl-300881,audit_online,pass,https://fortmyerscra.com/audited-financials/,,2026-12-06,NH,"FY2025, FY2024 and FY2023 CRA audits posted"
+fl-300881,minutes,pass,https://cityftmyers.granicus.com/ViewPublisher.php?view_id=1,,2026-12-06,NH,"CRA Advisory Board agenda and minutes Nov 4, 2026"
+fl-300881,records_contact,pass,https://fortmyerscra.com/,,2026-12-06,NH,Contact Us email on site
+fl-300166,website,pass,https://escambiasoilandwater.specialdistrict.org,,2026-12-06,NH,District website
+fl-300166,budget,pass,https://escambiasoilandwater.specialdistrict.org/budget-fy-26-27,,2026-12-06,NH,"FY26/27 budget page posted; approved at Oct 21, 2026 meeting per minutes"
+fl-300166,minutes,pass,https://escambiasoilandwater.specialdistrict.org/files/d4788c150/November+18%2C+2026+Agenda.docx,,2026-12-06,NH,"Board meeting agenda Nov 18, 2026"
+fl-300166,records_contact,pass,https://escambiasoilandwater.specialdistrict.org/contact-us,,2026-12-06,NH,Contact form
