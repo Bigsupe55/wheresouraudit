@@ -47733,22 +47733,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302543",
+          "item": "website",
+          "result": "pass",
+          "url": "https://canoecreekreservecdd.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302543",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://canoecreekreservecdd.net/_assets/documents/fy-2027/2027-CCRCDD-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302543",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://canoecreekreservecdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2024 and FY2025 due"
+        },
+        "minutes": {
+          "entity_id": "fl-302543",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://canoecreekreservecdd.net/_assets/documents/fy-2027/2026-11-03-CCRCDD-agenda-lo.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Landowners meeting agenda Nov 3, 2026 (Aug 26, 2026 regular agenda also posted)"
+        },
+        "records_contact": {
+          "entity_id": "fl-302543",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://canoecreekreservecdd.net/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District email and management company contact"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -49093,22 +49138,67 @@
       "pts": [
         40,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302657",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cc-cdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302657",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://cc-cdd.com/wp-content/uploads/2026/09/cctc-cdd-fy-2027-adopted-budget-1.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302657",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cc-cdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only a link to the Auditor General; FY2025 audit (the only year due) not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302657",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://cc-cdd.com/wp-content/uploads/2026/10/cctc-loe-agenda-11.03.26-1.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Landowners meeting agenda Nov 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302657",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://cc-cdd.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District and manager emails with public records notice"
+        }
       },
       "letter": {
         "fy": "2025",
