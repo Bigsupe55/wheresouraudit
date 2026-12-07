@@ -179,7 +179,7 @@ function flagHTML(f) {
 </div>`;
 }
 function checklistHTML(e, S) {
-  if (e.dissolved) return `<p class="small muted">No grade: ${esc(e.name)} was dissolved on ${fmtDate(e.dissolved)}.</p>`;
+  if (e.dissolved) return `<p class="small muted">No grade: ${esc(e.name)} was ${e.inactive ? "declared inactive" : "dissolved"} on ${fmtDate(e.dissolved)}${e.endedSource ? ` (source: ${esc(e.endedSource)})` : ""}.</p>`;
   if (e.gradable === false) return `<p class="small muted">Status only. We don't grade this kind of entity (${esc(e.typeLabel.toLowerCase())}).</p>`;
   return `<table>
 <tr><th>#</th><th>Item</th><th>Points</th><th>Basis</th></tr>
@@ -249,7 +249,7 @@ function responsibleHTML(e) {
 // ---------- entity pages ----------
 for (const e of ALL) {
   const S = STATES[e.state];
-  const gradeBox = e.dissolved ? '<div class="grade ng">Dissolved</div>'
+  const gradeBox = e.dissolved ? `<div class="grade ng">${e.inactive ? "Inactive" : "Dissolved"}</div>`
     : e.gradable === false ? '<div class="grade ng">Status only</div>'
     : `<div class="grade ${e.graded ? "" : "ng"}">${e.graded ? e.grade : "Not graded yet"}</div>`;
   const d = e.district;
@@ -347,7 +347,7 @@ function floridaMap(groups) {
 
 // ---------- state pages ----------
 const ORDER = { overdue: 0, late: 1, on_time: 2, not_due: 3, none: 4 };
-const rowHTML = e => `<tr><td><a href="${e.url}">${esc(e.name)}</a></td><td><span class="pill s-${e.status.cls}">${esc(e.status.label)}</span></td><td class="small">${esc(e.headline)}</td><td>${e.dissolved ? '<span class="muted small">Dissolved</span>' : e.gradable === false ? '<span class="muted small">Status only</span>' : e.graded ? e.grade : '<span class="muted small">Not graded yet</span>'}</td></tr>`;
+const rowHTML = e => `<tr><td><a href="${e.url}">${esc(e.name)}</a></td><td><span class="pill s-${e.status.cls}">${esc(e.status.label)}</span></td><td class="small">${esc(e.headline)}</td><td>${e.dissolved ? `<span class="muted small">${e.inactive ? "Inactive" : "Dissolved"}</span>` : e.gradable === false ? '<span class="muted small">Status only</span>' : e.graded ? e.grade : '<span class="muted small">Not graded yet</span>'}</td></tr>`;
 const tableOf = list => `<table><tr><th>Name</th><th>Latest due</th><th>Summary</th><th>Grade</th></tr>${list.sort((a, b) => ORDER[a.worst] - ORDER[b.worst] || a.name.localeCompare(b.name)).map(rowHTML).join("")}</table>`;
 const searchBox = `<div class="search sans" data-search="/data/search.json"><label for="q">Find your town</label><input id="q" type="search" placeholder="Start typing a town, county or district" autocomplete="off"><ul class="hidden"></ul></div>`;
 const legendHTML = S => `<div class="legend">${S.legend.map(([c, t]) => `<span style="--c:var(--map-${c})">${esc(t)}</span>`).join("")}</div>`;
@@ -406,7 +406,7 @@ ${[...groups.keys()].sort().map(c => {
   out("/fl/federal/", page({ title: "Florida bodies known from federal audits", path: "/fl/federal/", description: "Florida school districts, housing authorities and similar bodies with federal single audits.", body: `<p class="crumb"><a href="/fl/">Florida</a></p><h1>Bodies known only from federal audits (${fedOnly.filter(e => e.state === "FL").length})</h1><p>School districts, housing authorities, charter schools and similar bodies that filed a federal single audit but have no Florida state filing record we could match. Status only, no grade.</p>${tableOf(fedOnly.filter(e => e.state === "FL"))}` }));
   out("/fl/other/", page({ title: "Other Florida local entities", path: "/fl/other/", description: "Other Florida local entities that file annual financial reports.", body: `<p class="crumb"><a href="/fl/">Florida</a></p><h1>Other local entities (${other.length})</h1><p>Planning organizations, workforce boards and similar bodies that file with the state. We show their filing status but don't grade them.</p>${tableOf(other)}` }));
   const gone = FL.entities.filter(e => e.dissolved);
-  out("/fl/dissolved/", page({ title: "Dissolved Florida entities", path: "/fl/dissolved/", description: "Florida local governments dissolved in the years we show.", body: `<p class="crumb"><a href="/fl/">Florida</a></p><h1>Dissolved (${gone.length})</h1><p>These pages stay up for the record. No new flags appear after the dissolution date.</p>${tableOf(gone)}` }));
+  out("/fl/dissolved/", page({ title: "Dissolved and inactive Florida entities", path: "/fl/dissolved/", description: "Florida local governments dissolved or declared inactive in the years we show.", body: `<p class="crumb"><a href="/fl/">Florida</a></p><h1>Dissolved or inactive (${gone.length})</h1><p>These pages stay up for the record. No new flags appear after the date a government was dissolved or declared inactive. Dates come from the state finance department or from FloridaCommerce's Official List of Special Districts.</p>${tableOf(gone)}` }));
 }
 
 // ---------- other states (federal single audit status; one page per state, data loaded in the browser) ----------

@@ -100,6 +100,24 @@ if (fs.existsSync(p("data", "reference", "fl-district-list.csv"))) for (const r 
 const districtById = new Map([...districtList.values()].filter(Boolean).map(r => [r.commerce_id, r]));
 const districtAlias = new Map(manual("aliases-fl-districts.csv").map(r => [placeKey(r.dfs_name), r.commerce_id]));
 const districtFor = n => districtAlias.has(placeKey(n)) ? districtById.get(districtAlias.get(placeKey(n))) || null : districtList.get(placeKey(n));
+// FloridaCommerce lists of dissolved districts and districts declared inactive (s.189.062), matched by exact name.
+// DFS carries a dissolved date only for some districts; these lists fill the gap.
+const endedList = new Map();
+if (fs.existsSync(p("data", "reference", "fl-district-ended.csv"))) for (const r of csvObjects(readText(p("data", "reference", "fl-district-ended.csv")))) {
+  const k = placeKey(r.district); endedList.set(k, endedList.has(k) ? null : r); // null marks a duplicate name: never attach
+}
+const endedSkipped = [];
+const endedFor = (type, baseName, raw, fys) => {
+  if (type !== "district" && type !== "other") return null;
+  const e = endedList.get(placeKey(baseName));
+  if (!e?.date) return null;
+  // The same name on the active list, or a filing for a year that ended more than a year after the date,
+  // means the name now belongs to a district that still operates (names get reused).
+  if (districtFor(baseName)) { endedSkipped.push(`${baseName}: on the active list`); return null; }
+  const lastFiled = fys.filter(f => raw.rows[f].afr).map(f => fyeDate(+f, raw.rows[f].fye)).sort().pop();
+  if (lastFiled && daysBetween(e.date, lastFiled) > 365) { endedSkipped.push(`${baseName}: ${e.ended} ${e.date}, filed for year ending ${lastFiled}`); return null; }
+  return e;
+};
 
 const agRows = fs.readdirSync(p("data", "reference")).filter(f => /^fl-auditor-general-[\d-]+\.csv$/.test(f)).flatMap(f => csvObjects(readText(p("data", "reference", f))));
 const agKey = s => String(s).toLowerCase().replace(/,\s*(the\s+)?(town|city|village|villages)\s+of\b.*$/, "").replace(/[^a-z0-9]/g, "");
@@ -124,7 +142,10 @@ for (const raw of byId.values()) {
   const type = TYPE[latestRow.type] || "other";
   const baseName = latestRow.name;
   const name = type === "county" ? `${baseName} County` : baseName;
-  const dissolved = fys.map(f => raw.rows[f].dissolved).filter(Boolean).sort()[0] || null;
+  const dfsDissolved = fys.map(f => raw.rows[f].dissolved).filter(Boolean).sort()[0] || null;
+  const ended = dfsDissolved ? null : endedFor(type, baseName, raw, fys);
+  const dissolved = dfsDissolved || ended?.date || null; // inactive districts are treated like dissolved ones: no grade, no new flags
+  const inactive = ended?.ended === "inactive";
 
   const years = fys.map(fy => {
     const r = raw.rows[fy];
@@ -175,7 +196,7 @@ for (const raw of byId.values()) {
   for (const f of flags) f.reply = replies.find(r => r.entity_id === `fl-${raw.id}` && r.flag_key === f.key) || null;
 
   let headline;
-  if (dissolved) headline = `Dissolved on ${fmtDate(dissolved)}`;
+  if (dissolved) headline = `${inactive ? "Declared inactive" : "Dissolved"} on ${fmtDate(dissolved)}`;
   else if (overdue.length) headline = `${overdue.length} annual ${overdue.length > 1 ? "reports" : "report"} not filed (FY${overdue[0].fy}${overdue.length > 1 ? ` to FY${overdue[overdue.length - 1].fy}` : ""})`;
   else if (latest?.status === "late") headline = `Latest report filed ${latest.daysLate} days late (FY${latest.fy})`;
   else if (latest && late.length) headline = `FY${latest.fy} filed on time, after ${late.length} late ${late.length > 1 ? "years" : "year"}`;
@@ -208,7 +229,8 @@ for (const raw of byId.values()) {
   const district = dl ? { commerceId: dl.commerce_id, dependent: dl.status === "Dependent", counties: dCounties, parentName: dl.status === "Dependent" ? dl.local_governing_authority : null, purpose: dl.special_purpose } : null;
   const letterYear = overdue[overdue.length - 1] || latest || years[years.length - 1];
   entities.push({
-    id, dfsId: raw.id, placeFips: place?.fips || null, district, state: "FL", type, typeLabel: TYPE_LABEL[type], name, sourceName: baseName, county, dissolved,
+    id, dfsId: raw.id, placeFips: place?.fips || null, district, state: "FL", type, typeLabel: TYPE_LABEL[type], name, sourceName: baseName, county, dissolved, inactive,
+    endedSource: ended ? `FloridaCommerce Official List of Special Districts: ${inactive ? "declared inactive under s.189.062, Florida Statutes" : "dissolved"}${ended.document ? ` (${ended.document})` : ""}` : null,
     url: `/fl/${typeSlug}/${s}/`,
     status: latest ? { key: latest.status, cls: STATUS_CLASS[latest.status], label: FL_LABELS[latest.status] } : { key: "not_due", cls: "none", label: FL_LABELS.not_due },
     worst: overdue.length ? "overdue" : late.length ? "late" : latest ? latest.status : "not_due",
@@ -261,4 +283,6 @@ for (const d of agDisagree.slice(0, 10)) console.log("  " + d);
 const n = k => entities.filter(e => e.worst === k && !e.dissolved).length;
 const byType = Object.fromEntries(Object.values(TYPE).map(t => [t, entities.filter(e => e.type === t).length]));
 console.log(`snapshot ${snapshot}, fiscal years ${reportYears.join(", ")}: ${entities.length} entities ${JSON.stringify(byType)}, dissolved ${entities.filter(e => e.dissolved).length}`);
+console.log(`ended per FloridaCommerce lists: ${entities.filter(e => e.endedSource && !e.inactive).length} dissolved, ${entities.filter(e => e.inactive).length} inactive; name matches not applied: ${endedSkipped.length}`);
+for (const s of endedSkipped) console.log("  " + s);
 console.log(`worst status (active): not filed ${n("overdue")}, late ${n("late")}, on time ${n("on_time")}, not due ${n("not_due")}; cities placed in a county ${entities.filter(e => e.type === "city" && e.county).length} of ${byType.city}; JLAC flags ${entities.filter(e => e.jlac).length}`);
