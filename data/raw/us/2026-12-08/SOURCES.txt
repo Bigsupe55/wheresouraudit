@@ -1,0 +1,2 @@
+fac-general-local.csv	filtered from https://app.fac.gov/dissemination/public-data/gsa/full/general.csv (entity_type=local, audit_year>=2021; contact name, email and phone columns dropped)	fetched 2026-12-08T00:15:32.872Z
+Rows in source: 418694. Rows kept: 98243.
