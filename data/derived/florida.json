@@ -102849,22 +102849,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 30,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301173",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.dadecityfl.com/community_redevelopment_agency/index.php",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City page for the Community Redevelopment Agency"
+        },
+        "budget": {
+          "entity_id": "fl-301173",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.dadecityfl.com/FY26-27%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2027 adopted budget includes a Community Redevelopment Agency fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301173",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.dadecityfl.com/government/departments/finance.php",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2024 CRA audit posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301173",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://dadecityfl.civicweb.net/Portal/MeetingInformation.aspx?Id=5927",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting agenda Nov 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301173",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://dadecityfl.justfoia.com/publicportal/home/newrequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -105284,22 +105329,67 @@
       "pts": [
         40,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302663",
+          "item": "website",
+          "result": "pass",
+          "url": "https://deanrivercdd.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302663",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://deanrivercdd.net/_assets/documents/fy-2027/2027-DRCDD-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302663",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://deanrivercdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit posted; FY2025 audit due"
+        },
+        "minutes": {
+          "entity_id": "fl-302663",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://deanrivercdd.net/_assets/documents/fy-2026/2026-06-22-DRCDD-minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting minutes Jun 22, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302663",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://deanrivercdd.net/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District email address and contact page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -107338,22 +107428,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 73,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302126",
+          "item": "website",
+          "result": "pass",
+          "url": "https://delwebbbexleycdd.vglobaltech.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site; listed delwebbbexleycdd.org returns empty page"
+        },
+        "budget": {
+          "entity_id": "fl-302126",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://delwebbbexleycdd.vglobaltech.com/wp-content/uploads/2026/09/fy-2026-2027-del-webb-bexley-cdd-adopted-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302126",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://delwebbbexleycdd.vglobaltech.com/wp-content/uploads/2026/09/del-webb-bexley-fy-24-25-final-audit-report-executed.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302126",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://delwebbbexleycdd.vglobaltech.com/wp-content/uploads/2026/11/2026-11-18-del-webb-bexley-final-agenda-1.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Nov 18, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302126",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://delwebbbexleycdd.vglobaltech.com/contact-us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact page with district manager email address"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -107612,22 +107747,67 @@
       "pts": [
         40,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302589",
+          "item": "website",
+          "result": "pass",
+          "url": "https://delwebbriverreservecdd.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302589",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://delwebbriverreservecdd.net/_assets/documents/fy-2027/2027-DWRRCDD-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302589",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://delwebbriverreservecdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit posted; FY2025 audit due"
+        },
+        "minutes": {
+          "entity_id": "fl-302589",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://delwebbriverreservecdd.net/_assets/documents/fy-2026/2026-05-07-DWRRCDD-minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting minutes May 7, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302589",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://delwebbriverreservecdd.net/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District email address and contact page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -107715,22 +107895,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302590",
+          "item": "website",
+          "result": "pass",
+          "url": "https://delwebbsunchasecdd.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-302590",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://delwebbsunchasecdd.net/_assets/documents/fy-2027/2027-DWSCDD-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302590",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://delwebbsunchasecdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit posted; FY2024 and FY2025 audits due"
+        },
+        "minutes": {
+          "entity_id": "fl-302590",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://delwebbsunchasecdd.net/_assets/documents/fy-2026/2026-06-01-DWSCDD-minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting minutes Jun 1, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302590",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://delwebbsunchasecdd.net/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District email address and contact page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -110650,22 +110875,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301141",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cocoafl.gov/1724/Community-Redevelopment-Agencies",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City page for the Community Redevelopment Agencies"
+        },
+        "budget": {
+          "entity_id": "fl-301141",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://cocoafl.gov/DocumentCenter/View/17292/FY27-Adopted-Budget",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted city budget includes Diamond Square CRA fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301141",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://cocoafl.gov/DocumentCenter/View/17258/City-of-Cocoa-ACFR-year-ending-September-30-2025",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 city ACFRs include the Diamond Square CRA; FY2025 CRA audit letter also posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301141",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://cocoafl.portal.civicclerk.com/event/1354/files",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Diamond Square CRA meeting agenda Nov 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301141",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://city-of-cocoa-fl.nextrequest.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -112213,22 +112483,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 82,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300346",
+          "item": "website",
+          "result": "pass",
+          "url": "https://myokaloosa.com/dorcas-fire-district",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Dorcas Fire District page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300346",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://myokaloosa.com/sites/default/files/Users/piouser/FY27%20Budget%20Book%20FINALsized.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 approved county budget includes Dorcas Fire fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-300346",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://myokaloosa.com/sites/default/files/Users/piouser/FY25%20Audit.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 and FY2024 county audits include the district; FY2023 audit of the district not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300346",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://okaloosacountyfl.iqm2.com/Citizens/Detail_Meeting.aspx?ID=2011",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County Commission agenda Dec 8, 2026; district page says the County Commission serves as the district fire board"
+        },
+        "records_contact": {
+          "entity_id": "fl-300346",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://myokaloosa.com/risk-management-records-request",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -113393,22 +113708,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 87,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301537",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.clermontfl.gov/242/Community-Redevelopment-Agency-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City page for the Downtown Clermont CRA; listed .stml link is dead"
+        },
+        "budget": {
+          "entity_id": "fl-301537",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.clermontfl.gov/DocumentCenter/View/4799/City-of-Clermont-Adopted-Budget-for-FIscal-Year-2027-PDF",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted city budget includes CRA fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301537",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.clermontfl.gov/DocumentCenter/View/3801",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 CRA financial reports posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301537",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://clermontfl.portal.civicclerk.com/event/1873/files",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting agenda Dec 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301537",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.clermontfl.gov/187/Finance",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request portal link on city finance page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -113544,22 +113904,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301877",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofcocoabeach.com/325/Community-Redevelopment-Agency",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City page for the Downtown CRA"
+        },
+        "budget": {
+          "entity_id": "fl-301877",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityofcocoabeach.com/DocumentCenter/View/10319/Adopted-Annual-Budget-FY2027",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted city budget includes CRA fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301877",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.cityofcocoabeach.com/DocumentCenter/View/9786",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 city ACFRs include the CRA fund"
+        },
+        "minutes": {
+          "entity_id": "fl-301877",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://cocoabeachfl.portal.civicclerk.com/event/592/files",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City Commission agenda Dec 3, 2026; CRA page says the City Commission is the CRA board"
+        },
+        "records_contact": {
+          "entity_id": "fl-301877",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofcocoabeach.com/533/Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -114754,22 +115159,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 53,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301955",
+          "item": "website",
+          "result": "pass",
+          "url": "https://dia.jacksonville.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District site"
+        },
+        "budget": {
+          "entity_id": "fl-301955",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://dia.jacksonville.gov/about/what-is-the-dia/northbank-cra",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest budget posted is FY2025; no FY2027 budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-301955",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://dia.jacksonville.gov/about/what-is-the-dia/northbank-cra",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2023 and FY2024 audits posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301955",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://dia.jacksonville.gov/getContentAsset/1e6e9f08-c55a-43e1-95cc-118ba5685bc5/135b97c9-84fa-4e82-b956-0fbccec4aa1f/20261118_DIA-Board-Meeting-Amended-Agenda_ADA.pdf?language=en",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Nov 18, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301955",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://dia.jacksonville.gov/resources/public-records-request",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
