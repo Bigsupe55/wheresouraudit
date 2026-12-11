@@ -12533,3 +12533,122 @@ fl-300951,budget,pass,https://auburndalefl.com/wp-content/uploads/2026/10/1-FINA
 fl-300951,audit_online,partial,https://auburndalefl.com/cra/,,2026-12-06,NH,"FY2025 CRA audit and FY2025, FY2024 city audits posted; FY2023 audit not found"
 fl-300951,minutes,pass,https://auburndalefl.com/wp-content/uploads/2026/11/CRA-Agenda-11-16-2026.pdf,,2026-12-06,NH,"CRA agenda Nov 16, 2026"
 fl-300951,records_contact,pass,https://auburndalefl.com/wp-content/uploads/2023/07/Requesting-Inspection-or-Copying-of-Public-Records-7-31-23.pdf,,2026-12-06,NH,Public records request form; CRA email listed
+fl-301441,website,pass,https://www.ctsfl.us/169/Community-Redevelopment-Agency,,2026-12-06,NH,City CRA page; listed cra.htm URL returns 404
+fl-301441,budget,fail,https://www.ctsfl.us/169/Community-Redevelopment-Agency,,2026-12-06,NH,Latest posted is FY2026 CRA budget; no FY2027
+fl-301441,audit_online,pass,https://www.ctsfl.us/DocumentCenter/View/1872,,2026-12-06,NH,"CRA audits FY2023, FY2024, FY2025 posted"
+fl-301441,minutes,pass,"https://tarponspringsfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3777,plainText=false)",,2026-12-06,NH,"CRA agenda Nov 10, 2026"
+fl-301441,records_contact,pass,https://www.ctsfl.us/DocumentCenter/View/633/Request-Public-Records-PDF,,2026-12-06,NH,Public records request form and CRA staff email on CRA page
+fl-300186,website,pass,https://moorehaven.org/sewer-ccpwa/,,2026-12-06,NH,Authority page on City of Moore Haven site; listed mhccpwa.com is dead
+fl-300186,budget,fail,https://moorehaven.org/wp-content/uploads/2026/09/CCPWA-BUDGET-26-27.pdf,,2026-12-06,NH,FY2027 budget posted but labeled projected; no adoption shown
+fl-300186,audit_online,fail,https://moorehaven.org/annual-audits/,,2026-12-06,NH,Only city audits linked to Auditor General; no Authority audit posted
+fl-300186,minutes,pass,https://moorehaven.org/wp-content/uploads/2026/11/CCPWA-REGULAR-MEETING-MINUTES-09222026.pdf,,2026-12-06,NH,"Board meeting minutes Sep 22, 2026"
+fl-300186,records_contact,pass,https://moorehaven.org/public-records-request/,,2026-12-06,NH,Public records request page and contact email
+fl-301157,website,pass,https://www.santarosa.fl.gov/726/Civil-Service-Board,,2026-12-06,NH,Civil Service Board page on county site
+fl-301157,budget,fail,https://www.santarosa.fl.gov/726/Civil-Service-Board,,2026-12-06,NH,Only FY2022-23 board budget posted
+fl-301157,audit_online,fail,https://www.santarosa.fl.gov/739/Audits,,2026-12-06,NH,County ACFRs posted do not include the board
+fl-301157,minutes,fail,https://www.santarosa.fl.gov/726/Civil-Service-Board,,2026-12-06,NH,"June 12, 2026 agenda link on page returns 404; no other agendas or minutes"
+fl-301157,records_contact,pass,https://www.santarosa.fl.gov/726/Civil-Service-Board,,2026-12-06,NH,Email link to HR for the board
+fl-302513,website,pass,https://clearspringsstewardshipdistrict.com/,,2026-12-06,NH,District site; listed clearspringssd.net is dead
+fl-302513,budget,pass,https://clearspringsstewardshipdistrict.com/_assets/documents/fy-2027/2027-CSSD-budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-302513,audit_online,fail,https://clearspringsstewardshipdistrict.com/documents,,2026-12-06,NH,No audits on documents page
+fl-302513,minutes,pass,https://clearspringsstewardshipdistrict.com/_assets/documents/fy-2026/2026-06-26-CSSD-minutes.pdf,,2026-12-06,NH,"Special meeting minutes Jun 26, 2026; Sep 25, 2026 agenda also posted"
+fl-302513,records_contact,pass,https://clearspringsstewardshipdistrict.com/contact,,2026-12-06,NH,Contact page and district email address
+fl-300764,website,pass,https://cocoafl.gov/1725/Cocoa-Community-Redevelopment-Agency-CRA,,2026-12-06,NH,Cocoa CRA page on city site
+fl-300764,budget,pass,https://cocoafl.gov/DocumentCenter/View/17292,,2026-12-06,NH,City FY2027 adopted budget includes Cocoa CRA fund
+fl-300764,audit_online,pass,https://cocoafl.gov/DocumentCenter/View/17258,,2026-12-06,NH,City ACFRs FY2023 to FY2025 posted and include the CRA; FY2025 CRA annual report has auditor report
+fl-300764,minutes,pass,"https://cocoafl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2598,plainText=false)",,2026-12-06,NH,"Cocoa CRA meeting agenda Nov 2, 2026"
+fl-300764,records_contact,pass,https://cocoafl.gov/1499/Public-Records-Search,,2026-12-06,NH,City public records request portal and CRA staff email
+fl-301801,website,pass,https://www.cityofcolemanfl.com/cra.html,,2026-12-06,NH,CRA page on city site
+fl-301801,budget,pass,https://www.cityofcolemanfl.com/files/Adopted-Budget-FY2026-2027.xlsx,,2026-12-06,NH,City FY2027 adopted budget with CRA fund (xlsx)
+fl-301801,audit_online,pass,https://www.cityofcolemanfl.com/files/City-of-Coleman-Audited-FS-FY25---FINAL.pdf,,2026-12-06,NH,"City audits FY2023, FY2024, FY2025 posted and include CRA fund"
+fl-301801,minutes,fail,https://www.cityofcolemanfl.com/cra.html,,2026-12-06,NH,No agendas or minutes found on CRA or city pages
+fl-301801,records_contact,pass,https://www.cityofcolemanfl.com/contact-us.html,,2026-12-06,NH,Contact page lists email address
+fl-301994,website,pass,https://mylakealfred.com/227/Community-Redevelopment-Agency-CRA-Board,,2026-12-06,NH,CRA Board page on city site
+fl-301994,budget,fail,https://mylakealfred.com/DocumentCenter/View/2747/Budget-FY-2026-2027-PDF,,2026-12-06,NH,FY2027 budget posted but is the proposed version (manager letter says proposed); no adoption shown
+fl-301994,audit_online,pass,https://mylakealfred.com/183/Budget-Financial-Reports,,2026-12-06,NH,"City ACFRs FY2023, FY2024, FY2025 posted and include CRA fund"
+fl-301994,minutes,pass,https://mylakealfred.com/AgendaCenter/ViewFile/Agenda/_11022026-348?html=true,,2026-12-06,NH,"CRA Board regular meeting agenda Nov 2, 2026"
+fl-301994,records_contact,pass,https://mylakealfred.com/157/City-Clerk,,2026-12-06,NH,Public records request page via City Clerk
+fl-301927,website,pass,https://www.cityofliveoak.org/community-redevelopment-agency/,,2026-12-06,NH,CRA page on city site
+fl-301927,budget,pass,https://www.cityofliveoak.org/wp-content/uploads/Budget-2027-Adopted-Budget-Summary.pdf,,2026-12-06,NH,FY2027 adopted budget summary includes CRA
+fl-301927,audit_online,pass,https://www.cityofliveoak.org/wp-content/uploads/12138AR25-Final-City-of-Live-Oak-CRA-1.pdf,,2026-12-06,NH,"CRA audits posted for FY2023, FY2024, FY2025"
+fl-301927,minutes,pass,https://www.cityofliveoak.org/wp-content/uploads/11-10-2026-CRA-Board-Agenda.pdf,,2026-12-06,NH,"CRA Board agenda Nov 10, 2026"
+fl-301927,records_contact,pass,https://cityofliveoak.org/public-records-custodian/,,2026-12-06,NH,Public records custodian page
+fl-300846,website,pass,https://cityofpensacola.com/531/EDD---Community-Redevelopment-Agency,,2026-12-06,NH,CRA page on city site
+fl-300846,budget,fail,https://cityofpensacola.com/526/Budget-Documents,,2026-12-06,NH,Only FY2026 CRA budget resolutions posted; no FY2027
+fl-300846,audit_online,pass,https://cityofpensacola.com/Archive.aspx?ADID=1528,,2026-12-06,NH,"City ACFRs FY2023, FY2024, FY2025 posted; CRA page says CRA is included"
+fl-300846,minutes,pass,https://pensacolafl.portal.civicclerk.com/?category_id=31,,2026-12-06,NH,"CRA meeting agenda Dec 7, 2026 and minutes Oct 5, 2026 in CivicClerk"
+fl-300846,records_contact,pass,https://cityofpensacola.com/339/Public-Records-Request,,2026-12-06,NH,Public records request page
+fl-300992,website,pass,https://www.deland.org/443/Downtown-Community-Redevelopment-Agency,,2026-12-06,NH,Downtown CRA page on city site
+fl-300992,budget,pass,https://www.deland.org/DocumentCenter/View/3486/FY-26-27-Downtown-CRA-Adopted-Budget-PDF,,2026-12-06,NH,"FY2027 Downtown CRA adopted budget, resolution adopted Sept 21, 2026"
+fl-300992,audit_online,pass,https://www.deland.org/Archive.aspx?ADID=156,,2026-12-06,NH,"FY2023, FY2024, FY2025 audited Downtown CRA financial statements posted (ADID 142, 147, 156)"
+fl-300992,minutes,pass,https://delandfl.portal.civicclerk.com/event/903/files,,2026-12-06,NH,"Downtown CRA meeting agenda Nov 2, 2026"
+fl-300992,records_contact,pass,https://www.deland.org/200/Public-Records-Request,,2026-12-06,NH,Public records request page
+fl-300880,website,pass,https://www.capecoral.gov/departments/city_clerk/health_facilities_authority.php,,2026-12-06,NH,Authority page on city site
+fl-300880,budget,fail,https://www.capecoral.gov/departments/city_clerk/health_facilities_authority.php,,2026-12-06,NH,"Page lists budget as ""No Budget"""
+fl-300880,minutes,fail,https://www.capecoral.gov/departments/city_clerk/health_facilities_authority.php,,2026-12-06,NH,Authority meets once a year; no agendas or minutes posted for it
+fl-300880,records_contact,pass,https://www.capecoral.gov/departments/city_clerk/records_management.php,,2026-12-06,NH,City records management and public records request page
+fl-301215,website,pass,https://www.cityofcedarkey.org/275/Cedar-Key-Community-Redevelopment-Agency,,2026-12-06,NH,CRA page on city site
+fl-301215,budget,pass,https://www.cityofcedarkey.org/217/Finance,,2026-12-06,NH,City Resolution 511 FY2027 budget adoption posted (scanned); proposed FY2027 budget shows CRA fund 101
+fl-301215,audit_online,fail,https://www.cityofcedarkey.org/217/Finance,,2026-12-06,NH,No CRA or city audits found on public pages; CRA financial page requires login
+fl-301215,minutes,pass,https://www.cityofcedarkey.org/AgendaCenter/ViewFile/Agenda/_12012026-137,,2026-12-06,NH,"CRA meeting agenda Dec 1, 2026"
+fl-301215,records_contact,pass,https://www.cityofcedarkey.org/202/Public-Records-Requests,,2026-12-06,NH,Public records request page
+fl-301861,website,pass,https://www.clewiston-fl.gov/202/Community-Redevelopment-Agency-Advisory-,,2026-12-06,NH,CRA page on city site (listed URL is 404)
+fl-301861,budget,pass,https://www.clewiston-fl.gov/DocumentCenter/View/2250/FY-2026-2027-Final-Budget,,2026-12-06,NH,City FY2027 final budget includes Redevelopment Agency funds; budget resolutions 2026-45 to 47 posted
+fl-301861,audit_online,pass,https://www.clewiston-fl.gov/DocumentCenter/View/2162/2025--Clewiston-Community-Redevelopment-Agency-Annual-Financial-Report,,2026-12-06,NH,"CRA audited reports FY2023, FY2024, FY2025 posted (FY2025 is scanned image with auditor report)"
+fl-301861,minutes,pass,https://clewistonfl.portal.civicclerk.com/event/3255/files,,2026-12-06,NH,"CRA Board special meeting agenda July 7, 2026"
+fl-301861,records_contact,pass,https://www.clewiston-fl.gov/191/Public-Record-Requests,,2026-12-06,NH,Public records request page
+fl-301532,website,pass,https://crescentcity-fl.com/cra/,,2026-12-06,NH,CRA page on city site (listed URL is 404)
+fl-301532,budget,fail,https://crescentcity-fl.com/finance/,,2026-12-06,NH,Only FY2025-26 budgets posted; no FY2027 budget
+fl-301532,audit_online,fail,https://crescentcity-fl.com/finance/,,2026-12-06,NH,FY2023 and FY2024 CRA audits posted; FY2025 not posted
+fl-301532,minutes,pass,https://crescentcity-fl.com/wp-content/uploads/2026/11/REVISED-Agenda-November-9-2026-City-Commission.pdf,,2026-12-06,NH,"Regular City Commission/CRA meeting agenda Nov 9, 2026"
+fl-301532,records_contact,pass,https://crescentcity-fl.com/cra/,,2026-12-06,NH,CRA page lists email addresses for board members and City Manager
+fl-301533,website,pass,https://www.eaglelakefl.gov/bc-cra,,2026-12-06,NH,CRA page on city site
+fl-301533,budget,fail,https://www.eaglelakefl.gov/finance/page/approved-budgets,,2026-12-06,NH,City FY2027 approved budget posted but shows no CRA fund; no CRA budget found
+fl-301533,audit_online,fail,https://www.eaglelakefl.gov/finance/page/audits,,2026-12-06,NH,City financial statements FY2023 and FY2024 (include CRA) posted; FY2025 not posted
+fl-301533,minutes,pass,https://www.eaglelakefl.gov/bc-cra/meeting/regular-cra-meeting-9,,2026-12-06,NH,"CRA meeting agenda and minutes May 4, 2026"
+fl-301533,records_contact,pass,https://www.eaglelakefl.gov/clerk/page/public-records-request,,2026-12-06,NH,Public records request page
+fl-302015,website,pass,https://www.cityofedgewater.org/344/Edgewater-Community-Redevelopment-Agency,,2026-12-06,NH,CRA page on city site
+fl-302015,budget,pass,https://www.cityofedgewater.org/DocumentCenter/View/1425/FY-2027-Adopted-Budget,,2026-12-06,NH,City FY2027 adopted budget includes Edgewater CRA fund 125
+fl-302015,audit_online,pass,https://www.cityofedgewater.org/DocumentCenter/View/1278/FY-2025-Community-Redevelopment-Agency-Financial-Statements,,2026-12-06,NH,"Audited CRA financial statements FY2023, FY2024, FY2025 posted"
+fl-302015,minutes,pass,https://cityofedgewater.granicus.com/ViewPublisher.php?view_id=2,,2026-12-06,NH,"CRA meeting agenda Oct 5, 2026; City Council sits as CRA governing body"
+fl-302015,records_contact,pass,https://www.cityofedgewater.org/260/Public-Records-Requests,,2026-12-06,NH,Public records requests page
+fl-301916,website,pass,https://www.cityoffortmeade.org/departments/community_redevelopment_agency.php,,2026-12-06,NH,CRA page on city site (listed domain is a hijacked spam site)
+fl-301916,budget,fail,https://www.cityoffortmeade.org/departments/finance.php,,2026-12-06,NH,Only FY2027 proposed budget 1st hearing posted; no adopted FY2027 budget
+fl-301916,audit_online,fail,https://www.cityoffortmeade.org/departments/finance.php,,2026-12-06,NH,FY2023 and FY2024 audits posted; FY2025 not posted
+fl-301916,minutes,fail,https://www.cityoffortmeade.org/departments/minutes___agendas.php,,2026-12-06,NH,No CRA or commission agendas or minutes found; previous agendas link is dead
+fl-301916,records_contact,pass,https://www.cityoffortmeade.org/departments/community_redevelopment_agency.php,,2026-12-06,NH,CRA page lists CRA manager email
+fl-300994,website,pass,https://www.hollyhillfl.org/1281/Agendas-and-Minutes,,2026-12-06,NH,City site with CRA documents and CRA meetings
+fl-300994,budget,pass,https://www.hollyhillfl.org/1431/FY2027-Adopted-Budget,,2026-12-06,NH,City FY2027 adopted budget includes Community Redevelopment Fund 130
+fl-300994,audit_online,pass,https://www.hollyhillfl.org/DocumentCenter/View/378/CRA-Audited-Financial-Statements-2025,,2026-12-06,NH,"CRA audited financial statements FY2023, FY2024, FY2025 posted (FY2025 is scanned image)"
+fl-300994,minutes,pass,https://www.hollyhillfl.org/DocumentCenter/View/551/Agenda-Packet---January-27----2026--Regular-City-Commission-and-CRA-Meetingpdf,,2026-12-06,NH,"Regular City Commission and CRA meeting agenda packet Jan 27, 2026"
+fl-300994,records_contact,pass,https://www.hollyhillfl.org/1281/Agendas-and-Minutes,,2026-12-06,NH,Records Request portal link on city site
+fl-301347,website,pass,https://www.cityofrockledge.org/178/Redevelopment,,2026-12-06,NH,Redevelopment Agency page on city site
+fl-301347,budget,fail,https://www.cityofrockledge.org/361/Agency-Budgets,,2026-12-06,NH,Agency budgets posted only through FY2024; no FY2027 agency budget
+fl-301347,audit_online,fail,https://www.cityofrockledge.org/361/Agency-Budgets,,2026-12-06,NH,Only FY2023 audited statements posted; FY2024 and FY2025 not posted
+fl-301347,minutes,pass,https://www.cityofrockledge.org/AgendaCenter/ViewFile/Agenda/_09302026-1195,,2026-12-06,NH,"CRA Board agenda Sept 30, 2026"
+fl-301347,records_contact,pass,https://www.cityofrockledge.org/377/Public-Records-Requests,,2026-12-06,NH,Public records requests page
+fl-301777,website,pass,https://www.cityofsebastian.org/246/Sebastian-Community-Redevelopment-Agency,,2026-12-06,NH,CRA page on city site
+fl-301777,budget,pass,https://www.cityofsebastian.org/DocumentCenter/View/4078/Fiscal-Year-2026---2027-Approved-Budget-Book,,2026-12-06,NH,FY2027 approved city budget book includes CRA fund
+fl-301777,audit_online,pass,https://www.cityofsebastian.org/Archive.aspx?AMID=38,,2026-12-06,NH,"CRA basic financial statements FY2023, FY2024, FY2025 posted"
+fl-301777,minutes,pass,https://www.cityofsebastian.org/AgendaCenter/ViewFile/Agenda/_09232026-637,,2026-12-06,NH,"City Council with CRA agenda Sept 23, 2026"
+fl-301777,records_contact,pass,https://www.cityofsebastian.org/229/Public-Records-Search,,2026-12-06,NH,Public records search page
+fl-301462,website,pass,https://www.stcloudfl.gov/1778/Community-Redevelopment-Agency,,2026-12-06,NH,CRA page on city site
+fl-301462,budget,pass,https://www.stcloudfl.gov/DocumentCenter/View/38038/Resolution-2026-062R-FY-26-27-CRA-Budget,,2026-12-06,NH,FY2027 CRA budget resolution
+fl-301462,audit_online,pass,https://www.stcloudfl.gov/DocumentCenter/View/38075/CRA-2025-Annual-Audit,,2026-12-06,NH,FY2025 CRA audit posted; FY2023 and FY2024 in city ACFRs that include the CRA fund
+fl-301462,minutes,pass,https://www.stcloudfl.gov/1778/Community-Redevelopment-Agency,,2026-12-06,NH,"CRA minutes Sept 10, 2026"
+fl-301462,records_contact,pass,https://www.stcloudfl.gov/2254/Public-Records-Requests,,2026-12-06,NH,Public records request page
+fl-300895,website,pass,https://www.stuartfl.gov/411/Community-Redevelopment-Agency,,2026-12-06,NH,CRA page on city site
+fl-300895,budget,pass,https://www.stuartfl.gov/DocumentCenter/View/7090/CRA-Adopted-Budget-for-Fiscal-Year-2027-,,2026-12-06,NH,CRA adopted budget FY2027
+fl-300895,audit_online,pass,https://www.stuartfl.gov/486/CRA-Annual-Budgets-Reports,,2026-12-06,NH,"CRA audited financial reports FY2023, FY2024, FY2025 posted"
+fl-300895,minutes,pass,https://stuartfl.portal.civicclerk.com/,,2026-12-06,NH,"Community Redevelopment Board agenda Dec 1, 2026 and CRA agenda Nov 23, 2026"
+fl-300895,records_contact,pass,https://stuartfl.justfoia.com/publicportal/home/newrequest,,2026-12-06,NH,Public records request portal
+fl-301160,website,pass,https://www.talgov.com/cra/craHome,,2026-12-06,NH,CRA page on city site
+fl-301160,budget,fail,https://www.talgov.com/cra/cra_budgets,,2026-12-06,NH,Latest CRA budget posted is FY2026; no FY2027
+fl-301160,audit_online,pass,https://www.talgov.com/transparency/annualrprts,,2026-12-06,NH,"City ACFRs FY2023, FY2024, FY2025 include the CRA; FY2024 CRA audited statements also posted"
+fl-301160,minutes,pass,https://tallahasseefl.portal.civicclerk.com/event/2047/media,,2026-12-06,NH,"CRA Board agenda Nov 19, 2026"
+fl-301160,records_contact,pass,https://www.talgov.com/main/email.aspx?emailto=cra,,2026-12-06,NH,CRA contact form
+fl-300867,website,pass,https://www.tampa.gov/cras,,2026-12-06,NH,CRA page on city site
+fl-300867,budget,fail,https://www.tampa.gov/CRAs/budget-archives,,2026-12-06,NH,"Latest CRA budget posted is FY2026; city FY2027 budget only recommended, no CRA adopted"
+fl-300867,audit_online,partial,https://www.tampa.gov/document/fy2025-community-redevelopment-agency-financial-report-189411,,2026-12-06,NH,FY2025 CRA audited statements and FY2024 city ACFR posted; FY2023 not found
+fl-300867,minutes,pass,https://tampagov.hylandcloud.com/251agendaonline/,,2026-12-06,NH,"CRA Regular meeting Nov 12, 2026 agenda and minutes"
+fl-300867,records_contact,pass,https://www.tampa.gov/info/public-records,,2026-12-06,NH,Public records page
