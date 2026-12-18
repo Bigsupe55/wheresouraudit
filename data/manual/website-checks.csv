@@ -14547,3 +14547,22 @@ fl-301929,budget,pass,https://www.cityofperry.net/media/1196,,2026-12-06,NH,City
 fl-301929,audit_online,partial,https://www.cityofperry.net/finance-department/page/public-financial-records-city-perry-florida,,2026-12-06,NH,FY2025 city annual financial report (includes CRA fund) posted; FY2023 and FY2024 not posted
 fl-301929,minutes,fail,https://www.cityofperry.net/meetings,,2026-12-06,NH,No CRA meetings listed; only city meetings
 fl-301929,records_contact,pass,https://www.cityofperry.net/finance-department/page/public-financial-records-city-perry-florida,,2026-12-06,NH,City public financial records page
+fl-301693,website,fail,https://www.keystoneheights.us/,,2026-12-06,NH,No page for the CRA on the city site (only CRA budget files and meeting listings)
+fl-301693,budget,pass,https://www.keystoneheights.us/documents/CRA-budget-26-27.pdf,,2026-12-06,NH,Community Redevelopment Trust Fund budget 26-27 posted
+fl-301693,audit_online,fail,https://www.keystoneheights.us/documents,,2026-12-06,NH,No audits posted on the city site
+fl-301693,minutes,pass,https://agenda.keystoneheights.us/publishing/ap-agendas.html,,2026-12-06,NH,"CRA meetings Sep 14 and Nov 2, 2026 on agenda portal"
+fl-301693,records_contact,pass,https://www.keystoneheights.us/contact,,2026-12-06,NH,City contact page
+fl-302146,website,pass,https://www.centuryflorida.gov/cra,,2026-12-06,NH,CRA page on the town site (townofcenturyflorida.com now redirects to centuryflorida.gov)
+fl-302146,budget,fail,https://www.centuryflorida.gov/finance/page/budget,,2026-12-06,NH,Latest town budget posted is FY25-26; latest CRA budget is FY2022-23 proposed
+fl-302146,audit_online,fail,https://www.centuryflorida.gov/finance/page/financialsaudits,,2026-12-06,NH,Latest town audit posted is FY2024; FY2025 missing
+fl-302146,minutes,pass,https://www.centuryflorida.gov/meetings/recent,,2026-12-06,NH,"CRA meetings Dec 1 and Sep 15, 2026 listed"
+fl-302146,records_contact,pass,https://www.centuryflorida.gov/administration/page/public-records,,2026-12-06,NH,Town public records page
+fl-300808,website,pass,https://www.crystalriverfl.org/1226/CRA,,2026-12-06,NH,CRA page on the city site (crystalrivercra.org now 404)
+fl-300808,budget,fail,https://www.crystalriverfl.org/1332/Annual-Budgets,,2026-12-06,NH,FY2027 city budget posted only as Recommended; latest adopted CRA budget is FY2025
+fl-300808,audit_online,pass,https://www.crystalriverfl.org/1333/Annual-Audit-Reports,,2026-12-06,NH,"CRA audit reports 2023, 2024 and 2025 posted"
+fl-300808,minutes,pass,https://crystalriverfl.granicus.com/ViewPublisher.php?view_id=1,,2026-12-06,NH,"CRA meeting Nov 9, 2026 on Granicus"
+fl-300808,records_contact,pass,https://www.crystalriverfl.org/1240/Audit,,2026-12-06,NH,CRA page lists a staff email contact
+fl-301268,website,pass,https://pinemeadowssdd.yolasite.com/,,2026-12-06,NH,District website
+fl-301268,budget,pass,https://pinemeadowssdd.yolasite.com/resources/FY27%20Budget.pdf,,2026-12-06,NH,FY27 budget posted
+fl-301268,minutes,fail,https://pinemeadowssdd.yolasite.com/,,2026-12-06,NH,No minutes or agendas posted; only an FY26 regular meeting notice affidavit
+fl-301268,records_contact,pass,https://pinemeadowssdd.yolasite.com/contact-us.php,,2026-12-06,NH,District contact page

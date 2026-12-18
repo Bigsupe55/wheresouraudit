@@ -59854,22 +59854,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 20,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302146",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.centuryflorida.gov/cra",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the town site (townofcenturyflorida.com now redirects to centuryflorida.gov)"
+        },
+        "budget": {
+          "entity_id": "fl-302146",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.centuryflorida.gov/finance/page/budget",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest town budget posted is FY25-26; latest CRA budget is FY2022-23 proposed"
+        },
+        "audit_online": {
+          "entity_id": "fl-302146",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.centuryflorida.gov/finance/page/financialsaudits",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest town audit posted is FY2024; FY2025 missing"
+        },
+        "minutes": {
+          "entity_id": "fl-302146",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.centuryflorida.gov/meetings/recent",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meetings Dec 1 and Sep 15, 2026 listed"
+        },
+        "records_contact": {
+          "entity_id": "fl-302146",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.centuryflorida.gov/administration/page/public-records",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Town public records page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -102861,22 +102906,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 83,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300808",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.crystalriverfl.org/1226/CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the city site (crystalrivercra.org now 404)"
+        },
+        "budget": {
+          "entity_id": "fl-300808",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.crystalriverfl.org/1332/Annual-Budgets",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 city budget posted only as Recommended; latest adopted CRA budget is FY2025"
+        },
+        "audit_online": {
+          "entity_id": "fl-300808",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.crystalriverfl.org/1333/Annual-Audit-Reports",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA audit reports 2023, 2024 and 2025 posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300808",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://crystalriverfl.granicus.com/ViewPublisher.php?view_id=1",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting Nov 9, 2026 on Granicus"
+        },
+        "records_contact": {
+          "entity_id": "fl-300808",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.crystalriverfl.org/1240/Audit",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page lists a staff email contact"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -215702,22 +215792,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 47,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301693",
+          "item": "website",
+          "result": "fail",
+          "url": "https://www.keystoneheights.us/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No page for the CRA on the city site (only CRA budget files and meeting listings)"
+        },
+        "budget": {
+          "entity_id": "fl-301693",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.keystoneheights.us/documents/CRA-budget-26-27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Community Redevelopment Trust Fund budget 26-27 posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-301693",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.keystoneheights.us/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted on the city site"
+        },
+        "minutes": {
+          "entity_id": "fl-301693",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://agenda.keystoneheights.us/publishing/ap-agendas.html",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meetings Sep 14 and Nov 2, 2026 on agenda portal"
+        },
+        "records_contact": {
+          "entity_id": "fl-301693",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.keystoneheights.us/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City contact page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -326766,22 +326901,58 @@
       "pts": [
         40,
         20,
+        10,
+        10,
         null,
-        null,
-        null,
-        null,
-        null
+        0,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
+        "website": {
+          "entity_id": "fl-301268",
+          "item": "website",
+          "result": "pass",
+          "url": "https://pinemeadowssdd.yolasite.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-301268",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://pinemeadowssdd.yolasite.com/resources/FY27%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY27 budget posted"
+        },
         "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "minutes": {
+          "entity_id": "fl-301268",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://pinemeadowssdd.yolasite.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No minutes or agendas posted; only an FY26 regular meeting notice affidavit"
+        },
+        "records_contact": {
+          "entity_id": "fl-301268",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://pinemeadowssdd.yolasite.com/contact-us.php",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District contact page"
+        }
       },
       "letter": {
         "fy": "2025",
