@@ -74303,22 +74303,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301771",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/cra",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-301771",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/media/187986",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2026-27 adopted budget includes the CRA fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301771",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/finance/page/annual-comprehensive-financial-report",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023, FY2024 and FY2025 on city site report the CRA"
+        },
+        "minutes": {
+          "entity_id": "fl-301771",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://naplesfl.new.swagit.com/videos/405492/agenda",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA board meeting agenda Oct 29, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301771",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/node/12831",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -125196,22 +125241,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300811",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/administration/page/east-naples-bay-special-taxing-district",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-300811",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/media/187986",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2026-27 adopted budget includes the East Naples Bay taxing district fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-300811",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/finance/page/annual-comprehensive-financial-report",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023, FY2024 and FY2025 on city site report the East Naples Bay district"
+        },
+        "minutes": {
+          "entity_id": "fl-300811",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.naplesgov.com/administration/page/east-naples-bay-special-taxing-district",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only an advisory board; no governing-board agenda for the district after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-300811",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/node/12831",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -264595,22 +264685,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300547",
+          "item": "website",
+          "result": "pass",
+          "url": "https://mdpls.org/about-us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Library System site (linked from county special districts page)"
+        },
+        "budget": {
+          "entity_id": "fl-300547",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/resources/budget/fy-26-27/adopted/adopted-budget-fy-26-27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget includes the Library System taxing district budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300547",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/clerk/finance-annual-comprehensive-reports.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County ACFRs FY2023 to FY2025 listed on county site report the Library District"
+        },
+        "minutes": {
+          "entity_id": "fl-300547",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://mdpls.org/about-us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County Commission governs the district; no district meeting found after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-300547",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/publicrecords/search.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -264863,22 +264998,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300548",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/fire/about-fire-rescue.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Fire Rescue page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300548",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/resources/budget/fy-26-27/adopted/adopted-budget-fy-26-27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget includes the Fire Rescue Service District budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300548",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/clerk/finance-annual-comprehensive-reports.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County ACFRs FY2023 to FY2025 listed on county site report the Fire Rescue Fund"
+        },
+        "minutes": {
+          "entity_id": "fl-300548",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.miamidade.gov/global/fire/about-fire-rescue.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County Commission governs the district; no district meeting found after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-300548",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/publicrecords/search.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -271622,22 +271802,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300812",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/administration/page/moorings-bay-special-taxing-district",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-300812",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/media/187986",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2026-27 adopted budget includes the Moorings Bay taxing district fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-300812",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/finance/page/annual-comprehensive-financial-report",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023, FY2024 and FY2025 on city site report the Moorings Bay district"
+        },
+        "minutes": {
+          "entity_id": "fl-300812",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.naplesgov.com/administration/page/moorings-bay-special-taxing-district",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only an advisory board; no governing-board agenda for the district after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-300812",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.naplesgov.com/node/12831",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City public records request page"
+        }
       },
       "letter": {
         "fy": "2025",

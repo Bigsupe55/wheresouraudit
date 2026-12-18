@@ -14447,3 +14447,28 @@ fl-300546,budget,fail,https://www.miamidade.gov/global/government/special-distri
 fl-300546,audit_online,fail,https://www.miamidade.gov/global/government/special-districts/miami-dade-health-facilities-authority.page,,2026-12-06,NH,No audit posted for the Authority
 fl-300546,minutes,fail,https://www.miamidade.gov/global/government/special-districts/miami-dade-health-facilities-authority.page,,2026-12-06,NH,No agendas or minutes posted
 fl-300546,records_contact,pass,https://www.miamidade.gov/global/publicrecords/search.page,,2026-12-06,NH,County public records page
+fl-300547,website,pass,https://mdpls.org/about-us,,2026-12-06,NH,Library System site (linked from county special districts page)
+fl-300547,budget,pass,https://www.miamidade.gov/resources/budget/fy-26-27/adopted/adopted-budget-fy-26-27.pdf,,2026-12-06,NH,County FY2026-27 adopted budget includes the Library System taxing district budget
+fl-300547,audit_online,pass,https://www.miamidade.gov/clerk/finance-annual-comprehensive-reports.page,,2026-12-06,NH,County ACFRs FY2023 to FY2025 listed on county site report the Library District
+fl-300547,minutes,fail,https://mdpls.org/about-us,,2026-12-06,NH,County Commission governs the district; no district meeting found after Dec 2025
+fl-300547,records_contact,pass,https://www.miamidade.gov/global/publicrecords/search.page,,2026-12-06,NH,County public records page
+fl-300548,website,pass,https://www.miamidade.gov/global/fire/about-fire-rescue.page,,2026-12-06,NH,Fire Rescue page on county site
+fl-300548,budget,pass,https://www.miamidade.gov/resources/budget/fy-26-27/adopted/adopted-budget-fy-26-27.pdf,,2026-12-06,NH,County FY2026-27 adopted budget includes the Fire Rescue Service District budget
+fl-300548,audit_online,pass,https://www.miamidade.gov/clerk/finance-annual-comprehensive-reports.page,,2026-12-06,NH,County ACFRs FY2023 to FY2025 listed on county site report the Fire Rescue Fund
+fl-300548,minutes,fail,https://www.miamidade.gov/global/fire/about-fire-rescue.page,,2026-12-06,NH,County Commission governs the district; no district meeting found after Dec 2025
+fl-300548,records_contact,pass,https://www.miamidade.gov/global/publicrecords/search.page,,2026-12-06,NH,County public records page
+fl-301771,website,pass,https://www.naplesgov.com/cra,,2026-12-06,NH,CRA page on city site
+fl-301771,budget,pass,https://www.naplesgov.com/media/187986,,2026-12-06,NH,City FY2026-27 adopted budget includes the CRA fund
+fl-301771,audit_online,pass,https://www.naplesgov.com/finance/page/annual-comprehensive-financial-report,,2026-12-06,NH,"City ACFRs FY2023, FY2024 and FY2025 on city site report the CRA"
+fl-301771,minutes,pass,https://naplesfl.new.swagit.com/videos/405492/agenda,,2026-12-06,NH,"CRA board meeting agenda Oct 29, 2026"
+fl-301771,records_contact,pass,https://www.naplesgov.com/node/12831,,2026-12-06,NH,City public records request page
+fl-300811,website,pass,https://www.naplesgov.com/administration/page/east-naples-bay-special-taxing-district,,2026-12-06,NH,District page on city site
+fl-300811,budget,pass,https://www.naplesgov.com/media/187986,,2026-12-06,NH,City FY2026-27 adopted budget includes the East Naples Bay taxing district fund
+fl-300811,audit_online,pass,https://www.naplesgov.com/finance/page/annual-comprehensive-financial-report,,2026-12-06,NH,"City ACFRs FY2023, FY2024 and FY2025 on city site report the East Naples Bay district"
+fl-300811,minutes,fail,https://www.naplesgov.com/administration/page/east-naples-bay-special-taxing-district,,2026-12-06,NH,Only an advisory board; no governing-board agenda for the district after Dec 2025
+fl-300811,records_contact,pass,https://www.naplesgov.com/node/12831,,2026-12-06,NH,City public records request page
+fl-300812,website,pass,https://www.naplesgov.com/administration/page/moorings-bay-special-taxing-district,,2026-12-06,NH,District page on city site
+fl-300812,budget,pass,https://www.naplesgov.com/media/187986,,2026-12-06,NH,City FY2026-27 adopted budget includes the Moorings Bay taxing district fund
+fl-300812,audit_online,pass,https://www.naplesgov.com/finance/page/annual-comprehensive-financial-report,,2026-12-06,NH,"City ACFRs FY2023, FY2024 and FY2025 on city site report the Moorings Bay district"
+fl-300812,minutes,fail,https://www.naplesgov.com/administration/page/moorings-bay-special-taxing-district,,2026-12-06,NH,Only an advisory board; no governing-board agenda for the district after Dec 2025
+fl-300812,records_contact,pass,https://www.naplesgov.com/node/12831,,2026-12-06,NH,City public records request page
