@@ -14372,3 +14372,78 @@ fl-301864,budget,pass,https://www.calameo.com/books/004102509f4e83a430fb1,,2026-
 fl-301864,audit_online,pass,https://www.calameo.com/books/00410250999870a3752e8,,2026-12-06,NH,"City ACFRs FY2023, FY2024 and FY2025 (flipbooks linked from city site) report the district"
 fl-301864,minutes,fail,https://sarasota.granicus.com/boards/w/0875d5db0eee734c/boards/31308,,2026-12-06,NH,"DID Board of Directors listed, but no board agendas or minutes posted after Dec 2025"
 fl-301864,records_contact,pass,https://www.sarasotafl.gov/I-Want-to/Submit-a-Public-Records-Request,,2026-12-06,NH,City public records request page
+fl-300506,website,pass,https://www.brevardfl.gov/SpecialDistricts/AMaxBrewerMemorialLawLibrary,,2026-12-06,NH,District page on county site
+fl-300506,budget,pass,https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4,,2026-12-06,NH,County FY2026-27 adopted budget includes the Law Library
+fl-300506,audit_online,fail,https://www.brevardfl.gov/SpecialDistricts/AMaxBrewerMemorialLawLibrary,,2026-12-06,NH,No audit posted; county audits only on the Clerk site
+fl-300506,minutes,fail,https://www.brevardfl.gov/SpecialDistricts/AMaxBrewerMemorialLawLibrary,,2026-12-06,NH,"Board of Trustees listed, but no agendas or minutes posted"
+fl-300506,records_contact,pass,https://www.brevardfl.gov/PublicRecordsRequest,,2026-12-06,NH,County public records request page
+fl-300507,website,pass,https://www.brevardfl.gov/SpecialDistricts/BrevardCountySpecialRecreationDistrict4,,2026-12-06,NH,District page on county site
+fl-300507,budget,fail,https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4,,2026-12-06,NH,County FY2026-27 adopted budget does not name Special Recreation District 4
+fl-300507,audit_online,fail,https://www.brevardfl.gov/SpecialDistricts/BrevardCountySpecialRecreationDistrict4,,2026-12-06,NH,Audits only on the Clerk site; none on the county site
+fl-300507,minutes,fail,https://www.brevardfl.gov/SpecialDistricts/BrevardCountySpecialRecreationDistrict4,,2026-12-06,NH,"Governing body listed, but no agendas or minutes posted"
+fl-300507,records_contact,pass,https://www.brevardfl.gov/PublicRecordsRequest,,2026-12-06,NH,County public records request page
+fl-300510,website,pass,https://www.brevardfl.gov/SpecialDistricts/BrevardCountyFreePublicLibraryDistrict,,2026-12-06,NH,District page on county site
+fl-300510,budget,pass,https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4,,2026-12-06,NH,County FY2026-27 adopted budget names the Free Public Library District
+fl-300510,audit_online,fail,https://www.brevardfl.gov/SpecialDistricts/BrevardCountyFreePublicLibraryDistrict,,2026-12-06,NH,Audits only on the Clerk site; none on the county site
+fl-300510,minutes,fail,https://www.brevardfl.gov/SpecialDistricts/BrevardCountyFreePublicLibraryDistrict,,2026-12-06,NH,"Commission is the governing board, but no district meeting or agenda item found after Dec 2025"
+fl-300510,records_contact,pass,https://www.brevardfl.gov/PublicRecordsRequest,,2026-12-06,NH,County public records request page
+fl-300513,website,pass,https://www.brevardfl.gov/SpecialDistricts/BrevardCountyMosquitoControlDistrict,,2026-12-06,NH,District page on county site
+fl-300513,budget,pass,https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4,,2026-12-06,NH,County FY2026-27 adopted budget names the Mosquito Control District
+fl-300513,audit_online,fail,https://www.brevardfl.gov/SpecialDistricts/BrevardCountyMosquitoControlDistrict,,2026-12-06,NH,Audits only on the Clerk site; none on the county site
+fl-300513,minutes,fail,https://www.brevardfl.gov/SpecialDistricts/BrevardCountyMosquitoControlDistrict,,2026-12-06,NH,"Commission is the governing board, but no district meeting or agenda item found after Dec 2025"
+fl-300513,records_contact,pass,https://www.brevardfl.gov/PublicRecordsRequest,,2026-12-06,NH,County public records request page
+fl-301180,website,pass,https://www.brevardfl.gov/SpecialDistricts/NorthBrevardRecreationSpecialDistrict,,2026-12-06,NH,District page on county site
+fl-301180,budget,pass,https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4,,2026-12-06,NH,County FY2026-27 adopted budget names the North Brevard Recreation Special District
+fl-301180,audit_online,fail,https://www.brevardfl.gov/SpecialDistricts/NorthBrevardRecreationSpecialDistrict,,2026-12-06,NH,Audits only on the Clerk site; none on the county site
+fl-301180,minutes,fail,https://www.brevardfl.gov/SpecialDistricts/NorthBrevardRecreationSpecialDistrict,,2026-12-06,NH,"Commission is the governing board, but no district meeting or agenda item found after Dec 2025"
+fl-301180,records_contact,pass,https://www.brevardfl.gov/PublicRecordsRequest,,2026-12-06,NH,County public records request page
+fl-301181,website,pass,https://www.brevardfl.gov/SpecialDistricts/SouthBrevardRecreationSpecialDistrict,,2026-12-06,NH,District page on county site
+fl-301181,budget,pass,https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4,,2026-12-06,NH,County FY2026-27 adopted budget names the South Brevard Special Recreation District
+fl-301181,audit_online,fail,https://www.brevardfl.gov/SpecialDistricts/SouthBrevardRecreationSpecialDistrict,,2026-12-06,NH,Audits only on the Clerk site; none on the county site
+fl-301181,minutes,fail,https://www.brevardfl.gov/SpecialDistricts/SouthBrevardRecreationSpecialDistrict,,2026-12-06,NH,"Commission is the governing board, but no district meeting or agenda item found after Dec 2025"
+fl-301181,records_contact,pass,https://www.brevardfl.gov/PublicRecordsRequest,,2026-12-06,NH,County public records request page
+fl-301200,website,pass,https://www.brevardfl.gov/SpecialDistricts/BarefootBayWaterAndSewerDistrict,,2026-12-06,NH,District page on county site
+fl-301200,budget,pass,https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4,,2026-12-06,NH,County FY2026-27 adopted budget names the Barefoot Bay Water and Sewer District
+fl-301200,audit_online,fail,https://www.brevardfl.gov/SpecialDistricts/BarefootBayWaterAndSewerDistrict,,2026-12-06,NH,Audits only on the Clerk site; none on the county site
+fl-301200,minutes,fail,https://www.brevardfl.gov/SpecialDistricts/BarefootBayWaterAndSewerDistrict,,2026-12-06,NH,"Commission is the governing board, but no district meeting or agenda item found after Dec 2025"
+fl-301200,records_contact,pass,https://www.brevardfl.gov/PublicRecordsRequest,,2026-12-06,NH,County public records request page
+fl-300511,website,pass,https://www.brevardfl.gov/SpecialDistricts/BrevardCountyHealthFacilitiesAuthority,,2026-12-06,NH,Authority page on county site
+fl-300511,budget,fail,https://www.brevardfl.gov/SpecialDistricts/BrevardCountyHealthFacilitiesAuthority,,2026-12-06,NH,No FY2027 budget posted for the Authority
+fl-300511,audit_online,fail,https://www.brevardfl.gov/SpecialDistricts/BrevardCountyHealthFacilitiesAuthority,,2026-12-06,NH,No audit posted for the Authority
+fl-300511,minutes,pass,https://www.brevardfl.gov/docs/default-source/publicmeetingdocuments/2026-04-13-brevard-county-health-facilities-authority-public-meeting-agenda.pdf?sfvrsn=cf8cda8d_6,,2026-12-06,NH,"Authority meeting agenda Apr 13, 2026"
+fl-300511,records_contact,pass,https://www.brevardfl.gov/PublicRecordsRequest,,2026-12-06,NH,County public records request page
+fl-300763,website,pass,https://www.brevardfl.gov/PublicLibraries/Branches/CapeCanaveralLibrary,,2026-12-06,NH,Library branch page on county site
+fl-300763,budget,fail,https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4,,2026-12-06,NH,County FY2026-27 adopted budget does not name a Cape Canaveral library district
+fl-300763,audit_online,fail,https://www.brevardfl.gov/PublicLibraries/Branches/CapeCanaveralLibrary,,2026-12-06,NH,Audits only on the Clerk site; none on the county site
+fl-300763,minutes,fail,https://www.brevardfl.gov/PublicLibraries/Branches/CapeCanaveralLibrary,,2026-12-06,NH,No district board agendas or minutes found
+fl-300763,records_contact,pass,https://www.brevardfl.gov/PublicRecordsRequest,,2026-12-06,NH,County public records request page
+fl-301544,website,pass,https://www.miamidade.gov/global/government/boards/naranja-lakes-cra.page,,2026-12-06,NH,CRA page on county site
+fl-301544,budget,fail,https://www.miamidade.gov/global/government/boards/naranja-lakes-cra.page,,2026-12-06,NH,Latest adopted budget posted is FY2025-26; no FY2027 budget
+fl-301544,audit_online,pass,https://www.miamidade.gov/resources/management/documents/community-redevelopment/2025-audit-naranja-lakes-cra.pdf,,2026-12-06,NH,"CRA audits FY2023, FY2024 and FY2025 on county site"
+fl-301544,minutes,pass,https://www.miamidade.gov/resources/management/documents/community-redevelopment/naranja-lakes/2026-08-27-agenda.pdf,,2026-12-06,NH,"CRA board meeting agenda Aug 27, 2026"
+fl-301544,records_contact,pass,https://www.miamidade.gov/global/publicrecords/search.page,,2026-12-06,NH,County public records page
+fl-301495,website,pass,https://www.miamidade.gov/global/government/boards/northwest-7th-avenue-cra.page,,2026-12-06,NH,CRA page on county site
+fl-301495,budget,fail,https://documents.miamidade.gov/library/MiamiDadeCounty/nw-7th-ave-cra-fy-2026-27-proposed-budget.pdf,,2026-12-06,NH,Only the FY2026-27 proposed budget is posted
+fl-301495,audit_online,pass,https://www.miamidade.gov/resources/management/documents/community-redevelopment/2025-audit-nw-7th-avenue-cra.pdf,,2026-12-06,NH,"CRA audits FY2023, FY2024 and FY2025 on county site"
+fl-301495,minutes,pass,https://documents.miamidade.gov/library/MiamiDadeCounty/2026-09-30-nw-7th-avenue-corridor.pdf,,2026-12-06,NH,"CRA board meeting agenda Sep 30, 2026"
+fl-301495,records_contact,pass,https://www.miamidade.gov/global/publicrecords/search.page,,2026-12-06,NH,County public records page
+fl-301856,website,pass,https://www.miamidade.gov/global/government/boards/west-perrine-cra.page,,2026-12-06,NH,CRA page on county site
+fl-301856,budget,fail,https://documents.miamidade.gov/library/MiamiDadeCounty/wpcra-proposed-fy-26-27-budget.pdf,,2026-12-06,NH,"FY2026-27 budget linked as adopted, but the document is titled Proposed and awaits county approval"
+fl-301856,audit_online,pass,https://www.miamidade.gov/resources/management/documents/community-redevelopment/2025-audit-west-perrine-cra.pdf,,2026-12-06,NH,"CRA audits FY2023, FY2024 and FY2025 on county site"
+fl-301856,minutes,pass,https://www.miamidade.gov/resources/management/documents/community-redevelopment/west-perrine/2026-08-19-wpcra-agenda.pdf,,2026-12-06,NH,"CRA board meeting agenda Aug 19, 2026"
+fl-301856,records_contact,pass,https://www.miamidade.gov/global/publicrecords/search.page,,2026-12-06,NH,County public records page
+fl-301935,website,pass,https://www.miamidade.gov/global/government/boards/northwest-79th-street-cra.page,,2026-12-06,NH,CRA page on county site
+fl-301935,budget,fail,https://documents.miamidade.gov/library/MiamiDadeCounty/nw-79th-ave-cra-fy-2026-27-proposed-budget.pdf,,2026-12-06,NH,Only the FY2026-27 proposed budget is posted
+fl-301935,audit_online,pass,https://www.miamidade.gov/resources/management/documents/community-redevelopment/2025-audit-nw-79th-street-cra.pdf,,2026-12-06,NH,"CRA audits FY2023, FY2024 and FY2025 on county site"
+fl-301935,minutes,pass,https://documents.miamidade.gov/library/MiamiDadeCounty/nw-79th-street-cra-board-meeting-agenda-october-29-2026.pdf,,2026-12-06,NH,"CRA board meeting agenda Oct 29, 2026"
+fl-301935,records_contact,pass,https://www.miamidade.gov/global/publicrecords/search.page,,2026-12-06,NH,County public records page
+fl-300545,website,pass,https://www.miamidade.gov/global/government/special-districts/miami-dade-educational-facilities-authority.page,,2026-12-06,NH,Authority page on county site
+fl-300545,budget,fail,https://www.miamidade.gov/global/government/special-districts/miami-dade-educational-facilities-authority.page,,2026-12-06,NH,No FY2027 budget posted for the Authority
+fl-300545,audit_online,fail,https://www.miamidade.gov/global/government/special-districts/miami-dade-educational-facilities-authority.page,,2026-12-06,NH,Only borrower financial statements posted; no Authority audit
+fl-300545,minutes,pass,https://www.miamidade.gov/resources/special-districts/documents/2026-04-15-efa-agenda-revised.pdf,,2026-12-06,NH,"Authority meeting agenda Apr 15, 2026"
+fl-300545,records_contact,pass,https://www.miamidade.gov/global/publicrecords/search.page,,2026-12-06,NH,County public records page
+fl-300546,website,pass,https://www.miamidade.gov/global/government/special-districts/miami-dade-health-facilities-authority.page,,2026-12-06,NH,Authority page on county site
+fl-300546,budget,fail,https://www.miamidade.gov/global/government/special-districts/miami-dade-health-facilities-authority.page,,2026-12-06,NH,No FY2027 budget posted for the Authority
+fl-300546,audit_online,fail,https://www.miamidade.gov/global/government/special-districts/miami-dade-health-facilities-authority.page,,2026-12-06,NH,No audit posted for the Authority
+fl-300546,minutes,fail,https://www.miamidade.gov/global/government/special-districts/miami-dade-health-facilities-authority.page,,2026-12-06,NH,No agendas or minutes posted
+fl-300546,records_contact,pass,https://www.miamidade.gov/global/publicrecords/search.page,,2026-12-06,NH,County public records page

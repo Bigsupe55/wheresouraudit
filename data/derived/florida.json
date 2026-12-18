@@ -122,22 +122,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300506",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/AMaxBrewerMemorialLawLibrary",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300506",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget includes the Law Library"
+        },
+        "audit_online": {
+          "entity_id": "fl-300506",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/AMaxBrewerMemorialLawLibrary",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit posted; county audits only on the Clerk site"
+        },
+        "minutes": {
+          "entity_id": "fl-300506",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/AMaxBrewerMemorialLawLibrary",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board of Trustees listed, but no agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-300506",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/PublicRecordsRequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -17845,22 +17890,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301200",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BarefootBayWaterAndSewerDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-301200",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget names the Barefoot Bay Water and Sewer District"
+        },
+        "audit_online": {
+          "entity_id": "fl-301200",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BarefootBayWaterAndSewerDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only on the Clerk site; none on the county site"
+        },
+        "minutes": {
+          "entity_id": "fl-301200",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BarefootBayWaterAndSewerDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Commission is the governing board, but no district meeting or agenda item found after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-301200",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/PublicRecordsRequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -39018,22 +39108,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300510",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountyFreePublicLibraryDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300510",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget names the Free Public Library District"
+        },
+        "audit_online": {
+          "entity_id": "fl-300510",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountyFreePublicLibraryDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only on the Clerk site; none on the county site"
+        },
+        "minutes": {
+          "entity_id": "fl-300510",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountyFreePublicLibraryDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Commission is the governing board, but no district meeting or agenda item found after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-300510",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/PublicRecordsRequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -39157,22 +39292,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300511",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountyHealthFacilitiesAuthority",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Authority page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300511",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountyHealthFacilitiesAuthority",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No FY2027 budget posted for the Authority"
+        },
+        "audit_online": {
+          "entity_id": "fl-300511",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountyHealthFacilitiesAuthority",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit posted for the Authority"
+        },
+        "minutes": {
+          "entity_id": "fl-300511",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/docs/default-source/publicmeetingdocuments/2026-04-13-brevard-county-health-facilities-authority-public-meeting-agenda.pdf?sfvrsn=cf8cda8d_6",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Authority meeting agenda Apr 13, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300511",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/PublicRecordsRequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -39480,22 +39660,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300507",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountySpecialRecreationDistrict4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300507",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget does not name Special Recreation District 4"
+        },
+        "audit_online": {
+          "entity_id": "fl-300507",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountySpecialRecreationDistrict4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only on the Clerk site; none on the county site"
+        },
+        "minutes": {
+          "entity_id": "fl-300507",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountySpecialRecreationDistrict4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Governing body listed, but no agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-300507",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/PublicRecordsRequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -39619,22 +39844,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300513",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountyMosquitoControlDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300513",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget names the Mosquito Control District"
+        },
+        "audit_online": {
+          "entity_id": "fl-300513",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountyMosquitoControlDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only on the Clerk site; none on the county site"
+        },
+        "minutes": {
+          "entity_id": "fl-300513",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/BrevardCountyMosquitoControlDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Commission is the governing board, but no district meeting or agenda item found after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-300513",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/PublicRecordsRequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -49907,22 +50177,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300763",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/PublicLibraries/Branches/CapeCanaveralLibrary",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Library branch page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300763",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget does not name a Cape Canaveral library district"
+        },
+        "audit_online": {
+          "entity_id": "fl-300763",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/PublicLibraries/Branches/CapeCanaveralLibrary",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only on the Clerk site; none on the county site"
+        },
+        "minutes": {
+          "entity_id": "fl-300763",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/PublicLibraries/Branches/CapeCanaveralLibrary",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No district board agendas or minutes found"
+        },
+        "records_contact": {
+          "entity_id": "fl-300763",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/PublicRecordsRequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -263508,22 +263823,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300545",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/government/special-districts/miami-dade-educational-facilities-authority.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Authority page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300545",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.miamidade.gov/global/government/special-districts/miami-dade-educational-facilities-authority.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No FY2027 budget posted for the Authority"
+        },
+        "audit_online": {
+          "entity_id": "fl-300545",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.miamidade.gov/global/government/special-districts/miami-dade-educational-facilities-authority.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only borrower financial statements posted; no Authority audit"
+        },
+        "minutes": {
+          "entity_id": "fl-300545",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/resources/special-districts/documents/2026-04-15-efa-agenda-revised.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Authority meeting agenda Apr 15, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300545",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/publicrecords/search.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -263659,22 +264019,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300546",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/government/special-districts/miami-dade-health-facilities-authority.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Authority page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-300546",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.miamidade.gov/global/government/special-districts/miami-dade-health-facilities-authority.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No FY2027 budget posted for the Authority"
+        },
+        "audit_online": {
+          "entity_id": "fl-300546",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.miamidade.gov/global/government/special-districts/miami-dade-health-facilities-authority.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit posted for the Authority"
+        },
+        "minutes": {
+          "entity_id": "fl-300546",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.miamidade.gov/global/government/special-districts/miami-dade-health-facilities-authority.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-300546",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/publicrecords/search.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -274079,22 +274484,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301544",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/government/boards/naranja-lakes-cra.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-301544",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.miamidade.gov/global/government/boards/naranja-lakes-cra.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest adopted budget posted is FY2025-26; no FY2027 budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-301544",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/resources/management/documents/community-redevelopment/2025-audit-naranja-lakes-cra.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA audits FY2023, FY2024 and FY2025 on county site"
+        },
+        "minutes": {
+          "entity_id": "fl-301544",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/resources/management/documents/community-redevelopment/naranja-lakes/2026-08-27-agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA board meeting agenda Aug 27, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301544",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/publicrecords/search.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -280929,22 +281379,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301180",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/NorthBrevardRecreationSpecialDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-301180",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget names the North Brevard Recreation Special District"
+        },
+        "audit_online": {
+          "entity_id": "fl-301180",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/NorthBrevardRecreationSpecialDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only on the Clerk site; none on the county site"
+        },
+        "minutes": {
+          "entity_id": "fl-301180",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/NorthBrevardRecreationSpecialDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Commission is the governing board, but no district meeting or agenda item found after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-301180",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/PublicRecordsRequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -288684,22 +289179,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301935",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/government/boards/northwest-79th-street-cra.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-301935",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://documents.miamidade.gov/library/MiamiDadeCounty/nw-79th-ave-cra-fy-2026-27-proposed-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only the FY2026-27 proposed budget is posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-301935",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/resources/management/documents/community-redevelopment/2025-audit-nw-79th-street-cra.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA audits FY2023, FY2024 and FY2025 on county site"
+        },
+        "minutes": {
+          "entity_id": "fl-301935",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://documents.miamidade.gov/library/MiamiDadeCounty/nw-79th-street-cra-board-meeting-agenda-october-29-2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA board meeting agenda Oct 29, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301935",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/publicrecords/search.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -288835,22 +289375,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301495",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/government/boards/northwest-7th-avenue-cra.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-301495",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://documents.miamidade.gov/library/MiamiDadeCounty/nw-7th-ave-cra-fy-2026-27-proposed-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only the FY2026-27 proposed budget is posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-301495",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/resources/management/documents/community-redevelopment/2025-audit-nw-7th-avenue-cra.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA audits FY2023, FY2024 and FY2025 on county site"
+        },
+        "minutes": {
+          "entity_id": "fl-301495",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://documents.miamidade.gov/library/MiamiDadeCounty/2026-09-30-nw-7th-avenue-corridor.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA board meeting agenda Sep 30, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301495",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/publicrecords/search.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -371444,22 +372029,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301181",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/SouthBrevardRecreationSpecialDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-301181",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/docs/default-source/budget/fy-2026-2027/fiscal-year-2026-2027-adopted-budget.pdf?sfvrsn=8c73fe07_4",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget names the South Brevard Special Recreation District"
+        },
+        "audit_online": {
+          "entity_id": "fl-301181",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/SouthBrevardRecreationSpecialDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only on the Clerk site; none on the county site"
+        },
+        "minutes": {
+          "entity_id": "fl-301181",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.brevardfl.gov/SpecialDistricts/SouthBrevardRecreationSpecialDistrict",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Commission is the governing board, but no district meeting or agenda item found after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-301181",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.brevardfl.gov/PublicRecordsRequest",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -453139,22 +453769,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301856",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/government/boards/west-perrine-cra.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-301856",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://documents.miamidade.gov/library/MiamiDadeCounty/wpcra-proposed-fy-26-27-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2026-27 budget linked as adopted, but the document is titled Proposed and awaits county approval"
+        },
+        "audit_online": {
+          "entity_id": "fl-301856",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/resources/management/documents/community-redevelopment/2025-audit-west-perrine-cra.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA audits FY2023, FY2024 and FY2025 on county site"
+        },
+        "minutes": {
+          "entity_id": "fl-301856",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/resources/management/documents/community-redevelopment/west-perrine/2026-08-19-wpcra-agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA board meeting agenda Aug 19, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301856",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.miamidade.gov/global/publicrecords/search.page",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records page"
+        }
       },
       "letter": {
         "fy": "2025",
