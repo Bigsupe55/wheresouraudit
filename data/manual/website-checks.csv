@@ -13807,3 +13807,523 @@ fl-300924,budget,fail,https://rbcra.com/wp-content/uploads/2026/09/BudgetBook_We
 fl-300924,audit_online,pass,https://rbcra.com/wp-content/uploads/2026/06/Attachment-RBCRA-Financial-Statement-FY2025.pdf,,2026-12-06,NH,"FY2025, FY2024 and FY2023 audit reports on CRA budgets and audits page"
 fl-300924,minutes,pass,https://granicus_production_attachments.s3.amazonaws.com/rivierabeach/74d0f35937e638ff9556f04a7b25e0670.pdf,,2026-12-06,NH,"CRA Regular Meeting agenda May 13, 2026"
 fl-300924,records_contact,pass,https://rbcra.com/contact/,,2026-12-06,NH,Contact page with public records requests and staff emails
+fl-300803,website,pass,https://www.ci.punta-gorda.fl.us/government/public-works/canal-maintenance/punta-gorda-isles,,2026-12-06,NH,City page for both canal maintenance assessment districts
+fl-300803,budget,pass,https://www.ci.punta-gorda.fl.us/home/showpublisheddocument/17406/639277521590970000,,2026-12-06,NH,FY2027 adopted city budget names the Burnt Store Isles Canal Maintenance District fund
+fl-300803,audit_online,partial,https://www.ci.punta-gorda.fl.us/home/showpublisheddocument/17172/639184241210430000,,2026-12-06,NH,FY2025 city ACFR posted on city site and names the Burnt Store Isles fund; FY2024 and FY2023 not found on city site
+fl-300803,minutes,fail,https://www.ci.punta-gorda.fl.us/government/public-works/canal-maintenance/punta-gorda-isles,,2026-12-06,NH,Only the Canal Advisory Committee (advisory) meets; no governing board agenda or minutes found
+fl-300803,records_contact,pass,https://www.ci.punta-gorda.fl.us/services/records,,2026-12-06,NH,City public records request portal and City Clerk custodian
+fl-300807,website,pass,https://www.ci.punta-gorda.fl.us/government/public-works/canal-maintenance/punta-gorda-isles,,2026-12-06,NH,City page for both canal maintenance assessment districts
+fl-300807,budget,pass,https://www.ci.punta-gorda.fl.us/home/showpublisheddocument/17406/639277521590970000,,2026-12-06,NH,FY2027 adopted city budget names the Punta Gorda Isles Canal Maintenance District fund
+fl-300807,audit_online,partial,https://www.ci.punta-gorda.fl.us/home/showpublisheddocument/17172/639184241210430000,,2026-12-06,NH,FY2025 city ACFR posted on city site and names the Punta Gorda Isles fund; FY2024 and FY2023 not found on city site
+fl-300807,minutes,fail,https://www.ci.punta-gorda.fl.us/government/public-works/canal-maintenance/punta-gorda-isles,,2026-12-06,NH,Only the Canal Advisory Committee (advisory) meets; no governing board agenda or minutes found
+fl-300807,records_contact,pass,https://www.ci.punta-gorda.fl.us/services/records,,2026-12-06,NH,City public records request portal and City Clerk custodian
+fl-300809,website,pass,https://inverness.gov/65/Inverness-Community-Redevelopment-Agency,,2026-12-06,NH,CRA page on city site (inverness-fl.gov moved to inverness.gov)
+fl-300809,budget,pass,https://inverness.gov/DocumentCenter/View/10435,,2026-12-06,NH,FY2027 adopted city budget includes ICRA fund
+fl-300809,audit_online,pass,https://inverness.gov/DocumentCenter/View/10216,,2026-12-06,NH,"FY2025, FY2024 and FY2023 CRA audited statements posted (Financial Reports page)"
+fl-300809,minutes,fail,https://inverness.gov/65/Inverness-Community-Redevelopment-Agency,,2026-12-06,NH,No CRA board agenda or minutes dated after 2025-12-16; only a 2020 agenda linked; agenda portal lists City Council only
+fl-300809,records_contact,pass,https://inverness.gov/652/City-Clerk,,2026-12-06,NH,"City Clerk page: point of contact for public record requests, email listed"
+fl-300814,website,pass,https://www.lcfla.com/204/CRA-Annual-Report-Fiscal-Year-2023,,2026-12-06,NH,CRA annual report pages on city site (no standalone CRA page)
+fl-300814,budget,pass,https://www.lcfla.com/DocumentCenter/View/1351/City-of-Lake-City-Fiscal-Year-2027-Adopted-Budgetpdf,,2026-12-06,NH,FY2027 adopted city budget includes CRA fund 103
+fl-300814,audit_online,pass,https://www.lcfla.com/DocumentCenter/View/1112/FY25-Lake-City-CRA-Financial-Statements,,2026-12-06,NH,"CRA audited statements FY2025, FY2024 and FY2023 posted"
+fl-300814,minutes,pass,"https://lakecityfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1360,plainText=false)",,2026-12-06,NH,"CRA meeting agenda Nov 2, 2026 (agenda portal embedded on city site)"
+fl-300814,records_contact,pass,https://lakecityfl.justfoia.com/publicportal/home/newrequest,,2026-12-06,NH,Records request portal linked from city site
+fl-300817,website,pass,https://www.homesteadfl.gov/547/Community-Redevelopment-Agency,,2026-12-06,NH,CRA pages on city site
+fl-300817,budget,pass,https://www.homesteadfl.gov/DocumentCenter/View/6365,,2026-12-06,NH,FY2027 adopted CRA budget book
+fl-300817,audit_online,pass,https://www.homesteadfl.gov/DocumentCenter/View/6289,,2026-12-06,NH,"CRA audits FY2025, FY2024 and FY2023 posted"
+fl-300817,minutes,pass,https://play.champds.com/homesteadfl/event/227,,2026-12-06,NH,"CRA board meeting agenda Nov 18, 2026 in city agenda archive"
+fl-300817,records_contact,pass,https://www.homesteadfl.gov/279/Request-a-Public-Record,,2026-12-06,NH,Public records request page
+fl-300826,website,pass,https://www.miamibeachfl.gov/city-hall/city-clerk/boards-and-committees/health-facilities-advisory-board/,,2026-12-06,NH,Authority board page on city site
+fl-300826,budget,fail,https://www.miamibeachfl.gov/wp-content/uploads/2026/11/FY-2027-Adopted-Operating-Budget-Book-Electronic-Version-1.pdf,,2026-12-06,NH,FY2027 adopted city budget mentions the Authority only as conduit bond issuer; no fund or budget for it
+fl-300826,audit_online,pass,https://www.miamibeachfl.gov/wp-content/uploads/2026/07/ACFR-2025-Issued-6.22.2026-with-Non-GAS-Opinion.pdf,,2026-12-06,NH,"City ACFRs FY2025, FY2024 and FY2023 on city site include the Authority as component unit"
+fl-300826,minutes,fail,https://miamibeachfl.primegov.com/public/portal,,2026-12-06,NH,No Authority board agenda or minutes found in city agenda portal for 2025-12-16 onward
+fl-300826,records_contact,pass,https://www.miamibeachfl.gov/city-hall/city-clerk/public-records-request/,,2026-12-06,NH,City public records request page
+fl-300833,website,pass,https://www.miamibeachfl.gov/city-hall/city-clerk/boards-and-committees/normandy-shores-local-government-neighborhood-improvement/,,2026-12-06,NH,District board page on city site
+fl-300833,budget,pass,https://www.miamibeachfl.gov/wp-content/uploads/2026/11/FY-2027-Adopted-Operating-Budget-Book-Electronic-Version-1.pdf,,2026-12-06,NH,"FY2027 adopted budget with Normandy Shores fund; district board adopted final FY2027 budget Sept 23, 2026"
+fl-300833,audit_online,pass,https://www.miamibeachfl.gov/wp-content/uploads/2026/07/ACFR-2025-Issued-6.22.2026-with-Non-GAS-Opinion.pdf,,2026-12-06,NH,"City ACFRs FY2025, FY2024 and FY2023 on city site include the district as blended component unit"
+fl-300833,minutes,pass,https://miamibeachfl.primegov.com/Public/CompiledDocument/25671?meetingTemplateId=6262&compileOutputType=1,,2026-12-06,NH,"Commission minutes Sept 23, 2026: commission convened as district Board of Directors (ACFR says commission is the board)"
+fl-300833,records_contact,pass,https://www.miamibeachfl.gov/city-hall/city-clerk/public-records-request/,,2026-12-06,NH,City public records request page
+fl-300855,website,fail,https://mygretna.com/,,2026-12-06,NH,No page for the district on the City of Gretna site
+fl-300855,budget,fail,https://mygretna.com/vertical/sites/%7BA0463940-FEBA-4A3C-9511-A3A5CD4EF4E1%7D/uploads/Fiscal_Year_2026-2027_Budget_Final.pdf,,2026-12-06,NH,FY2027 adopted city budget does not name the district fund
+fl-300855,audit_online,fail,https://mygretna.com/financials-reports,,2026-12-06,NH,No audit or ACFR on city site
+fl-300855,minutes,fail,https://mygretna.com/agendas,,2026-12-06,NH,City commission agendas only; nothing says the commission sits as the district board
+fl-300855,records_contact,pass,https://mygretna.com/government,,2026-12-06,NH,City email address listed on site
+fl-300856,website,fail,https://moorehaven.org/,,2026-12-06,NH,No page for the Authority on the Moore Haven site (homepage list item has no link)
+fl-300856,budget,fail,https://moorehaven.org/city-forms-and-documents/city-yearly-budgets/,,2026-12-06,NH,FY2027 city budget documents do not name the Authority
+fl-300856,audit_online,fail,https://moorehaven.org/annual-audits/,,2026-12-06,NH,"City audits only link to Florida Auditor General, not posted on city site"
+fl-300856,minutes,fail,https://moorehaven.org/,,2026-12-06,NH,No agenda or minutes for the Authority; nothing says city council sits as its board
+fl-300856,records_contact,pass,https://moorehaven.org/public-records-request/,,2026-12-06,NH,City public records request page
+fl-300864,website,pass,https://plantcitygov.com/departments/development/community_redevelopment_agency_cra/index.php,,2026-12-06,NH,CRA page on city site
+fl-300864,budget,fail,https://plantcitygov.com/departments/general_government/finance/budgets.php,,2026-12-06,NH,"FY2027 CRA budget approved by resolution per Sept 14, 2026 CRA agenda, but no CRA budget document readable (city adopted budget book is script-only)"
+fl-300864,audit_online,pass,https://plantcitygov.com/Documents/Departments/General Government/Finance/Financial Reports/CRA Plant City/2025 Financial Statements CRA - Signed_a11y.pdf?t=202602241022340,,2026-12-06,NH,"CRA audited statements FY2025, FY2024 and FY2023 posted"
+fl-300864,minutes,pass,https://plantcitygov.com/departments/chartered_officials/city_clerk/agendas/regular_meeting_agendas.php,,2026-12-06,NH,"CRA meeting agenda Nov 23, 2026 (CRA meets after commission meeting)"
+fl-300864,records_contact,pass,https://plantcitygov.com/departments/chartered_officials/city_clerk/public_records_request.php,,2026-12-06,NH,Public records request page
+fl-300946,website,pass,https://www.stpete.org/government/boards___committees/health_facilities_authority.php,,2026-12-06,NH,City page titled Health Facilities Authority (page has no body text)
+fl-300946,budget,pass,https://www.stpete.org/FY27%2030-Day%20Budget%20Final%20WEB.pdf?t=202610150959310,,2026-12-06,NH,City FY2027 Adopted Budget names Health Facilities Authority Fund (0051)
+fl-300946,audit_online,pass,https://www.stpete.org/Departments/Finance/Yearly%20Reports/2025%20CSP%20Annual%20Comprehensive%20Financial%20Report_Accessibility.pdf?t=202604011009190,,2026-12-06,NH,"City ACFRs for FY2023, FY2024, FY2025 on city site present the Authority as a component unit"
+fl-300946,minutes,fail,https://www.stpete.org/government/meetings___agendas/index.php,,2026-12-06,NH,No Health Facilities Authority agendas or minutes posted
+fl-300946,records_contact,pass,https://www.stpete.org/government/transparency/public_records.php,,2026-12-06,NH,City public records request page
+fl-300955,website,pass,https://www.hainescity.com/163/Financial-Reports,,2026-12-06,NH,CRA documents posted on city site; CRA site hainescity-cra.com (listed) fails to load with an SSL error
+fl-300955,budget,fail,https://www.hainescity.com/163/Financial-Reports,,2026-12-06,NH,"Only a CRA Tentative Budget FY27 posted, not shown as adopted"
+fl-300955,audit_online,pass,https://www.hainescity.com/163/Financial-Reports,,2026-12-06,NH,"CRA audited financial statements for FY2023, FY2024 and FY2025 posted on city site"
+fl-300955,minutes,pass,https://pub-hainescity.escribemeetings.com/Meeting.aspx?Id=e4a17f98-844f-43d5-9d93-033ebab95ceb&Agenda=Agenda&lang=English,,2026-12-06,NH,"CRA Meeting agenda Nov 5, 2026 on city meeting portal"
+fl-300955,records_contact,pass,https://www.hainescity.com/194/Public-Records,,2026-12-06,NH,City public records page
+fl-300958,website,pass,https://www.lakewalesfl.gov/976/Library,,2026-12-06,NH,City Library page; Library Board listed in city Agenda Center
+fl-300958,budget,fail,https://www.lakewalesfl.gov/DocumentCenter/Index/201,,2026-12-06,NH,No FY2027 adopted budget on city budget page (latest FY 2023-24)
+fl-300958,audit_online,pass,https://www.lakewalesfl.gov/DocumentCenter/View/14834/Lake-Wales-Comprehensive-Annual-Financial-Report2025,,2026-12-06,NH,"City ACFRs FY2023, FY2024, FY2025 on city site present the Library district as a component unit"
+fl-300958,minutes,fail,https://www.lakewalesfl.gov/AgendaCenter,,2026-12-06,NH,"Library Board agendas only through Aug 11, 2025"
+fl-300958,records_contact,pass,https://www.lakewalesfl.gov/976/Library,,2026-12-06,NH,Library email address library@lakewalesfl.gov
+fl-300974,website,pass,https://www.northportfl.gov/City-Services-and-Safety/Emergency-Services/North-Port-Fire-Rescue/Special-District-Information,,2026-12-06,NH,City page for the district
+fl-300974,budget,pass,https://www.northportfl.gov/files/assets/main/v/1/city-government/finance/annual-budgets/fy-2027-govmax-worksheets-adopted-budget.pdf,,2026-12-06,NH,City FY2027 Adopted Budget worksheets show Fire Rescue District fund 110
+fl-300974,audit_online,pass,https://www.northportfl.gov/files/assets/main/v/1/city-government/finance/annual-financial-reports/2025-comprehensive-annual-financial-report.pdf,,2026-12-06,NH,"City ACFRs FY2023, FY2024, FY2025 on city site include the district as a blended component unit"
+fl-300974,minutes,pass,https://legistar2.granicus.com/cityofnorthport/meetings/2026/11/3776_A_Fire_Rescue_District_Governing_Body_26-11-17_Meeting_Agenda.pdf,,2026-12-06,NH,"District Governing Body agenda Nov 17, 2026 (City Commission sits as governing body)"
+fl-300974,records_contact,pass,https://www.northportfl.gov/City-Government/City-Resources/Public-Records-and-Documents,,2026-12-06,NH,City public records request page and email
+fl-300975,website,pass,https://www.northportfl.gov/City-Services-and-Safety/Public-Works/Special-District-Information/Road-and-Drainage-District,,2026-12-06,NH,City page for the district
+fl-300975,budget,pass,https://www.northportfl.gov/files/assets/main/v/1/city-government/finance/annual-budgets/fy-2027-govmax-worksheets-adopted-budget.pdf,,2026-12-06,NH,City FY2027 Adopted Budget worksheets show Road & Drainage District fund 107
+fl-300975,audit_online,pass,https://www.northportfl.gov/files/assets/main/v/1/city-government/finance/annual-financial-reports/2025-comprehensive-annual-financial-report.pdf,,2026-12-06,NH,"City ACFRs FY2023, FY2024, FY2025 on city site include the district as a blended component unit"
+fl-300975,minutes,pass,https://legistar2.granicus.com/cityofnorthport/meetings/2026/11/3786_A_Road_and_Drainage_District_Governing_Body_26-11-17_Meeting_Agenda.pdf,,2026-12-06,NH,"District Governing Body agenda Nov 17, 2026 (City Commission sits as governing body)"
+fl-300975,records_contact,pass,https://www.northportfl.gov/City-Government/City-Resources/Public-Records-and-Documents,,2026-12-06,NH,City public records request page and email
+fl-300976,website,pass,https://www.northportfl.gov/City-Services-and-Safety/Public-Works/Special-District-Information/Solid-Waste-Special-District,,2026-12-06,NH,City page for the district
+fl-300976,budget,pass,https://www.northportfl.gov/files/assets/main/v/1/city-government/finance/annual-budgets/fy-2027-govmax-worksheets-adopted-budget.pdf,,2026-12-06,NH,City FY2027 Adopted Budget worksheets show Solid Waste District fund 120
+fl-300976,audit_online,pass,https://www.northportfl.gov/files/assets/main/v/1/city-government/finance/annual-financial-reports/2025-comprehensive-annual-financial-report.pdf,,2026-12-06,NH,"City ACFRs FY2023, FY2024, FY2025 on city site include the district as a blended component unit"
+fl-300976,minutes,pass,https://legistar2.granicus.com/cityofnorthport/meetings/2026/11/3797_A_Solid_Waste_District_Governing_Body_26-11-17_Meeting_Agenda.pdf,,2026-12-06,NH,"District Governing Body agenda Nov 17, 2026 (City Commission sits as governing body)"
+fl-300976,records_contact,pass,https://www.northportfl.gov/City-Government/City-Resources/Public-Records-and-Documents,,2026-12-06,NH,City public records request page and email
+fl-300981,website,fail,https://www.altamonte.org,,2026-12-06,NH,No page for the district on the City of Altamonte Springs site
+fl-300981,budget,fail,https://www.altamonte.org/DocumentCenter/View/11499/2027-Annual-Budget,,2026-12-06,NH,City FY2027 adopted budget does not name the Health Facilities Authority fund
+fl-300981,audit_online,pass,https://www.altamonte.org/DocumentCenter/View/11111/2025-Annual-Comprehensive-Financial-Report-,,2026-12-06,NH,"City ACFRs FY2023, FY2024, FY2025 on city site name the Authority as a component unit"
+fl-300981,minutes,fail,https://www.altamonte.org/AgendaCenter,,2026-12-06,NH,No agenda or minutes for the Authority; city commission not shown sitting as its board
+fl-300981,records_contact,pass,https://www.altamonte.org/401/Public-Records-Requests,,2026-12-06,NH,City public records requests page
+fl-301000,website,pass,https://cityofchipley.com/338/Chipley-Redevelopment-Agency,,2026-12-06,NH,CRA page on city site
+fl-301000,budget,pass,https://cityofchipley.com/DocumentCenter/View/3337/Fiscal-Year-2026-2027-CRA-Approved-Budget-PDF,,2026-12-06,NH,FY2026-2027 CRA Approved Budget posted
+fl-301000,audit_online,fail,https://cityofchipley.com/322/Annual-Financial-Reports,,2026-12-06,NH,Annual financial reports only through FY2023-2024; FY2025 not posted
+fl-301000,minutes,fail,https://cityofchipley.com/AgendaCenter,,2026-12-06,NH,CRA Board Minutes category requires sign-in; no public CRA agendas or minutes found
+fl-301000,records_contact,pass,https://cityofchipley.com/338/Chipley-Redevelopment-Agency,,2026-12-06,NH,CRA contact email listed on page
+fl-301110,website,pass,https://www.westonfl.org/government/indian-trace-development-district,,2026-12-06,NH,Indian Trace Development District page on City of Weston site; district is a dependent district run by the City Commission
+fl-301110,budget,pass,https://www.westonfl.org/home/showpublisheddocument/9170/639255898648470000,,2026-12-06,NH,"FY2027 Adopted Budgets (Sept 28, 2026) covering Indian Trace Development District"
+fl-301110,audit_online,partial,https://www.westonfl.org/home/showpublisheddocument/8801/639123848901500000,,2026-12-06,NH,"FY2025 audit report (City of Weston ACFR, includes the district) posted; FY2024 and FY2023 not posted on the site"
+fl-301110,minutes,fail,https://www.westonfl.org/government/agendas-and-minutes,,2026-12-06,NH,"No district board agenda or minutes dated after Dec 16, 2025 found on the Weston site"
+fl-301110,records_contact,pass,https://www.westonfl.org/government/city-clerk/public-records-requests,,2026-12-06,NH,City Clerk is records custodian; public records request page with email
+fl-301121,website,pass,https://www.westonfl.org/government/bonaventure-development-district,,2026-12-06,NH,Bonaventure Development District page on City of Weston site; district is a dependent district run by the City Commission
+fl-301121,budget,pass,https://www.westonfl.org/home/showpublisheddocument/9170/639255898648470000,,2026-12-06,NH,"FY2027 Adopted Budgets (Sept 28, 2026) covering Bonaventure Development District"
+fl-301121,audit_online,partial,https://www.westonfl.org/home/showpublisheddocument/8801/639123848901500000,,2026-12-06,NH,"FY2025 audit report (City of Weston ACFR, includes the district) posted; FY2024 and FY2023 not posted on the site"
+fl-301121,minutes,fail,https://www.westonfl.org/government/agendas-and-minutes,,2026-12-06,NH,"No district board agenda or minutes dated after Dec 16, 2025 found on the Weston site"
+fl-301121,records_contact,pass,https://www.westonfl.org/government/city-clerk/public-records-requests,,2026-12-06,NH,City Clerk is records custodian; public records request page with email
+fl-301150,website,pass,https://www.cityofbrooksville.us/341/Community-Redevelopment-Agency,,2026-12-06,NH,CRA page on City of Brooksville site
+fl-301150,budget,fail,https://www.cityofbrooksville.us/Archive.aspx?ADID=505,,2026-12-06,NH,FY2027 city budget shows CRA funds but is not shown as adopted
+fl-301150,audit_online,pass,https://www.cityofbrooksville.us/Archive.aspx?ADID=499,,2026-12-06,NH,"FY2025, FY2024 and FY2023 city audits posted (ADID 499, 504, 503) and include the CRA fund"
+fl-301150,minutes,pass,https://www.cityofbrooksville.us/AgendaCenter/ViewFile/Agenda/_07202026-449,,2026-12-06,NH,"CRA Regular Meeting agenda July 20, 2026; City Council sits as the CRA board per city CRA page"
+fl-301150,records_contact,pass,https://www.cityofbrooksville.us/182/City-Clerk,,2026-12-06,NH,City Clerk is records custodian; public records request portal
+fl-301163,website,pass,https://www.somifl.gov/241/Health-Facilities-Authority,,2026-12-06,NH,Health Facilities Authority page on City of South Miami site
+fl-301163,budget,fail,https://www.somifl.gov/DocumentCenter/View/9122/ADOPTED-FY-2027-BUDGET,,2026-12-06,NH,City FY2027 adopted budget does not show a fund for the Authority
+fl-301163,audit_online,fail,https://www.somifl.gov/681/Financial-Reports,,2026-12-06,NH,No audit for FY2023-FY2025 posted on the city site; latest city ACFR posted is FY2022
+fl-301163,minutes,fail,https://www.somifl.gov/AgendaCenter,,2026-12-06,NH,"No Authority agenda or minutes dated after Dec 16, 2025 found on the city site"
+fl-301163,records_contact,pass,https://www.somifl.gov/527/Public-Records-Requests,,2026-12-06,NH,City public records request page
+fl-301168,website,pass,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Crescent-Lakes-CFD,,2026-12-06,NH,Crescent Lakes Common Facilities District page on Osceola County site
+fl-301168,budget,fail,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Crescent-Lakes-CFD/Crescent-Lakes-CFD-Budget-Documents,,2026-12-06,NH,FY2027 budget not posted; latest posted is FY2025 adopted budget
+fl-301168,audit_online,fail,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Crescent-Lakes-CFD/Crescent-Lakes-CFD-Audit-Financial-Reports,,2026-12-06,NH,Latest audit posted is FY2023; FY2024 and FY2025 not posted
+fl-301168,minutes,pass,https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2201&doctype=1,,2026-12-06,NH,"Board meeting agenda Nov 5, 2026"
+fl-301168,records_contact,pass,https://www.osceola.org/Government/Make-a-Public-Records-Request,,2026-12-06,NH,County public records request page
+fl-301169,website,pass,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Ridge-Villas-CFD,,2026-12-06,NH,Indian Ridge Villas Common Facilities District page on Osceola County site
+fl-301169,budget,fail,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Ridge-Villas-CFD/Indian-Ridge-Villas-CFD-Budget-Documents,,2026-12-06,NH,FY2027 budget not posted; latest posted is FY2025 adopted budget
+fl-301169,audit_online,fail,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Ridge-Villas-CFD/Indian-Ridge-Villas-CFD-Audit-Financial-Reports,,2026-12-06,NH,Latest audit posted is FY2023; FY2024 and FY2025 not posted
+fl-301169,minutes,pass,https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2206&doctype=1,,2026-12-06,NH,"Board meeting agenda Nov 12, 2026"
+fl-301169,records_contact,pass,https://www.osceola.org/Government/Make-a-Public-Records-Request,,2026-12-06,NH,County public records request page
+fl-301171,website,pass,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Point-CFD,,2026-12-06,NH,Indian Point Common Facilities District page on Osceola County site
+fl-301171,budget,fail,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Point-CFD/Indian-Point-CFD-Budget-Documents,,2026-12-06,NH,FY2027 budget not posted; latest posted is FY2026 adopted budget
+fl-301171,audit_online,fail,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Point-CFD/Indian-Point-CFD-Audit-Financial-Reports,,2026-12-06,NH,Latest audit posted is FY2023; FY2024 and FY2025 not posted
+fl-301171,minutes,pass,https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2182&doctype=1,,2026-12-06,NH,"Board meeting agenda Sep 10, 2026"
+fl-301171,records_contact,pass,https://www.osceola.org/Government/Make-a-Public-Records-Request,,2026-12-06,NH,County public records request page
+fl-301176,website,pass,https://www.zephyrhills.gov/677/Community-Redevelopment-Agency,,2026-12-06,NH,CRA page on City of Zephyrhills site
+fl-301176,budget,pass,https://www.zephyrhills.gov/DocumentCenter/View/4557/City-Budget-Fiscal-Year-2026-2027,,2026-12-06,NH,"City FY2026-2027 budget, Adopted Version Sept 28, 2026, includes the CRA Fund"
+fl-301176,audit_online,pass,https://www.zephyrhills.gov/643/Annual-Audit,,2026-12-06,NH,"CRA audits for FY2025, FY2024 and FY2023 posted"
+fl-301176,minutes,pass,"https://zephyrhillsfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1503,plainText=false)",,2026-12-06,NH,"CRA Meeting agenda Dec 14, 2026"
+fl-301176,records_contact,pass,https://www.zephyrhills.gov/619/City-Clerk,,2026-12-06,NH,City Clerk is records custodian; public records request portal
+fl-301223,website,pass,https://www.port-orange.org/374/Port-Orange-Town-Center-CRA,,2026-12-06,NH,Town Center CRA page on City of Port Orange site
+fl-301223,budget,pass,https://www.port-orange.org/DocumentCenter/View/19339/FINAL-FINAL-FINAL-Budget-Book-FY2027_202611051427336964,,2026-12-06,NH,City FY2027 Adopted Budget includes the Town Center CRA fund
+fl-301223,audit_online,pass,https://www.port-orange.org/Archive.aspx?ADID=2603,,2026-12-06,NH,"City ACFRs for FY2025, FY2024 and FY2023 posted (ADID 2603, 2574, 2509) and include the Town Center CRA"
+fl-301223,minutes,pass,"https://portorangefl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9534,plainText=false)",,2026-12-06,NH,"Town Center CRA Regular Meeting agenda Aug 4, 2026"
+fl-301223,records_contact,pass,https://portorangefl.justfoia.com/publicportal/home/newrequest,,2026-12-06,NH,Public records request portal
+fl-301235,website,pass,https://www.cityofpsl.com/Government/Your-City-Government/Departments/Community-Redevelopment-Agency,,2026-12-06,NH,CRA page on City of Port St. Lucie site
+fl-301235,budget,pass,https://www.cityofpsl.com/files/assets/public/v/2/departments/office-of-management-amp-budget/documents/fy-26-27-adopted-budget.pdf,,2026-12-06,NH,City FY26/27 adopted budget includes the CRA funds
+fl-301235,audit_online,pass,https://www.cityofpsl.com/files/assets/public/v/2/departments/finance/financial-reports/annual-comprehensive-financial-reports/annual-comprehensive-financial-report-2025.pdf,,2026-12-06,NH,"City ACFRs for FY2025, FY2024 and FY2023 posted and include the CRA"
+fl-301235,minutes,pass,https://psl.legistar1.com/psl/meetings/2026/12/3058_A_Community_Redevelopment_Agency_26-12-14_Meeting_Agenda.pdf,,2026-12-06,NH,"CRA Special Meeting agenda Dec 14, 2026"
+fl-301235,records_contact,pass,https://www.cityofpsl.com/Government/Your-City-Government/Public-Records-Request,,2026-12-06,NH,City public records request page
+fl-301906,website,pass,https://lauderhill-fl.legistar.com/MeetingDetail.aspx?LEGID=2022&GID=234&G=E7FEE0D3-9A55-43D0-AE75-23094ABC55EE,,2026-12-06,NH,Board meeting page for the district on the City of Lauderhill Legistar site; no separate district site
+fl-301906,budget,pass,https://www.lauderhill-fl.gov/home/showpublisheddocument/34080/639270796149430000,,2026-12-06,NH,City FY2027 adopted budget includes the Habitat II SND fund
+fl-301906,audit_online,pass,https://www.lauderhill-fl.gov/home/showpublisheddocument/33841/639196346791600000,,2026-12-06,NH,City ACFRs FY2023-FY2025 on city site include the Safe Neighborhood districts as blended units (FY2025 shown)
+fl-301906,minutes,pass,https://legistar.granicus.com/Lauderhill-fl/meetings/2026/9/2022_A_Habitat_SND_Board_of_Directors_Meeting__26-09-28_Notice_and_Agenda.pdf,,2026-12-06,NH,"Habitat II SND Board of Directors agenda Sept 28, 2026"
+fl-301906,records_contact,pass,https://www.lauderhill-fl.gov/community-services/service-request/public-records-request,,2026-12-06,NH,City public records request page
+fl-301907,website,pass,https://lauderhill-fl.legistar.com/MeetingDetail.aspx?LEGID=2024&GID=234&G=E7FEE0D3-9A55-43D0-AE75-23094ABC55EE,,2026-12-06,NH,Board meeting page for the district on the City of Lauderhill Legistar site; no separate district site
+fl-301907,budget,pass,https://www.lauderhill-fl.gov/home/showpublisheddocument/34080/639270796149430000,,2026-12-06,NH,City FY2027 adopted budget includes the Isles of Inverrary SND fund
+fl-301907,audit_online,pass,https://www.lauderhill-fl.gov/home/showpublisheddocument/33841/639196346791600000,,2026-12-06,NH,City ACFRs FY2023-FY2025 on city site include the Safe Neighborhood districts as blended units (FY2025 shown)
+fl-301907,minutes,pass,https://legistar.granicus.com/Lauderhill-fl/meetings/2026/9/2024_A_Isles_of_Inverrary_SND_Board_of_Directors_Meeting_26-09-28_Notice_and_Agenda.pdf,,2026-12-06,NH,"Isles of Inverrary SND Board of Directors agenda Sept 28, 2026"
+fl-301907,records_contact,pass,https://www.lauderhill-fl.gov/community-services/service-request/public-records-request,,2026-12-06,NH,City public records request page
+fl-301908,website,pass,https://lauderhill-fl.legistar.com/MeetingDetail.aspx?LEGID=2055&GID=234&G=E7FEE0D3-9A55-43D0-AE75-23094ABC55EE,,2026-12-06,NH,Board meeting page for the district on the City of Lauderhill Legistar site; no separate district site
+fl-301908,budget,pass,https://www.lauderhill-fl.gov/home/showpublisheddocument/34080/639270796149430000,,2026-12-06,NH,City FY2027 adopted budget includes the Manors of Inverrary SND fund
+fl-301908,audit_online,pass,https://www.lauderhill-fl.gov/home/showpublisheddocument/33841/639196346791600000,,2026-12-06,NH,City ACFRs FY2023-FY2025 on city site include the Safe Neighborhood districts as blended units (FY2025 shown)
+fl-301908,minutes,pass,https://legistar.granicus.com/Lauderhill-fl/meetings/2026/12/2055_A_Manors_of_Inverrary_SND_Board_of_Directors_Meeting_26-12-14_Notice_and_Agenda.pdf,,2026-12-06,NH,"Manors of Inverrary SND Board of Directors agenda Dec 14, 2026"
+fl-301908,records_contact,pass,https://www.lauderhill-fl.gov/community-services/service-request/public-records-request,,2026-12-06,NH,City public records request page
+fl-301909,website,pass,https://www.orlando.gov/Initiatives/Main-Downtown-South-Neighborhood-Improvement-District,,2026-12-06,NH,District page on City of Orlando site
+fl-301909,budget,fail,https://www.orlando.gov/Initiatives/Main-Downtown-South-Neighborhood-Improvement-District,,2026-12-06,NH,Only FY2025 and FY2026 NID budget resolutions posted; no FY2027 district budget shown
+fl-301909,audit_online,pass,https://www.orlando.gov/files/sharedassets/public/v/3/documents/obfs/annual-report/city-of-orlando-2025-acfr.pdf,,2026-12-06,NH,City ACFRs FY2023-FY2025 on city site include a note and statements for the Downtown South NID
+fl-301909,minutes,fail,https://www.orlando.gov/Initiatives/Main-Downtown-South-Neighborhood-Improvement-District,,2026-12-06,NH,Only Advisory Council meetings posted; no City Council sitting as NID board agenda found
+fl-301909,records_contact,pass,https://www.orlando.gov/Initiatives/Main-Downtown-South-Neighborhood-Improvement-District,,2026-12-06,NH,District email address listed on page
+fl-301912,website,pass,https://www.charlottecountyfl.gov/cra/parkside/,,2026-12-06,NH,Parkside CRA page on Charlotte County site
+fl-301912,budget,fail,https://www.charlottecountyfl.gov/file/313/Parkside-CRA-FY26-FY27-Budget.pdf,,2026-12-06,NH,Two-year budget shows FY2026 adopted and FY2027 only as planned
+fl-301912,audit_online,fail,https://www.charlottecountyfl.gov/cra/parkside/annual-reports.stml,,2026-12-06,NH,Annual reports posted but no audit; page says audit will be posted when complete
+fl-301912,minutes,fail,https://www.charlottecountyfl.gov/cra/parkside/meeting-minutes.stml,,2026-12-06,NH,County commission sits as CRA board but no CRA meeting agenda or minutes found since Dec 2025
+fl-301912,records_contact,pass,https://www.charlottecountyfl.gov/cra/parkside/,,2026-12-06,NH,County public records request link and contact form on page
+fl-301919,website,pass,https://www.ocfl.net/NeighborsHousing/PineHillsNeighborhoodImprovementDistrict.aspx,,2026-12-06,NH,District page on Orange County site
+fl-301919,budget,pass,https://www.ocfl.net/Portals/0/resource%20library/open%20government/Orange%20County%20Budget%20Book%202026-27.pdf,,2026-12-06,NH,County FY2026-27 adopted budget includes Fund 1249 Pine Hills Local Govt NID
+fl-301919,audit_online,fail,https://www.ocfl.net/NeighborsHousing/PineHillsNeighborhoodImprovementDistrict.aspx,,2026-12-06,NH,Annual reports posted but no audit or ACFR on county site
+fl-301919,minutes,fail,https://www.ocfl.net/NeighborsHousing/PineHillsNeighborhoodImprovementDistrict.aspx,,2026-12-06,NH,Only Advisory Council agendas and minutes (latest June 2026); no governing board meeting found
+fl-301919,records_contact,pass,https://www.ocfl.net/NeighborsHousing/PineHillsNeighborhoodImprovementDistrict.aspx,,2026-12-06,NH,District email address listed on page
+fl-301933,website,pass,https://www.pascocountyfl.gov/services/planning_and_development/villages_of_pasadena_hills.php,,2026-12-06,NH,District page on Pasco County site
+fl-301933,budget,fail,https://www.pascocountyfl.gov/Documents/Services/Office%20of%20Management%20%26%20Budget/Resolution%20No.%2026-398%20Adopting%20Final%20Budget.pdf,,2026-12-06,NH,County FY2027 adopted budget does not name a district fund
+fl-301933,audit_online,fail,https://www.pascocountyfl.gov/services/planning_and_development/villages_of_pasadena_hills.php,,2026-12-06,NH,No audit posted for the district on county site
+fl-301933,minutes,fail,https://www.pascocountyfl.gov/services/planning_and_development/villages_of_pasadena_hills.php,,2026-12-06,NH,No district board agenda or minutes found since Dec 2025
+fl-301933,records_contact,pass,https://www.pascocountyfl.gov/government/public_records_request.php,,2026-12-06,NH,County public records request page
+fl-301953,website,pass,https://suwanneeparks.com/staff/,,2026-12-06,NH,Parks and Recreation site page lists the Recreation Board
+fl-301953,budget,fail,https://suwanneecountyfl.gov/finance/,,2026-12-06,NH,Only a county FY2027 tentative budget posted; no board fund shown as adopted
+fl-301953,audit_online,fail,https://suwanneecountyfl.gov/finance/,,2026-12-06,NH,No audit for the board posted on county or parks site
+fl-301953,minutes,fail,https://suwanneeparks.com/staff/,,2026-12-06,NH,Meeting schedule listed but no agendas or minutes posted
+fl-301953,records_contact,pass,https://suwanneeparks.com/contact-us/,,2026-12-06,NH,Email address and contact form
+fl-301967,website,pass,https://www.marionfl.org/agencies-departments/departments-facilities-offices/growth-services/community-redevelopment-areas/community-redevelopment-area-agency-board,,2026-12-06,NH,CRA Agency Board page on Marion County site
+fl-301967,budget,pass,https://www.marioncountyclerk.org/uploads/2026/11/Adopted-Budget-Document-FY-2026-27-Web-2_ada.pdf,,2026-12-06,NH,County FY2026-27 adopted budget includes Silver Springs Community Redevelopment fund
+fl-301967,audit_online,fail,https://www.marionfl.org/agencies-departments/departments-facilities-offices/growth-services/community-redevelopment-areas/community-redevelopment-area-agency-board,,2026-12-06,NH,No audit on county site; only Auditor General filings
+fl-301967,minutes,pass,https://marionfl.legistar.com/MeetingDetail.aspx?LEGID=3675&GID=778&G=BE8E0F50-D386-42B0-BD7D-99F05C7CA750,,2026-12-06,NH,"Community Redevelopment Agency meeting Dec 15, 2026; county commission sits as the agency board per CRA page"
+fl-301967,records_contact,pass,https://www.marionfl.org/i-want-to/request/public-record-requests,,2026-12-06,NH,County public records request page
+fl-301236,website,pass,https://www.collier.gov/Collier-County/Advisory-Boards-Authorities/Authorities/Educational-Facilities,,2026-12-06,NH,Educational Facilities Authority page on the county site
+fl-301236,budget,fail,https://www.collier.gov/Collier-County/Advisory-Boards-Authorities/Authorities/Educational-Facilities,,2026-12-06,NH,No FY2027 budget posted; only a May 2026 agenda item about the FYE 9/30/26 budget
+fl-301236,audit_online,fail,https://www.collier.gov/Collier-County/Advisory-Boards-Authorities/Authorities/Educational-Facilities,,2026-12-06,NH,No audited financial statements posted on the page
+fl-301236,minutes,pass,https://www.collier.gov/files/assets/county/v/1/advisory-boards/authorities-donald-pickworth/efa-2026.pdf,,2026-12-06,NH,"Authority meeting notice and agenda May 19, 2026"
+fl-301236,records_contact,pass,https://www.collier.gov/files/assets/county/v/1/advisory-boards/authorities-donald-pickworth/efa-2026.pdf,,2026-12-06,NH,Executive Director email address on agenda
+fl-301263,website,pass,https://www.melbourneflorida.org/Government/Departments/Community-Development/Community-Redevelopment-Areas/Olde-Eau-Gallie-Riverfront-CRA,,2026-12-06,NH,Olde Eau Gallie Riverfront CRA page on city site
+fl-301263,budget,pass,https://www.melbourneflorida.org/files/assets/public/v/1/community-development/eau-gallie-cra/fy27-eau-gallie-cra-adopted-budget.pdf,,2026-12-06,NH,"FY2027 adopted CRA budget (Oct 1, 2026 to Sep 30, 2027)"
+fl-301263,audit_online,pass,https://www.melbourneflorida.org/files/assets/public/v/1/annual-comprehensive-financial-report/2025-olde-eau-gallie-riverfront-cra.pdf,,2026-12-06,NH,"CRA audited statements FY2023, FY2024 and FY2025 posted on city site"
+fl-301263,minutes,pass,"https://melbournefl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10054,plainText=false)",,2026-12-06,NH,"City Council agenda Sept 9, 2026 with Council convening as the CRA board; city page says Council serves as the CRA"
+fl-301263,records_contact,pass,https://www.melbourneflorida.org/Government/Departments/Community-Development/Community-Redevelopment-Areas/Olde-Eau-Gallie-Riverfront-CRA,,2026-12-06,NH,Community Development email address listed
+fl-301302,website,pass,https://www.scgov.net/government/planning-and-development-services/englewood-cra,,2026-12-06,NH,Englewood CRA page on county site
+fl-301302,budget,pass,https://www.scgov.net/home/showpublisheddocument/78588/639330231255097460,,2026-12-06,NH,County FY2027 adopted budget lists Englewood Community Redevelopment Fund
+fl-301302,audit_online,fail,https://www.scgov.net/government/transparent-government/englewood-community-redevelopment-area,,2026-12-06,NH,Page only points to the county ACFR on the Clerk site; no audit on county site
+fl-301302,minutes,fail,https://www.scgov.net/government/advisory-councils/planning-zoning-and-licensing/englewood-cra-advisory-board,,2026-12-06,NH,Only advisory board shown; no agenda or minutes of the governing board found
+fl-301302,records_contact,pass,https://www.scgov.net/government/planning-and-development-services/englewood-cra,,2026-12-06,NH,englewood@scgov.net email on page
+fl-301313,website,pass,https://www.orangecountyfl.net/Home/SpecialDistricts/InternationalDriveCRA.aspx,,2026-12-06,NH,I-Drive CRA page on Orange County site
+fl-301313,budget,pass,https://www.ocfl.net/Portals/0/resource%20library/open%20government/Orange%20County%20Budget%20Book%202026-27.pdf?v=3,,2026-12-06,NH,County FY2027 adopted budget book lists International Drive CRA
+fl-301313,audit_online,fail,https://www.orangecountyfl.net/Home/SpecialDistricts/InternationalDriveCRA.aspx,,2026-12-06,NH,Financial reports link goes to the Comptroller site; no audit on county site
+fl-301313,minutes,pass,https://apps.ocfl.net/eAgenda/archive/Agenda_12-01-26/Agenda_12-01-26.pdf,,2026-12-06,NH,"Board agenda Dec 1, 2026 with Board convening as the I-Drive CRA; county page says Board is governing board"
+fl-301313,records_contact,pass,https://www.orangecountyfl.net/Home/SpecialDistricts/InternationalDriveCRA.aspx,,2026-12-06,NH,Project Manager email address on page
+fl-301323,website,pass,https://www.pascocountyfl.gov/government/advisory_boards_and_committees.php,,2026-12-06,NH,Educational Facilities Authority section on county advisory boards page
+fl-301323,budget,fail,https://www.pascocountyfl.gov/government/advisory_boards_and_committees.php,,2026-12-06,NH,No FY2027 budget posted
+fl-301323,audit_online,fail,https://www.pascocountyfl.gov/government/advisory_boards_and_committees.php,,2026-12-06,NH,No audit posted
+fl-301323,minutes,fail,https://www.pascocountyfl.gov/government/advisory_boards_and_committees.php,,2026-12-06,NH,Page says Authority holds no regular meetings; no agendas or minutes posted
+fl-301323,records_contact,pass,https://www.pascocountyfl.gov/government/public_records_request.php,,2026-12-06,NH,County public records request page
+fl-301338,website,pass,https://www.townofmarineland.org/35/Marineland-CRA,,2026-12-06,NH,Marineland CRA page on town site
+fl-301338,budget,fail,https://www.townofmarineland.org/AgendaCenter/ViewFile/Agenda/_09282026-62,,2026-12-06,NH,Final budget resolution shows only a CRA transfer line; no FY2027 CRA budget shown as adopted
+fl-301338,audit_online,fail,https://www.townofmarineland.org/AgendaCenter/ViewFile/Agenda/_09282026-63,,2026-12-06,NH,FY2024 CRA audit in agenda packet; FY2025 CRA audit not posted
+fl-301338,minutes,pass,https://www.townofmarineland.org/AgendaCenter/ViewFile/Agenda/_09282026-63,,2026-12-06,NH,"Special CRA meeting agenda Sept 28, 2026; Town Commission sits as CRA board"
+fl-301338,records_contact,pass,https://www.townofmarineland.org/35/Marineland-CRA,,2026-12-06,NH,Town email address shown on site and agendas
+fl-301438,website,pass,https://www.ocalafl.gov/Business-and-Development/Economic-Development/Community-Redevelopment-Agency,,2026-12-06,NH,Community Redevelopment Agency page on city site
+fl-301438,budget,fail,https://www.ocalafl.gov/files/assets/city/v/1/budget/2026-27-adopted-budget.pdf,,2026-12-06,NH,City FY2027 adopted budget summary does not name the CRA funds
+fl-301438,audit_online,pass,https://www.ocalafl.gov/files/assets/city/v/1/finance/documents/acfr/2024-2025-annual-comprehensive-financial-report-3.pdf,,2026-12-06,NH,FY2025 city ACFR includes CRA fund; FY2023 ACFR and FY2024 CRA audit also posted
+fl-301438,minutes,pass,https://ocala.legistar.com/View.ashx?M=A&ID=1432433&GUID=46D77AF7-5C0A-407D-BC2C-16367F00C78A,,2026-12-06,NH,"CRA Agency Board agenda Dec 15, 2026"
+fl-301438,records_contact,pass,https://www.ocalafl.gov/Business-and-Development/Economic-Development/Community-Redevelopment-Agency,,2026-12-06,NH,cra@ocalafl.gov email on page
+fl-300608,website,fail,https://www.hunterslakesdtd.org,,2026-12-06,NH,No district website found
+fl-300608,budget,fail,https://www.hunterslakesdtd.org,,2026-12-06,NH,Not posted online (no district website found)
+fl-300608,audit_online,fail,https://www.hunterslakesdtd.org,,2026-12-06,NH,Not posted online (no district website found)
+fl-300608,minutes,fail,https://www.hunterslakesdtd.org,,2026-12-06,NH,Not posted online (no district website found)
+fl-300608,records_contact,fail,https://www.hunterslakesdtd.org,,2026-12-06,NH,Not posted online (no district website found)
+fl-300625,website,pass,http://www.waterford-run-poa.com/wsdd-information.html,,2026-12-06,NH,District page on the community site (plain http; https has a certificate name error)
+fl-300625,budget,fail,https://nebula.wsimg.com/599304376b7bfef8cc72858c29e5b7fb?AccessKeyId=7801EFB24D78A21B7505&disposition=0&alloworigin=1,,2026-12-06,NH,"FY2027 budget form is a draft worksheet marked DO NOT USE, not shown as adopted"
+fl-300625,audit_online,fail,http://www.waterford-run-poa.com/wsdd-minutes.html,,2026-12-06,NH,No audited financial statements posted; only internal monthly audit notes and minutes
+fl-300625,minutes,pass,https://nebula.wsimg.com/4446a81bb556f38c1e295426ec7f7e50?AccessKeyId=7801EFB24D78A21B7505&disposition=0&alloworigin=1,,2026-12-06,NH,"Board meeting minutes Nov 9, 2026"
+fl-300625,records_contact,pass,http://www.waterford-run-poa.com/wsdd-information.html,,2026-12-06,NH,District email address listed
+fl-300629,website,pass,https://www.indianriver.gov/government/boards_and_committees/emergency_services_district/index.php,,2026-12-06,NH,County page for the Emergency Services District
+fl-300629,budget,pass,https://www.indianriver.gov/Document%20Center/Services/Management%20&%20Budget/Annual%20Budget%20Documents/2026-27/BB2627.pdf,,2026-12-06,NH,FY2026/2027 county annual budget book names the Emergency Services District fund
+fl-300629,audit_online,fail,https://www.indianriver.gov/government/boards_and_committees/emergency_services_district/index.php,,2026-12-06,NH,No audit on county site; county ACFR found only on the Clerk site
+fl-300629,minutes,pass,"https://indianrivercofl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3480,plainText=false)",,2026-12-06,NH,"BCC agenda Dec 15, 2026 with Emergency Services District item 16.A; county page says the district board is the 5 county commissioners"
+fl-300629,records_contact,pass,https://www.indianriver.gov/services/county_attorney/public_records_request/index.php,,2026-12-06,NH,County public records request page
+fl-300630,website,pass,https://indianriver.gov/services/solid_waste_disposal_district/index.php,,2026-12-06,NH,County Solid Waste Disposal District page (listed ircrecycles.com redirects here over http)
+fl-300630,budget,pass,https://www.indianriver.gov/Document%20Center/Services/Management%20&%20Budget/Annual%20Budget%20Documents/2026-27/BB2627.pdf,,2026-12-06,NH,FY2026/2027 county annual budget book names the Solid Waste Disposal District fund 411
+fl-300630,audit_online,fail,https://www.indianriver.gov/government/boards_and_committees/solid_waste_disposal_district/index.php,,2026-12-06,NH,No audit on county site; county ACFR found only on the Clerk site
+fl-300630,minutes,pass,"https://indianrivercofl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3480,plainText=false)",,2026-12-06,NH,"BCC agenda Dec 15, 2026 with Solid Waste Disposal District item 16.B; county page says the district board is the 5 county commissioners"
+fl-300630,records_contact,pass,https://www.indianriver.gov/services/county_attorney/public_records_request/index.php,,2026-12-06,NH,County public records request page
+fl-300661,website,fail,https://www.monroecounty-fl.gov/291/Boards-Committees,,2026-12-06,NH,No page for the district on the Monroe County site
+fl-300661,budget,fail,https://www.monroecounty-fl.gov/,,2026-12-06,NH,No FY2027 budget naming this district found on the county site
+fl-300661,audit_online,fail,https://www.monroecounty-fl.gov/,,2026-12-06,NH,No audit for the district posted on the county site
+fl-300661,minutes,fail,https://www.monroecounty-fl.gov/291/Boards-Committees,,2026-12-06,NH,No agenda or minutes for this district found
+fl-300661,records_contact,pass,https://www.monroecounty-fl.gov/1036/Monroe-County-Public-Records,,2026-12-06,NH,County public records request page
+fl-300662,website,fail,https://www.nassaucountyfl.com/,,2026-12-06,NH,No page for the district on the Nassau County site
+fl-300662,budget,fail,https://www.nassaucountyfl.com/,,2026-12-06,NH,No FY2027 budget naming this district found on the county site
+fl-300662,audit_online,fail,https://www.nassaucountyfl.com/,,2026-12-06,NH,No audit for the district posted on the county site (district appears dormant)
+fl-300662,minutes,fail,https://www.nassaucountyfl.com/,,2026-12-06,NH,No agenda or minutes for this district found
+fl-300662,records_contact,pass,https://nassaucountyfl.justfoia.com/publicportal/home/track,,2026-12-06,NH,County public records request portal
+fl-300667,website,pass,https://www.ocfl.net/Home/SpecialDistricts/LakeConwayWaterandNavigationControlDistrict.aspx,,2026-12-06,NH,County page for the district
+fl-300667,budget,pass,https://www.ocfl.net/Portals/0/resource%20library/open%20government/Orange%20County%20Budget%20Book%202026-27.pdf?v=3,,2026-12-06,NH,FY2027 adopted county budget book (listed as adopted) includes Lake Conway fund 1095
+fl-300667,audit_online,fail,https://www.ocfl.net/Home/SpecialDistricts/LakeConwayWaterandNavigationControlDistrict.aspx,,2026-12-06,NH,No audit on county site for the district
+fl-300667,minutes,fail,https://www.ocfl.net/Home/SpecialDistricts/LakeConwayWaterandNavigationControlDistrict.aspx,,2026-12-06,NH,Only an advisory board; no agendas or minutes posted
+fl-300667,records_contact,pass,https://www.ocfl.net/Home/SpecialDistricts/LakeConwayWaterandNavigationControlDistrict.aspx,,2026-12-06,NH,Staff email addresses and county public records notice
+fl-300680,website,pass,https://www.osceolalibrary.org/,,2026-12-06,NH,Osceola Library System site
+fl-300680,budget,fail,https://www.osceolalibrary.org/,,2026-12-06,NH,No FY2027 budget posted on library site
+fl-300680,audit_online,fail,https://www.osceolalibrary.org/,,2026-12-06,NH,No audit posted on library site
+fl-300680,minutes,fail,https://www.osceolalibrary.org/library-advisory-board/,,2026-12-06,NH,Only a Library Advisory Board is shown; no governing board agendas or minutes posted
+fl-300680,records_contact,pass,https://www.osceolalibrary.org/contact-us/,,2026-12-06,NH,Contact page with staff email addresses
+fl-300685,website,fail,https://pbc.gov/PBCBoards/,,2026-12-06,NH,No page for the authority on the Palm Beach County site
+fl-300685,budget,fail,https://discover.pbc.gov/ofmb/budget/PDF/Agency%20Budgets/PBCEducational/PBC%20Educational%20Facilities%20Authority%20FY2024.pdf,,2026-12-06,NH,Only FY2024 (FYE 6/30/2024) budget posted; no FY2027
+fl-300685,audit_online,fail,https://pbc.gov/PBCBoards/,,2026-12-06,NH,No audit posted on county site
+fl-300685,minutes,fail,https://pbc.gov/PBCBoards/,,2026-12-06,NH,No agenda or minutes for the authority found
+fl-300685,records_contact,pass,https://discover.pbc.gov/Pages/Public_Records_Request.aspx,,2026-12-06,NH,County public records request page
+fl-301529,website,pass,https://cityofbradenton.com/cra,,2026-12-06,NH,Community Redevelopment Agency page on city site
+fl-301529,budget,pass,https://cityofbradenton.com/vertical/sites/%7B98CFEB92-7265-45CB-AF6F-7115C2CD7C81%7D/uploads/City_of_Bradenton_Adopted_Budget_2026-2027.pdf,,2026-12-06,NH,"FY2027 adopted city budget lists Central, Downtown and Tamiami Trail CRA funds"
+fl-301529,audit_online,pass,https://cityofbradenton.com/vertical/sites/%7B98CFEB92-7265-45CB-AF6F-7115C2CD7C81%7D/uploads/FY25_CRA_Financial_Statements.pdf,,2026-12-06,NH,FY2025 CRA audit posted; FY2023 and FY2024 city ACFRs on city site include the CRA
+fl-301529,minutes,pass,https://d3n9y02raazwpg.cloudfront.net/cityofbradenton/a6a0655f-f233-11f0-bb28-005056a89546-877377e6-cbb6-4ffb-a6ef-9f9af480b3bd-1769101846.pdf,,2026-12-06,NH,"CRA Board meeting agenda Jan 28, 2026 (city council acts as the CRA board per city ACFR); more CRA Board meetings to Dec 9, 2026 on city meeting portal"
+fl-301529,records_contact,pass,https://cityofbradenton.com/publicrecords,,2026-12-06,NH,Public records page
+fl-301530,website,pass,https://leesburgflorida.gov/my_city/departments/housing/cra.php,,2026-12-06,NH,Carver Heights/Montclair CRA page on city site
+fl-301530,budget,pass,https://leesburgflorida.gov/Budget%20Publisher%20Doc%2026-27%20DIGITAL.pdf?t=202612141706260,,2026-12-06,NH,FY2027 adopted city budget with Carver Heights Community Redevelopment Agency section
+fl-301530,audit_online,fail,https://leesburgflorida.gov/my_city/departments/finance/annual_financials_reports.php,,2026-12-06,NH,FY2023 and FY2024 CRA financial reports posted; FY2025 audit not posted
+fl-301530,minutes,pass,"https://leesburgfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3395,plainText=false)",,2026-12-06,NH,"Carver Heights/Montclair Area CRA meeting agenda Dec 14, 2026"
+fl-301530,records_contact,pass,https://leesburgflorida.gov/my_city/departments/housing/cra.php,,2026-12-06,NH,CRA email address listed on page
+fl-301535,website,pass,https://www.immokaleecra.com/Home,,2026-12-06,NH,Immokalee CRA site for the Collier County CRA
+fl-301535,budget,pass,https://www.immokaleecra.com/files/assets/immokaleecra/v/1/document/budget-amp-audits/pages-from-fy-2027-fund-budget-summary.pdf,,2026-12-06,NH,FY27 adopted budget for the Immokalee CRA fund
+fl-301535,audit_online,partial,https://www.immokaleecra.com/CRA/Budget-Audits,,2026-12-06,NH,FY2025 and FY2023 CRA audits posted; FY2024 audit not posted
+fl-301535,minutes,pass,https://www.immokaleecra.com/files/assets/immokaleecra/v/1/document/cra-pages/2026-agenda/december-9-2026-cra-complete-agenda-final-numbered-rev.pdf,,2026-12-06,NH,"CRA Board meeting agenda Dec 9, 2026"
+fl-301535,records_contact,pass,https://www.immokaleecra.com/More/Contact-Us,,2026-12-06,NH,Staff email addresses on contact page
+fl-301541,website,pass,https://www.cityofhawthorne.net/hawthorneredevelopmentagency,,2026-12-06,NH,Redevelopment Agency page on city site
+fl-301541,budget,fail,https://www.cityofhawthorne.net/hawthorneredevelopmentagency,,2026-12-06,NH,CRA 2026-27 budget posted is marked proposed (workshop version); no adopted version
+fl-301541,audit_online,fail,https://www.cityofhawthorne.net/auditreports,,2026-12-06,NH,City audit for FY2023 posted; FY2024 and FY2025 audits not posted
+fl-301541,minutes,fail,https://www.cityofhawthorne.net/agendasandminutes,,2026-12-06,NH,No CRA board agendas or minutes posted; only City Commission meetings
+fl-301541,records_contact,pass,https://www.cityofhawthorne.net/contactus,,2026-12-06,NH,Contact Us page carries a contact form
+fl-301589,website,pass,https://www.ormondbeach.org/662/Ormond-Crossings,,2026-12-06,NH,Ormond Crossings page on city site
+fl-301589,budget,pass,https://www.ormondbeach.org/Archive/ViewFile/Item/11966,,2026-12-06,NH,FY2026-27 adopted city budget includes Ormond Crossings Trust Fund
+fl-301589,audit_online,pass,https://ormondbeach.org/210/Annual-Comprehensive-Financial-Report---,,2026-12-06,NH,FY2024 and FY2025 CRA audits posted; FY2023 city ACFR includes the Ormond Crossings fund
+fl-301589,minutes,fail,https://www.ormondbeach.org/662/Ormond-Crossings,,2026-12-06,NH,No CRA board agenda or minutes found; city commission meetings not labeled as CRA meetings
+fl-301589,records_contact,pass,https://www.ormondbeach.org/662/Ormond-Crossings,,2026-12-06,NH,Staff email address on page
+fl-301590,website,pass,https://www.northmiamicra.org,,2026-12-06,NH,North Miami CRA site
+fl-301590,budget,fail,https://www.northmiamicra.org/Archive.aspx?AMID=37,,2026-12-06,NH,Latest approved budget posted is FY2024-25 plus FY2025-26 amendment; no FY2027 budget
+fl-301590,audit_online,pass,https://www.northmiamicra.org/192/Annual-Audit-Report,,2026-12-06,NH,"FY2023, FY2024 and FY2025 audits posted"
+fl-301590,minutes,pass,https://playapi.champds.com/northmiamifl/event/627,,2026-12-06,NH,"CRA Board meeting agenda Oct 13, 2026 in meeting archive on CRA agendas page"
+fl-301590,records_contact,pass,https://www.northmiamicra.org/9/Contact-Us,,2026-12-06,NH,Contact form
+fl-301632,website,pass,https://www.palmcoast.gov/finance/sr100cra,,2026-12-06,NH,State Road 100 CRA page on city site
+fl-301632,budget,pass,https://copc-strapi-production.s3.amazonaws.com/Budget_Hearing_Exhibit_A_FY_2027_Final_Budget_092326_bf9fc69f54.pdf,,2026-12-06,NH,FY2027 final budget shows SR100 Community Redevelopment Fund
+fl-301632,audit_online,pass,https://copc-strapi-production.s3.amazonaws.com/Fiscal_Year_2025_Annual_Comprehensive_Financial_Report_5154ef4a5f.pdf,,2026-12-06,NH,"City ACFRs FY2023, FY2024 and FY2025 posted and include SR 100 CRA fund"
+fl-301632,minutes,pass,https://agendas.palmcoastgov.com/meetings/2026/3/123_A_City_Council_26-03-03.pdf,,2026-12-06,NH,"Council agenda Mar 3, 2026 convenes the SR 100 CRA Board; city annual report says council members are the CRA board"
+fl-301632,records_contact,pass,https://www.palmcoast.gov/finance/sr100cra,,2026-12-06,NH,CRA staff email on page
+fl-301658,website,fail,https://www.charlottecountyfl.gov/,,2026-12-06,NH,No district website found
+fl-301658,budget,fail,https://www.charlottecountyfl.gov/,,2026-12-06,NH,Not posted online (no district website found)
+fl-301658,audit_online,fail,https://www.charlottecountyfl.gov/,,2026-12-06,NH,Not posted online (no district website found)
+fl-301658,minutes,fail,https://www.charlottecountyfl.gov/,,2026-12-06,NH,Not posted online (no district website found)
+fl-301658,records_contact,fail,https://www.charlottecountyfl.gov/,,2026-12-06,NH,Not posted online (no district website found)
+fl-301691,website,pass,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Creek-CFD,,2026-12-06,NH,Indian Creek CFD page on county site
+fl-301691,budget,fail,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Creek-CFD/Indian-Creek-CFD-Budget-Documents,,2026-12-06,NH,Latest adopted budget posted is FY2024-25; no FY2027
+fl-301691,audit_online,fail,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Creek-CFD/Indian-Creek-CFD-Audit-Financial-Reports,,2026-12-06,NH,FY2022 and FY2023 audits posted; FY2025 audit not posted
+fl-301691,minutes,fail,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Creek-CFD/Indian-Creek-CFD-Meetings,,2026-12-06,NH,Meetings page has no agendas or minutes
+fl-301691,records_contact,pass,https://www.osceola.org/Community/About-Osceola-County/Cities-and-Communities/Common-Facilities-Districts/Indian-Creek-CFD,,2026-12-06,NH,Board member email addresses listed on page
+fl-301713,website,fail,https://townofpalmbeach.com,,2026-12-06,NH,No page for the district on the Town of Palm Beach site
+fl-301713,budget,fail,https://townofpalmbeach.com/DocumentCenter/View/29656/Final-Budget-Summary-FY2027,,2026-12-06,NH,Town FY2027 budget summary does not name the district fund
+fl-301713,audit_online,fail,https://townofpalmbeach.com/186/Annual-Financial-Reports,,2026-12-06,NH,Town ACFR does not name the district
+fl-301713,minutes,fail,https://townofpalmbeach.com/853/Public-Meeting-Audio-Agendas,,2026-12-06,NH,No district board agendas or minutes; town meetings not shown as district meetings
+fl-301713,records_contact,pass,https://townofpalmbeach.com/27/Government,,2026-12-06,NH,Town public records request portal
+fl-301770,website,pass,https://www.miamicra.com/pages/default.html,,2026-12-06,NH,Miami CRA site with Midtown CRA section
+fl-301770,budget,fail,https://miamifl.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=4008&Inline=True,,2026-12-06,NH,"FY2027 budget appears only as proposed item on Sep 10, 2026 agenda; no adopted budget posted"
+fl-301770,audit_online,fail,https://www.miamicra.com/pages/default.html,,2026-12-06,NH,No audit posted on CRA site
+fl-301770,minutes,pass,https://miamifl.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5472,,2026-12-06,NH,"Midtown CRA board meeting agenda Sep 10, 2026"
+fl-301770,records_contact,pass,https://www.miamicra.com/pages/default.html,,2026-12-06,NH,Executive director email on page
+fl-302627,website,pass,https://hopeinnovationdistrict.com/,,2026-12-06,NH,District website
+fl-302627,budget,pass,https://hopeinnovationdistrict.com/wp-content/uploads/2026/09/Hope-Proposed-FY-2027-Adopted-Budget-1.pdf,,2026-12-06,NH,FY2027 adopted O&M budget
+fl-302627,audit_online,partial,https://hopeinnovationdistrict.com/wp-content/uploads/2026/10/2025-FINAL-REPORT-HOPE-INNOVATION-DISTRICT.pdf,,2026-12-06,NH,FY2025 audit posted; FY2024 audit not posted
+fl-302627,minutes,pass,https://hopeinnovationdistrict.com/wp-content/uploads/2026/08/HID-Meeting-Agenda-09.01.26-website-1.pdf,,2026-12-06,NH,"Board meeting agenda Sep 1, 2026"
+fl-302627,records_contact,pass,https://hopeinnovationdistrict.com/contact/,,2026-12-06,NH,Contact page with email address
+fl-302628,website,pass,https://www.bridlecreekcdd.org/,,2026-12-06,NH,District website
+fl-302628,budget,pass,https://www.bridlecreekcdd.org/files/documents/Financial Documents/Budget Documents/FY 2026-2027 2026-07-22 Bridle Creek CDD   Adopted Budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-302628,audit_online,fail,https://www.bridlecreekcdd.org/documents,,2026-12-06,NH,FY2025 audit not posted on district site
+fl-302628,minutes,pass,https://www.bridlecreekcdd.org/files/documents/Board Documents/Agendas/2026-2027/2026-10-28 - Bridle Creek CDD - Final Agenda.pdf,,2026-12-06,NH,"Board meeting agenda Oct 28, 2026"
+fl-302628,records_contact,pass,https://www.bridlecreekcdd.org/contact-form?recipient=6,,2026-12-06,NH,Contact form
+fl-302641,website,fail,https://www.desotobocc.com/,,2026-12-06,NH,No district website found
+fl-302641,budget,fail,https://www.desotobocc.com/,,2026-12-06,NH,Not posted online (no district website found)
+fl-302641,audit_online,fail,https://www.desotobocc.com/,,2026-12-06,NH,Not posted online (no district website found)
+fl-302641,minutes,fail,https://www.desotobocc.com/,,2026-12-06,NH,Not posted online (no district website found)
+fl-302641,records_contact,fail,https://www.desotobocc.com/,,2026-12-06,NH,Not posted online (no district website found)
+fl-302654,website,pass,https://www.miamibeachfl.gov/city-hall/city-clerk/2023-41st-st-business-improvement-district/,,2026-12-06,NH,City of Miami Beach page for the district
+fl-302654,budget,fail,https://www.miamibeachfl.gov/wp-content/uploads/2026/11/FY-2027-Adopted-Operating-Budget-Book-Electronic-Version-1.pdf,,2026-12-06,NH,City FY2027 adopted budget does not show a fund for this district
+fl-302654,audit_online,fail,https://www.miamibeachfl.gov/city-hall/finance/financial-documents/,,2026-12-06,NH,City FY2025 ACFR does not include this district; its own audit not on city site
+fl-302654,minutes,fail,https://events.miamibeachfl.gov/event/41st-street-bid-executive-committee/,,2026-12-06,NH,Only advisory committee listings; no board agenda or minutes shown
+fl-302654,records_contact,pass,https://www.miamibeachfl.gov/city-hall/city-clerk/public-records-request/,,2026-12-06,NH,City public records request page
+fl-302659,website,pass,https://eamckinnongrovescdd.net/,,2026-12-06,NH,District website
+fl-302659,budget,pass,https://eamckinnongrovescdd.net/_assets/documents/fy-2027/2027-EAMGCDD-budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-302659,audit_online,fail,https://eamckinnongrovescdd.net/documents,,2026-12-06,NH,FY2025 audit not posted
+fl-302659,minutes,pass,https://eamckinnongrovescdd.net/_assets/documents/fy-2027/2026-10-14-EAMGCDD-agenda.pdf,,2026-12-06,NH,"Board meeting agenda Oct 14, 2026"
+fl-302659,records_contact,pass,https://eamckinnongrovescdd.net/contact,,2026-12-06,NH,Contact page with email address
+fl-302664,website,pass,https://dukefarmsd.net/,,2026-12-06,NH,District website
+fl-302664,budget,pass,https://dukefarmsd.net/_assets/documents/fy-2027/2027-DFSD-budget.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-302664,audit_online,fail,https://dukefarmsd.net/documents,,2026-12-06,NH,FY2025 audit not posted
+fl-302664,minutes,pass,https://dukefarmsd.net/_assets/documents/fy-2026/2026-08-14-DFSD-agenda.pdf,,2026-12-06,NH,"Board meeting agenda Aug 14, 2026"
+fl-302664,records_contact,pass,https://dukefarmsd.net/contact,,2026-12-06,NH,Contact page with email address
+fl-302666,website,pass,https://horsetrialscdd.com/,,2026-12-06,NH,District website
+fl-302666,budget,pass,https://horsetrialscdd.com/wp-content/uploads/2026/06/Horse-Trials-CDD-FY-2027-Adopted-OM-Budget-1.pdf,,2026-12-06,NH,FY2027 adopted O&M budget
+fl-302666,audit_online,fail,https://horsetrialscdd.com/documents/,,2026-12-06,NH,FY2025 audit not posted
+fl-302666,minutes,pass,https://horsetrialscdd.com/wp-content/uploads/2026/11/Horse-Trials-CDD-Meeting-Agenda-11.17.26-website-1.pdf,,2026-12-06,NH,"Board meeting agenda Nov 17, 2026"
+fl-302666,records_contact,pass,https://horsetrialscdd.com/contact/,,2026-12-06,NH,Contact page with email address
+fl-302044,website,pass,https://www.hernandocounty.us/county-government/community-development-districts/,,2026-12-06,NH,County page lists Kass Circle CRA; CRA meetings and documents on county Legistar
+fl-302044,budget,pass,https://hernandocountyfl.legistar1.com/hernandocountyfl/attachments/1b4099bc-6870-435e-9642-f76539fac335.pdf,,2026-12-06,NH,"CRA Resolution 2026-001 adopting FY2027 Kass Circle CRA budget, Nov 17, 2026"
+fl-302044,audit_online,fail,https://www.hernandocounty.us/county-government/office-of-management-and-budget/,,2026-12-06,NH,"County ACFR is only on the Clerk site, not on the county site"
+fl-302044,minutes,pass,https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/2453_A_Community_Redevelopment_Agency_26-11-17_Agenda.pdf,,2026-12-06,NH,"CRA meeting agenda Nov 17, 2026; Nov 2025 CRA minutes list county commissioners as the CRA board"
+fl-302044,records_contact,pass,https://www.hernandocounty.us/county-government/public-records-requests/,,2026-12-06,NH,County public records requests page
+fl-302054,website,fail,https://www.mymanatee.org/connect/news-and-information/news-and-information/article-detail/government-relations---economic-development/2025/02/24/port-manatee-encouragement-zone,,2026-12-06,NH,No page for the district on the county site (only a news article)
+fl-302054,budget,pass,https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/budget-division/document-container/fy25-adopted-budget/fy27-adopted-budget.pdf,,2026-12-06,NH,County FY2027 Adopted Budget names the Port TIF Fund
+fl-302054,audit_online,fail,https://www.mymanatee.org/departments/financial-management-department,,2026-12-06,NH,County ACFR not on county site (Clerk and Auditor General only)
+fl-302054,minutes,fail,https://www.mymanatee.org/departments/government-relations-department/economic-development-division,,2026-12-06,NH,No agenda or minutes for this district; no document says the county commission sits as its board
+fl-302054,records_contact,pass,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/request-a-public-record,,2026-12-06,NH,County public record request page
+fl-302055,website,pass,https://www.mymanatee.org/connect/news-and-information/news-and-information/article-detail/government-relations---economic-development/2026/11/02/swtif-funding-and-resource-allocation,,2026-12-06,NH,County page on Southwest County Improvement District
+fl-302055,budget,pass,https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/budget-division/document-container/fy25-adopted-budget/fy27-adopted-budget.pdf,,2026-12-06,NH,County FY2027 Adopted Budget names the Southwest TIF fund
+fl-302055,audit_online,fail,https://www.mymanatee.org/departments/financial-management-department,,2026-12-06,NH,County ACFR not on county site (Clerk and Auditor General only)
+fl-302055,minutes,fail,https://www.mymanatee.org/departments/government-relations-department/economic-development-division,,2026-12-06,NH,No agenda or minutes for this district; county page only says the commission allocates funds in its budget
+fl-302055,records_contact,pass,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/request-a-public-record,,2026-12-06,NH,County public record request page
+fl-302064,website,pass,https://www.stlucieco.gov/departments-and-services/management-and-budget/special-taxing-districts,,2026-12-06,NH,County special districts page lists the district with contact email
+fl-302064,budget,fail,https://www.stlucieco.gov/departments-and-services/management-and-budget/budget-documents/budgets,,2026-12-06,NH,Only FY2026-27 recommended budget book posted; no adopted FY2027 budget
+fl-302064,audit_online,fail,https://www.stlucieco.gov/departments-and-services/management-and-budget/special-taxing-districts,,2026-12-06,NH,County page links only to Clerk site ACFR for FY2023; none hosted on county site
+fl-302064,minutes,pass,"https://stluciecofl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12838,plainText=false)",,2026-12-06,NH,"Sustainability District meeting minutes Sep 15, 2026 (county commission sits as district board); agenda Nov 17, 2026 also posted"
+fl-302064,records_contact,pass,https://www.stlucieco.gov/government/contact-us/records-requests,,2026-12-06,NH,County records requests page
+fl-302065,website,pass,https://www.stlucieco.gov/departments-and-services/county-administration/tcerda,,2026-12-06,NH,County TCERDA page
+fl-302065,budget,fail,https://www.stlucieco.gov/departments-and-services/management-and-budget/budget-documents/budgets,,2026-12-06,NH,Only FY2026-27 recommended budget book posted; no adopted FY2027 budget naming TCERDA
+fl-302065,audit_online,fail,https://www.stlucieco.gov/departments-and-services/management-and-budget/special-taxing-districts,,2026-12-06,NH,County page links only to Clerk site ACFR for FY2023; none hosted on county site
+fl-302065,minutes,fail,https://stluciecofl.portal.civicclerk.com/,,2026-12-06,NH,No TCERDA board agendas or minutes found in county meeting portal since Dec 2025
+fl-302065,records_contact,pass,https://www.stlucieco.gov/government/contact-us/records-requests,,2026-12-06,NH,County records requests page
+fl-302069,website,pass,https://bowlinggreenfl.net/cat_doc/cra-community-redevelopment-agency/,,2026-12-06,NH,City CRA documents page
+fl-302069,budget,pass,https://bowlinggreenfl.net/wp-content/uploads/2026/10/Adopted-CRA-Budget-FY-26-27.pdf,,2026-12-06,NH,Adopted CRA budget FY 26-27
+fl-302069,audit_online,pass,https://bowlinggreenfl.net/ova_doc/community-redevelopment-agency-2025-financial-statements/,,2026-12-06,NH,FY2025 CRA audit posted; FY2024 and FY2023 city audits (CRA is a fund) posted on site
+fl-302069,minutes,pass,https://bowlinggreenfl.net/wp-content/uploads/2026/10/CRA-Meeting-Agenda-10-20-2026.docx,,2026-12-06,NH,"CRA meeting agenda Oct 20, 2026; city commission serves as CRA board"
+fl-302069,records_contact,pass,https://bowlinggreenfl.net/contact-us/,,2026-12-06,NH,Contact form and city clerk email; public records request link
+fl-302078,website,pass,https://www.jacksonville.gov/departments/office-of-economic-development/community-redevelopment-agencies/renew-arlington-cra,,2026-12-06,NH,City page for Renew Arlington CRA
+fl-302078,budget,fail,https://www.jacksonville.gov/departments/office-of-economic-development/community-redevelopment-agencies/renew-arlington-cra/budget,,2026-12-06,NH,Budget page lists only through FY2024-25; no FY2027 budget
+fl-302078,audit_online,partial,https://www.jacksonville.gov/departments/office-of-economic-development/community-redevelopment-agencies,,2026-12-06,NH,FY2025 and FY2024 CRA audits posted; FY2023 link points to the FY2024 file
+fl-302078,minutes,fail,https://www.jacksonville.gov/departments/office-of-economic-development/community-redevelopment-agencies/renew-arlington-cra/board-meetings,,2026-12-06,NH,"Only meeting notices for May 12 and Aug 11, 2026 (all 19 council members serve as CRA board); no agenda or minutes posted after Dec 2025"
+fl-302078,records_contact,pass,https://www.jacksonville.gov/departments/office-of-economic-development/community-redevelopment-agencies/renew-arlington-cra,,2026-12-06,NH,Public Records link on city site; Redevelopment Manager contact on notices
+fl-302080,website,pass,https://www.pascocountyfl.gov/services/planning_and_development/connected_city.php,,2026-12-06,NH,County Connected City page with Stewardship District supporting materials
+fl-302080,budget,fail,https://www.pascocountyfl.gov/services/office_of_management_and_budget/index.php,,2026-12-06,NH,Only FY2026 and earlier adopted county budgets posted; no FY2027
+fl-302080,audit_online,fail,https://www.pascocountyfl.gov/services/planning_and_development/connected_city.php,,2026-12-06,NH,No audit or county ACFR naming the district on county site; district reports $0 activity
+fl-302080,minutes,fail,https://www.pascocountyfl.gov/services/planning_and_development/connected_city.php,,2026-12-06,NH,No agenda or minutes for this district; no document says county board sits as its board
+fl-302080,records_contact,pass,https://www.pascocountyfl.gov/government/public_records_request.php,,2026-12-06,NH,County public records request page
+fl-302081,website,pass,https://fl-opalockacra.civicplus.com/,,2026-12-06,NH,Opa-locka CRA own site
+fl-302081,budget,fail,https://fl-opalockacra.civicplus.com/Archive.aspx?ADID=64,,2026-12-06,NH,2027 CRA operating budget posted but the document shows no fiscal year
+fl-302081,audit_online,fail,https://fl-opalockacra.civicplus.com/161/CRA-Documents,,2026-12-06,NH,Only FY2024 audit posted; FY2025 audit not posted
+fl-302081,minutes,pass,https://fl-opalockacra.civicplus.com/AgendaCenter/ViewFile/Minutes/_11102026-57,,2026-12-06,NH,"CRA board minutes Nov 10, 2026"
+fl-302081,records_contact,pass,https://fl-opalockacra.civicplus.com/directory.aspx,,2026-12-06,NH,CRA contact directory and email OCRA@opalockafl.gov
+fl-302110,website,pass,https://www.deltonafl.gov/637/CRA-Annual-Reports,,2026-12-06,NH,City page for Southwest Deltona CRA
+fl-302110,budget,fail,https://www.deltonafl.gov/638/CRA-Budget-Reports,,2026-12-06,NH,FY2027 CRA budget only tentatively adopted/proposed on agenda; adoption only in minutes; no budget posted on CRA page
+fl-302110,audit_online,pass,https://www.deltonafl.gov/Archive.aspx?AMID=40,,2026-12-06,NH,"City ACFRs FY2025, FY2024, FY2023 posted; CRA is a component unit in them"
+fl-302110,minutes,pass,https://deltona.legistar1.com/deltona/meetings/2026/9/3920_M_Southwest_Deltona_Community_Redevelopment_Agency_26-09-21_Minutes.pdf,,2026-12-06,NH,"CRA board minutes Sep 21, 2026"
+fl-302110,records_contact,pass,https://www.deltonafl.gov/199/Public-Records-Information-Instructions,,2026-12-06,NH,City public records request portal
+fl-302227,website,pass,https://cityofniceville.org/481/Community-Redevelopment-Agency-CRA,,2026-12-06,NH,City CRA page
+fl-302227,budget,pass,https://cityofniceville.org/DocumentCenter/View/6917,,2026-12-06,NH,City Adopted Budget FY 2026-2027 includes CRA fund 115
+fl-302227,audit_online,fail,https://cityofniceville.org/532/Budget-Plan-History,,2026-12-06,NH,FY2023 and FY2024 CRA audits posted; FY2025 audit not posted on city site
+fl-302227,minutes,pass,https://cityofniceville.org/AgendaCenter/ViewFile/Agenda/_09082026-458,,2026-12-06,NH,"CRA meeting agenda Sep 8, 2026"
+fl-302227,records_contact,pass,https://cityofniceville.org/595/A-Records-Request,,2026-12-06,NH,Public records request page
+fl-301789,website,pass,https://leesburgflorida.gov/my_city/departments/housing/uscra.php,,2026-12-06,NH,US 441/27 CRA page on city site
+fl-301789,budget,pass,https://leesburgflorida.gov/Budget%20Publisher%20Doc%2026-27%20DIGITAL.pdf?t=202612141706260,,2026-12-06,NH,City FY2026-27 adopted budget lists the US Hwy 441/27 CRA fund
+fl-301789,audit_online,fail,https://leesburgflorida.gov/my_city/departments/housing/uscra.php,,2026-12-06,NH,FY2023 and FY2024 CRA financial reports posted; FY2025 not posted
+fl-301789,minutes,pass,"https://leesburgfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3314,plainText=false)",,2026-12-06,NH,"CRA board agenda Sep 17, 2026; CRA page says the board is the sitting City Commission"
+fl-301789,records_contact,pass,https://leesburgflorida.gov/my_city/departments/housing/uscra.php,,2026-12-06,NH,Housing Director email listed on CRA page
+fl-301796,website,pass,https://www.osceolaschools.net/23014_4,,2026-12-06,NH,District page on Osceola schools site
+fl-301796,budget,pass,https://files.smartsites.parentsquare.com/5825/final_annual_budget.pdf,,2026-12-06,NH,FY2026-27 Final Annual Budget
+fl-301796,audit_online,pass,https://www.osceolaschools.net/23052_4,,2026-12-06,NH,"FY2023, FY2024 and FY2025 audits posted"
+fl-301796,minutes,pass,https://files.smartsites.parentsquare.com/5825/befbd_agenda_2026_08_06.pdf,,2026-12-06,NH,"Board meeting agenda Aug 6, 2026"
+fl-301796,records_contact,pass,https://www.osceolaschools.net/23014_4,,2026-12-06,NH,District Manager email listed
+fl-301800,website,fail,https://moorehaven.org/special-districts/mhcra,,2026-12-06,NH,No page for the district on the city site; listed CRA page is 404
+fl-301800,budget,pass,https://moorehaven.org/wp-content/uploads/2026/09/CRA-RESOLUTION-2027-1-SIGNED.pdf,,2026-12-06,NH,"CRA Resolution 2027-1 adopting budget for FY Oct 1, 2026 to Sep 30, 2027 (scanned, read by OCR)"
+fl-301800,audit_online,fail,https://moorehaven.org/annual-audits/,,2026-12-06,NH,Audit page links only to Florida Auditor General copies of city audits
+fl-301800,minutes,pass,https://moorehaven.org/wp-content/uploads/2026/09/CRA-Budget-Meeting-09152026.pdf,,2026-12-06,NH,"CRA budget meeting agenda Sep 15, 2026; 2025 CRA minutes show City Council members sitting as the CRA"
+fl-301800,records_contact,pass,https://moorehaven.org/public-records-request/,,2026-12-06,NH,City public records request page
+fl-301820,website,pass,https://www.ormondbeach.org/242/Downtown-CRA-District,,2026-12-06,NH,Downtown CRA page on city site
+fl-301820,budget,pass,https://www.ormondbeach.org/ArchiveCenter/ViewFile/Item/11966,,2026-12-06,NH,City FY2026-27 approved budget lists Downtown Redevelopment Trust Fund
+fl-301820,audit_online,pass,https://www.ormondbeach.org/DocumentCenter/View/29289,,2026-12-06,NH,FY2025 and FY2024 CRA audited statements posted; FY2023 in city ACFR that includes the CRA
+fl-301820,minutes,pass,"https://ormondbeachfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4290,plainText=false)",,2026-12-06,NH,"City Commission agenda Nov 4, 2026 with CRA item; Commission acts as the CRA"
+fl-301820,records_contact,pass,https://www.ormondbeach.org/242/Downtown-CRA-District,,2026-12-06,NH,CRA staff email listed
+fl-301829,website,fail,https://ridecitrus.com/about-us/lamtd-budgets/,,2026-12-06,NH,No district website found; ridecitrus.com is the Lakeland Area Mass Transit District site and has no current page for the Authority
+fl-301829,budget,fail,https://ridecitrus.com/about-us/lamtd-budgets/,,2026-12-06,NH,Not posted online (no district website found)
+fl-301829,audit_online,fail,https://ridecitrus.com/about-us/lamtd-budgets/,,2026-12-06,NH,Not posted online (no district website found); only FY2018 Authority statements on the transit district site
+fl-301829,minutes,fail,https://ridecitrus.com/about-us/lamtd-budgets/,,2026-12-06,NH,Not posted online (no district website found)
+fl-301829,records_contact,fail,https://ridecitrus.com/about-us/lamtd-budgets/,,2026-12-06,NH,Not posted online (no district website found)
+fl-301845,website,fail,https://www.stlucieco.gov/departments-and-services/public-utilities,,2026-12-06,NH,No page for the district on the St. Lucie County site
+fl-301845,budget,fail,https://www.stlucieco.gov/home/showpublisheddocument/10201,,2026-12-06,NH,"Only the FY2027 recommended budget posted, not an adopted one"
+fl-301845,audit_online,fail,https://www.stlucieco.gov/departments-and-services/management-and-budget,,2026-12-06,NH,No audit or ACFR posted on the county site
+fl-301845,minutes,fail,https://stluciecofl.portal.civicclerk.com/,,2026-12-06,NH,No agendas or minutes for the district board found; county board meetings not shown as district meetings
+fl-301845,records_contact,pass,https://www.stlucieco.gov/government/contact-us/records-requests,,2026-12-06,NH,County records requests page
+fl-301855,website,fail,https://www.cityofmarianna.com/362/CRA,,2026-12-06,NH,No page for the CRA on the city site; CRA page is 404
+fl-301855,budget,fail,https://www.cityofmarianna.com/199/Budgets,,2026-12-06,NH,No FY2027 CRA budget posted; city budgets page is 404
+fl-301855,audit_online,fail,https://www.cityofmarianna.com/DocumentCenter/View/3613/2022-2023-Audit,,2026-12-06,NH,City audits on site only through FY2023; FY2025 not found
+fl-301855,minutes,fail,https://www.cityofmarianna.com/AgendaCenter/ViewFile/Agenda/_09012026-555,,2026-12-06,NH,"CRA board item on City Commission agenda Sep 1, 2026, but no document says the Commission sits as this CRA board"
+fl-301855,records_contact,pass,https://www.cityofmarianna.com/FormCenter/Administration-12/Public-Records-Request-Online-Form-63,,2026-12-06,NH,City public records request online form
+fl-301857,website,fail,https://www.sjcfl.us/special-districts/,,2026-12-06,NH,No page for the district on the St. Johns County site; district is inactive
+fl-301857,budget,fail,https://www.sjcfl.us/departments/office-of-management-and-budget/,,2026-12-06,NH,No FY2027 budget naming the district
+fl-301857,audit_online,fail,https://www.sjcfl.us/special-districts/,,2026-12-06,NH,No audit posted on the county site
+fl-301857,minutes,fail,https://www.sjcfl.us/special-districts/,,2026-12-06,NH,No agendas or minutes for the district
+fl-301857,records_contact,pass,https://www.sjcfl.us/your-government/open-records/,,2026-12-06,NH,County public records page
+fl-301863,website,pass,https://www.fishhawkcdd4.org/,,2026-12-06,NH,District website
+fl-301863,budget,pass,https://www.fishhawkcdd4.org/files/documents/Financial%20Documents/Budget%20Documents/FY%202026-2027%20FishHawk%20IV%20CDD%20Adopted%20Budget-Pkg.pdf,,2026-12-06,NH,FY2026/2027 adopted budget
+fl-301863,audit_online,fail,https://www.fishhawkcdd4.org/documents,,2026-12-06,NH,FY2023 and FY2024 audits posted; FY2025 audit not posted
+fl-301863,minutes,pass,https://www.fishhawkcdd4.org/meetings,,2026-12-06,NH,"Board meeting agenda Dec 3, 2026"
+fl-301863,records_contact,pass,https://www.fishhawkcdd4.org/contacts,,2026-12-06,NH,Contact form and district contact listed
+fl-301869,website,fail,https://www.lauderhill-fl.gov/,,2026-12-06,NH,No page for the district on the Lauderhill site (district is a dependent district of the city)
+fl-301869,budget,pass,https://www.lauderhill-fl.gov/home/showpublisheddocument/34080/639270796149430000,,2026-12-06,NH,City FY2027 adopted budget includes the Windermere/Tree Gardens fund
+fl-301869,audit_online,pass,https://www.lauderhill-fl.gov/home/showpublisheddocument/33841/639196346791600000,,2026-12-06,NH,City ACFRs FY2023 to FY2025 on city site name the district as a component unit
+fl-301869,minutes,fail,https://www.lauderhill-fl.gov/news-events/calendar-meeting-list,,2026-12-06,NH,No district board agendas or minutes found
+fl-301869,records_contact,pass,https://www.lauderhill-fl.gov/community-services/service-request/public-records-request,,2026-12-06,NH,City public records request page
+fl-301870,website,fail,https://www.cityofparker.com/government/budget,,2026-12-06,NH,No CRA page on the city site; listed CRA page is 404
+fl-301870,budget,fail,https://www.cityofparker.com/government/budget,,2026-12-06,NH,Latest CRA budget resolution is FY2025-26; FY2027 CRA budget only on agenda for possible adoption
+fl-301870,audit_online,fail,https://www.cityofparker.com/documents/audit,,2026-12-06,NH,Latest audit posted is FY2022
+fl-301870,minutes,pass,https://www.cityofparker.com/files/uploads/2026/09/Agenda-Final-Budget-Meeting-Package-09.24.26-1.pdf,,2026-12-06,NH,"Council agenda Sep 24, 2026 with CRA budget item; agenda says Council sits as the CRA"
+fl-301870,records_contact,pass,https://www.cityofparker.com/government/city-clerk,,2026-12-06,NH,City records email listed
+fl-302271,website,pass,https://www.tampa.gov/events/downtownhistoric-ybor-tourism-marketing-district-steering-committee/195286,,2026-12-06,NH,City of Tampa page for the district steering committee (listed site tbtmd.org is a different district)
+fl-302271,budget,fail,https://www.tampa.gov/budget/53-file-no-f26-27476-resolution-no-2026-867-hurtak-absent-vote-carlson-absent,,2026-12-06,NH,City resolution only moves money within the district fund; no adopted FY2027 budget document posted
+fl-302271,audit_online,fail,https://www.tampa.gov/budget/53-file-no-f26-27476-resolution-no-2026-867-hurtak-absent-vote-carlson-absent,,2026-12-06,NH,No audited financial statements posted on the City of Tampa site
+fl-302271,minutes,fail,https://www.tampa.gov/events/downtownhistoric-ybor-tourism-marketing-district-steering-committee/195286,,2026-12-06,NH,"Only a steering committee meeting notice (Sep 25, 2026); no agenda or minutes of a governing board"
+fl-302271,records_contact,pass,https://www.tampa.gov/events/downtownhistoric-ybor-tourism-marketing-district-steering-committee/195286,,2026-12-06,NH,Contact email listed on the City of Tampa meeting page
+fl-302467,website,pass,https://www.neocityfl.com/improvement-district/,,2026-12-06,NH,District page on the NeoCity site
+fl-302467,budget,pass,http://www.neocityfl.com/wp-content/uploads/2026/10/FY27-Final-Budget-and-Assessment-Rate-Resolution-Adopted.pdf,,2026-12-06,NH,"FY2026-2027 final budget adopted by resolution (scanned PDF, read as image)"
+fl-302467,audit_online,fail,https://www.neocityfl.com/improvement-district/,,2026-12-06,NH,No audited financial statements posted
+fl-302467,minutes,pass,http://www.neocityfl.com/wp-content/uploads/2026/10/FY27-Final-Budget-and-Assessment-Rate-Resolution-Adopted.pdf,,2026-12-06,NH,"District board agenda item cover sheet for June 1, 2026 public hearing (board is the county commissioners)"
+fl-302467,records_contact,pass,https://www.neocityfl.com/contact/,,2026-12-06,NH,Contact page and email listed
+fl-302468,website,fail,https://www.mymanatee.org/connect/news-and-information/news-and-information/article-detail/government-relations---economic-development/2025/03/25/parrish-area-improvement-district,,2026-12-06,NH,No page for the district on the county site (only a news article)
+fl-302468,budget,pass,https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/budget-division/document-container/fy25-adopted-budget/fy27-adopted-budget.pdf,,2026-12-06,NH,County FY2027 adopted budget names the Parrish TIF fund
+fl-302468,audit_online,fail,https://www.mymanatee.org/media/docs/default-source/government-relations-department-documents/grants-division/compliance---certifications/manatee-county-annual-comprehensive-financial-report-single-audit-final-2024-acfr.pdf,,2026-12-06,NH,FY2024 county ACFR names the district; FY2025 not found on county site
+fl-302468,minutes,fail,https://www.mymanatee.org/connect/news-and-information/news-and-information/article-detail/government-relations---economic-development/2025/03/25/parrish-area-improvement-district,,2026-12-06,NH,"County Commission is governing board per ACFR, but no agenda or minutes found for a district meeting"
+fl-302468,records_contact,pass,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/request-a-public-record,,2026-12-06,NH,County public record request page
+fl-302509,website,pass,https://www.bahiamarcdd.com/,,2026-12-06,NH,Official district website
+fl-302509,budget,pass,https://www.bahiamarcdd.com/_files/ugd/f2bee9_f4fbbcae48f44ac4ab32e6023eda2c6a.pdf,,2026-12-06,NH,FY2027 adopted budget
+fl-302509,audit_online,fail,https://www.bahiamarcdd.com/auditbudgets,,2026-12-06,NH,Audit/Budgets page lists budgets only; no audits posted
+fl-302509,minutes,pass,https://www.bahiamarcdd.com/agendas,,2026-12-06,NH,"Board meeting agenda Oct 19, 2026"
+fl-302509,records_contact,pass,https://www.bahiamarcdd.com/contact-us,,2026-12-06,NH,Records email listed
+fl-302522,website,pass,https://parkerpointecdd.net/,,2026-12-06,NH,Official district website
+fl-302522,budget,pass,https://parkerpointecdd.net/_assets/documents/fy-2027/2027-PPCDD-budget.pdf?v=1797575337,,2026-12-06,NH,Adopted Budget for Fiscal Year 2027
+fl-302522,audit_online,fail,https://parkerpointecdd.net/documents,,2026-12-06,NH,Only a link to the state Auditor General; no audits posted on site
+fl-302522,minutes,pass,https://parkerpointecdd.net/_assets/documents/fy-2026/2026-01-16-PPCDD-minutes.pdf?v=1797575337,,2026-12-06,NH,"Board meeting minutes Jan 16, 2026"
+fl-302522,records_contact,pass,https://parkerpointecdd.net/documents,,2026-12-06,NH,District email listed
+fl-302550,website,pass,https://www.rookerycdd.org/,,2026-12-06,NH,Official district website
+fl-302550,budget,pass,https://www.rookerycdd.org/files/documents/Financial%20Documents/Budget%20Documents/Fiscal%20Year%202026-2027%202026-08-11%20-%20Rookery%20CDD%20-%20Adopted%20Final%20Budget.pdf,,2026-12-06,NH,FY2026-2027 adopted final budget
+fl-302550,audit_online,fail,https://www.rookerycdd.org/documents,,2026-12-06,NH,Only a link to the state Auditor General; no audits posted on site
+fl-302550,minutes,pass,https://www.rookerycdd.org/files/documents/Board%20Documents/Agendas/2025-2026/2026-09-08-%20Rookery%20CDD%20-%20Final%20Agenda.pdf,,2026-12-06,NH,"Board meeting agenda Sep 8, 2026"
+fl-302550,records_contact,pass,https://www.rookerycdd.org/contacts,,2026-12-06,NH,Contact page and contact form
+fl-302567,website,pass,https://fishlakecovecdd.net/,,2026-12-06,NH,Official district website
+fl-302567,budget,pass,https://fishlakecovecdd.net/_assets/documents/fy-2027/2027-FLCCDD-budget.pdf?v=1797575337,,2026-12-06,NH,Adopted Budget for Fiscal Year 2027
+fl-302567,audit_online,fail,https://fishlakecovecdd.net/documents,,2026-12-06,NH,No audited financial statements posted on site
+fl-302567,minutes,pass,https://fishlakecovecdd.net/_assets/documents/fy-2026/2026-04-16-FLCCDD-minutes.pdf?v=1797575337,,2026-12-06,NH,"Board meeting minutes Apr 16, 2026"
+fl-302567,records_contact,pass,https://fishlakecovecdd.net/documents,,2026-12-06,NH,District email listed
+fl-302583,website,pass,https://anabellesandridgecdd.net/,,2026-12-06,NH,Official district website
+fl-302583,budget,pass,https://anabellesandridgecdd.net/_assets/documents/fy-2027/2027-ASCDD-budget.pdf?v=1797575337,,2026-12-06,NH,Adopted Budget for Fiscal Year 2027
+fl-302583,audit_online,fail,https://anabellesandridgecdd.net/documents,,2026-12-06,NH,Only a link to the state Auditor General; no audits posted on site
+fl-302583,minutes,pass,https://anabellesandridgecdd.net/_assets/documents/fy-2026/2026-05-07-ASCDD-minutes.pdf?v=1797575337,,2026-12-06,NH,"Board meeting minutes May 7, 2026"
+fl-302583,records_contact,pass,https://anabellesandridgecdd.net/documents,,2026-12-06,NH,District email listed
+fl-302584,website,pass,https://www.angelinecdd.org/,,2026-12-06,NH,Official district website
+fl-302584,budget,pass,https://www.angelinecdd.org/files/documents/Financial%20Documents/Budget%20Documents/FY%202026-2027%20Angeline%20Adopted%20Final%20Budget.pdf,,2026-12-06,NH,FY2026-2027 adopted final budget
+fl-302584,audit_online,fail,https://www.angelinecdd.org/documents,,2026-12-06,NH,No audited financial statements posted on site
+fl-302584,minutes,pass,https://www.angelinecdd.org/files/documents/Board%20Documents/Agendas/FY%202027/Angeline%20CDD%202026-12-08%20Agenda.pdf,,2026-12-06,NH,"Board meeting agenda Dec 8, 2026"
+fl-302584,records_contact,pass,https://www.angelinecdd.org/request-records,,2026-12-06,NH,Public records request page and form
+fl-302585,website,pass,https://arborparkphase1cdd.net/,,2026-12-06,NH,Official district website
+fl-302585,budget,pass,https://arborparkphase1cdd.net/_assets/documents/fy-2027/2027-APP1CDD-budget.pdf?v=1797575338,,2026-12-06,NH,Adopted Budget for Fiscal Year 2027
+fl-302585,audit_online,fail,https://arborparkphase1cdd.net/documents,,2026-12-06,NH,No audited financial statements posted on site
+fl-302585,minutes,pass,https://arborparkphase1cdd.net/_assets/documents/fy-2026/2026-06-11-APP1CDD-minutes.pdf?v=1797575338,,2026-12-06,NH,"Board meeting minutes Jun 11, 2026"
+fl-302585,records_contact,pass,https://arborparkphase1cdd.net/documents,,2026-12-06,NH,District email listed
+fl-302616,website,pass,https://theoakhilltowncentercdd.net/,,2026-12-06,NH,Official district website
+fl-302616,budget,pass,https://theoakhilltowncentercdd.net/_assets/documents/fy-2027/2027-TOHTCDD-budget.pdf?v=1797575438,,2026-12-06,NH,Adopted Budget for Fiscal Year 2027
+fl-302616,audit_online,fail,https://theoakhilltowncentercdd.net/documents,,2026-12-06,NH,No audited financial statements posted on site
+fl-302616,minutes,pass,https://theoakhilltowncentercdd.net/_assets/documents/fy-2026/2026-05-12-TOHTCDD-minutes.pdf?v=1797575438,,2026-12-06,NH,"Board meeting minutes May 12, 2026"
+fl-302616,records_contact,pass,https://theoakhilltowncentercdd.net/documents,,2026-12-06,NH,District email listed
