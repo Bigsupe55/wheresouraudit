@@ -34882,22 +34882,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 77,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302021",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.bonterracdd.com",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-302021",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.bonterracdd.com/files/documents/Financial%20Documents/FY2027/FY%202027%20Bonterra%20Adopted%20Budget%20Revised%208-21-26.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget (scanned; cover reads Fiscal Year 2027 Adopted Budget 8/6/2026)"
+        },
+        "audit_online": {
+          "entity_id": "fl-302021",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.bonterracdd.com",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only linked to the Auditor General"
+        },
+        "minutes": {
+          "entity_id": "fl-302021",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://campussuite-storage.s3.amazonaws.com/prod/1559014/3c6a6e82-63ff-11ea-881a-124c82c43cfb/3179832/064ec1fc-f969-11f1-aa90-0a58a9feac02/file/12-3-26%20Bonterra%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Dec 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302021",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.bonterracdd.com/contacts",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contacts page lists district email addresses"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -76453,22 +76498,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300977",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.sarasotafl.gov/Department-Pages/Special-Districts/SD-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-300977",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.calameo.com/books/004102509f4e83a430fb1",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2027 Adopted Financial Plan (flipbook linked from city site) has a Community Redevelopment Agency fund section"
+        },
+        "audit_online": {
+          "entity_id": "fl-300977",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.calameo.com/books/00410250999870a3752e8",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023, FY2024 and FY2025 (flipbooks linked from city site) report the CRA"
+        },
+        "minutes": {
+          "entity_id": "fl-300977",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://sarasota.granicus.com/AgendaViewer.php?view_id=84&clip_id=13209",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA board meeting agenda May 18, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300977",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.sarasotafl.gov/I-Want-to/Submit-a-Public-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -89795,22 +89885,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 20,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301360",
+          "item": "website",
+          "result": "pass",
+          "url": "https://concordecdd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District website (loads by script)"
+        },
+        "budget": {
+          "entity_id": "fl-301360",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://concordecdd.org/cdd_documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Documents directory is empty; no FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-301360",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://concordecdd.org/cdd_documents",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Documents directory is empty; no audits posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301360",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://concordecdd.org/meetings/185970cb-b925-4083-bc81-10e30cb82d99",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board regular meeting Sep 30, 2026 with agenda attached"
+        },
+        "records_contact": {
+          "entity_id": "fl-301360",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://concordecdd.org/records-request",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -118170,22 +118305,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 88,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301864",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.sarasotafl.gov/Department-Pages/Special-Districts/SD-DID",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-301864",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.calameo.com/books/004102509f4e83a430fb1",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2027 Adopted Financial Plan (flipbook linked from city site) has a Downtown Improvement District fund section"
+        },
+        "audit_online": {
+          "entity_id": "fl-301864",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.calameo.com/books/00410250999870a3752e8",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023, FY2024 and FY2025 (flipbooks linked from city site) report the district"
+        },
+        "minutes": {
+          "entity_id": "fl-301864",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://sarasota.granicus.com/boards/w/0875d5db0eee734c/boards/31308",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "DID Board of Directors listed, but no board agendas or minutes posted after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-301864",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.sarasotafl.gov/I-Want-to/Submit-a-Public-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -128746,14 +128926,14 @@
         20,
         13,
         10,
-        0,
+        10,
         0,
         0,
         5
       ],
       "graded": true,
       "gradable": true,
-      "score": 48,
+      "score": 58,
       "grade": "F",
       "evidence": {
         "website": {
@@ -128769,12 +128949,12 @@
         "budget": {
           "entity_id": "fl-300708",
           "item": "budget",
-          "result": "fail",
+          "result": "pass",
           "url": "https://county-st---johns-fl-cleardoc.cleargov.com/28844/1215762/d",
           "archive_url": "",
-          "checked_on": "2026-12-06",
+          "checked_on": "2026-12-18",
           "checked_by": "NH",
-          "note": "FY2027 county budget only in a script viewer; district fund not confirmed"
+          "note": "FY2027 county adopted budget (ClearGov) has an Elkton Drainage District fund page"
         },
         "audit_online": {
           "entity_id": "fl-300708",
@@ -148035,22 +148215,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 58,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301539",
+          "item": "website",
+          "result": "fail",
+          "url": "https://www.mygulfport.us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No page for the district on the city site"
+        },
+        "budget": {
+          "entity_id": "fl-301539",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://city-gulfport-fl-cleardoc.cleargov.com/28673/1204125/d",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY27 city adopted budget says no funds are allocated to the 49th Street Corridor district"
+        },
+        "audit_online": {
+          "entity_id": "fl-301539",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.mygulfport.us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audit or city ACFR posted that covers the district"
+        },
+        "minutes": {
+          "entity_id": "fl-301539",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.mygulfport.us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No board or meetings for the district"
+        },
+        "records_contact": {
+          "entity_id": "fl-301539",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://mygulfport.us/city-clerk-records-custodian/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City clerk records custodian page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -154669,22 +154894,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 88,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301469",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.sarasotafl.gov/Department-Pages/Special-Districts/SD-GGP",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-301469",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.calameo.com/books/004102509f4e83a430fb1",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2027 Adopted Financial Plan (flipbook linked from city site) has a Golden Gate Point Streetscape Special District fund section"
+        },
+        "audit_online": {
+          "entity_id": "fl-301469",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.calameo.com/books/00410250999870a3752e8",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023, FY2024 and FY2025 (flipbooks linked from city site) report the Golden Gate Point fund"
+        },
+        "minutes": {
+          "entity_id": "fl-301469",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://sarasota.granicus.com/ViewPublisher.php?view_id=84",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No district meeting found; City Commission is the governing body but no district agenda after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-301469",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.sarasotafl.gov/I-Want-to/Submit-a-Public-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -164362,22 +164632,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300937",
+          "item": "website",
+          "result": "pass",
+          "url": "https://mygulfport.us/community-redevelopment-agency/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on city site"
+        },
+        "budget": {
+          "entity_id": "fl-300937",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://city-gulfport-fl-cleardoc.cleargov.com/28673/1204126/d",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY27 city adopted budget has a Waterfront Redevelopment section with its own FY2027 expenditures"
+        },
+        "audit_online": {
+          "entity_id": "fl-300937",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://mygulfport.us/wp-content/uploads/2026/11/FY25_WRD_-_CRA_-_Annual_Financial_Report_06.18.2026-Final-1.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA audited annual financial reports FY2023, FY2024 and FY2025 on city site"
+        },
+        "minutes": {
+          "entity_id": "fl-300937",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://gulfport.granicus.com/AgendaViewer.php?view_id=20&clip_id=1742",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA board meeting agenda Jun 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300937",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://mygulfport.us/city-clerk-records-custodian/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City clerk records custodian page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -386030,22 +386345,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 58,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301331",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.sjcfl.us/community-redevelopment-areas-agency/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on county site"
+        },
+        "budget": {
+          "entity_id": "fl-301331",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://county-st---johns-fl-cleardoc.cleargov.com/28844/1215864/d",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 county adopted budget (ClearGov) has a Community Redevelopment Agency fund page"
+        },
+        "audit_online": {
+          "entity_id": "fl-301331",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.sjcfl.us/community-redevelopment-areas-agency/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only on the Clerk site; none on the county site"
+        },
+        "minutes": {
+          "entity_id": "fl-301331",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.sjcfl.us/community-redevelopment-areas-agency/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only community steering committee meetings; no CRA board agenda or minutes after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-301331",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.sjcfl.us/your-government/open-records/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -434173,14 +434533,14 @@
         20,
         13,
         10,
-        0,
+        10,
         0,
         0,
         5
       ],
       "graded": true,
       "gradable": true,
-      "score": 48,
+      "score": 58,
       "grade": "F",
       "evidence": {
         "website": {
@@ -434196,12 +434556,12 @@
         "budget": {
           "entity_id": "fl-300712",
           "item": "budget",
-          "result": "fail",
+          "result": "pass",
           "url": "https://county-st---johns-fl-cleardoc.cleargov.com/28844/1215810/d",
           "archive_url": "",
-          "checked_on": "2026-12-06",
+          "checked_on": "2026-12-18",
           "checked_by": "NH",
-          "note": "FY2027 county budget only in a script viewer; district fund not confirmed"
+          "note": "FY2027 county adopted budget (ClearGov) has a Vilano Street Lighting District fund page"
         },
         "audit_online": {
           "entity_id": "fl-300712",
@@ -457549,22 +457909,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 78,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300986",
+          "item": "website",
+          "result": "fail",
+          "url": "https://www.wildwood-fl.gov",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No page for the CRA on the city site (listed CRA page is a 404)"
+        },
+        "budget": {
+          "entity_id": "fl-300986",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://city-wildwood-fl-cleardoc.cleargov.com/27303/1130510/d",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY27 Approved Budget (city ClearGov book) has a Community Redevelopment Area Fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-300986",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.wildwood-fl.gov/DocumentCenter/View/338/2024-2025-Annual-Comprehensive-Financial-Report",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023, FY2024 and FY2025 on city site include the CRA"
+        },
+        "minutes": {
+          "entity_id": "fl-300986",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.wildwood-fl.gov",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA agendas only in a login-gated portal; none public after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-300986",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.wildwood-fl.gov/Directory.aspx?did=23",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City Clerk / Public Records directory entry with phone"
+        }
       },
       "letter": {
         "fy": "2025",
