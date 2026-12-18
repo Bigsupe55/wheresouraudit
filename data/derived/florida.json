@@ -14484,22 +14484,67 @@
       "pts": [
         0,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 37,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300859",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.avonpark.city/bc-cb",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the city site"
+        },
+        "budget": {
+          "entity_id": "fl-300859",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.avonpark.city/media/10636",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA budget 2026-2027 posted on CRA page"
+        },
+        "audit_online": {
+          "entity_id": "fl-300859",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.avonpark.city/finance/page/financial-statements",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest city and CRA financial statements posted are FY2023-24; FY2025 missing"
+        },
+        "minutes": {
+          "entity_id": "fl-300859",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.avonpark.city/meetings/recent?boards-commissions=2319",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA board meeting Oct 26, 2026 listed"
+        },
+        "records_contact": {
+          "entity_id": "fl-300859",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.avonpark.city/recordscityclerk/page/public-records-requests",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -75814,22 +75859,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        10,
+        5,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 47,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301929",
+          "item": "website",
+          "result": "fail",
+          "url": "https://www.cityofperry.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No page for the CRA on the city site"
+        },
+        "budget": {
+          "entity_id": "fl-301929",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityofperry.net/media/1196",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2026-27 final budget includes a CRA fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301929",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.cityofperry.net/finance-department/page/public-financial-records-city-perry-florida",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 city annual financial report (includes CRA fund) posted; FY2023 and FY2024 not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301929",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.cityofperry.net/meetings",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No CRA meetings listed; only city meetings"
+        },
+        "records_contact": {
+          "entity_id": "fl-301929",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofperry.net/finance-department/page/public-financial-records-city-perry-florida",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City public financial records page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -182913,22 +183003,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301872",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofmarcoisland.com/o/comi/page/hideaway-beach-tax-district-board",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District board page on the city site"
+        },
+        "budget": {
+          "entity_id": "fl-301872",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5359/Comi/6d9c7b64-44d9-4d12-9c2d-313f648b0989/FY-2027-ADOPTED-BUDGET-FOR-WEBSITE.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2027 adopted budget has a Hideaway Beach Fund section"
+        },
+        "audit_online": {
+          "entity_id": "fl-301872",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.cityofmarcoisland.com/documents/departments/finance/documents/annual-comprehensive-financial-report-(acfr)/22169799",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2023-2025 posted; the district is a component unit in them"
+        },
+        "minutes": {
+          "entity_id": "fl-301872",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://marcoisland.legistar.com/Calendar.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District board meeting Dec 17, 2026 with agenda on Legistar"
+        },
+        "records_contact": {
+          "entity_id": "fl-301872",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofmarcoisland.com/o/comi/page/city-clerk",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City Clerk page names the clerk as custodian of public records"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -314618,22 +314753,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 88,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301453",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.pcbfl.gov/211/Community-Redevelopment-Agency-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the city site (old URL now 404)"
+        },
+        "budget": {
+          "entity_id": "fl-301453",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.pcbfl.gov/DocumentCenter/View/6516",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2027 annual budget book includes the CRA Fund"
+        },
+        "audit_online": {
+          "entity_id": "fl-301453",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.pcbfl.gov/Archive.aspx?AMID=38",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA financial audits FY2023, FY2024 and FY2025 posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301453",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://pcbgov.granicus.com/ViewPublisher.php?view_id=1",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No CRA board meetings listed; only a CRA parking steering committee"
+        },
+        "records_contact": {
+          "entity_id": "fl-301453",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.pcbfl.gov/directory.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City staff directory"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -461344,22 +461524,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301765",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.willistonfl.org/community-redevelopment-agency",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the city site (old URL now 404)"
+        },
+        "budget": {
+          "entity_id": "fl-301765",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.willistonfl.org/media/2601",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA Fund FY2026/27 budget pages posted on CRA reporting page"
+        },
+        "audit_online": {
+          "entity_id": "fl-301765",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.willistonfl.org/community-redevelopment-agency/page/reporting",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest audit posted is FY2024; FY2025 missing"
+        },
+        "minutes": {
+          "entity_id": "fl-301765",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.willistonfl.org/meetings/recent",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting Dec 14, 2026 listed with agenda"
+        },
+        "records_contact": {
+          "entity_id": "fl-301765",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.willistonfl.org/node/281",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City records request page"
+        }
       },
       "letter": {
         "fy": "2025",
