@@ -107565,22 +107565,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300775",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.davie-fl.gov/202/Community-Redevelopment-Agency",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on town site"
+        },
+        "budget": {
+          "entity_id": "fl-300775",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.davie-fl.gov/DocumentCenter/View/25517/Adopted--FY-2027-CRA-Budget-Summary---Copy",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted CRA budget (CRA Resolution R2026-017)"
+        },
+        "audit_online": {
+          "entity_id": "fl-300775",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.davie-fl.gov/216/Budget-Funding",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest CRA financial statement posted is FY2023; FY2024 link is dead, no FY2025"
+        },
+        "minutes": {
+          "entity_id": "fl-300775",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.davie-fl.gov/DocumentCenter/View/25293/March-18-2026-CRA-Meeting-Minutes-",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting minutes Mar 18, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300775",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.davie-fl.gov/Directory.aspx?did=11",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA staff directory with contact details"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -329326,22 +329371,67 @@
       "pts": [
         40,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302660",
+          "item": "website",
+          "result": "pass",
+          "url": "https://forwardpinellas.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Forward Pinellas site (Pinellas Planning Council)"
+        },
+        "budget": {
+          "entity_id": "fl-302660",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://forwardpinellas.org/document-portal/budget-documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY27 Adopted Budget posted in budget documents"
+        },
+        "audit_online": {
+          "entity_id": "fl-302660",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://forwardpinellas.org/document-portal/budget-documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No audits posted on the site"
+        },
+        "minutes": {
+          "entity_id": "fl-302660",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://forwardpinellas.org/document-portal/november-2026-forward-pinellas-board-meeting/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting materials November 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302660",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://forwardpinellas.org/about/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact page with district email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -416286,22 +416376,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301944",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.davie-fl.gov/1632/Town-of-Davie-Neighborhood-Improvement-D",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "District page on town site"
+        },
+        "budget": {
+          "entity_id": "fl-301944",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.davie-fl.gov/DocumentCenter/View/25494/O-2026-018-FY-2027-Adopted-Budget-Ordinance",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Town FY2027 adopted budget does not name the district"
+        },
+        "audit_online": {
+          "entity_id": "fl-301944",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.davie-fl.gov/1632/Town-of-Davie-Neighborhood-Improvement-D",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only an FY2021 town ACFR linked; no recent audit covering the district"
+        },
+        "minutes": {
+          "entity_id": "fl-301944",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.davie-fl.gov/1632/Town-of-Davie-Neighborhood-Improvement-D",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No district board agenda or minutes after Dec 2025"
+        },
+        "records_contact": {
+          "entity_id": "fl-301944",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.davie-fl.gov/Directory.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Town staff directory with contact details"
+        }
       },
       "letter": {
         "fy": "2025",
