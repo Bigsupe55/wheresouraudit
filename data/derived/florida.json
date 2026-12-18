@@ -73425,22 +73425,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 20,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302031",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.minneola.us/community-redevelopment-agency",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the city site"
+        },
+        "budget": {
+          "entity_id": "fl-302031",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.minneola.us/community-redevelopment-agency/webforms/cra-budgets",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest CRA budget posted is FY2024; city budgets stop at FY2026"
+        },
+        "audit_online": {
+          "entity_id": "fl-302031",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.minneola.us/community-redevelopment-agency/webforms/cra-financial-reports",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest CRA audit and city audit posted are FY2024; FY2025 missing"
+        },
+        "minutes": {
+          "entity_id": "fl-302031",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://minneolafl.portal.civicclerk.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting agendas Nov 17 and Dec 15, 2026 on CivicClerk portal"
+        },
+        "records_contact": {
+          "entity_id": "fl-302031",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.minneola.us/city-clerk/pages/public-records-requests",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -73968,22 +74013,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 83,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302057",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofmulberryfl.org/community-redevelopment-agency-cra",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the city site (old URL now 404)"
+        },
+        "budget": {
+          "entity_id": "fl-302057",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityofmulberryfl.org/media/8211",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2026-27 adopted budget has a CRA Fund page (p38)"
+        },
+        "audit_online": {
+          "entity_id": "fl-302057",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.cityofmulberryfl.org/finance-department/page/cra-audits",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest CRA and city audits posted are FY2024; FY2025 missing"
+        },
+        "minutes": {
+          "entity_id": "fl-302057",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://cityofmulberryfl.civicweb.net/Portal/MeetingInformation.aspx?Id=2369",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting Nov 24, 2026 on agenda portal"
+        },
+        "records_contact": {
+          "entity_id": "fl-302057",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofmulberryfl.org/contact-us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City contact page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -87956,22 +88046,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 68,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301564",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityoffellsmere.org/comm-dev/page/community-redevelopment-agency-cra",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the city site (old cra.php URL now 404)"
+        },
+        "budget": {
+          "entity_id": "fl-301564",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityoffellsmere.org/media/21716",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City FY2027 approved budget has a CRA section (p32)"
+        },
+        "audit_online": {
+          "entity_id": "fl-301564",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.cityoffellsmere.org/finance/page/audited-financials-0",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City audits FY2023-2025 and CRA audit FY2025 posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301564",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.cityoffellsmere.org/meetings/recent",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "No CRA board meetings listed; only City Council meetings"
+        },
+        "records_contact": {
+          "entity_id": "fl-301564",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityoffellsmere.org/contact-us",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City contact page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -220970,22 +221105,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302059",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.townoflcs.gov/cra",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the town site (townoflcs.com now redirects to townoflcs.gov)"
+        },
+        "budget": {
+          "entity_id": "fl-302059",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.townoflcs.gov/cra/page/cra-adopted-budget-summary-2026-2027",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA adopted budget summary 2026-2027"
+        },
+        "audit_online": {
+          "entity_id": "fl-302059",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.townoflcs.gov/administration/page/financial-audits",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only linked to the Auditor General; none posted on the site"
+        },
+        "minutes": {
+          "entity_id": "fl-302059",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.townoflcs.gov/cra/meeting/community-redevelopment-agency-meeting-36",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting agenda Nov 17, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302059",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.townoflcs.gov/node/4421",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Town public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -272701,22 +272881,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302033",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.lakecountyfl.gov/289/Mt-Plymouth-Sorrento-CRA",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the county site (old URL now 404)"
+        },
+        "budget": {
+          "entity_id": "fl-302033",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.lakecountyfl.gov/DocumentCenter/View/2341/FY-2027-Adopted-Budget",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302033",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.lakecountyfl.gov/DocumentCenter/View/2309/Mt-Plymouth-Sorrento-CRA-FY2025-Audit",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2025 CRA audit posted; FY2023 and FY2024 not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302033",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.lakecountyfl.gov/329/Mt-Plymouth-Sorrento-Community-Redevelop",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Only advisory committee agendas and minutes posted (latest Sep 15, 2026); no CRA board meeting record"
+        },
+        "records_contact": {
+          "entity_id": "fl-302033",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.lakecountyfl.gov/FormCenter/Contact-19/Contact-68",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "County contact form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -298390,22 +298615,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 83,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301986",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.orangecityfl.gov/community-redevelopment-agency/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA page on the city site"
+        },
+        "budget": {
+          "entity_id": "fl-301986",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.orangecityfl.gov/community-redevelopment-agency/cra-budget/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Latest CRA budget posted is FY2025-26; no FY2026-27 budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-301986",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.orangecityfl.gov/community-redevelopment-agency/annual-reports/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA audited report FY2024-25 posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301986",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://orangecity.civicweb.net/Portal/MeetingInformation.aspx?Id=10803",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "CRA meeting Dec 8, 2026 on agenda portal"
+        },
+        "records_contact": {
+          "entity_id": "fl-301986",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.orangecityfl.gov/contact-us/department-directory/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "City department directory"
+        }
       },
       "letter": {
         "fy": "2025",

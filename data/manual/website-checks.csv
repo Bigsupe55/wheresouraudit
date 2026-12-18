@@ -14492,3 +14492,33 @@ fl-300555,budget,pass,https://www.escambiahfa.com/pdf/Budgets/FY-2026-2027_APPRO
 fl-300555,audit_online,fail,https://www.escambiahfa.com/about/financial-matters,,2026-12-06,NH,Audits only linked to the Auditor General; none posted on the site
 fl-300555,minutes,pass,https://escambiahfa.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Id=248,,2026-12-06,NH,"Board meeting agenda Sep 8, 2026"
 fl-300555,records_contact,pass,https://www.escambiahfa.com/about/contact,,2026-12-06,NH,Contact page with phone and email
+fl-301986,website,pass,https://www.orangecityfl.gov/community-redevelopment-agency/,,2026-12-06,NH,CRA page on the city site
+fl-301986,budget,fail,https://www.orangecityfl.gov/community-redevelopment-agency/cra-budget/,,2026-12-06,NH,Latest CRA budget posted is FY2025-26; no FY2026-27 budget
+fl-301986,audit_online,pass,https://www.orangecityfl.gov/community-redevelopment-agency/annual-reports/,,2026-12-06,NH,CRA audited report FY2024-25 posted
+fl-301986,minutes,pass,https://orangecity.civicweb.net/Portal/MeetingInformation.aspx?Id=10803,,2026-12-06,NH,"CRA meeting Dec 8, 2026 on agenda portal"
+fl-301986,records_contact,pass,https://www.orangecityfl.gov/contact-us/department-directory/,,2026-12-06,NH,City department directory
+fl-302031,website,pass,https://www.minneola.us/community-redevelopment-agency,,2026-12-06,NH,CRA page on the city site
+fl-302031,budget,fail,https://www.minneola.us/community-redevelopment-agency/webforms/cra-budgets,,2026-12-06,NH,Latest CRA budget posted is FY2024; city budgets stop at FY2026
+fl-302031,audit_online,fail,https://www.minneola.us/community-redevelopment-agency/webforms/cra-financial-reports,,2026-12-06,NH,Latest CRA audit and city audit posted are FY2024; FY2025 missing
+fl-302031,minutes,pass,https://minneolafl.portal.civicclerk.com/,,2026-12-06,NH,"CRA meeting agendas Nov 17 and Dec 15, 2026 on CivicClerk portal"
+fl-302031,records_contact,pass,https://www.minneola.us/city-clerk/pages/public-records-requests,,2026-12-06,NH,City public records request page
+fl-302059,website,pass,https://www.townoflcs.gov/cra,,2026-12-06,NH,CRA page on the town site (townoflcs.com now redirects to townoflcs.gov)
+fl-302059,budget,pass,https://www.townoflcs.gov/cra/page/cra-adopted-budget-summary-2026-2027,,2026-12-06,NH,CRA adopted budget summary 2026-2027
+fl-302059,audit_online,fail,https://www.townoflcs.gov/administration/page/financial-audits,,2026-12-06,NH,Audits only linked to the Auditor General; none posted on the site
+fl-302059,minutes,pass,https://www.townoflcs.gov/cra/meeting/community-redevelopment-agency-meeting-36,,2026-12-06,NH,"CRA meeting agenda Nov 17, 2026"
+fl-302059,records_contact,pass,https://www.townoflcs.gov/node/4421,,2026-12-06,NH,Town public records request page
+fl-302033,website,pass,https://www.lakecountyfl.gov/289/Mt-Plymouth-Sorrento-CRA,,2026-12-06,NH,CRA page on the county site (old URL now 404)
+fl-302033,budget,pass,https://www.lakecountyfl.gov/DocumentCenter/View/2341/FY-2027-Adopted-Budget,,2026-12-06,NH,FY2027 adopted budget
+fl-302033,audit_online,partial,https://www.lakecountyfl.gov/DocumentCenter/View/2309/Mt-Plymouth-Sorrento-CRA-FY2025-Audit,,2026-12-06,NH,FY2025 CRA audit posted; FY2023 and FY2024 not posted
+fl-302033,minutes,fail,https://www.lakecountyfl.gov/329/Mt-Plymouth-Sorrento-Community-Redevelop,,2026-12-06,NH,"Only advisory committee agendas and minutes posted (latest Sep 15, 2026); no CRA board meeting record"
+fl-302033,records_contact,pass,https://www.lakecountyfl.gov/FormCenter/Contact-19/Contact-68,,2026-12-06,NH,County contact form
+fl-302057,website,pass,https://www.cityofmulberryfl.org/community-redevelopment-agency-cra,,2026-12-06,NH,CRA page on the city site (old URL now 404)
+fl-302057,budget,pass,https://www.cityofmulberryfl.org/media/8211,,2026-12-06,NH,City FY2026-27 adopted budget has a CRA Fund page (p38)
+fl-302057,audit_online,fail,https://www.cityofmulberryfl.org/finance-department/page/cra-audits,,2026-12-06,NH,Latest CRA and city audits posted are FY2024; FY2025 missing
+fl-302057,minutes,pass,https://cityofmulberryfl.civicweb.net/Portal/MeetingInformation.aspx?Id=2369,,2026-12-06,NH,"CRA meeting Nov 24, 2026 on agenda portal"
+fl-302057,records_contact,pass,https://www.cityofmulberryfl.org/contact-us,,2026-12-06,NH,City contact page
+fl-301564,website,pass,https://www.cityoffellsmere.org/comm-dev/page/community-redevelopment-agency-cra,,2026-12-06,NH,CRA page on the city site (old cra.php URL now 404)
+fl-301564,budget,pass,https://www.cityoffellsmere.org/media/21716,,2026-12-06,NH,City FY2027 approved budget has a CRA section (p32)
+fl-301564,audit_online,pass,https://www.cityoffellsmere.org/finance/page/audited-financials-0,,2026-12-06,NH,City audits FY2023-2025 and CRA audit FY2025 posted
+fl-301564,minutes,fail,https://www.cityoffellsmere.org/meetings/recent,,2026-12-06,NH,No CRA board meetings listed; only City Council meetings
+fl-301564,records_contact,pass,https://www.cityoffellsmere.org/contact-us,,2026-12-06,NH,City contact page
