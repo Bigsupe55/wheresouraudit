@@ -133308,22 +133308,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300555",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.escambiahfa.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Authority website"
+        },
+        "budget": {
+          "entity_id": "fl-300555",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.escambiahfa.com/pdf/Budgets/FY-2026-2027_APPROVED-BUDGET.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "FY2026-27 approved annual budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300555",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.escambiahfa.com/about/financial-matters",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Audits only linked to the Auditor General; none posted on the site"
+        },
+        "minutes": {
+          "entity_id": "fl-300555",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://escambiahfa.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Id=248",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Sep 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300555",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.escambiahfa.com/about/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-06",
+          "checked_by": "NH",
+          "note": "Contact page with phone and email"
+        }
       },
       "letter": {
         "fy": "2025",
