@@ -50403,22 +50403,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300076",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.hf.org/cape-canaveral-hospital-district",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "District page on Health First website"
+        },
+        "budget": {
+          "entity_id": "fl-300076",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.hf.org/cape-canaveral-hospital-district",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "No FY2027 budget posted on district page"
+        },
+        "audit_online": {
+          "entity_id": "fl-300076",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.hf.org/cape-canaveral-hospital-district",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "No audits posted on district page"
+        },
+        "minutes": {
+          "entity_id": "fl-300076",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.hf.org/cape-canaveral-hospital-district",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "No board agendas or minutes posted on district page"
+        },
+        "records_contact": {
+          "entity_id": "fl-300076",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.hf.org/cape-canaveral-hospital-district",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "District board email and phone listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -113020,22 +113065,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300820",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.miamiparking.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Miami Parking Authority website"
+        },
+        "budget": {
+          "entity_id": "fl-300820",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.miamiparking.com/financial-information/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "No FY2027 budget posted; only monthly FY2026 board financial packages"
+        },
+        "audit_online": {
+          "entity_id": "fl-300820",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.miamiparking.com/financial-information/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "ACFRs fiscal 2023, 2024 and 2025 posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300820",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.miamiparking.com/mpa-board-meeting/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Latest board agenda posted is July 12, 2023"
+        },
+        "records_contact": {
+          "entity_id": "fl-300820",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.miamiparking.com/public-records-request/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -122498,22 +122588,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302477",
+          "item": "website",
+          "result": "pass",
+          "url": "https://firelightcdd.net/about",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "District renamed Firelight CDD in Feb 2025; official site"
+        },
+        "budget": {
+          "entity_id": "fl-302477",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://firelightcdd.net/_assets/documents/fy-2027/2027-FCDD-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302477",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://firelightcdd.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "No audited financial statements posted"
+        },
+        "minutes": {
+          "entity_id": "fl-302477",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://firelightcdd.net/_assets/documents/fy-2026/2026-07-23-ECCDD-agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Board of Supervisors meeting agenda Jul 23, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302477",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://firelightcdd.net/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "District email address listed"
+        }
       },
       "letter": {
         "fy": "2024",
@@ -141255,22 +141390,67 @@
       "pts": [
         20,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302681",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.flaglercounty.gov/Government/Boards-and-Committees/Industrial-Development-Authority",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "IDA page on county website"
+        },
+        "budget": {
+          "entity_id": "fl-302681",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.flaglercounty.gov/files/assets/county/v/1/financial-services/documents/current-budget/fy-26-27-adopted-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "County FY2026-27 adopted budget mentions the IDA only in economic development goals; no IDA fund or budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-302681",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.flaglercounty.gov/Government/Boards-and-Committees/Industrial-Development-Authority",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted on IDA or county pages"
+        },
+        "minutes": {
+          "entity_id": "fl-302681",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.flaglercounty.gov/files/2422c577-b82c-412a-b017-261066c4b42a/2026-5-19-IDA-Meeting-Agenda-and-Links.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "IDA meeting agenda May 19, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-302681",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.flaglercounty.gov/County-Services/Public-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "County public records request page, linked from IDA page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -143981,22 +144161,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301975",
+          "item": "website",
+          "result": "pass",
+          "url": "https://floridapace.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Agency website"
+        },
+        "budget": {
+          "entity_id": "fl-301975",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://floridapace.gov/wp-content/uploads/2026/08/FY27-Budget-082726.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "FY 2027 adopted annual budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-301975",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://floridapace.gov/reportings/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "No audits posted; reporting page has annual reports and goals only"
+        },
+        "minutes": {
+          "entity_id": "fl-301975",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://floridapace.gov/wp-content/uploads/2026/08/082726-Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Aug 27, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-301975",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://floridapace.gov/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Contact page with agency email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -161663,22 +161888,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 42,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-200129",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.greensborofl.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Town of Greensboro website"
+        },
+        "budget": {
+          "entity_id": "fl-200129",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.greensborofl.com/2025-2026-budget-summary/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Only FY2026 budget summary and an older tentative budget posted; no FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-200129",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.greensborofl.com/compliance-statements/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "No audit reports posted on the town site"
+        },
+        "minutes": {
+          "entity_id": "fl-200129",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.greensborofl.com/events/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "No council agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-200129",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.greensborofl.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Town manager email address listed on site"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -161988,22 +162258,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 53,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-200131",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofgreenwoodfl.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Town of Greenwood website (listed townofgreenwood.org is a private inmate-records site)"
+        },
+        "budget": {
+          "entity_id": "fl-200131",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://townofgreenwoodfl.org/trim-budget/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Only FY2022-2023 budget resolution posted; FY2027 adoption appears only in meeting minutes"
+        },
+        "audit_online": {
+          "entity_id": "fl-200131",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofgreenwoodfl.org/government/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "No audit reports posted on the town site"
+        },
+        "minutes": {
+          "entity_id": "fl-200131",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofgreenwoodfl.org/wp-content/uploads/2026/12/12-08-2026-CM.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Town Council meeting agenda Dec 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-200131",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://townofgreenwoodfl.org/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Email address and Town Clerk named for public records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -207573,22 +207888,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 73,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300843",
+          "item": "website",
+          "result": "pass",
+          "url": "https://jaxpubliclibrary.org/about/board-library-trustees",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Library Board of Trustees page on library website"
+        },
+        "budget": {
+          "entity_id": "fl-300843",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.jacksonville.gov/getContentAsset/894759a4-06c7-403d-879f-007ab4b4a161/135b97c9-84fa-4e82-b956-0fbccec4aa1f/FY26-27-Approved-Budget-Summary_ADA.pdf?language=en",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "City FY2026-27 approved budget summary names Public Library department"
+        },
+        "audit_online": {
+          "entity_id": "fl-300843",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.jacksonville.gov/departments/finance/accounting/annual-comprehensive-financial-reports/acfrs-archive",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "City ACFRs FY2022-23, 2023-24 and 2024-25 posted; library is a city department"
+        },
+        "minutes": {
+          "entity_id": "fl-300843",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://cdm16025.contentdm.oclc.org/digital/collection/p16025coll18/id/5587/rec/2",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Board of Library Trustees minutes Nov 17, 2026, linked from board page"
+        },
+        "records_contact": {
+          "entity_id": "fl-300843",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://jaxpubliclibrary.org/contact-us",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Library contact page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -208115,22 +208475,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 42,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-200173",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.jasperfl.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "City of Jasper website"
+        },
+        "budget": {
+          "entity_id": "fl-200173",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.jasperfl.gov/finance-department.html",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Newest adopted budget posted is FY 23-24"
+        },
+        "audit_online": {
+          "entity_id": "fl-200173",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.jasperfl.gov/finance-department.html",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Newest audit posted is 2022; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-200173",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.jasperfl.gov/meeting.html",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Newest agenda posted is Sep 12, 2024"
+        },
+        "records_contact": {
+          "entity_id": "fl-200173",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.jasperfl.gov/Records-Request.html",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -261280,22 +261685,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300079",
+          "item": "website",
+          "result": "pass",
+          "url": "https://mipltd.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "District website"
+        },
+        "budget": {
+          "entity_id": "fl-300079",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://mipltd.org/budgets/BudgetSummary26-27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "FY2026-27 budget summary is the proposed budget notice; no adopted FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-300079",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://mipltd.org/audits/Current%20Audit%20Report.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "FY2025 audit posted; FY2023 and FY2024 not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300079",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://mipltd.org/agendas/2026-11%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Board meeting agenda November 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300079",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://mipltd.org/dox/OfficialDistrictContactInfo.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Official district contact information"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -281760,22 +282210,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300080",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.parrishhealthcare.com/about-us/financial-health/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "District financial page on Parrish Healthcare website"
+        },
+        "budget": {
+          "entity_id": "fl-300080",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.parrishhealthcare.com/about-us/financial-health/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Latest budget posted is FY2025-2026 overview; no FY2027 budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300080",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.parrishhealthcare.com/about-us/financial-health/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Audited financial statements FY2023, FY2024 and FY2025 posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300080",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.parrishhealthcare.com/documents/board-meetings/December-2026-Agendas.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Board meeting agendas December 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300080",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.parrishhealthcare.com/about-us/governance-and-leadership/notice-of-public-records-custodian/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Public records custodian notice"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -282370,22 +282865,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300098",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.browardhealth.org/about-broward-health/north-broward-hospital-district",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "District page on Broward Health website"
+        },
+        "budget": {
+          "entity_id": "fl-300098",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.browardhealth.org/-/media/broward-health/files/board-calendar/2027/final-budget-fy2027.ashx",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "FY2027 final budget posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-300098",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.browardhealth.org/about-broward-health/north-broward-hospital-district",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Audited financial statements only linked to the state Auditor General site, not posted on district site"
+        },
+        "minutes": {
+          "entity_id": "fl-300098",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.browardhealth.org/-/media/broward-health/files/board-calendar/2026/july/260729_minutes_regularboard_approved.ashx",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Regular board meeting minutes Jul 29, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300098",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.browardhealth.org/patients-and-visitors/information-request/public-records-request",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Public records request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -359730,22 +360270,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300559",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.sria-fla.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Authority website"
+        },
+        "budget": {
+          "entity_id": "fl-300559",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.sria-fla.com/sites/g/files/vyhlif13966/files/media/finance/file/5446/2027%20SRIA%20Adopted%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "FY2026/2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300559",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.sria-fla.com/finance",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Audits FY2022/23, FY2023/24 and FY2024/25 posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300559",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.sria-fla.com/media/5526",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Board meeting agenda Nov 18, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300559",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.sria-fla.com/about-santa-rosa-island-authority-sria/page/contact-us",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Contact page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -361633,22 +362218,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300036",
+          "item": "website",
+          "result": "pass",
+          "url": "https://flysrq.com/special-districts-information",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Airport Authority website with special district information page"
+        },
+        "budget": {
+          "entity_id": "fl-300036",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://flysrq.com/sites/default/files/2026-12/Fiscal%20Year%202027%20Annual%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "FY2027 annual budget with adopting resolution posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-300036",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://flysrq.com/financial-information",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "FY2025 audited financial statements posted; FY2023 and FY2024 not posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300036",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://flysrq.com/sites/default/files/2026-12/Minutes%20BOD%20Meeting_Aug%2024.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Board meeting minutes Aug 24, 2026"
+        },
+        "records_contact": {
+          "entity_id": "fl-300036",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://flysrq.com/form/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Contact page directs records requests to the Authority records portal"
+        }
       },
       "letter": {
         "fy": "2025",

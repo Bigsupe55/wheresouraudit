@@ -424,14 +424,14 @@
         40,
         20,
         10,
-        null,
+        10,
         5,
         5,
         0
       ],
-      "graded": false,
-      "score": null,
-      "grade": null,
+      "graded": true,
+      "score": 90,
+      "grade": "A",
       "evidence": {
         "website": {
           "entity_id": "me-town-addison",
@@ -443,7 +443,16 @@
           "checked_by": "NH",
           "note": ""
         },
-        "budget": null,
+        "budget": {
+          "entity_id": "me-town-addison",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://img1.wsimg.com/blobby/go/c37fbb81-4fa6-4a11-81ae-0e342f96f7c9/downloads/8f5fee4c-22ce-4a61-9156-c87a7595a308/03.31.26%20Town.pdf?ver=1797600971541",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "March 31, 2026 annual town meeting results on the 2026/2027 warrant show amounts passed by article (scan read in a browser)"
+        },
         "audit_online": {
           "entity_id": "me-town-addison",
           "item": "audit_online",
@@ -766,13 +775,13 @@
         13,
         10,
         10,
-        null,
+        10,
         5,
         0
       ],
-      "graded": false,
-      "score": null,
-      "grade": null,
+      "graded": true,
+      "score": 88,
+      "grade": "B",
       "evidence": {
         "website": {
           "entity_id": "me-town-alexander",
@@ -794,7 +803,16 @@
           "checked_by": "NH",
           "note": "June 29, 2026 town meeting minutes with amounts voted for FY2026-27"
         },
-        "audit_online": null,
+        "audit_online": {
+          "entity_id": "me-town-alexander",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.alexandermaine.com/town-report.html",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Annual town books 2024, 2025 and 2026 hold the independent auditor reports for years ended June 30, 2023, 2024 and 2025 (scans read in a browser)"
+        },
         "minutes": {
           "entity_id": "me-town-alexander",
           "item": "minutes",
@@ -919,14 +937,14 @@
         40,
         20,
         10,
-        null,
+        10,
         10,
         5,
         5
       ],
-      "graded": false,
-      "score": null,
-      "grade": null,
+      "graded": true,
+      "score": 100,
+      "grade": "A",
       "evidence": {
         "website": {
           "entity_id": "me-town-alfred",
@@ -938,7 +956,16 @@
           "checked_by": "NH",
           "note": ""
         },
-        "budget": null,
+        "budget": {
+          "entity_id": "me-town-alfred",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.alfredme.gov/document_center/townclerk/ATM%20RESULTS%206-13-26.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Annual town meeting results June 13, 2026 for July 1, 2026 to June 30, 2027 show amounts voted by article (scan read in a browser)"
+        },
         "audit_online": {
           "entity_id": "me-town-alfred",
           "item": "audit_online",
@@ -1236,14 +1263,14 @@
         40,
         20,
         10,
-        null,
+        10,
         5,
         5,
         5
       ],
-      "graded": false,
-      "score": null,
-      "grade": null,
+      "graded": true,
+      "score": 95,
+      "grade": "A",
       "evidence": {
         "website": {
           "entity_id": "me-town-alna",
@@ -1255,7 +1282,16 @@
           "checked_by": "NH",
           "note": ""
         },
-        "budget": null,
+        "budget": {
+          "entity_id": "me-town-alna",
+          "item": "budget",
+          "result": "pass",
+          "url": "http://alna.maine.gov/vertical/sites/%7BBDB98820-241D-4E93-ADE8-FCEDF75584C6%7D/uploads/Town_Meeting_Minutes_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "March 20 and 21, 2026 annual town meeting minutes for fiscal year 2026-2027 show amounts raised and appropriated, moved and passed (scan read in a browser)"
+        },
         "audit_online": {
           "entity_id": "me-town-alna",
           "item": "audit_online",
@@ -32417,21 +32453,66 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
-      "score": null,
-      "grade": null,
+      "graded": true,
+      "score": 82,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "me-town-hartland",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofhartlandme.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Town website (loaded in a browser after an automatic wait page, 2026-12-18)"
+        },
+        "budget": {
+          "entity_id": "me-town-hartland",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://townofhartlandme.com/images/FINAL.Town_Meeting_Minutes_5.2.2026-07142026084743.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "May 2, 2026 annual town meeting minutes show amounts raised and appropriated by article for 2026-2027 (scan read in a browser)"
+        },
+        "audit_online": {
+          "entity_id": "me-town-hartland",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://townofhartlandme.com/officials/reports",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Audits for years ending June 30, 2023, 2024 and 2025 posted"
+        },
+        "minutes": {
+          "entity_id": "me-town-hartland",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofhartlandme.com/images/December_7_2026.docx",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Selectmen meeting minutes Dec 7, 2026"
+        },
+        "records_contact": {
+          "entity_id": "me-town-hartland",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofhartlandme.com/town-departments/town-office",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Town office page lists the clerk and vital records request forms; no contact named for public records or FOAA requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -55097,21 +55178,66 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
-      "score": null,
-      "grade": null,
+      "graded": true,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "me-town-otis",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofotis.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Town website (loaded in a browser 2026-12-18)"
+        },
+        "budget": {
+          "entity_id": "me-town-otis",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://townofotis.com/board-of-selectmen/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Only annual warrants posted (proposed articles); no town meeting results or adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "me-town-otis",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofotis.com/board-of-selectmen/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "No audits or town reports posted"
+        },
+        "minutes": {
+          "entity_id": "me-town-otis",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://townofotis.com/board-of-selectmen/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Newest linked selectmen minutes are from 2012; no recent agendas or minutes"
+        },
+        "records_contact": {
+          "entity_id": "me-town-otis",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofotis.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-18",
+          "checked_by": "NH",
+          "note": "Home page lists office phone and one email; no contact named for public records or FOAA requests"
+        }
       },
       "letter": {
         "fy": "2025",
