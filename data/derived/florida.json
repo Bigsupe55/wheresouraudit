@@ -68336,22 +68336,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301233",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.citruspa.org/_dnn/Maps/Map-Ordering-Instructions",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Property Appraiser map ordering page describes the Citrus Information Cooperative as a multi local governmental agency and takes payments made out to it (state list website; loaded in a browser 2026-12-20)"
+        },
+        "budget": {
+          "entity_id": "fl-301233",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.citruspa.org/_dnn/Maps/Map-Ordering-Instructions",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No cooperative budget posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-301233",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.citruspa.org/_dnn/Maps/Map-Ordering-Instructions",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No cooperative audit posted on the site; FY2025 audit only on the Auditor General site"
+        },
+        "minutes": {
+          "entity_id": "fl-301233",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.citruspa.org/_dnn/Maps/Map-Ordering-Instructions",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No cooperative board meetings, agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-301233",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.citruspa.org/_dnn/Maps/Map-Ordering-Instructions",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Page gives a map order contact only; no contact for cooperative records"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -187429,22 +187474,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 60,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-302167",
+          "item": "website",
+          "result": "fail",
+          "url": "http://www.79project.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Domain on the state list now redirects to an unrelated web design company; no authority website"
+        },
+        "budget": {
+          "entity_id": "fl-302167",
+          "item": "budget",
+          "result": "fail",
+          "url": "http://www.79project.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No authority website; no budget posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-302167",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "http://www.79project.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No authority website; FY2025 audit only on the Auditor General site"
+        },
+        "minutes": {
+          "entity_id": "fl-302167",
+          "item": "minutes",
+          "result": "fail",
+          "url": "http://www.79project.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No authority website; no board meetings posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-302167",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "http://www.79project.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No authority website; no records contact"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -266572,9 +266662,9 @@
       "name": "Miami-Dade Expressway Authority",
       "sourceName": "Miami-Dade Expressway Authority",
       "county": null,
-      "dissolved": null,
+      "dissolved": "2019-07-01",
       "inactive": false,
-      "endedSource": null,
+      "endedSource": "Chapter 2019-169, Laws of Florida; replaced by the Greater Miami Expressway Agency (graded separately)",
       "url": "/fl/district/miami-dade-expressway-authority/",
       "status": {
         "key": "on_time",
@@ -266582,7 +266672,7 @@
         "label": "Filed on time"
       },
       "worst": "on_time",
-      "headline": "Latest report filed on time (FY2024)",
+      "headline": "Dissolved on July 1, 2019",
       "years": [
         {
           "fy": "2021",
@@ -266654,7 +266744,7 @@
         null
       ],
       "graded": false,
-      "gradable": true,
+      "gradable": false,
       "score": null,
       "grade": null,
       "evidence": {
@@ -432210,22 +432300,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 47,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-301749",
+          "item": "website",
+          "result": "fail",
+          "url": "https://www.valp.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "City site (state list website) has no page describing the Cable Authority and no Cable Authority body in its meetings list"
+        },
+        "budget": {
+          "entity_id": "fl-301749",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.valp.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No Cable Authority budget posted"
+        },
+        "audit_online": {
+          "entity_id": "fl-301749",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.valp.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No Cable Authority audit posted"
+        },
+        "minutes": {
+          "entity_id": "fl-301749",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.valp.org/meetings",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No Cable Authority meetings in the city meetings list"
+        },
+        "records_contact": {
+          "entity_id": "fl-301749",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.valp.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No records contact for the Cable Authority"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -460310,66 +460445,66 @@
       "pts": [
         20,
         0,
-        10,
         0,
-        5,
-        5,
-        5
+        0,
+        0,
+        0,
+        0
       ],
       "graded": true,
       "gradable": true,
-      "score": 45,
+      "score": 20,
       "grade": "F",
       "evidence": {
         "website": {
           "entity_id": "fl-200389",
           "item": "website",
-          "result": "pass",
-          "url": "http://WWW.WHITESPRINGS.ORG",
+          "result": "fail",
+          "url": "https://www.whitesprings.org/",
           "archive_url": "",
-          "checked_on": "2026-11-29",
+          "checked_on": "2026-12-20",
           "checked_by": "NH",
-          "note": "Town of White Springs official site"
+          "note": "whitesprings.org stopped resolving (www name does not exist; bare domain has no address) as of 2026-12-20; no replacement site found"
         },
         "budget": {
           "entity_id": "fl-200389",
           "item": "budget",
           "result": "fail",
-          "url": "https://whitesprings.org/finance/page/2024-2025-tenative-budgets",
+          "url": "https://www.whitesprings.org/",
           "archive_url": "",
-          "checked_on": "2026-11-29",
+          "checked_on": "2026-12-20",
           "checked_by": "NH",
-          "note": "Newest budget posted is the 2024-2025 tentative budget"
+          "note": "whitesprings.org stopped resolving (www name does not exist; bare domain has no address) as of 2026-12-20; no replacement site found"
         },
         "audit_online": {
           "entity_id": "fl-200389",
           "item": "audit_online",
-          "result": "partial",
-          "url": "https://www.whitesprings.org/community/page/town-white-springs-2024-2025-audit",
+          "result": "fail",
+          "url": "https://www.whitesprings.org/",
           "archive_url": "",
-          "checked_on": "2026-12-02",
+          "checked_on": "2026-12-20",
           "checked_by": "NH",
-          "note": "FY2025 audit posted in two files; no FY2024 audit; FY2023 report posted (scan read by a person)"
+          "note": "whitesprings.org stopped resolving (www name does not exist; bare domain has no address) as of 2026-12-20; no replacement site found"
         },
         "minutes": {
           "entity_id": "fl-200389",
           "item": "minutes",
-          "result": "pass",
-          "url": "https://whitesprings.org/sites/default/files/fileattachments/town_council/meeting/2707/tows_agenda_9.8.2026_.pdf",
+          "result": "fail",
+          "url": "https://www.whitesprings.org/",
           "archive_url": "",
-          "checked_on": "2026-11-29",
+          "checked_on": "2026-12-20",
           "checked_by": "NH",
-          "note": "Town Council agenda for Sep 8, 2026 posted"
+          "note": "whitesprings.org stopped resolving (www name does not exist; bare domain has no address) as of 2026-12-20; no replacement site found"
         },
         "records_contact": {
           "entity_id": "fl-200389",
           "item": "records_contact",
-          "result": "pass",
-          "url": "https://www.whitesprings.org/contact",
+          "result": "fail",
+          "url": "https://www.whitesprings.org/",
           "archive_url": "",
-          "checked_on": "2026-11-29",
+          "checked_on": "2026-12-20",
           "checked_by": "NH",
-          "note": "Records Request (119) link opens the contact form for public records requests"
+          "note": "whitesprings.org stopped resolving (www name does not exist; bare domain has no address) as of 2026-12-20; no replacement site found"
         }
       },
       "letter": {

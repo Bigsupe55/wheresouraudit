@@ -1754,12 +1754,12 @@
         10,
         0,
         0,
-        null,
+        0,
         0
       ],
-      "graded": false,
-      "score": null,
-      "grade": null,
+      "graded": true,
+      "score": 70,
+      "grade": "C",
       "evidence": {
         "website": {
           "entity_id": "me-town-amity",
@@ -1791,7 +1791,16 @@
           "checked_by": "NH",
           "note": "No audit or town report online"
         },
-        "minutes": null,
+        "minutes": {
+          "entity_id": "me-town-amity",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.townofamity.org/town/selectmen",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No agendas or minutes on the town website. The town Facebook page (not linked from the site) posts Select Board meeting notices and photos of the April 2026 town meeting warrant, but no agendas or minutes"
+        },
         "records_contact": {
           "entity_id": "me-town-amity",
           "item": "records_contact",

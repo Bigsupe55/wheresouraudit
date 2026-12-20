@@ -4230,11 +4230,11 @@ fl-200388,budget,pass,https://cityofwewahitchka.com/pdf/financial/85801015260647
 fl-200388,audit_online,pass,https://cityofwewahitchka.com/pdf/financial/55529926073208.pdf,,2026-11-29,NH,"Audited financial statements for 2024-2025, 2023-2024 and 2022-2023 posted"
 fl-200388,minutes,pass,https://cityofwewahitchka.com/pdf/agendas/11.19.26-agenda.pdf,,2026-11-29,NH,"Regular Commission agenda for Nov 19, 2026 posted"
 fl-200388,records_contact,pass,http://www.cityofwewahitchka.com/,,2026-11-29,NH,Home page names the City Clerk as records custodian for public records requests
-fl-200389,website,pass,http://WWW.WHITESPRINGS.ORG,,2026-11-29,NH,Town of White Springs official site
-fl-200389,budget,fail,https://whitesprings.org/finance/page/2024-2025-tenative-budgets,,2026-11-29,NH,Newest budget posted is the 2024-2025 tentative budget
-fl-200389,audit_online,partial,https://www.whitesprings.org/community/page/town-white-springs-2024-2025-audit,,2026-12-02,NH,FY2025 audit posted in two files; no FY2024 audit; FY2023 report posted (scan read by a person)
-fl-200389,minutes,pass,https://whitesprings.org/sites/default/files/fileattachments/town_council/meeting/2707/tows_agenda_9.8.2026_.pdf,,2026-11-29,NH,"Town Council agenda for Sep 8, 2026 posted"
-fl-200389,records_contact,pass,https://www.whitesprings.org/contact,,2026-11-29,NH,Records Request (119) link opens the contact form for public records requests
+fl-200389,website,fail,https://www.whitesprings.org/,,2026-12-20,NH,whitesprings.org stopped resolving (www name does not exist; bare domain has no address) as of 2026-12-20; no replacement site found
+fl-200389,budget,fail,https://www.whitesprings.org/,,2026-12-20,NH,whitesprings.org stopped resolving (www name does not exist; bare domain has no address) as of 2026-12-20; no replacement site found
+fl-200389,audit_online,fail,https://www.whitesprings.org/,,2026-12-20,NH,whitesprings.org stopped resolving (www name does not exist; bare domain has no address) as of 2026-12-20; no replacement site found
+fl-200389,minutes,fail,https://www.whitesprings.org/,,2026-12-20,NH,whitesprings.org stopped resolving (www name does not exist; bare domain has no address) as of 2026-12-20; no replacement site found
+fl-200389,records_contact,fail,https://www.whitesprings.org/,,2026-12-20,NH,whitesprings.org stopped resolving (www name does not exist; bare domain has no address) as of 2026-12-20; no replacement site found
 fl-200390,website,pass,https://www.wildwood-fl.gov/,,2026-11-29,NH,City of Wildwood official site
 fl-200390,budget,pass,https://city-wildwood-fl-cleardoc.cleargov.com/27303/1130454/d,,2026-11-29,NH,"FY27 Approved Budget posted; news item says the Commission adopted it Sep 29, 2026"
 fl-200390,audit_online,pass,https://www.wildwood-fl.gov/252/Financial-Reports,,2026-11-29,NH,"Annual financial reports for 2024-2025, 2023-2024 and 2022-2023 posted"
@@ -14770,3 +14770,19 @@ fl-100002,budget,fail,https://www.bakercountyfl.org/finance.php,,2026-12-20,NH,L
 fl-100002,audit_online,pass,https://www.bakercountyfl.org/finance.php,,2026-12-20,NH,Audit reports 2016 through 2025 posted on the county Finance page
 fl-100002,minutes,pass,https://www.bakercountyfl.org/board/agenda/CountyCommission_12152026_1.pdf,,2026-12-20,NH,"County Commission agenda packet for Dec 15, 2026 posted on the home page"
 fl-100002,records_contact,pass,https://www.bakercountyfl.org/finance.php,,2026-12-20,NH,"Site footer names a contact for all public records with email, address and phone"
+me-town-amity,minutes,fail,https://www.townofamity.org/town/selectmen,,2026-12-20,NH,"No agendas or minutes on the town website. The town Facebook page (not linked from the site) posts Select Board meeting notices and photos of the April 2026 town meeting warrant, but no agendas or minutes"
+fl-301233,website,pass,https://www.citruspa.org/_dnn/Maps/Map-Ordering-Instructions,,2026-12-20,NH,Property Appraiser map ordering page describes the Citrus Information Cooperative as a multi local governmental agency and takes payments made out to it (state list website; loaded in a browser 2026-12-20)
+fl-301233,budget,fail,https://www.citruspa.org/_dnn/Maps/Map-Ordering-Instructions,,2026-12-20,NH,No cooperative budget posted
+fl-301233,audit_online,fail,https://www.citruspa.org/_dnn/Maps/Map-Ordering-Instructions,,2026-12-20,NH,No cooperative audit posted on the site; FY2025 audit only on the Auditor General site
+fl-301233,minutes,fail,https://www.citruspa.org/_dnn/Maps/Map-Ordering-Instructions,,2026-12-20,NH,"No cooperative board meetings, agendas or minutes posted"
+fl-301233,records_contact,fail,https://www.citruspa.org/_dnn/Maps/Map-Ordering-Instructions,,2026-12-20,NH,Page gives a map order contact only; no contact for cooperative records
+fl-302167,website,fail,http://www.79project.com/,,2026-12-20,NH,Domain on the state list now redirects to an unrelated web design company; no authority website
+fl-302167,budget,fail,http://www.79project.com/,,2026-12-20,NH,No authority website; no budget posted
+fl-302167,audit_online,fail,http://www.79project.com/,,2026-12-20,NH,No authority website; FY2025 audit only on the Auditor General site
+fl-302167,minutes,fail,http://www.79project.com/,,2026-12-20,NH,No authority website; no board meetings posted
+fl-302167,records_contact,fail,http://www.79project.com/,,2026-12-20,NH,No authority website; no records contact
+fl-301749,website,fail,https://www.valp.org/,,2026-12-20,NH,City site (state list website) has no page describing the Cable Authority and no Cable Authority body in its meetings list
+fl-301749,budget,fail,https://www.valp.org/,,2026-12-20,NH,No Cable Authority budget posted
+fl-301749,audit_online,fail,https://www.valp.org/,,2026-12-20,NH,No Cable Authority audit posted
+fl-301749,minutes,fail,https://www.valp.org/meetings,,2026-12-20,NH,No Cable Authority meetings in the city meetings list
+fl-301749,records_contact,fail,https://www.valp.org/,,2026-12-20,NH,No records contact for the Cable Authority
