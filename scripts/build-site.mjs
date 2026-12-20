@@ -182,7 +182,7 @@ function checklistHTML(e, S) {
   if (e.dissolved) return `<p class="small muted">No grade: ${esc(e.name)} was ${e.inactive ? "declared inactive" : "dissolved"} on ${fmtDate(e.dissolved)}${e.endedSource ? ` (source: ${esc(e.endedSource)})` : ""}.</p>`;
   if (e.gradable === false) return `<p class="small muted">Status only. We don't grade this kind of entity (${esc(e.typeLabel.toLowerCase())}).</p>`;
   return `<table>
-<tr><th>#</th><th>Item</th><th>Points</th><th>Basis</th></tr>
+<tr><th>#</th><th>Item</th><th style="min-width:6.5em">Points</th><th>Basis</th></tr>
 ${ITEMS.map((it, i) => {
     const v = e.pts[i];
     const ev = e.evidence[it.key];
@@ -475,7 +475,7 @@ out("/how-we-grade/", page({
 <h1>How we grade</h1>
 <h2>1. What we check</h2>
 <p>Whether each local government's annual audit or financial report is public and on time, and how much of its money information it puts online. One checklist applies to every government, customer of anyone or not. Rubric version ${RUBRIC_VERSION}.</p>
-<table><tr><th>#</th><th>Item</th><th>Points</th></tr>
+<table><tr><th>#</th><th>Item</th><th style="min-width:6.5em">Points</th></tr>
 ${ITEMS.map(it => `<tr><td>${it.n}</td><td>${esc(it.label)}</td><td>${it.max}</td></tr>`).join("")}
 </table>
 <p>Item 1: on time 40, late 20, overdue or not filed 0. Item 2: 20 times the share of the 3 years before the latest that were on time; late and missing years both count 0. When the source shows fewer than 3 earlier years, we use the years it shows. A is 90 or more, B 80, C 70, D 60, F below 60. Each item is labelled "required by law here" or "best practice here" for that government's state and type.</p>
