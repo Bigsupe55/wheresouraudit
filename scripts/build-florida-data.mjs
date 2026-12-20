@@ -130,6 +130,8 @@ const agFor = (type, baseName, name) => {
 };
 const agDisagree = [];
 const replies = manual("replies.csv");
+// Dissolutions confirmed by hand from an official document (state law, city ordinance) that the state lists do not carry yet.
+const endedManual = new Map(manual("dissolved-overrides.csv").map(r => [r.id, r]));
 
 // ---------- statuses ----------
 const TYPE = { County: "county", City: "city", "Special District": "district", "Other Entity": "other" };
@@ -143,7 +145,8 @@ for (const raw of byId.values()) {
   const baseName = latestRow.name;
   const name = type === "county" ? `${baseName} County` : baseName;
   const dfsDissolved = fys.map(f => raw.rows[f].dissolved).filter(Boolean).sort()[0] || null;
-  const ended = dfsDissolved ? null : endedFor(type, baseName, raw, fys);
+  const manualEnd = endedManual.get(`fl-${raw.id}`);
+  const ended = dfsDissolved ? null : endedFor(type, baseName, raw, fys) || (manualEnd ? { ...manualEnd, manual: true } : null);
   const dissolved = dfsDissolved || ended?.date || null; // inactive districts are treated like dissolved ones: no grade, no new flags
   const inactive = ended?.ended === "inactive";
 
@@ -230,7 +233,7 @@ for (const raw of byId.values()) {
   const letterYear = overdue[overdue.length - 1] || latest || years[years.length - 1];
   entities.push({
     id, dfsId: raw.id, placeFips: place?.fips || null, district, state: "FL", type, typeLabel: TYPE_LABEL[type], name, sourceName: baseName, county, dissolved, inactive,
-    endedSource: ended ? `FloridaCommerce Official List of Special Districts: ${inactive ? "declared inactive under s.189.062, Florida Statutes" : "dissolved"}${ended.document ? ` (${ended.document})` : ""}` : null,
+    endedSource: ended?.manual ? ended.document : ended ? `FloridaCommerce Official List of Special Districts: ${inactive ? "declared inactive under s.189.062, Florida Statutes" : "dissolved"}${ended.document ? ` (${ended.document})` : ""}` : null,
     url: `/fl/${typeSlug}/${s}/`,
     status: latest ? { key: latest.status, cls: STATUS_CLASS[latest.status], label: FL_LABELS[latest.status] } : { key: "not_due", cls: "none", label: FL_LABELS.not_due },
     worst: overdue.length ? "overdue" : late.length ? "late" : latest ? latest.status : "not_due",

@@ -67252,9 +67252,9 @@
       "name": "Citrus County Hospital Board",
       "sourceName": "Citrus County Hospital Board",
       "county": "Citrus",
-      "dissolved": null,
+      "dissolved": "2026-10-01",
       "inactive": false,
-      "endedSource": null,
+      "endedSource": "Chapter 2026-203, Laws of Florida (HB 4043)",
       "url": "/fl/district/citrus-county-hospital-board/",
       "status": {
         "key": "late",
@@ -67262,7 +67262,7 @@
         "label": "Filed late"
       },
       "worst": "late",
-      "headline": "Latest report filed 28 days late (FY2025)",
+      "headline": "Dissolved on October 1, 2026",
       "years": [
         {
           "fy": "2021",
@@ -67345,7 +67345,7 @@
         null
       ],
       "graded": false,
-      "gradable": true,
+      "gradable": false,
       "score": null,
       "grade": null,
       "evidence": {
@@ -77227,9 +77227,9 @@
       "name": "City of Sanford Community Redevelopment Agency",
       "sourceName": "City of Sanford Community Redevelopment Agency",
       "county": "Seminole",
-      "dissolved": null,
+      "dissolved": "2025-12-31",
       "inactive": false,
-      "endedSource": null,
+      "endedSource": "City of Sanford: CRA sunset December 31, 2025",
       "url": "/fl/district/city-of-sanford-community-redevelopment-agency/",
       "status": {
         "key": "on_time",
@@ -77237,7 +77237,7 @@
         "label": "Filed on time"
       },
       "worst": "on_time",
-      "headline": "Latest report filed on time (FY2025)",
+      "headline": "Dissolved on December 31, 2025",
       "years": [
         {
           "fy": "2021",
@@ -77344,7 +77344,7 @@
         null
       ],
       "graded": false,
-      "gradable": true,
+      "gradable": false,
       "score": null,
       "grade": null,
       "evidence": {
@@ -255752,22 +255752,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300654",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.hfamc.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Authority website (county page now redirects here; loaded in a browser 2026-12-20)"
+        },
+        "budget": {
+          "entity_id": "fl-300654",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.hfamc.org/financial-audits-budget",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Latest budget posted is the 2025-2026 forecast budget (scan read in a browser); no FY2026-27 budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-300654",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.hfamc.org/financial-audits-budget",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "HFA audits for 2023, 2024 and 2025 posted"
+        },
+        "minutes": {
+          "entity_id": "fl-300654",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.hfamc.org/housing-finance-authority-minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Board meeting notes Feb 18, 2026 and agendas through August 2026 posted"
+        },
+        "records_contact": {
+          "entity_id": "fl-300654",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.hfamc.org/special-district",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Special district page lists contact name, mailing address and phone"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -256193,22 +256238,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300656",
+          "item": "website",
+          "result": "pass",
+          "url": "https://utilities.marionfl.org/my-water/marion-county-utility-authority",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "County Utilities page describes the authority, its creation and governing body (old URL moved; loaded in a browser 2026-12-20)"
+        },
+        "budget": {
+          "entity_id": "fl-300656",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.marionfl.org/our-county/budget",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "County budget page only links out to the Clerk site for budget documents; no authority budget on the county site"
+        },
+        "audit_online": {
+          "entity_id": "fl-300656",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.marionfl.org/our-county/budget",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No audit on the county or authority page; county financial reports only on the Clerk site"
+        },
+        "minutes": {
+          "entity_id": "fl-300656",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://marionfl.legistar.com/Calendar.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No Utility Authority meetings in the county agenda portal; County Commission governs"
+        },
+        "records_contact": {
+          "entity_id": "fl-300656",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://utilities.marionfl.org/my-water/marion-county-utility-authority",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Utilities page lists address, phone and a contact form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -400417,9 +400507,9 @@
       "name": "Sundance Community Development District",
       "sourceName": "Sundance Community Development District",
       "county": "St. Lucie",
-      "dissolved": null,
+      "dissolved": "2026-03-09",
       "inactive": false,
-      "endedSource": null,
+      "endedSource": "City of Port St. Lucie Ordinance 26-23, adopted March 9, 2026",
       "url": "/fl/district/sundance-community-development-district/",
       "status": {
         "key": "on_time",
@@ -400427,7 +400517,7 @@
         "label": "Filed on time"
       },
       "worst": "on_time",
-      "headline": "Latest report filed on time (FY2025)",
+      "headline": "Dissolved on March 9, 2026",
       "years": [
         {
           "fy": "2024",
@@ -400477,7 +400567,7 @@
         null
       ],
       "graded": false,
-      "gradable": true,
+      "gradable": false,
       "score": null,
       "grade": null,
       "evidence": {
@@ -429310,22 +429400,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 53,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-300732",
+          "item": "website",
+          "result": "fail",
+          "url": "https://www.nrplc.org/union",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Only a branch library page on the New River cooperative site (Mary C. Brown Public Library); nothing describes the Union County Special Library District itself"
+        },
+        "budget": {
+          "entity_id": "fl-300732",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.nrplc.org/union",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No district budget posted; only the cooperative budget, which does not count for the district"
+        },
+        "audit_online": {
+          "entity_id": "fl-300732",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.nrplc.org/union",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No district audit posted; only the cooperative audit, which does not count for the district"
+        },
+        "minutes": {
+          "entity_id": "fl-300732",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.nrplc.org/union",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No district board meetings posted; only cooperative board agendas and minutes"
+        },
+        "records_contact": {
+          "entity_id": "fl-300732",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.nrplc.org/union",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No records contact for the district; branch page lists library address and phone only"
+        }
       },
       "letter": {
         "fy": "2025",

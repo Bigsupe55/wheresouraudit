@@ -14735,3 +14735,18 @@ fl-302722,budget,fail,https://www.miamibeachfl.gov/city-hall/city-clerk/election
 fl-302722,audit_online,fail,https://www.miamibeachfl.gov/city-hall/city-clerk/election-information/mail-ballot-election-washington-ave-bid/,,2026-12-20,NH,No audits posted
 fl-302722,minutes,fail,https://www.miamibeachfl.gov/city-hall/city-clerk/election-information/mail-ballot-election-washington-ave-bid/,,2026-12-20,NH,No board agendas or minutes posted
 fl-302722,records_contact,fail,https://www.miamibeachfl.gov/city-hall/city-clerk/election-information/mail-ballot-election-washington-ave-bid/,,2026-12-20,NH,No district page naming a records contact
+fl-300654,website,pass,https://www.hfamc.org/,,2026-12-20,NH,Authority website (county page now redirects here; loaded in a browser 2026-12-20)
+fl-300654,budget,fail,https://www.hfamc.org/financial-audits-budget,,2026-12-20,NH,Latest budget posted is the 2025-2026 forecast budget (scan read in a browser); no FY2026-27 budget
+fl-300654,audit_online,pass,https://www.hfamc.org/financial-audits-budget,,2026-12-20,NH,"HFA audits for 2023, 2024 and 2025 posted"
+fl-300654,minutes,pass,https://www.hfamc.org/housing-finance-authority-minutes,,2026-12-20,NH,"Board meeting notes Feb 18, 2026 and agendas through August 2026 posted"
+fl-300654,records_contact,pass,https://www.hfamc.org/special-district,,2026-12-20,NH,"Special district page lists contact name, mailing address and phone"
+fl-300656,website,pass,https://utilities.marionfl.org/my-water/marion-county-utility-authority,,2026-12-20,NH,"County Utilities page describes the authority, its creation and governing body (old URL moved; loaded in a browser 2026-12-20)"
+fl-300656,budget,fail,https://www.marionfl.org/our-county/budget,,2026-12-20,NH,County budget page only links out to the Clerk site for budget documents; no authority budget on the county site
+fl-300656,audit_online,fail,https://www.marionfl.org/our-county/budget,,2026-12-20,NH,No audit on the county or authority page; county financial reports only on the Clerk site
+fl-300656,minutes,fail,https://marionfl.legistar.com/Calendar.aspx,,2026-12-20,NH,No Utility Authority meetings in the county agenda portal; County Commission governs
+fl-300656,records_contact,pass,https://utilities.marionfl.org/my-water/marion-county-utility-authority,,2026-12-20,NH,"Utilities page lists address, phone and a contact form"
+fl-300732,website,fail,https://www.nrplc.org/union,,2026-12-20,NH,Only a branch library page on the New River cooperative site (Mary C. Brown Public Library); nothing describes the Union County Special Library District itself
+fl-300732,budget,fail,https://www.nrplc.org/union,,2026-12-20,NH,"No district budget posted; only the cooperative budget, which does not count for the district"
+fl-300732,audit_online,fail,https://www.nrplc.org/union,,2026-12-20,NH,"No district audit posted; only the cooperative audit, which does not count for the district"
+fl-300732,minutes,fail,https://www.nrplc.org/union,,2026-12-20,NH,No district board meetings posted; only cooperative board agendas and minutes
+fl-300732,records_contact,fail,https://www.nrplc.org/union,,2026-12-20,NH,No records contact for the district; branch page lists library address and phone only
