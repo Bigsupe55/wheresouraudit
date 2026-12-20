@@ -14750,3 +14750,23 @@ fl-300732,budget,fail,https://www.nrplc.org/union,,2026-12-20,NH,"No district bu
 fl-300732,audit_online,fail,https://www.nrplc.org/union,,2026-12-20,NH,"No district audit posted; only the cooperative audit, which does not count for the district"
 fl-300732,minutes,fail,https://www.nrplc.org/union,,2026-12-20,NH,No district board meetings posted; only cooperative board agendas and minutes
 fl-300732,records_contact,fail,https://www.nrplc.org/union,,2026-12-20,NH,No records contact for the district; branch page lists library address and phone only
+me-town-dresden,website,pass,https://dresdenme.org/,,2026-12-20,NH,Official town website (the listed townofdresden.com is a privately owned informational site that links here; loaded in a browser 2026-12-20)
+me-town-dresden,budget,fail,https://dresdenme.org/documents,,2026-12-20,NH,"No adopted budget or town meeting results posted; only a 2026-27 budget calendar, a Feb 2025 budget review and tax commitment books; latest warrant posted is 2019"
+me-town-dresden,audit_online,fail,https://dresdenme.org/documents,,2026-12-20,NH,No audits or annual town reports with auditor statements posted
+me-town-dresden,minutes,pass,https://dresdenme.org/documents,,2026-12-20,NH,"Select Board minutes posted through Oct 20, 2026"
+me-town-dresden,records_contact,fail,https://dresdenme.org/contact,,2026-12-20,NH,Contact page has a public records notice and town office contacts but does not name who handles records requests
+me-county-sagadahoc,website,pass,https://www.sagadahoccountyme.gov/,,2026-12-20,NH,Official county website (the listed sagcounty.com is a privately owned informational site that links here; loaded in a browser 2026-12-20)
+me-county-sagadahoc,budget,pass,https://county-sagadahoc-me-cleardoc.cleargov.com/23975/935006/d,,2026-12-20,NH,"Commissioners adopted FY27 budget, expenditures of $18,799,533, linked from the county Current Year Budget page"
+me-county-sagadahoc,audit_online,fail,https://www.sagadahoccountyme.gov/government/county_financials/audits_comprehensive_annual_finance_reports_cafr.php,,2026-12-20,NH,Latest audit posted is FY2022; FY2023 to FY2025 missing
+me-county-sagadahoc,minutes,pass,https://www.sagadahoccountyme.gov/government/board_of_commissioners/minutes.php,,2026-12-20,NH,"Board of Commissioners minutes through Oct 13, 2026; agendas through Dec 8, 2026"
+me-county-sagadahoc,records_contact,fail,https://www.sagadahoccountyme.gov/contact_us/index.php,,2026-12-20,NH,Contact page lists department phone numbers; no one named for public records or FOAA requests
+me-town-buckfield,website,pass,https://www.buckfield.maine.gov/,,2026-12-20,NH,Official town website (the listed townofbuckfield.com is a privately owned informational site; loaded in a browser 2026-12-20)
+me-town-buckfield,budget,pass,https://www.buckfield.maine.gov/documents,,2026-12-20,NH,2026-2027 Annual Town Meeting Results posted under Town Meeting and Elections
+me-town-buckfield,audit_online,partial,https://www.buckfield.maine.gov/documents,,2026-12-20,NH,Only Audited Financial Statements FY2023 posted; FY2024 and FY2025 missing (Financial Reports folder needs a Dropbox sign-in)
+me-town-buckfield,minutes,pass,https://www.buckfield.maine.gov/agendas,,2026-12-20,NH,"Select Board minutes posted through Dec 1, 2026"
+me-town-buckfield,records_contact,pass,https://www.buckfield.maine.gov/pages/policies,,2026-12-20,NH,Policies page says records requests go to the Town Public Access Officer under FOAA; Services page links a FOAA request
+fl-100002,website,pass,https://www.bakercountyfl.org/,,2026-12-20,NH,County website (Cloudflare check passes in a regular Chrome browser; read there 2026-12-20)
+fl-100002,budget,fail,https://www.bakercountyfl.org/finance.php,,2026-12-20,NH,Latest budget posted is labeled 2026 Final Budget but the document is the Final Budget FY 25/26; no FY2026-27 budget
+fl-100002,audit_online,pass,https://www.bakercountyfl.org/finance.php,,2026-12-20,NH,Audit reports 2016 through 2025 posted on the county Finance page
+fl-100002,minutes,pass,https://www.bakercountyfl.org/board/agenda/CountyCommission_12152026_1.pdf,,2026-12-20,NH,"County Commission agenda packet for Dec 15, 2026 posted on the home page"
+fl-100002,records_contact,pass,https://www.bakercountyfl.org/finance.php,,2026-12-20,NH,"Site footer names a contact for all public records with email, address and phone"

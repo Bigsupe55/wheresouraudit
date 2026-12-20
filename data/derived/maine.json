@@ -10542,21 +10542,66 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        5
       ],
-      "graded": false,
-      "score": null,
-      "grade": null,
+      "graded": true,
+      "score": 35,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "me-town-buckfield",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.buckfield.maine.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Official town website (the listed townofbuckfield.com is a privately owned informational site; loaded in a browser 2026-12-20)"
+        },
+        "budget": {
+          "entity_id": "me-town-buckfield",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.buckfield.maine.gov/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "2026-2027 Annual Town Meeting Results posted under Town Meeting and Elections"
+        },
+        "audit_online": {
+          "entity_id": "me-town-buckfield",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.buckfield.maine.gov/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Only Audited Financial Statements FY2023 posted; FY2024 and FY2025 missing (Financial Reports folder needs a Dropbox sign-in)"
+        },
+        "minutes": {
+          "entity_id": "me-town-buckfield",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.buckfield.maine.gov/agendas",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Select Board minutes posted through Dec 1, 2026"
+        },
+        "records_contact": {
+          "entity_id": "me-town-buckfield",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.buckfield.maine.gov/pages/policies",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Policies page says records requests go to the Town Public Access Officer under FOAA; Services page links a FOAA request"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -21428,21 +21473,66 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
-      "score": null,
-      "grade": null,
+      "graded": true,
+      "score": 62,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "me-town-dresden",
+          "item": "website",
+          "result": "pass",
+          "url": "https://dresdenme.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Official town website (the listed townofdresden.com is a privately owned informational site that links here; loaded in a browser 2026-12-20)"
+        },
+        "budget": {
+          "entity_id": "me-town-dresden",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://dresdenme.org/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No adopted budget or town meeting results posted; only a 2026-27 budget calendar, a Feb 2025 budget review and tax commitment books; latest warrant posted is 2019"
+        },
+        "audit_online": {
+          "entity_id": "me-town-dresden",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://dresdenme.org/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "No audits or annual town reports with auditor statements posted"
+        },
+        "minutes": {
+          "entity_id": "me-town-dresden",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://dresdenme.org/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Select Board minutes posted through Oct 20, 2026"
+        },
+        "records_contact": {
+          "entity_id": "me-town-dresden",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://dresdenme.org/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Contact page has a public records notice and town office contacts but does not name who handles records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -63604,21 +63694,66 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
-      "score": null,
-      "grade": null,
+      "graded": true,
+      "score": 25,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "me-county-sagadahoc",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.sagadahoccountyme.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Official county website (the listed sagcounty.com is a privately owned informational site that links here; loaded in a browser 2026-12-20)"
+        },
+        "budget": {
+          "entity_id": "me-county-sagadahoc",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://county-sagadahoc-me-cleardoc.cleargov.com/23975/935006/d",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Commissioners adopted FY27 budget, expenditures of $18,799,533, linked from the county Current Year Budget page"
+        },
+        "audit_online": {
+          "entity_id": "me-county-sagadahoc",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.sagadahoccountyme.gov/government/county_financials/audits_comprehensive_annual_finance_reports_cafr.php",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Latest audit posted is FY2022; FY2023 to FY2025 missing"
+        },
+        "minutes": {
+          "entity_id": "me-county-sagadahoc",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.sagadahoccountyme.gov/government/board_of_commissioners/minutes.php",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Board of Commissioners minutes through Oct 13, 2026; agendas through Dec 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "me-county-sagadahoc",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.sagadahoccountyme.gov/contact_us/index.php",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Contact page lists department phone numbers; no one named for public records or FOAA requests"
+        }
       },
       "letter": {
         "fy": "2025",

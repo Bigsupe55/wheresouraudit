@@ -15514,22 +15514,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "fl-100002",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.bakercountyfl.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "County website (Cloudflare check passes in a regular Chrome browser; read there 2026-12-20)"
+        },
+        "budget": {
+          "entity_id": "fl-100002",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.bakercountyfl.org/finance.php",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Latest budget posted is labeled 2026 Final Budget but the document is the Final Budget FY 25/26; no FY2026-27 budget"
+        },
+        "audit_online": {
+          "entity_id": "fl-100002",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.bakercountyfl.org/finance.php",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Audit reports 2016 through 2025 posted on the county Finance page"
+        },
+        "minutes": {
+          "entity_id": "fl-100002",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.bakercountyfl.org/board/agenda/CountyCommission_12152026_1.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "County Commission agenda packet for Dec 15, 2026 posted on the home page"
+        },
+        "records_contact": {
+          "entity_id": "fl-100002",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.bakercountyfl.org/finance.php",
+          "archive_url": "",
+          "checked_on": "2026-12-20",
+          "checked_by": "NH",
+          "note": "Site footer names a contact for all public records with email, address and phone"
+        }
       },
       "letter": {
         "fy": "2025",
