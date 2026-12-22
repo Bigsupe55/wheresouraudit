@@ -16396,3 +16396,78 @@ ga-county-georgetown-quitman,budget,fail,https://www.gqc-ga.org/home/government/
 ga-county-georgetown-quitman,audit_online,fail,https://www.gqc-ga.org/home/government/city-county-commission/forms-and-documents/,,2026-12-22,NH,No audits posted
 ga-county-georgetown-quitman,minutes,pass,https://www.gqc-ga.org/Sites/Georgetown_Quitman_County/AppData/DocLib/minutes%202026/Commission%20Minutes%202026/8-11-2026%20MINUTES.pdf,,2026-12-22,NH,"Commission minutes Aug 11, 2026"
 ga-county-georgetown-quitman,records_contact,fail,https://www.gqc-ga.org/home/government/office-of-the-county-manager/,,2026-12-22,NH,"No open records officer, email or request form found"
+ga-city-richland,website,pass,https://richlandga.org/,,2026-12-22,NH,Official city site
+ga-city-richland,budget,fail,https://richlandga.org/government/,,2026-12-22,NH,No budget posted
+ga-city-richland,audit_online,fail,https://richlandga.org/government/,,2026-12-22,NH,FY2025 audit not posted
+ga-city-richland,minutes,fail,https://richlandga.org/government/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-richland,records_contact,fail,https://richlandga.org/clerk/,,2026-12-22,NH,Clerk page mentions public access to records but not open records requests
+ga-city-tennille,website,pass,https://tennille-ga.gov/,,2026-12-22,NH,Official city site
+ga-city-tennille,budget,fail,https://tennille-ga.gov/agendas-and-minutes/,,2026-12-22,NH,Adopted FY2027 budget not posted; minutes show only a proposed budget and public hearing
+ga-city-tennille,audit_online,fail,https://tennille-ga.gov/?s=audit,,2026-12-22,NH,FY2025 audit not posted
+ga-city-tennille,minutes,pass,https://tennille-ga.gov/wp-content/uploads/2026/09/julyminutes.pdf,,2026-12-22,NH,Council minutes July 2026
+ga-city-tennille,records_contact,pass,https://tennille-ga.gov/city-administration/,,2026-12-22,NH,City clerk handles open records requests
+ga-city-wadley,website,pass,https://wadleyga.gov/,,2026-12-22,NH,Official city site
+ga-city-wadley,budget,pass,https://wadleyga.gov/budget/,,2026-12-22,NH,"FY2026 adopted budget figures, shown as approved by Mayor and Council"
+ga-city-wadley,audit_online,fail,https://wadleyga.gov/?s=audit,,2026-12-22,NH,FY2024 audit not posted
+ga-city-wadley,minutes,pass,https://wadleyga.gov/agendas-and-minutes/,,2026-12-22,NH,"Council minutes Aug 10, 2026 in linked folder"
+ga-city-wadley,records_contact,pass,https://wadleyga.gov/contact-us/,,2026-12-22,NH,City Clerk handles open records requests
+ga-city-comer,website,pass,https://www.cityofcomer.com/,,2026-12-22,NH,Official city site
+ga-city-comer,budget,fail,https://www.cityofcomer.com/city-government,,2026-12-22,NH,Adopted FY2026 budget not posted; only an FY2027 proposed budget and tax notice
+ga-city-comer,audit_online,fail,https://www.cityofcomer.com/city-government,,2026-12-22,NH,FY2024 audit not posted
+ga-city-comer,minutes,pass,https://drive.google.com/file/d/1nxBmfZWtkHlQKgD22sO4Psb_TVbFwJX8/view?usp=sharing,,2026-12-22,NH,"Council minutes Oct 26, 2026"
+ga-city-comer,records_contact,fail,https://www.cityofcomer.com/staff,,2026-12-22,NH,Staff listed with city clerk; no mention of open records
+ga-county-taliaferro,website,pass,https://taliaferrocountyga.org/,,2026-12-22,NH,Official county site
+ga-county-taliaferro,budget,fail,https://taliaferrocountyga.org/?s=budget,,2026-12-22,NH,No budget posted
+ga-county-taliaferro,audit_online,fail,https://taliaferrocountyga.org/?s=audit,,2026-12-22,NH,FY2025 audit not posted
+ga-county-taliaferro,minutes,fail,https://taliaferrocountyga.org/board-of-commissioners/,,2026-12-22,NH,No agendas or minutes posted
+ga-county-taliaferro,records_contact,fail,https://taliaferrocountyga.org/board-of-commissioners/,,2026-12-22,NH,"Page says minutes and financial statements can be obtained from the county clerk, but does not mention open records"
+ga-city-lookout-mountain,website,pass,https://www.lookoutmtnga.com/,,2026-12-22,NH,Official city site
+ga-city-lookout-mountain,budget,fail,https://www.lookoutmtnga.com/ordinances,,2026-12-22,NH,"Adopted FY2027 budget not posted; July 9, 2026 agenda lists only the second reading of the budget ordinance"
+ga-city-lookout-mountain,audit_online,fail,https://www.lookoutmtnga.com/search/site/audit,,2026-12-22,NH,FY2025 audit not posted
+ga-city-lookout-mountain,minutes,pass,https://www.lookoutmtnga.com/meetings,,2026-12-22,NH,"Council meeting agendas through Dec 10, 2026"
+ga-city-lookout-mountain,records_contact,pass,https://www.lookoutmtnga.com/administration/page/city-clerk,,2026-12-22,NH,City Clerk processes open records requests; request form posted
+ga-city-ellaville,website,pass,https://www.ellavillega.org/,,2026-12-22,NH,Official city site
+ga-city-ellaville,budget,fail,https://www.ellavillega.org/notices,,2026-12-22,NH,No budget posted
+ga-city-ellaville,audit_online,fail,https://www.ellavillega.org/city-hall,,2026-12-22,NH,FY2024 audit not posted
+ga-city-ellaville,minutes,fail,https://www.ellavillega.org/mayor-city-council,,2026-12-22,NH,No agendas or minutes posted
+ga-city-ellaville,records_contact,fail,https://www.ellavillega.org/city-hall,,2026-12-22,NH,No mention of open records
+ga-city-darien,website,pass,https://cityofdarienga.com/,,2026-12-22,NH,Official city site
+ga-city-darien,budget,fail,https://cityofdarienga.com/government/city-hall/annual-budget/,,2026-12-22,NH,Only FY2024 budget posted; no FY2027 budget
+ga-city-darien,audit_online,fail,https://cityofdarienga.com/?s=audit,,2026-12-22,NH,FY2025 audit not posted
+ga-city-darien,minutes,pass,https://cityofdarienga.com/wp-content/uploads/2026/10/10-06-2026-Meeting-Agenda.docx,,2026-12-22,NH,"Council agenda Oct 6, 2026"
+ga-city-darien,records_contact,pass,https://cityofdarienga.com/forms-and-applications/,,2026-12-22,NH,Open records request form posted
+ga-city-lincolnton,website,pass,https://lincolntonga.org/,,2026-12-22,NH,Official city site
+ga-city-lincolnton,budget,fail,https://lincolntonga.org/?s=budget,,2026-12-22,NH,No budget posted
+ga-city-lincolnton,audit_online,fail,https://lincolntonga.org/?s=audit,,2026-12-22,NH,FY2025 audit not posted
+ga-city-lincolnton,minutes,fail,https://lincolntonga.org/notices/city-council-meetings/,,2026-12-22,NH,Meeting schedule only; no agendas or minutes posted
+ga-city-lincolnton,records_contact,fail,https://lincolntonga.org/?s=open+records,,2026-12-22,NH,No mention of open records
+ga-city-mount-airy,website,pass,https://www.townofmtairy.com/,,2026-12-22,NH,Official town site
+ga-city-mount-airy,budget,fail,https://www.townofmtairy.com/town-hall,,2026-12-22,NH,Only 2013 budgets posted; no FY2026 budget
+ga-city-mount-airy,audit_online,fail,https://www.townofmtairy.com/town-hall,,2026-12-22,NH,FY2024 audit not posted
+ga-city-mount-airy,minutes,pass,https://www.townofmtairy.com/_files/ugd/6ff1f4_450e5628f4c74679b09f40da2e7a0577.docx?dn=01%20Jan%205%202026%20agenda.docx,,2026-12-22,NH,"Council agenda Jan 5, 2026"
+ga-city-mount-airy,records_contact,fail,https://www.townofmtairy.com/town-hall,,2026-12-22,NH,Town clerk keeps records; no mention of open records
+ga-city-emerson,website,pass,https://www.cityofemerson.org/,,2026-12-22,NH,Official city site
+ga-city-emerson,budget,fail,https://www.cityofemerson.org/AgendaCenter/ViewFile/Minutes/_05262026-56,,2026-12-22,NH,"Minutes show FY2027 budget ordinance adopted May 26, 2026, but no budget document or amounts posted"
+ga-city-emerson,audit_online,fail,https://www.cityofemerson.org/DocumentCenter,,2026-12-22,NH,FY2025 audit not posted
+ga-city-emerson,minutes,pass,https://www.cityofemerson.org/AgendaCenter/ViewFile/Minutes/_05262026-56,,2026-12-22,NH,"Council minutes May 26, 2026"
+ga-city-emerson,records_contact,fail,https://www.cityofemerson.org/1203/City-Hall,,2026-12-22,NH,No mention of open records
+ga-city-bogart,website,pass,https://cityofbogart.com/,,2026-12-22,NH,Official city site
+ga-city-bogart,budget,fail,https://cityofbogart.com/assets/downloads/news/ccm2026_03.pdf,,2026-12-22,NH,"March 9, 2026 minutes show FY2027 budget approved, but no budget document or amounts posted"
+ga-city-bogart,audit_online,fail,https://cityofbogart.com/city/government,,2026-12-22,NH,FY2026 audit not posted
+ga-city-bogart,minutes,pass,https://cityofbogart.com/assets/downloads/news/ccm2026_11.pdf,,2026-12-22,NH,Council minutes Nov 2026
+ga-city-bogart,records_contact,pass,https://cityofbogart.com/city/government,,2026-12-22,NH,Email address given for open records requests
+ga-city-morgan,website,fail,,,2026-12-22,NH,No official website found
+ga-city-morgan,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-morgan,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-morgan,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-morgan,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-buena-vista,website,pass,https://www.cityofbuenavista.org/,,2026-12-22,NH,Official city site
+ga-city-buena-vista,budget,fail,https://www.cityofbuenavista.org/?s=budget,,2026-12-22,NH,No budget posted
+ga-city-buena-vista,audit_online,fail,https://www.cityofbuenavista.org/?s=audit,,2026-12-22,NH,FY2026 audit not posted
+ga-city-buena-vista,minutes,fail,https://www.cityofbuenavista.org/city-agenda/,,2026-12-22,NH,Latest posted agendas and minutes are from Oct 2023
+ga-city-buena-vista,records_contact,fail,https://www.cityofbuenavista.org/administrative-department/,,2026-12-22,NH,City clerk listed; no mention of open records
+ga-city-aragon,website,pass,https://www.cityofaragon.com/,,2026-12-22,NH,Official city site
+ga-city-aragon,budget,fail,https://www.cityofaragon.com/AnnualApprovedBudget,,2026-12-22,NH,"FY2027 budget not posted; newest is the approved budget for the year ended June 30, 2026"
+ga-city-aragon,audit_online,fail,https://www.cityofaragon.com/AnnualApprovedBudget,,2026-12-22,NH,FY2024 and FY2025 audits not posted; newest is FY2023
+ga-city-aragon,minutes,pass,https://www.cityofaragon.com/_theme/files/Minutes/12-17-26_Minutes-1.pdf,,2026-12-22,NH,"Council minutes Dec 17, 2026"
+ga-city-aragon,records_contact,fail,https://www.cityofaragon.com/ContactUs,,2026-12-22,NH,General contact form only; no open records contact found
