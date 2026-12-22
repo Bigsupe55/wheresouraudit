@@ -17376,3 +17376,63 @@ ga-city-carlton,budget,pass,http://www.carltongeorgia.com/UserFiles/File/2026%20
 ga-city-carlton,audit_online,fail,http://www.carltongeorgia.com/Budget-v-12.html,,2026-12-22,NH,FY2025 audit not posted
 ga-city-carlton,minutes,pass,http://www.carltongeorgia.com/UserFiles/File/11-3-26%20Council%20Meeting%20Minutes.pdf,,2026-12-22,NH,"Council minutes Nov 3, 2026"
 ga-city-carlton,records_contact,fail,http://www.carltongeorgia.com/Contact-Information-v-14.html,,2026-12-22,NH,No mention of open records
+ga-city-attapulgus,website,fail,,,2026-12-22,NH,No official website found
+ga-city-attapulgus,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-attapulgus,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-attapulgus,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-attapulgus,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-stillmore,website,fail,,,2026-12-22,NH,No official website found
+ga-city-stillmore,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-stillmore,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-stillmore,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-stillmore,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-funston,website,fail,,,2026-12-22,NH,No official website found
+ga-city-funston,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-funston,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-funston,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-funston,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-uvalda,website,fail,,,2026-12-22,NH,No official website found
+ga-city-uvalda,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-uvalda,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-uvalda,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-uvalda,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-arnoldsville,website,pass,https://www.cityofarnoldsville.org/,,2026-12-22,NH,Official city site
+ga-city-arnoldsville,budget,fail,https://www.cityofarnoldsville.org/copy-of-announcements,,2026-12-22,NH,2026 budget posted but nothing shows it was adopted
+ga-city-arnoldsville,audit_online,fail,https://www.cityofarnoldsville.org/documents,,2026-12-22,NH,No audit reports posted; FY2025 not found
+ga-city-arnoldsville,minutes,pass,https://www.cityofarnoldsville.org/minutes,,2026-12-22,NH,"Council minutes Oct 15, 2026"
+ga-city-arnoldsville,records_contact,fail,https://www.cityofarnoldsville.org/contact,,2026-12-22,NH,No mention of open records found
+ga-city-shiloh,website,pass,https://cityofshiloh.org/,,2026-12-22,NH,Official city site
+ga-city-shiloh,budget,fail,https://cityofshiloh.org/reports/,,2026-12-22,NH,No FY2026 budget; only a proposed 2025 budget posted
+ga-city-shiloh,audit_online,partial,https://cityofshiloh.org/reports/,,2026-12-22,NH,FY2023 and FY2024 audits posted; FY2022 not posted
+ga-city-shiloh,minutes,fail,https://cityofshiloh.org/events/,,2026-12-22,NH,No minutes or agendas posted; only a meeting schedule
+ga-city-shiloh,records_contact,fail,https://cityofshiloh.org/contact-us/,,2026-12-22,NH,No mention of open records found
+ga-city-between,website,pass,https://townofbetweenga.com/,,2026-12-22,NH,Official town site
+ga-city-between,budget,pass,https://townofbetweenga.com/wp-content/uploads/2025/12/december-9-2025-council-meeting-minutes.pdf,,2026-12-22,NH,"Minutes Dec 9, 2025 adopt the FY2026 budget with amounts"
+ga-city-between,audit_online,fail,https://townofbetweenga.com/?s=audit,,2026-12-22,NH,No audit reports posted; FY2025 not found
+ga-city-between,minutes,pass,https://townofbetweenga.com/wp-content/uploads/2026/12/december-14-2026-council-meeting-minutes.pdf,,2026-12-22,NH,"Council minutes Dec 14, 2026"
+ga-city-between,records_contact,fail,https://townofbetweenga.com/contact/,,2026-12-22,NH,No mention of open records found
+ga-city-toomsboro,website,pass,https://townoftoomsboro.org/,,2026-12-22,NH,Official town site
+ga-city-toomsboro,budget,fail,https://townoftoomsboro.org/index.php/documents-forms/,,2026-12-22,NH,No budget posted
+ga-city-toomsboro,audit_online,fail,https://townoftoomsboro.org/index.php/documents-forms/,,2026-12-22,NH,No audit reports posted; FY2025 not found
+ga-city-toomsboro,minutes,fail,https://townoftoomsboro.org/?s=minutes,,2026-12-22,NH,Newest minutes found are from 2020
+ga-city-toomsboro,records_contact,fail,https://townoftoomsboro.org/index.php/contact/,,2026-12-22,NH,No mention of open records found
+ga-city-whigham,website,pass,https://cityofwhigham.net/,,2026-12-22,NH,Official city site
+ga-city-whigham,budget,fail,https://cityofwhigham.net/agendas-and-minutes,,2026-12-22,NH,"Aug 11, 2026 minutes adopt FY2027 budget, but no budget or amounts posted"
+ga-city-whigham,audit_online,fail,https://cityofwhigham.net/forms,,2026-12-22,NH,No audit reports posted; FY2025 not found
+ga-city-whigham,minutes,pass,https://assets.zyrosite.com/ch8vDhiegpiHvtjp/november-10-2026-signed-minutes-cVa67YLPGMIB0eW9.pdf,,2026-12-22,NH,"Council minutes Nov 10, 2026"
+ga-city-whigham,records_contact,pass,https://cityofwhigham.net/forms,,2026-12-22,NH,Open records request form posted
+ga-city-stapleton,website,pass,https://cityofstapleton.com/,,2026-12-22,NH,Official city site
+ga-city-stapleton,budget,fail,https://cityofstapleton.com/city-officials,,2026-12-22,NH,"Minutes show budget ordinance readings, but no FY2027 budget or amounts posted"
+ga-city-stapleton,audit_online,fail,https://cityofstapleton.com/city-departments,,2026-12-22,NH,No audit reports posted; FY2025 not found
+ga-city-stapleton,minutes,pass,https://img1.wsimg.com/blobby/go/bf05b038-27ff-49e1-a41a-53fcbe0aabd3/downloads/1661c472-3907-42c1-ad69-f4776205ea50/Nov1926.docx?ver=1797866503512,,2026-12-22,NH,"Council minutes Nov 19, 2026"
+ga-city-stapleton,records_contact,fail,https://cityofstapleton.com/city-departments,,2026-12-22,NH,No mention of open records found
+ga-city-jenkinsburg,website,pass,https://cityofjenkinsburg.com/,,2026-12-22,NH,Official city site
+ga-city-jenkinsburg,budget,fail,https://cityofjenkinsburg.com/meeting-minutes,,2026-12-22,NH,"Dec 8, 2025 minutes adopt FY2026 budgets, but no budget or amounts posted"
+ga-city-jenkinsburg,audit_online,fail,https://cityofjenkinsburg.com/meeting-minutes,,2026-12-22,NH,No audit reports posted; FY2025 not found
+ga-city-jenkinsburg,minutes,pass,https://img1.wsimg.com/blobby/go/a0589236-96bb-4b16-a75d-5459302f04a8/downloads/4d78fdc9-4d1e-457d-9650-b592e50581b9/Monday%2C%20November%2023%2C%202026%20Minutes.pdf?ver=1797351619860,,2026-12-22,NH,"Council minutes Nov 23, 2026"
+ga-city-jenkinsburg,records_contact,fail,https://cityofjenkinsburg.com/contact-us,,2026-12-22,NH,No mention of open records found
+ga-city-sumner,website,pass,https://sumnerga.com/,,2026-12-22,NH,Official town site
+ga-city-sumner,budget,fail,https://sumnerga.com/city-hall/,,2026-12-22,NH,No budget posted
+ga-city-sumner,audit_online,fail,https://sumnerga.com/city-hall/,,2026-12-22,NH,No audit reports posted; FY2024 not found
+ga-city-sumner,minutes,fail,https://www.dropbox.com/sh/qk3g2qspz92apbs/AAAVD8QP9744QSVQMTiq_IDXa/Meeting%20Minutes?dl=0,,2026-12-22,NH,Newest minutes and agendas in the linked folders are from 2023
+ga-city-sumner,records_contact,fail,https://sumnerga.com/contact/,,2026-12-22,NH,No mention of open records found
