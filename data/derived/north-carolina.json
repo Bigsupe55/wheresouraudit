@@ -53704,22 +53704,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-mount-holly",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.mtholly.us/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city website"
+        },
+        "budget": {
+          "entity_id": "nc-city-mount-holly",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.mtholly.us/City%20of%20Mount%20Holly%20Digital%20Budget%20Book.pdf?t=202609280951140",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget book"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-mount-holly",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.mtholly.us/departments/finance/index.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted; latest posted is FY2024"
+        },
+        "minutes": {
+          "entity_id": "nc-city-mount-holly",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.mtholly.us/government/council_meetings___work_sessions.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Council agenda Nov 9, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-mount-holly",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.mtholly.us/departments/city_clerk.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Clerk page links an online public records request portal"
+        }
       },
       "letter": {
         "fy": "2025",

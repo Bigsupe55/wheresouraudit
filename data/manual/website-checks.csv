@@ -18306,3 +18306,8 @@ nc-city-havelock,budget,pass,https://www.havelocknc.us/Archive.aspx?ADID=134,,20
 nc-city-havelock,audit_online,pass,https://www.havelocknc.us/Archive.aspx?AMID=36,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual comprehensive financial reports posted"
 nc-city-havelock,minutes,pass,https://www.havelocknc.us/AgendaCenter/ViewFile/Agenda/_12142026-542,,2026-12-22,NH,"Board of Commissioners agenda Dec 14, 2026"
 nc-city-havelock,records_contact,fail,https://www.havelocknc.us/162/City-Clerk,,2026-12-22,NH,City Clerk page does not mention public records requests
+nc-city-mount-holly,website,pass,https://www.mtholly.us/,,2026-12-22,NH,Official city website
+nc-city-mount-holly,budget,pass,https://www.mtholly.us/City%20of%20Mount%20Holly%20Digital%20Budget%20Book.pdf?t=202609280951140,,2026-12-22,NH,FY2027 adopted budget book
+nc-city-mount-holly,audit_online,fail,https://www.mtholly.us/departments/finance/index.php,,2026-12-22,NH,FY2025 audit not posted; latest posted is FY2024
+nc-city-mount-holly,records_contact,pass,https://www.mtholly.us/departments/city_clerk.php,,2026-12-22,NH,City Clerk page links an online public records request portal
+nc-city-mount-holly,minutes,pass,https://www.mtholly.us/government/council_meetings___work_sessions.php,,2026-12-22,NH,"City Council agenda Nov 9, 2026"
