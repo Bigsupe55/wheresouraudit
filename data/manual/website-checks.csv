@@ -18311,3 +18311,73 @@ nc-city-mount-holly,budget,pass,https://www.mtholly.us/City%20of%20Mount%20Holly
 nc-city-mount-holly,audit_online,fail,https://www.mtholly.us/departments/finance/index.php,,2026-12-22,NH,FY2025 audit not posted; latest posted is FY2024
 nc-city-mount-holly,records_contact,pass,https://www.mtholly.us/departments/city_clerk.php,,2026-12-22,NH,City Clerk page links an online public records request portal
 nc-city-mount-holly,minutes,pass,https://www.mtholly.us/government/council_meetings___work_sessions.php,,2026-12-22,NH,"City Council agenda Nov 9, 2026"
+nc-city-waxhaw,website,pass,https://www.waxhaw.com/,,2026-12-22,NH,Official town site
+nc-city-waxhaw,budget,pass,https://www.waxhaw.com/Archive.aspx?ADID=49,,2026-12-22,NH,FY2027 adopted budget
+nc-city-waxhaw,audit_online,pass,https://www.waxhaw.com/Archive.aspx?AMID=38,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-waxhaw,minutes,pass,https://waxhawnc.portal.civicclerk.com/,,2026-12-22,NH,"Meeting portal; board agenda Dec 8, 2026"
+nc-city-waxhaw,records_contact,pass,https://www.waxhaw.com/200/Departments,,2026-12-22,NH,Public records request portal linked
+nc-city-clemmons,website,pass,https://www.clemmons.gov/,,2026-12-22,NH,Official village site
+nc-city-clemmons,budget,pass,https://www.clemmons.gov/DocumentCenter/View/3067/Approved-Budget-FYE-June-30-2027,,2026-12-22,NH,FY2027 approved budget
+nc-city-clemmons,audit_online,pass,https://www.clemmons.gov/Archive.aspx?AMID=38,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-city-clemmons,minutes,pass,https://www.clemmons.gov/agendacenter,,2026-12-22,NH,"Council minutes posted through Dec 14, 2026"
+nc-city-clemmons,records_contact,pass,https://www.clemmons.gov/245/Requests-for-Public-Records,,2026-12-22,NH,Public records request form and clerk email
+nc-county-martin,website,pass,https://www.martincountync.gov/,,2026-12-22,NH,Official county site
+nc-county-martin,budget,pass,https://www.martincountync.gov/Document%20Center/Department/Finance/Budget/FY%202026-2027/Budget%20Ordinance%20FY%202026-2027.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 11, 2026"
+nc-county-martin,audit_online,pass,https://www.martincountync.gov/departments/finance/index.php,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-county-martin,minutes,pass,https://www.martincountync.gov/government/county_commissioners/agendas___minutes.php,,2026-12-22,NH,"Commissioner minutes Nov 12, 2026"
+nc-county-martin,records_contact,fail,https://www.martincountync.gov/government/county_manager.php,,2026-12-22,NH,No mention of public records requests found
+nc-county-madison,website,pass,https://www.madisoncountync.gov/,,2026-12-22,NH,Official county site
+nc-county-madison,budget,pass,https://www.madisoncountync.gov/Documents/Government/Board%20of%20Commissoners/Budget/Budget%20Ordinance%202026-2027%20non%20draft.pdf,,2026-12-22,NH,"FY2027 budget ordinance dated adopted June 23, 2026"
+nc-county-madison,audit_online,fail,https://www.madisoncountync.gov/departments/finance.php,,2026-12-22,NH,FY2025 audit report not found on county site
+nc-county-madison,minutes,pass,https://www.madisoncountync.gov/government/board_of_commissoners/archives.php,,2026-12-22,NH,"Commissioner minutes Oct 27, 2026"
+nc-county-madison,records_contact,pass,https://www.madisoncountync.gov/departments/records_request.php,,2026-12-22,NH,Public records request form and email
+nc-city-carrboro,website,pass,https://www.carrboronc.gov/,,2026-12-22,NH,Official town site
+nc-city-carrboro,budget,pass,https://www.carrboronc.gov/DocumentCenter/View/21913,,2026-12-22,NH,FY2027 adopted budget
+nc-city-carrboro,audit_online,pass,https://www.carrboronc.gov/2600/Financial-Statements,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-city-carrboro,minutes,pass,https://carrboro.legistar.com/Calendar.aspx,,2026-12-22,NH,"Council minutes Oct 6, 2026"
+nc-city-carrboro,records_contact,pass,https://www.carrboronc.gov/DocumentCenter/View/21913,,2026-12-22,NH,Adopted budget names the Town Clerk as contact for public records requests
+nc-county-hertford,website,pass,https://www.hertfordcountync.gov/,,2026-12-22,NH,Official county site
+nc-county-hertford,budget,pass,https://www.hertfordcountync.gov/HC%20BOARD%20OF%20COMMISSIONERS%27%20ADOPTED%20BUDGET%20ORDINANCE%20FY2026-2027.pdf,,2026-12-22,NH,FY2027 adopted budget ordinance
+nc-county-hertford,audit_online,fail,https://www.hertfordcountync.gov/government/county_annual_audit_reports.php,,2026-12-22,NH,FY2025 audit report not posted; newest is FY2024
+nc-county-hertford,minutes,pass,https://www.hertfordcountync.gov/government/county_commissioners/minutes_and_agendas.php,,2026-12-22,NH,"Commissioner minutes Oct 5, 2026"
+nc-county-hertford,records_contact,fail,https://www.hertfordcountync.gov/departments/clerk_to_the_board.php,,2026-12-22,NH,No mention of public records requests found
+nc-county-greene,website,pass,https://greenecountync.gov/,,2026-12-22,NH,Official county site
+nc-county-greene,budget,pass,https://drive.google.com/file/d/10ivRVWJQkwQ_6pN2hX_59Vm6tMq9HLDf/view?usp=drive_link,,2026-12-22,NH,"FY2027 budget ordinance adopted June 15, 2026, linked from county budget page"
+nc-county-greene,audit_online,fail,https://greenecountync.gov/government/budgets-and-financial-information/,,2026-12-22,NH,FY2025 audit not posted; newest is FY2024
+nc-county-greene,minutes,pass,https://greeneconc.portal.civicclerk.com/?category_id=26,,2026-12-22,NH,"Meeting portal; commissioner meeting Nov 16, 2026"
+nc-county-greene,records_contact,pass,https://greenecountync.gov/government/public-information/,,2026-12-22,NH,Public records request form and email
+nc-county-polk,website,pass,https://www.polknc.gov/,,2026-12-22,NH,Official county site
+nc-county-polk,budget,pass,https://www.polknc.gov/your_commissioners/Agendas%20and%20minutes/Budget%20Ordinance%2026-27%20-%20FINAL_SIGNED%206.15.2026.pdf,,2026-12-22,NH,"FY2027 budget ordinance approved June 15, 2026"
+nc-county-polk,audit_online,pass,https://www.polknc.gov/finance.php,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-county-polk,minutes,pass,https://www.polknc.gov/commissioner_information/agendas_and_meetings.php,,2026-12-22,NH,"Meeting portal on page; commissioner minutes Nov 16, 2026"
+nc-county-polk,records_contact,pass,https://www.polknc.gov/county_manager.php,,2026-12-22,NH,Public information request form linked
+nc-city-knightdale,website,pass,https://www.knightdalenc.gov/,,2026-12-22,NH,Official town site
+nc-city-knightdale,budget,pass,https://www.knightdalenc.gov/sites/default/files/uploads/Finance/1-fy-2027-adopted-budget-book-06.16.pdf,,2026-12-22,NH,"FY2027 adopted budget, adopted June 17, 2026"
+nc-city-knightdale,audit_online,pass,https://www.knightdalenc.gov/finance/financial-reporting-and-accolades,,2026-12-22,NH,"FY2023, FY2024 and FY2025 financial reports posted"
+nc-city-knightdale,minutes,pass,https://pub-knightdalenc.escribemeetings.com/,,2026-12-22,NH,Published meetings portal lists 48 meetings in 2026
+nc-city-knightdale,records_contact,pass,https://www.knightdalenc.gov/request-public-records,,2026-12-22,NH,Public records request form and mailing address
+nc-city-kinston,website,pass,https://www.kinstonnc.gov/,,2026-12-22,NH,Official city site
+nc-city-kinston,budget,pass,https://www.kinstonnc.gov/DocumentCenter/View/7603/FY26-27-Adopted-Budget,,2026-12-22,NH,FY2027 adopted budget
+nc-city-kinston,audit_online,pass,https://www.kinstonnc.gov/Archive.aspx?AMID=41,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-city-kinston,minutes,pass,https://www.kinstonnc.gov/AgendaCenter/ViewFile/Minutes/_10202026-446,,2026-12-22,NH,"Council minutes Oct 20, 2026"
+nc-city-kinston,records_contact,fail,https://www.kinstonnc.gov/629/City-Clerk,,2026-12-22,NH,Only the police records page mentions public records requests; none for city records
+nc-city-lexington,website,pass,https://www.lexingtonnc.gov/,,2026-12-22,NH,Official city site
+nc-city-lexington,budget,pass,https://www.lexingtonnc.gov/home/showpublisheddocument/5063/639167667744000000,,2026-12-22,NH,"FY2027 budget with signed ordinance adopted June 8, 2026"
+nc-city-lexington,audit_online,pass,https://www.lexingtonnc.gov/government/departments/finance,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-city-lexington,minutes,pass,https://lexingtonnc.legistar.com/Calendar.aspx,,2026-12-22,NH,"Meeting portal; council meeting Nov 23, 2026"
+nc-city-lexington,records_contact,pass,https://www.lexingtonnc.gov/government/public-information-request,,2026-12-22,NH,Public records request form
+nc-county-warren,website,pass,https://www.warrencountync.com/,,2026-12-22,NH,Official county site
+nc-county-warren,budget,pass,https://www.warrencountync.com/DocumentCenter/View/6351/Adopted-Warren-County-FY27-Budget-Ordinance,,2026-12-22,NH,FY2027 adopted budget ordinance
+nc-county-warren,audit_online,pass,https://www.warrencountync.com/161/Finance,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-county-warren,minutes,fail,https://www.warrencountync.com/AgendaCenter,,2026-12-22,NH,Newest commissioner agenda or minutes found in Agenda Center is March 2023
+nc-county-warren,records_contact,fail,https://www.warrencountync.com/463/County-Commissioners,,2026-12-22,NH,No county statement on public records requests found
+nc-county-yancey,website,pass,https://www.yanceycountync.gov/,,2026-12-22,NH,Official county site
+nc-county-yancey,budget,pass,https://www.yanceycountync.gov/DocumentCenter/View/3215/26-27-Budget-Ordinance-Signed,,2026-12-22,NH,FY2027 signed budget ordinance
+nc-county-yancey,audit_online,fail,https://www.yanceycountync.gov/174/Finance-Office,,2026-12-22,NH,FY2025 audit report not posted; newest is FY2024
+nc-county-yancey,minutes,pass,https://www.yanceycountync.gov/AgendaCenter/ViewFile/Minutes/_07132026-534,,2026-12-22,NH,"Commissioner minutes Jul 13, 2026"
+nc-county-yancey,records_contact,pass,https://www.yanceycountync.gov/179/Yancey-County-Commissioners,,2026-12-22,NH,Public records request form and email
+nc-city-elizabeth-city,website,pass,https://elizabethcitync.gov/,,2026-12-22,NH,Official city site
+nc-city-elizabeth-city,budget,pass,https://elizabethcitync.gov/vertical/sites/%7B81CF1C17-216A-4959-BE57-0B405379B891%7D/uploads/FY26-27_Budget_Ordinance.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 8, 2026"
+nc-city-elizabeth-city,audit_online,fail,https://elizabethcitync.gov/index.asp?SEC=88ACB6F7-6813-4C0A-98D3-2E8537ED6B5B&DE=0AA388F2-DBB5-4340-B41C-54E36D018A4E,,2026-12-22,NH,FY2025 audit not posted; newest is FY2024
+nc-city-elizabeth-city,minutes,pass,https://elizabethcitync.gov/index.asp?SEC=19E93106-40E6-43E3-A3F3-B2FDD999752E,,2026-12-22,NH,"Council agenda Dec 14, 2026"
+nc-city-elizabeth-city,records_contact,pass,https://elizabethcitync.gov/city-clerk,,2026-12-22,NH,City Clerk page says the clerk responds to public records requests
