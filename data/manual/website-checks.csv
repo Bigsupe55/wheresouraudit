@@ -17706,3 +17706,63 @@ ga-city-mitchell,budget,fail,https://mitchellgeorgia.com/government,,2026-12-22,
 ga-city-mitchell,audit_online,fail,https://mitchellgeorgia.com/government,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits not posted"
 ga-city-mitchell,minutes,fail,https://mitchellgeorgia.com/government,,2026-12-22,NH,"Latest posted council minutes are Jun 10, 2024"
 ga-city-mitchell,records_contact,fail,https://mitchellgeorgia.com/government,,2026-12-22,NH,No mention of open records requests
+ga-city-deepstep,website,fail,,,2026-12-22,NH,No official website found
+ga-city-deepstep,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-deepstep,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-deepstep,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-deepstep,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-aldora,website,fail,,,2026-12-22,NH,No official website found
+ga-city-aldora,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-aldora,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-aldora,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-aldora,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-vidette,website,fail,,,2026-12-22,NH,No official website found
+ga-city-vidette,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-vidette,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-vidette,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-vidette,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-riddleville,website,fail,,,2026-12-22,NH,No official website found
+ga-city-riddleville,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-riddleville,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-riddleville,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-riddleville,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-geneva,website,fail,,,2026-12-22,NH,No official website found
+ga-city-geneva,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-geneva,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-geneva,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-geneva,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-dooling,website,fail,,,2026-12-22,NH,No official website found
+ga-city-dooling,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-dooling,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-dooling,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-dooling,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-tarrytown,website,fail,,,2026-12-22,NH,No official website found
+ga-city-tarrytown,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-tarrytown,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-tarrytown,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-tarrytown,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-manassas,website,fail,,,2026-12-22,NH,No official website found
+ga-city-manassas,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-manassas,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-manassas,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-manassas,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-rest-haven,website,fail,,,2026-12-22,NH,No official website found
+ga-city-rest-haven,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-rest-haven,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-rest-haven,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-rest-haven,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-edgehill,website,fail,,,2026-12-22,NH,No official website found
+ga-city-edgehill,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-edgehill,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-edgehill,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-edgehill,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-talking-rock,website,pass,https://www.talkingrockga.com/,,2026-12-22,NH,Official town website
+ga-city-talking-rock,budget,pass,https://www.talkingrockga.com/pdf/minutes12-11-25.pdf,,2026-12-22,NH,"Council approved FY2026 budget Dec 11, 2025; budget file posted as approved"
+ga-city-talking-rock,audit_online,fail,https://www.talkingrockga.com/government.html,,2026-12-22,NH,No audit or agreed-upon procedures report found on the site
+ga-city-talking-rock,minutes,pass,https://www.talkingrockga.com/pdf/minutes10-22-26.pdf,,2026-12-22,NH,"Council minutes Oct 22, 2026"
+ga-city-talking-rock,records_contact,pass,https://www.talkingrockga.com/about.html,,2026-12-22,NH,Open records request email link to the town clerk
+ga-city-mulberry,website,pass,https://www.mulberryga.gov/,,2026-12-22,NH,Official city website
+ga-city-mulberry,budget,fail,https://www.mulberryga.gov/AgendaCenter/ViewFile/Minutes/_10012026-89,,2026-12-22,NH,"Minutes show FY2027 budget adopted Oct 1, 2026, but no budget document or amounts found on the site"
+ga-city-mulberry,audit_online,fail,https://www.mulberryga.gov/197/Finance,,2026-12-22,NH,No FY2025 audit found on the finance page or by site search
+ga-city-mulberry,minutes,pass,https://www.mulberryga.gov/AgendaCenter/ViewFile/Minutes/_10012026-89,,2026-12-22,NH,"Council minutes Oct 1, 2026"
+ga-city-mulberry,records_contact,pass,https://www.mulberryga.gov/,,2026-12-22,NH,Home page links an online Open Records Request form
