@@ -47104,22 +47104,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 35,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-lumberton",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.lumbertonnc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city website"
+        },
+        "budget": {
+          "entity_id": "nc-city-lumberton",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.lumbertonnc.gov/162/Financial-Services",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No adopted FY2027 budget found on finance page, site map or search"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-lumberton",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.lumbertonnc.gov/162/Financial-Services",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on finance page, site map or search"
+        },
+        "minutes": {
+          "entity_id": "nc-city-lumberton",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://lumbertonnc.portal.civicclerk.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Council agenda Oct 5, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-lumberton",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.lumbertonnc.gov/187/Administration",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request contact or form found"
+        }
       },
       "letter": {
         "fy": "2025",
