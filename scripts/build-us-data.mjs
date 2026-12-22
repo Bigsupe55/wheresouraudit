@@ -192,6 +192,8 @@ function entityFrom({ state, id, name, typeLabel, county, pop, web, years, fips 
     years: years.map(y => ({ fy: y.fy, fyEnd: y.fyEnd, due: y.due, accepted: y.accepted, status: y.status, daysLate: y.daysLate, report: y.report, spent: y.spent })) };
 }
 const entities = [];
+// Georgia governments a person found to have no official website: the address on file may now belong to someone else.
+const deadWeb = new Set(JSON.parse(readText(p("data", "derived", "georgia.json"))).entities.filter(e => e.fips && !e.website).map(e => e.fips));
 const used = new Set();
 // Guard: a unit reached through an alias should get audits from one filer (UEI). Two means the alias caught another government.
 const mixed = [...matched].filter(([id]) => aliased.has(id)).filter(([, rs]) => new Set(rs.map(r => r.auditee_uei).filter(u => u && u !== "GSA_MIGRATION")).size > 1);
@@ -204,7 +206,7 @@ for (const c of census) {
   const rows = matched.get(c.CENSUS_ID_PID6) || [];
   const name = titleCase(c.UNIT_NAME);
   const idName = nameCount.get(`${c.STATE}|${c.UNIT_NAME}`) > 1 && c.COUNTY_AREA_NAME ? `${c.UNIT_NAME} ${c.COUNTY_AREA_NAME} county` : c.UNIT_NAME;
-  entities.push(entityFrom({ state: c.STATE, id: mkId(c.STATE, idName), name, typeLabel: TYPE_LABEL[c.UNIT_TYPE] || "Local government", county: c.COUNTY_AREA_NAME ? titleCase(c.COUNTY_AREA_NAME) : null, pop: +c.POPULATION || null, web: cleanWebsite(c.WEB_ADDRESS), years: yearsOf(rows), fips: c.FIPS_STATE + c.FIPS_COUNTY + c.FIPS_PLACE }));
+  entities.push(entityFrom({ state: c.STATE, id: mkId(c.STATE, idName), name, typeLabel: TYPE_LABEL[c.UNIT_TYPE] || "Local government", county: c.COUNTY_AREA_NAME ? titleCase(c.COUNTY_AREA_NAME) : null, pop: +c.POPULATION || null, web: deadWeb.has(c.FIPS_STATE + c.FIPS_COUNTY + c.FIPS_PLACE) ? null : cleanWebsite(c.WEB_ADDRESS), years: yearsOf(rows), fips: c.FIPS_STATE + c.FIPS_COUNTY + c.FIPS_PLACE }));
 }
 for (const { state, rows } of facOnly) {
   const latest = rows.slice().sort((a, b) => a.audit_year.localeCompare(b.audit_year)).pop();

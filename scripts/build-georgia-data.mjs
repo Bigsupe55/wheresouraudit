@@ -21,6 +21,8 @@ const manual = name => { const f = p("data", "manual", name); return fs.existsSy
 const checks = manual("website-checks.csv");
 const replies = manual("replies.csv");
 const websites = new Map(manual("website-overrides.csv").map(r => [r.entity_id, r.website]));
+// A person found no official website: drop the address on file, which may now belong to someone else.
+const noWebsite = new Set(checks.filter(r => r.item === "website" && r.result === "fail").map(r => r.entity_id));
 
 // ---------- the snapshot ----------
 const rows = csvObjects(readText(p("data", "raw", "georgia", snapshot, "compliance.csv")));
@@ -113,7 +115,7 @@ for (const [govName, list] of byGov) {
   const statusKey = latest?.status || "not_due";
   entities.push({
     id, state: "GA", type, typeLabel: consolidated ? "Consolidated city-county government" : { county: "County", city: govName.startsWith("Town of ") ? "Town" : "City", other: "Regional commission" }[type],
-    name, sourceName: govName, county, fips: c ? c.FIPS_STATE + c.FIPS_COUNTY + c.FIPS_PLACE : null, population: c ? +c.POPULATION || null : null, website: websites.get(id) || (c ? cleanWebsite(c.WEB_ADDRESS) : null), url,
+    name, sourceName: govName, county, fips: c ? c.FIPS_STATE + c.FIPS_COUNTY + c.FIPS_PLACE : null, population: c ? +c.POPULATION || null : null, website: noWebsite.has(id) ? null : websites.get(id) || (c ? cleanWebsite(c.WEB_ADDRESS) : null), url,
     status: { key: statusKey, cls: CLS[statusKey], label: GA_LABELS[statusKey] },
     worst: due.length ? due.map(y => y.status).sort((a, b) => WORSE.indexOf(b) - WORSE.indexOf(a))[0] : "not_due",
     headline, years, latestFy: latest?.fy || null, flags, ineligible, pts, graded, gradable, score, grade: graded ? letterGrade(score) : null, evidence,
