@@ -16031,3 +16031,73 @@ ga-city-camilla,budget,pass,https://www.camillaga.net/FY%202026-2027%20Budget.pd
 ga-city-camilla,audit_online,fail,https://www.camillaga.net/departments/finance_department/index.php,,2026-12-22,NH,Newest audit posted is FY2024; FY2025 not posted
 ga-city-camilla,minutes,pass,https://www.camillaga.net/November%209%202026%20Council%20Meeting%20Minutes.pdf?t=202612151435170,,2026-12-22,NH,"Council minutes Nov 9, 2026"
 ga-city-camilla,records_contact,pass,https://www.camillaga.net/departments/city_clerk/,,2026-12-22,NH,"Open records requests go to City Clerk, with form"
+ga-city-dahlonega,website,pass,https://www.dahlonega.gov/,,2026-12-22,NH,City's own site; listed address does not load
+ga-city-dahlonega,budget,fail,https://www.dahlonega.gov/government/finance/annual-budget/,,2026-12-22,NH,Only FY2027 proposed budget posted; no adopted version found
+ga-city-dahlonega,audit_online,pass,https://www.dahlonega.gov/government/finance/comprehensive-annual-finance-report/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual financial reports posted"
+ga-city-dahlonega,minutes,pass,https://www.dahlonega.gov/wp-content/uploads/2026/12/MEET-Agenda-0443cfce4d2e4eb38fd4fb491aeca845.pdf,,2026-12-22,NH,"Council public hearing agenda Dec 21, 2026"
+ga-city-dahlonega,records_contact,pass,https://www.dahlonega.gov/departments/city-clerk/,,2026-12-22,NH,City Clerk handles open records; request form and email
+ga-city-morrow,website,pass,https://morrowga.gov/,,2026-12-22,NH,City's own site; listed address does not load
+ga-city-morrow,budget,fail,https://morrowga.gov/finance/,,2026-12-22,NH,"FY2027 posted only as proposed; June 30, 2026 minutes record adoption without amounts"
+ga-city-morrow,audit_online,fail,https://morrowga.gov/finance/,,2026-12-22,NH,"No FY2023, FY2024 or FY2025 audit found"
+ga-city-morrow,minutes,pass,https://morrowga.gov/wp-content/uploads/2026/12/20261110-Regular-Meeting-Minutes-.pdf,,2026-12-22,NH,"Council minutes Nov 10, 2026"
+ga-city-morrow,records_contact,pass,https://morrowga.gov/open-records-request/,,2026-12-22,NH,"City Clerk named for records, email and request form"
+ga-county-treutlen,website,pass,https://treutlencountygov.com/,,2026-12-22,NH,County's own site; listed address does not load
+ga-county-treutlen,budget,pass,"https://treutlencountygov.com/Documents/Government/Boards%20and%20Commission/Meeting%20Minutes/2026/June%201,%202026%20Regular%20Meeting.pdf?t=202609251536200",,2026-12-22,NH,"June 1, 2026 minutes approve FY2027 budget with total amount"
+ga-county-treutlen,audit_online,fail,https://treutlencountygov.com/government/county_clerk/ordinances.php,,2026-12-22,NH,"No FY2023, FY2024 or FY2025 audit found"
+ga-county-treutlen,minutes,pass,"https://treutlencountygov.com/Documents/Government/Boards%20and%20Commission/Meeting%20Minutes/2026/July%201,%202026%20Regular%20Meeting.pdf?t=202609251536570",,2026-12-22,NH,"Commission minutes July 1, 2026"
+ga-county-treutlen,records_contact,pass,https://treutlencountygov.com/Documents/Government/Boards%20and%20Commission/Resolutions%203/OPEN%20RECORDS%202012.pdf?t=202508141323130,,2026-12-22,NH,Resolution names an open records officer and alternate
+ga-county-miller,website,pass,https://www.millercountyga.gov/,,2026-12-22,NH,County's own site; listed .org address does not load
+ga-county-miller,budget,pass,https://www.millercountyga.gov/Documents/Government/expenditure26.pdf?t=202612111125390,,2026-12-22,NH,FY2027 budget posted with a Final Budget column; no adoption vote found in posted minutes
+ga-county-miller,audit_online,fail,https://www.millercountyga.gov/government/budget_and_tax_rate.php,,2026-12-22,NH,"No FY2023, FY2024 or FY2025 audit found"
+ga-county-miller,minutes,pass,https://meetings.millercountyga.gov/files/cmwjlxylr00092375o0naz68b,,2026-12-22,NH,"Commission minutes Nov 9, 2026"
+ga-county-miller,records_contact,pass,https://www.millercountyga.gov/Documents/Government/OpenRecordsRequestForm.pdf,,2026-12-22,NH,Open records request form posted
+ga-city-mcrae-helena,website,pass,https://mcraehelena.gov/,,2026-12-22,NH,City's own site; listed address does not load
+ga-city-mcrae-helena,budget,pass,https://mcraehelena.gov/wp-content/uploads/2026/11/2026-2027-Final-Budget.pdf,,2026-12-22,NH,FY2027 final budget
+ga-city-mcrae-helena,audit_online,pass,https://mcraehelena.gov/documents/financial-reports/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-mcrae-helena,minutes,pass,https://mcraehelena.gov/wp-content/uploads/2026/12/2026-11-20-MINUTES.pdf,,2026-12-22,NH,"Council minutes Nov 20, 2026"
+ga-city-mcrae-helena,records_contact,pass,https://mcraehelena.gov/wp-content/uploads/2026/10/Open-Records-Request.pdf,,2026-12-22,NH,Open records request form posted
+ga-county-randolph,website,pass,https://www.randolphcountyga.com/,,2026-12-22,NH,County's own site
+ga-county-randolph,budget,fail,https://www.randolphcountyga.com/document_center.cfm?fid=480&ysnDC=1,,2026-12-22,NH,"Budget folder empty; Dec 9, 2025 minutes adopt FY2026 budget without amounts"
+ga-county-randolph,audit_online,fail,https://www.randolphcountyga.com/document_center,,2026-12-22,NH,"No FY2022, FY2023 or FY2024 audit posted"
+ga-county-randolph,minutes,pass,https://www.randolphcountyga.com/document_center.cfm?fid=416&ysnDC=1,,2026-12-22,NH,"Commission minutes Nov 10, 2026"
+ga-county-randolph,records_contact,pass,https://www.randolphcountyga.com/county-clerk,,2026-12-22,NH,County Clerk duties include Open Records Act compliance
+ga-city-eatonton,website,pass,https://www.eatontonga.us/,,2026-12-22,NH,City's own site
+ga-city-eatonton,budget,pass,https://www.eatontonga.us/wp-content/uploads/2026/08/Council-Agenda-2026-09-01-2026.pdf,,2026-12-22,NH,"Aug 17, 2026 minutes adopt FY2027 budget with total amount"
+ga-city-eatonton,audit_online,fail,https://www.eatontonga.us/elected-officials-2/agendas-minutes/,,2026-12-22,NH,"No FY2023, FY2024 or FY2025 audit found"
+ga-city-eatonton,minutes,pass,https://www.eatontonga.us/wp-content/uploads/2026/12/Council-Agenda-2026-12-21-2026.pdf,,2026-12-22,NH,"Council agenda Dec 21, 2026"
+ga-city-eatonton,records_contact,fail,https://www.eatontonga.us/administration/,,2026-12-22,NH,No open records contact found
+ga-city-barnesville,website,pass,https://www.cityofbarnesville.com/,,2026-12-22,NH,City's own site; listed page is gone
+ga-city-barnesville,budget,fail,https://www.cityofbarnesville.com/Budget%20FY%202027.pdf?t=20260908163632608,,2026-12-22,NH,FY2027 budget posted as proposed only
+ga-city-barnesville,audit_online,fail,https://www.cityofbarnesville.com/document/index.php,,2026-12-22,NH,"No FY2023, FY2024 or FY2025 audit found"
+ga-city-barnesville,minutes,pass,https://www.cityofbarnesville.com/document/docs/2026%20Minutes.pdf?t=20260916115303112,,2026-12-22,NH,"Council minutes from Jan 5, 2026 onward"
+ga-city-barnesville,records_contact,fail,https://www.cityofbarnesville.com/government/departments.php,,2026-12-22,NH,No open records contact found
+ga-city-stone-mountain,website,pass,https://www.stonemountaincity.org/,,2026-12-22,NH,City's own site
+ga-city-stone-mountain,budget,pass,https://www.stonemountaincity.org/Documents/Departments/Department%20of%20Finance/City%20Budgets/2026/FY2026%20ADOPTED%20BUDGET.pdf?t=202601301705000,,2026-12-22,NH,FY2026 adopted budget
+ga-city-stone-mountain,audit_online,pass,https://www.stonemountaincity.org/departments/department_of_finance/city_audits.php,,2026-12-22,NH,"FY2022, FY2023 and FY2024 audits posted"
+ga-city-stone-mountain,minutes,pass,https://mccmeetings.blob.core.usgovcloudapi.net/stonemtnga-pubu/MEET-Minutes-2e01e7e160474b0c8872c8da67787336.pdf,,2026-12-22,NH,"Dec 15, 2026 council minutes on the meeting portal the city links"
+ga-city-stone-mountain,records_contact,pass,https://www.stonemountaincity.org/departments/city_clerk/open_records_request.php,,2026-12-22,NH,Requests go to the City Clerk; online portal
+ga-city-hapeville,website,pass,https://www.hapeville.org/,,2026-12-22,NH,City's own site
+ga-city-hapeville,budget,pass,https://www.hapeville.org/DocumentCenter/View/7200,,2026-12-22,NH,FY2027 budget posted as adopted annual budget
+ga-city-hapeville,audit_online,pass,https://www.hapeville.org/516/Annual-Comprehensive-Financial-Reports-A,,2026-12-22,NH,"FY2023, FY2024 and FY2025 reports posted"
+ga-city-hapeville,minutes,pass,"https://hapevillega.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2450,plainText=false)",,2026-12-22,NH,"Dec 8, 2026 council agenda on the meeting portal embedded on the city site"
+ga-city-hapeville,records_contact,pass,https://www.hapeville.org/,,2026-12-22,NH,Open Record Request link to online request portal
+ga-city-byron,website,pass,https://www.byronga.com/,,2026-12-22,NH,City's own site
+ga-city-byron,budget,fail,https://www.byronga.com/meetings/M2025-1208.pdf,,2026-12-22,NH,"Dec 8, 2025 minutes adopt FY2026 budgets but show no amounts; no budget document posted"
+ga-city-byron,audit_online,fail,https://www.byronga.com/meetings-minutes.php,,2026-12-22,NH,"No FY2023, FY2024 or FY2025 audit found"
+ga-city-byron,minutes,pass,https://www.byronga.com/uploads/M2026-1109.pdf,,2026-12-22,NH,"Nov 9, 2026 council minutes"
+ga-city-byron,records_contact,fail,https://www.byronga.com/city-management.php,,2026-12-22,NH,Says to contact the City Clerk for official documents; no mention of open records
+ga-county-talbot,website,pass,https://www.talbotcountyga.org/,,2026-12-22,NH,County's own site
+ga-county-talbot,budget,pass,https://www.talbotcountyga.org/AgendaCenter/ViewFile/Minutes/_09242026-74,,2026-12-22,NH,"Sep 24, 2026 minutes adopt FY2027 budget with totals (Word file)"
+ga-county-talbot,audit_online,fail,https://www.talbotcountyga.org/196/Financial-Reports,,2026-12-22,NH,Statements through FY2023 and FY2024 posted; FY2025 not found
+ga-county-talbot,minutes,pass,https://www.talbotcountyga.org/AgendaCenter/ViewFile/Minutes/_09242026-74,,2026-12-22,NH,"Sep 24, 2026 commissioners minutes"
+ga-county-talbot,records_contact,fail,https://www.talbotcountyga.org/181/Open-Records-Request,,2026-12-22,NH,Only names a contact for election records; nothing for county records
+ga-city-waynesboro,website,pass,https://www.waynesboroga.com/,,2026-12-22,NH,City's own site
+ga-city-waynesboro,budget,fail,https://www.waynesboroga.com/AgendaCenter/ViewFile/Agenda/_01212026-684,,2026-12-22,NH,"Packet has Jan 5, 2026 draft minutes adopting the 2026 budget with no amounts; no budget document found"
+ga-city-waynesboro,audit_online,fail,https://www.waynesboroga.com/AgendaCenter,,2026-12-22,NH,"No FY2023, FY2024 or FY2025 audit found"
+ga-city-waynesboro,minutes,pass,https://www.waynesboroga.com/AgendaCenter/ViewFile/Agenda/_12212026-726,,2026-12-22,NH,"Dec 21, 2026 council agenda"
+ga-city-waynesboro,records_contact,pass,https://www.waynesboroga.com/275/Open-Records-Request,,2026-12-22,NH,Open records email address given
+ga-city-sandersville,website,pass,https://www.sandersvillega.org/,,2026-12-22,NH,City's own site; the listed address points here
+ga-city-sandersville,budget,pass,https://www.sandersvillega.org/document_center.cfm?fid=44&ysnDC=1,,2026-12-22,NH,"FY2026 budget book posted; Dec 15, 2025 minutes adopt it"
+ga-city-sandersville,audit_online,pass,https://www.sandersvillega.org/document_center.cfm?fid=60&ysnDC=1,,2026-12-22,NH,"2023, 2024 and 2025 audits posted"
+ga-city-sandersville,minutes,pass,https://www.sandersvillega.org/files/Meeting5678_Minutes%2011-16-26.docx,,2026-12-22,NH,"Nov 16, 2026 council minutes"
+ga-city-sandersville,records_contact,pass,https://www.sandersvillega.org/documents/Forms/Open-Records-Request-Form-8-27-2025.docx,,2026-12-22,NH,Open records request form
