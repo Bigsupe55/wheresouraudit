@@ -10454,7 +10454,7 @@ fl-200386,budget,pass,https://www.westonfl.org/government/finance/city-budget,,2
 fl-200386,audit_online,fail,https://www.westonfl.org/government/finance/financial-reports,,2026-12-06,NH,Financial Reports page only says ACFRs are posted on the Florida Auditor General site and links there; no audit hosted on the city site
 fl-200386,minutes,pass,https://www.westonfl.org/government/city-clerk/agendas-and-minutes,,2026-12-06,NH,Agendas for City Commission meetings of 11/16/2026 and 10/12/2026 posted
 fl-200386,records_contact,pass,https://www.westonfl.org/government/city-clerk/public-records-requests,,2026-12-06,NH,City Clerk Public Records Requests page with online request page and cityhall@westonfl.org
-fl-200391,website,pass,https://www.willistonfl.org/,,2026-12-06,NH,City of Williston official site (listed willistonfl.com goes to an unrelated casino page)
+fl-200391,website,pass,https://www.willistonfl.org/,,2026-12-06,NH,City of Williston official site; the address on file now belongs to someone else
 fl-200391,budget,fail,https://www.willistonfl.org/finance/page/annual-audits,,2026-12-06,NH,Newest adopted budget posted on the Finance pages is FY2025; no FY2027 budget found (a 2nd budget hearing was held Sep 29 2026 per the meeting list)
 fl-200391,audit_online,fail,https://www.willistonfl.org/finance/page/annual-audits,,2026-12-06,NH,"Annual Audits page newest audit is FY 2019-20; FY2025, FY2024, FY2023 audits missing"
 fl-200391,minutes,pass,https://www.willistonfl.org/meetings/recent,,2026-12-06,NH,Recent Meetings list shows City Council meetings through Nov 3 2026 with agenda and minutes columns; attached documents not opened
@@ -17176,3 +17176,68 @@ ga-city-sharpsburg,budget,pass,https://sharpsburg-ga.gov/Assets/Files/Government
 ga-city-sharpsburg,audit_online,fail,https://sharpsburg-ga.gov/Budgets.aspx,,2026-12-22,NH,No FY2025 audit or earlier audits posted
 ga-city-sharpsburg,minutes,pass,https://sharpsburg-ga.gov/Assets/Files/AgendasMinutes/2026/Signed-%20September%2014%202026%20Minutes.pdf,,2026-12-22,NH,"Council minutes Sept 14, 2026"
 ga-city-sharpsburg,records_contact,pass,https://sharpsburg-ga.gov/FormsandResources.aspx,,2026-12-22,NH,Open Records Request form posted
+ga-city-hoboken,website,fail,,,2026-12-22,NH,No official website found
+ga-city-hoboken,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-hoboken,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-hoboken,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-hoboken,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-menlo,website,fail,,,2026-12-22,NH,No official website found
+ga-city-menlo,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-menlo,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-menlo,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-menlo,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-tignall,website,pass,https://tignallgeorgia.com/,,2026-12-22,NH,Official site
+ga-city-tignall,budget,fail,https://tignallgeorgia.com/,,2026-12-22,NH,No adopted budget found on the site
+ga-city-tignall,audit_online,fail,https://tignallgeorgia.com/,,2026-12-22,NH,No audit or agreed-upon procedures report posted
+ga-city-tignall,minutes,fail,https://tignallgeorgia.com/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-tignall,records_contact,fail,https://tignallgeorgia.com/,,2026-12-22,NH,No open records information found
+ga-city-ephesus,website,pass,https://ephesusga.com/,,2026-12-22,NH,Official site
+ga-city-ephesus,budget,fail,https://ephesusga.com/,,2026-12-22,NH,No adopted budget found on the site
+ga-city-ephesus,audit_online,fail,https://ephesusga.com/,,2026-12-22,NH,No audit or agreed-upon procedures report posted
+ga-city-ephesus,minutes,fail,https://ephesusga.com/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-ephesus,records_contact,fail,https://ephesusga.com/,,2026-12-22,NH,No open records information found
+ga-city-alapaha,website,pass,https://www.townofalapaha.org/,,2026-12-22,NH,Official site
+ga-city-alapaha,budget,fail,https://www.townofalapaha.org/,,2026-12-22,NH,No adopted budget found on the site
+ga-city-alapaha,audit_online,fail,https://www.townofalapaha.org/,,2026-12-22,NH,No audit or agreed-upon procedures report posted
+ga-city-alapaha,minutes,fail,https://www.townofalapaha.org/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-alapaha,records_contact,fail,https://www.townofalapaha.org/,,2026-12-22,NH,No open records information found
+ga-city-turin,website,pass,https://townofturin.com/,,2026-12-22,NH,Official town site
+ga-city-turin,budget,fail,https://townofturin.com/documents.php,,2026-12-22,NH,"Posted 2026 budget is marked proposed; June 15, 2026 minutes approve it without amounts"
+ga-city-turin,audit_online,fail,https://townofturin.com/documents.php,,2026-12-22,NH,No audit reports posted
+ga-city-turin,minutes,pass,https://townofturin.com/minutes/council/2026/11-04-2026-Minutes.pdf,,2026-12-22,NH,"Special called council meeting minutes Nov 4, 2026"
+ga-city-turin,records_contact,pass,https://townofturin.com/docs/Request-for-Open-Records.pdf,,2026-12-22,NH,Open records request form
+ga-city-odum,website,pass,https://cityofodumga.com/,,2026-12-22,NH,Official city site
+ga-city-odum,budget,pass,https://cityofodumga.com/2026/09/15/minutes-july-2026/,,2026-12-22,NH,July 2026 minutes accept the 2026-2027 budget with amounts
+ga-city-odum,audit_online,fail,https://cityofodumga.com/document-center/,,2026-12-22,NH,No audit reports posted
+ga-city-odum,minutes,pass,https://cityofodumga.com/2026/09/15/minutes-september-2026/,,2026-12-22,NH,"Council minutes Sept 1, 2026"
+ga-city-odum,records_contact,fail,https://cityofodumga.com/contact/,,2026-12-22,NH,No open records information found
+ga-city-arabi,website,pass,https://cityofarabi.com/,,2026-12-22,NH,Official city site
+ga-city-arabi,budget,fail,https://cityofarabi.com/,,2026-12-22,NH,No adopted budget posted
+ga-city-arabi,audit_online,fail,https://cityofarabi.com/,,2026-12-22,NH,No audit reports posted
+ga-city-arabi,minutes,fail,https://cityofarabi.com/council_meeting/index.php,,2026-12-22,NH,"Meeting page has rules only, no agendas or minutes"
+ga-city-arabi,records_contact,fail,https://cityofarabi.com/contact_us/index.php,,2026-12-22,NH,No open records information found
+ga-city-mansfield,website,pass,https://mansfieldga.gov/,,2026-12-22,NH,Official city site
+ga-city-mansfield,budget,pass,https://mansfieldga.gov/Assets/Files/Government/CityBudget/July%202026%20-%20June%202027%20Mansfield%20Working%20Budget.pdf,,2026-12-22,NH,"FY2027 budget posted; June 8, 2026 minutes approve it by resolution"
+ga-city-mansfield,audit_online,fail,https://mansfieldga.gov/Finance.aspx,,2026-12-22,NH,No audit reports posted
+ga-city-mansfield,minutes,pass,https://mansfieldga.gov/Assets/Files/CouncilMeetings/2026/September%2014th%202026.pdf,,2026-12-22,NH,"Council minutes Sept 14, 2026"
+ga-city-mansfield,records_contact,fail,https://mansfieldga.gov/ContactUs.aspx,,2026-12-22,NH,No open records information found
+ga-city-crawfordville,website,pass,https://crawfordvillega.org/,,2026-12-22,NH,Official city site
+ga-city-crawfordville,budget,fail,https://crawfordvillega.org/departments/finance/,,2026-12-22,NH,No adopted budget posted
+ga-city-crawfordville,audit_online,fail,https://crawfordvillega.org/departments/finance/,,2026-12-22,NH,No audit reports posted
+ga-city-crawfordville,minutes,fail,https://crawfordvillega.org/administration/meeting-agenda/,,2026-12-22,NH,"Only a generic agenda outline, no dated agendas or minutes"
+ga-city-crawfordville,records_contact,fail,https://crawfordvillega.org/departments/city-hall/,,2026-12-22,NH,No open records information found
+ga-city-bowersville,website,pass,https://townofbowersville.com/,,2026-12-22,NH,Official town site
+ga-city-bowersville,budget,fail,https://townofbowersville.com/town-clerk,,2026-12-22,NH,No adopted budget posted
+ga-city-bowersville,audit_online,fail,https://townofbowersville.com/town-clerk,,2026-12-22,NH,No audit reports posted
+ga-city-bowersville,minutes,fail,https://townofbowersville.com/meeting-agendas-and-minutes,,2026-12-22,NH,Meeting page has no agendas or minutes posted
+ga-city-bowersville,records_contact,fail,https://townofbowersville.com/town-clerk,,2026-12-22,NH,No open records information found
+ga-city-lyerly,website,pass,https://www.lyerlyga.com/,,2026-12-22,NH,Official town site
+ga-city-lyerly,budget,fail,https://www.lyerlyga.com/_files/ugd/3ed656_7e25d34f2462424794256a2ecbc3706f.pdf,,2026-12-22,NH,"Dec 9, 2025 minutes approve the 2026 budget but give no amounts; budget not posted"
+ga-city-lyerly,audit_online,fail,https://www.lyerlyga.com/public-notices,,2026-12-22,NH,No audit reports posted
+ga-city-lyerly,minutes,pass,https://www.lyerlyga.com/_files/ugd/3ed656_b16b892c2d86468c958f01f323e8bc32.pdf,,2026-12-22,NH,"Council minutes Jan 5, 2026"
+ga-city-lyerly,records_contact,fail,https://www.lyerlyga.com/contact-us,,2026-12-22,NH,No open records information found
+ga-city-sky-valley,website,pass,https://skyvalleyga.com/,,2026-12-22,NH,Official city site
+ga-city-sky-valley,budget,pass,https://skyvalleyga.com/wp-content/uploads/2025/11/Sky-valley-fy2026-approved-gen-fund-budget.pdf,,2026-12-22,NH,"FY2026 general fund budget, approved Nov 2025"
+ga-city-sky-valley,audit_online,pass,https://skyvalleyga.com/budget-audit/,,2026-12-22,NH,"FY2022, FY2023 and FY2024 audits posted (FY2025 also)"
+ga-city-sky-valley,minutes,pass,https://skyvalleyga.com/wp-content/uploads/2026/11/10.20.26-Regular-Council-Meeting-Minutes.pdf,,2026-12-22,NH,"Council minutes Oct 20, 2026"
+ga-city-sky-valley,records_contact,pass,https://skyvalleyga.com/government/,,2026-12-22,NH,Open records request section and form
