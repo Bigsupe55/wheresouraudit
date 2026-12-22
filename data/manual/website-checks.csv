@@ -16856,3 +16856,63 @@ ga-city-edison,budget,fail,,,2026-12-22,NH,No official website found
 ga-city-edison,audit_online,fail,,,2026-12-22,NH,No official website found
 ga-city-edison,minutes,fail,,,2026-12-22,NH,No official website found
 ga-city-edison,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-cohutta,website,pass,https://www.townofcohuttaga.com/,,2026-12-22,NH,Town government site
+ga-city-cohutta,budget,pass,https://www.townofcohuttaga.com/_files/ugd/a7a33a_5d71c1400fca4f3296ac5dba8a26eb1e.pdf,,2026-12-22,NH,"FY2026 budget adopted at second reading, council minutes Jan 13, 2026, with totals"
+ga-city-cohutta,audit_online,fail,https://www.townofcohuttaga.com/town-council-minutes,,2026-12-22,NH,No audits posted for FY2022 to FY2024
+ga-city-cohutta,minutes,pass,https://www.townofcohuttaga.com/_files/ugd/a7a33a_dce9e6c2af6e4f1cb2a01caf5c1cf2b5.pdf,,2026-12-22,NH,"Council minutes Dec 8, 2026"
+ga-city-cohutta,records_contact,pass,https://www.townofcohuttaga.com/town-government-1,,2026-12-22,NH,Open records requests go to the town clerk by email
+ga-city-roberta,website,pass,https://www.cityofroberta.com/,,2026-12-22,NH,City government site
+ga-city-roberta,budget,fail,https://www.cityofroberta.com/documents-ordinances/,,2026-12-22,NH,No FY2027 adopted budget posted
+ga-city-roberta,audit_online,fail,https://www.cityofroberta.com/documents-ordinances/,,2026-12-22,NH,No audits posted for FY2023 to FY2025
+ga-city-roberta,minutes,pass,https://www.cityofroberta.com/wp-content/uploads/2026/10/Minutes-August-17-2026.pdf,,2026-12-22,NH,"Council minutes Aug 17, 2026"
+ga-city-roberta,records_contact,fail,https://www.cityofroberta.com/contact/,,2026-12-22,NH,No mention of open records requests found
+ga-city-luthersville,website,pass,https://luthersville.gov/,,2026-12-22,NH,City government site
+ga-city-luthersville,budget,fail,https://luthersville.gov/municipal-records,,2026-12-22,NH,"Only FY2025 budgets posted, no FY2027 budget"
+ga-city-luthersville,audit_online,fail,https://luthersville.gov/municipal-records,,2026-12-22,NH,No audits posted for FY2023 to FY2025
+ga-city-luthersville,minutes,fail,https://luthersville.gov/municipal-records,,2026-12-22,NH,Minutes and agendas page says files coming soon
+ga-city-luthersville,records_contact,fail,https://luthersville.gov/municipal-records,,2026-12-22,NH,No mention of open records requests found
+ga-city-sycamore,website,pass,https://www.sycamorega.com/,,2026-12-22,NH,City government site
+ga-city-sycamore,budget,fail,https://www.sycamorega.com/departments,,2026-12-22,NH,No FY2027 budget posted
+ga-city-sycamore,audit_online,fail,https://www.sycamorega.com/departments,,2026-12-22,NH,No audits posted for FY2023 to FY2025
+ga-city-sycamore,minutes,fail,https://www.sycamorega.com/mayor-city-council,,2026-12-22,NH,No council minutes or agendas posted
+ga-city-sycamore,records_contact,fail,https://www.sycamorega.com/contact,,2026-12-22,NH,No mention of open records requests
+ga-city-patterson,website,pass,https://cityofpattersonga.com/,,2026-12-22,NH,City government site
+ga-city-patterson,budget,fail,https://cityofpattersonga.com/all-forms-and-reports,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-patterson,audit_online,fail,https://cityofpattersonga.com/all-forms-and-reports,,2026-12-22,NH,No audits posted for FY2023 to FY2025
+ga-city-patterson,minutes,fail,https://cityofpattersonga.com/archived-minutes,,2026-12-22,NH,No minutes or agendas listed
+ga-city-patterson,records_contact,pass,https://cityofpattersonga.com/all-forms-and-reports,,2026-12-22,NH,Open records request form posted
+ga-city-lenox,website,pass,https://cityoflenox.municipalimpact.com/,,2026-12-22,NH,City government site
+ga-city-lenox,budget,fail,https://cityoflenox.municipalimpact.com/annual-budget,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-lenox,audit_online,fail,https://cityoflenox.municipalimpact.com/financial-reports-audits,,2026-12-22,NH,Newest audit posted is FY2021; FY2023 to FY2025 not posted
+ga-city-lenox,minutes,fail,https://cityoflenox.municipalimpact.com/minutes,,2026-12-22,NH,Minutes page says information will be added later
+ga-city-lenox,records_contact,pass,https://cityoflenox.municipalimpact.com/city-clerk,,2026-12-22,NH,City clerk page has an open records request form
+ga-city-blythe,website,pass,https://cityofblythega.com/,,2026-12-22,NH,City government site
+ga-city-blythe,budget,fail,https://cityofblythega.com/,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-blythe,audit_online,fail,https://cityofblythega.com/,,2026-12-22,NH,No audits posted for FY2023 to FY2025
+ga-city-blythe,minutes,fail,https://cityofblythega.com/city-council/,,2026-12-22,NH,Meeting dates listed but no minutes or agendas posted
+ga-city-blythe,records_contact,fail,https://cityofblythega.com/contact-us/,,2026-12-22,NH,No mention of open records requests found
+ga-city-kingston,website,pass,https://www.cityofkingstonga.org/,,2026-12-22,NH,City government site
+ga-city-kingston,budget,fail,https://www.cityofkingstonga.org/council-meetings,,2026-12-22,NH,"No FY2026 adopted budget posted; Nov 10, 2025 minutes show only a proposal"
+ga-city-kingston,audit_online,fail,https://www.cityofkingstonga.org/council-meetings,,2026-12-22,NH,No audits posted for FY2022 to FY2024
+ga-city-kingston,minutes,pass,https://irp.cdn-website.com/e86ae32e/files/uploaded/September+14-+2026+.pdf,,2026-12-22,NH,"Council minutes Sep 14, 2026"
+ga-city-kingston,records_contact,fail,https://www.cityofkingstonga.org/,,2026-12-22,NH,No mention of open records requests found
+ga-city-talbotton,website,fail,,,2026-12-22,NH,No official website found
+ga-city-talbotton,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-talbotton,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-talbotton,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-talbotton,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-waleska,website,pass,https://www.cityofwaleska.com/,,2026-12-22,NH,City government site
+ga-city-waleska,budget,pass,https://www.cityofwaleska.com/Assets/Files/City%20of%20Waleska%20FY27%20ADOPTED%20Budget.pdf,,2026-12-22,NH,"FY2027 adopted budget, June 23, 2026"
+ga-city-waleska,audit_online,fail,https://www.cityofwaleska.com/documents.aspx,,2026-12-22,NH,"No audits posted for FY2023 to FY2025, only an audit services request"
+ga-city-waleska,minutes,pass,https://www.cityofwaleska.com/Assets/Files/oct%205%202026%20minutes.pdf,,2026-12-22,NH,"Council minutes Oct 5, 2026"
+ga-city-waleska,records_contact,pass,https://cityofwaleska.com/Assets/Files/OPEN%20RECORDS%20REQUEST.pdf,,2026-12-22,NH,Open records request form posted
+ga-city-pine-lake,website,pass,https://pinelakega.net/,,2026-12-22,NH,City government site
+ga-city-pine-lake,budget,pass,https://pinelakega.net/Assets/Files/Budgets/2026%20Budget%20Resized.pdf,,2026-12-22,NH,FY2026 budget posted as adopted
+ga-city-pine-lake,audit_online,pass,https://pinelakega.net/AuditsYearEndReports.aspx,,2026-12-22,NH,"FY2022, FY2023 and FY2024 audit reports posted"
+ga-city-pine-lake,minutes,pass,https://pinelakega.net/Assets/Files/Agenda-and-Minutes/2026/9%208%202026%20Minutes.pdf,,2026-12-22,NH,"Council minutes Sep 8, 2026"
+ga-city-pine-lake,records_contact,pass,https://pinelakega.net/Administration.aspx,,2026-12-22,NH,Public records go to the Clerk by open records request form
+ga-city-poulan,website,pass,https://www.cityofpoulan.com/,,2026-12-22,NH,City government site
+ga-city-poulan,budget,fail,https://www.cityofpoulan.com/resources.html,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-poulan,audit_online,fail,https://www.cityofpoulan.com/resources.html,,2026-12-22,NH,No audits posted for FY2022 to FY2024
+ga-city-poulan,minutes,fail,https://www.cityofpoulan.com/upcoming-events--important-info.html,,2026-12-22,NH,"Only a meeting schedule, no minutes or agendas"
+ga-city-poulan,records_contact,fail,https://www.cityofpoulan.com/city-hall.html,,2026-12-22,NH,No mention of open records requests

@@ -11443,7 +11443,7 @@
       "county": "Richmond",
       "fips": "1324509040",
       "population": 745,
-      "website": null,
+      "website": "https://cityofblythega.com/",
       "url": "/ga/city/blythe/",
       "status": {
         "key": "on_time",
@@ -11543,22 +11543,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-blythe",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cityofblythega.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-blythe",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://cityofblythega.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2026 adopted budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-blythe",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cityofblythega.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted for FY2023 to FY2025"
+        },
+        "minutes": {
+          "entity_id": "ga-city-blythe",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://cityofblythega.com/city-council/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Meeting dates listed but no minutes or agendas posted"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-blythe",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://cityofblythega.com/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records requests found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -24655,7 +24700,7 @@
       "county": "Whitfield",
       "fips": "1331317496",
       "population": 783,
-      "website": null,
+      "website": "https://www.townofcohuttaga.com/",
       "url": "/ga/city/cohutta/",
       "status": {
         "key": "on_time",
@@ -24767,22 +24812,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-cohutta",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.townofcohuttaga.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-cohutta",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.townofcohuttaga.com/_files/ugd/a7a33a_5d71c1400fca4f3296ac5dba8a26eb1e.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2026 budget adopted at second reading, council minutes Jan 13, 2026, with totals"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-cohutta",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.townofcohuttaga.com/town-council-minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted for FY2022 to FY2024"
+        },
+        "minutes": {
+          "entity_id": "ga-city-cohutta",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.townofcohuttaga.com/_files/ugd/a7a33a_dce9e6c2af6e4f1cb2a01caf5c1cf2b5.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Dec 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-cohutta",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.townofcohuttaga.com/town-government-1",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records requests go to the town clerk by email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -40361,7 +40451,7 @@
       "county": "Gordon",
       "fips": "1312928492",
       "population": 774,
-      "website": "http://www.cityoffairmountga.com",
+      "website": "https://www.fairmountga.gov/",
       "url": "/ga/city/fairmount/",
       "status": {
         "key": "overdue",
@@ -60788,7 +60878,7 @@
       "county": "Bartow",
       "fips": "1301543668",
       "population": 745,
-      "website": "http://WWW.BARTOWCOUNTY.COM",
+      "website": "https://www.cityofkingstonga.org/",
       "url": "/ga/city/kingston/",
       "status": {
         "key": "on_time",
@@ -60900,22 +60990,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 62,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-kingston",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofkingstonga.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-kingston",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.cityofkingstonga.org/council-meetings",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2026 adopted budget posted; Nov 10, 2025 minutes show only a proposal"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-kingston",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.cityofkingstonga.org/council-meetings",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted for FY2022 to FY2024"
+        },
+        "minutes": {
+          "entity_id": "ga-city-kingston",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://irp.cdn-website.com/e86ae32e/files/uploaded/September+14-+2026+.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Sep 14, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-kingston",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.cityofkingstonga.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records requests found"
+        }
       },
       "letter": {
         "fy": "2024",
@@ -63431,7 +63566,7 @@
       "county": "Cook",
       "fips": "1307545936",
       "population": 756,
-      "website": "http://www.cityoflenox.org",
+      "website": "https://cityoflenox.municipalimpact.com/",
       "url": "/ga/city/lenox/",
       "status": {
         "key": "overdue",
@@ -63555,22 +63690,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 15,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-lenox",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cityoflenox.municipalimpact.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-lenox",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://cityoflenox.municipalimpact.com/annual-budget",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2026 adopted budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-lenox",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cityoflenox.municipalimpact.com/financial-reports-audits",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Newest audit posted is FY2021; FY2023 to FY2025 not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-lenox",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://cityoflenox.municipalimpact.com/minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Minutes page says information will be added later"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-lenox",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://cityoflenox.municipalimpact.com/city-clerk",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City clerk page has an open records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -67390,7 +67570,7 @@
       "county": "Meriwether",
       "fips": "1319948008",
       "population": 779,
-      "website": null,
+      "website": "https://luthersville.gov/",
       "url": "/ga/city/luthersville/",
       "status": {
         "key": "late",
@@ -67490,22 +67670,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 43,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-luthersville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://luthersville.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-luthersville",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://luthersville.gov/municipal-records",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Only FY2025 budgets posted, no FY2027 budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-luthersville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://luthersville.gov/municipal-records",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted for FY2023 to FY2025"
+        },
+        "minutes": {
+          "entity_id": "ga-city-luthersville",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://luthersville.gov/municipal-records",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Minutes and agendas page says files coming soon"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-luthersville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://luthersville.gov/municipal-records",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records requests found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -83068,7 +83293,7 @@
       "county": "Pierce",
       "fips": "1322959500",
       "population": 762,
-      "website": null,
+      "website": "https://cityofpattersonga.com/",
       "url": "/ga/city/patterson/",
       "status": {
         "key": "overdue",
@@ -83192,22 +83417,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 15,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-patterson",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cityofpattersonga.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-patterson",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://cityofpattersonga.com/all-forms-and-reports",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2026 adopted budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-patterson",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cityofpattersonga.com/all-forms-and-reports",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted for FY2023 to FY2025"
+        },
+        "minutes": {
+          "entity_id": "ga-city-patterson",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://cityofpattersonga.com/archived-minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No minutes or agendas listed"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-patterson",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://cityofpattersonga.com/all-forms-and-reports",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request form posted"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -85586,7 +85856,7 @@
       "county": "DeKalb",
       "fips": "1308961040",
       "population": 733,
-      "website": "http://www.pinelakega.com",
+      "website": "https://pinelakega.net/",
       "url": "/ga/city/pine-lake/",
       "status": {
         "key": "late",
@@ -85686,22 +85956,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 73,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-pine-lake",
+          "item": "website",
+          "result": "pass",
+          "url": "https://pinelakega.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-pine-lake",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://pinelakega.net/Assets/Files/Budgets/2026%20Budget%20Resized.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2026 budget posted as adopted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-pine-lake",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://pinelakega.net/AuditsYearEndReports.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2022, FY2023 and FY2024 audit reports posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-pine-lake",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://pinelakega.net/Assets/Files/Agenda-and-Minutes/2026/9%208%202026%20Minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Sep 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-pine-lake",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://pinelakega.net/Administration.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records go to the Clerk by open records request form"
+        }
       },
       "letter": {
         "fy": "2024",
@@ -87666,22 +87981,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-poulan",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofpoulan.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-poulan",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.cityofpoulan.com/resources.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2026 adopted budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-poulan",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.cityofpoulan.com/resources.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted for FY2022 to FY2024"
+        },
+        "minutes": {
+          "entity_id": "ga-city-poulan",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.cityofpoulan.com/upcoming-events--important-info.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Only a meeting schedule, no minutes or agendas"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-poulan",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.cityofpoulan.com/city-hall.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -92422,7 +92782,7 @@
       "county": "Crawford",
       "fips": "1307965856",
       "population": 782,
-      "website": null,
+      "website": "https://www.cityofroberta.com/",
       "url": "/ga/city/roberta/",
       "status": {
         "key": "late",
@@ -92522,22 +92882,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 35,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-roberta",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofroberta.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-roberta",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.cityofroberta.com/documents-ordinances/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2027 adopted budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-roberta",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.cityofroberta.com/documents-ordinances/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted for FY2023 to FY2025"
+        },
+        "minutes": {
+          "entity_id": "ga-city-roberta",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.cityofroberta.com/wp-content/uploads/2026/10/Minutes-August-17-2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Aug 17, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-roberta",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.cityofroberta.com/contact/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records requests found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -95975,7 +96380,7 @@
       "county": "Wayne",
       "fips": "1330569448",
       "population": 770,
-      "website": null,
+      "website": "https://www.screvengeorgia.com/",
       "url": "/ga/city/screven/",
       "status": {
         "key": "overdue",
@@ -103148,7 +103553,7 @@
       "county": "Turner",
       "fips": "1328775104",
       "population": 764,
-      "website": null,
+      "website": "https://www.sycamorega.com/",
       "url": "/ga/city/sycamore/",
       "status": {
         "key": "on_time",
@@ -103260,22 +103665,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-sycamore",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.sycamorega.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-sycamore",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.sycamorega.com/departments",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-sycamore",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.sycamorega.com/departments",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted for FY2023 to FY2025"
+        },
+        "minutes": {
+          "entity_id": "ga-city-sycamore",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.sycamorega.com/mayor-city-council",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No council minutes or agendas posted"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-sycamore",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.sycamorega.com/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -104003,22 +104453,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 0,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-talbotton",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-talbotton",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-talbotton",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-talbotton",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-talbotton",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -114036,22 +114531,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 83,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-waleska",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofwaleska.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-waleska",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityofwaleska.com/Assets/Files/City%20of%20Waleska%20FY27%20ADOPTED%20Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget, June 23, 2026"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-waleska",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.cityofwaleska.com/documents.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted for FY2023 to FY2025, only an audit services request"
+        },
+        "minutes": {
+          "entity_id": "ga-city-waleska",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.cityofwaleska.com/Assets/Files/oct%205%202026%20minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Oct 5, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-waleska",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://cityofwaleska.com/Assets/Files/OPEN%20RECORDS%20REQUEST.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request form posted"
+        }
       },
       "letter": {
         "fy": "2026",
