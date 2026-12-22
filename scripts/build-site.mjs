@@ -202,11 +202,11 @@ function checklistHTML(e, S) {
 ${ITEMS.map((it, i) => {
     const v = e.pts[i];
     const ev = e.evidence[it.key];
-    return `<tr><td>${it.n}</td><td>${esc(it.label)}${ev?.url ? ` <a class="small" href="${esc(ev.url)}" aria-label="Evidence for: ${esc(it.label)}">evidence</a>` : ""}</td><td>${v === null ? '<span class="muted">Not checked yet</span>' : `${v} / ${it.max}`}${ev?.result === "partial" && ev.note ? `<div class="small muted">${esc(ev.note)}</div>` : ""}</td><td class="small muted">${esc(S.basis(e, it.n))}</td></tr>`;
+    return `<tr><td>${it.n}</td><td>${esc(it.label)}${ev?.url ? ` <a class="small" href="${esc(ev.url)}" aria-label="Evidence for: ${esc(it.label)}">evidence</a>` : ""}</td><td>${v === null ? `<span class="muted">${it.n < 3 ? "No report due yet" : "Not checked yet"}</span>` : `${v} / ${it.max}`}${ev?.result === "partial" && ev.note ? `<div class="small muted">${esc(ev.note)}</div>` : ""}</td><td class="small muted">${esc(S.basis(e, it.n))}</td></tr>`;
   }).join("\n")}
 <tr><th></th><th>Total</th><th>${e.graded ? `${e.score} / 100` : "Not graded yet"}</th><th class="small muted">Rubric v${RUBRIC_VERSION}</th></tr>
 </table>
-${e.graded ? "" : `<p class="small muted">Items 3 to 7 need a person to check ${esc(e.name)}'s website. Until all 7 are checked, we show no grade.</p>`}`;
+${e.graded ? "" : e.pts.slice(2).every(v => v !== null) ? `<p class="small muted">We checked ${esc(e.name)}'s website, but it hasn't had enough reports come due to score items 1 and 2. We show no grade until it has.</p>` : `<p class="small muted">Items 3 to 7 need a person to check ${esc(e.name)}'s website. Until all 7 are checked, we show no grade.</p>`}`;
 }
 const shareHTML = e => `<div class="share" aria-label="Share card preview"><div class="q">Where's Our Audit?</div><div class="fact"><b>${esc(e.name)}, ${e.state}:</b> ${esc(e.headline)}</div><div class="foot">${SITE}${e.url} · sourced to public records</div></div>`;
 

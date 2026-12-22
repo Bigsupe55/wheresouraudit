@@ -90,8 +90,10 @@ ok(!GA.entities.some(e => e.graded && (e.gradable === false || e.pts.some(v => v
   const src = csvObjects(readText(p("data", "raw", "georgia", GA.snapshot, "compliance.csv")));
   const eff = r => r.extension_date > r.statutory_due ? r.extension_date : r.statutory_due;
   ok(!src.some(r => (r.status === "On Time" && r.received > eff(r)) || (r.status === "Late" && r.received <= eff(r))), `Georgia: the state's on-time and late labels agree with its dates (${src.length} rows)`);
-  const bad = new Set(src.filter(r => r.status === "Delinquent").map(r => r.government)), ours = new Set(GA.entities.filter(e => e.worst === "overdue").map(e => e.sourceName));
-  ok(bad.size === ours.size && [...bad].every(g => ours.has(g)), `Georgia: the ${ours.size} governments we show as not filed are exactly the state's delinquent ones`);
+  // The state still lists cities dissolved by law; leave out only the ones confirmed in dissolved-overrides.csv.
+  const gone = new Set(GA.entities.filter(e => e.dissolved).map(e => e.sourceName));
+  const bad = new Set(src.filter(r => r.status === "Delinquent" && !gone.has(r.government)).map(r => r.government)), ours = new Set(GA.entities.filter(e => e.worst === "overdue").map(e => e.sourceName));
+  ok(bad.size === ours.size && [...bad].every(g => ours.has(g)), `Georgia: the ${ours.size} governments we show as not filed are exactly the state's delinquent ones (${gone.size} dissolved left out)`);
 }
 const urls = ALLURLS();
 function ALLURLS() { const s = new Set(); let dup = 0; for (const e of [...ME.entities, ...FL.entities, ...GA.entities]) { if (s.has(e.url)) dup++; s.add(e.url); } return dup; }
