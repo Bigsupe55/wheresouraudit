@@ -16916,3 +16916,68 @@ ga-city-poulan,budget,fail,https://www.cityofpoulan.com/resources.html,,2026-12-
 ga-city-poulan,audit_online,fail,https://www.cityofpoulan.com/resources.html,,2026-12-22,NH,No audits posted for FY2022 to FY2024
 ga-city-poulan,minutes,fail,https://www.cityofpoulan.com/upcoming-events--important-info.html,,2026-12-22,NH,"Only a meeting schedule, no minutes or agendas"
 ga-city-poulan,records_contact,fail,https://www.cityofpoulan.com/city-hall.html,,2026-12-22,NH,No mention of open records requests
+ga-city-doerun,website,pass,https://www.cityofdoerun.com/,,2026-12-22,NH,City's own site
+ga-city-doerun,budget,fail,https://www.cityofdoerun.com/downloadable-content/,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-doerun,audit_online,fail,https://www.cityofdoerun.com/downloadable-content/,,2026-12-22,NH,FY2022 to FY2024 audits not posted
+ga-city-doerun,minutes,fail,https://www.cityofdoerun.com/city-council/,,2026-12-22,NH,No council agendas or minutes posted
+ga-city-doerun,records_contact,pass,https://www.cityofdoerun.com/open-records/,,2026-12-22,NH,Open Records Officer named with email and mailing address
+ga-city-ochlocknee,website,pass,https://www.ochlockneega.com/,,2026-12-22,NH,City's own site
+ga-city-ochlocknee,budget,fail,https://www.ochlockneega.com/agenda,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-ochlocknee,audit_online,fail,https://www.ochlockneega.com/agenda,,2026-12-22,NH,FY2023 to FY2025 audits not posted
+ga-city-ochlocknee,minutes,pass,https://www.ochlockneega.com/post/council-meeting-agenda-march-2-2026,,2026-12-22,NH,"Council meeting agenda March 2, 2026"
+ga-city-ochlocknee,records_contact,fail,https://www.ochlockneega.com/contact,,2026-12-22,NH,No open records information found
+ga-city-dexter,website,fail,,,2026-12-22,NH,No official website found
+ga-city-dexter,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-dexter,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-dexter,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-dexter,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-gibson,website,fail,,,2026-12-22,NH,No official website found (only a placeholder page marked Launching Soon)
+ga-city-gibson,budget,fail,,,2026-12-22,NH,No official website found (only a placeholder page marked Launching Soon)
+ga-city-gibson,audit_online,fail,,,2026-12-22,NH,No official website found (only a placeholder page marked Launching Soon)
+ga-city-gibson,minutes,fail,,,2026-12-22,NH,No official website found (only a placeholder page marked Launching Soon)
+ga-city-gibson,records_contact,fail,,,2026-12-22,NH,No official website found (only a placeholder page marked Launching Soon)
+ga-city-milan,website,pass,https://milanga.org/,,2026-12-22,NH,City's own site
+ga-city-milan,budget,fail,https://milanga.org/,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-milan,audit_online,fail,https://milanga.org/,,2026-12-22,NH,FY2022 to FY2024 audits not posted
+ga-city-milan,minutes,fail,https://milanga.org/,,2026-12-22,NH,Meeting schedule only; no agendas or minutes posted
+ga-city-milan,records_contact,fail,https://milanga.org/,,2026-12-22,NH,No open records information found
+ga-city-bethlehem,website,pass,http://www.bethlehemga.org/,,2026-12-22,NH,Town's own site
+ga-city-bethlehem,budget,fail,http://www.bethlehemga.org/Government.html,,2026-12-22,NH,Only 2025 budget posted; Dec 2025 minutes pass a 2026 budget resolution without amounts
+ga-city-bethlehem,audit_online,fail,http://www.bethlehemga.org/Government.html,,2026-12-22,NH,FY2023 to FY2025 audits not posted
+ga-city-bethlehem,minutes,pass,http://www.bethlehemga.org/assets/11-2-26%20minutes.pdf,,2026-12-22,NH,"Council minutes Nov 2, 2026"
+ga-city-bethlehem,records_contact,fail,http://www.bethlehemga.org/Government.html,,2026-12-22,NH,No open records information found
+ga-city-williamson,website,pass,https://cityofwilliamsonga.org/,,2026-12-22,NH,City's own site
+ga-city-williamson,budget,pass,https://cityofwilliamsonga.org/sites/default/files/uploads/finance/fy26-adopted-budget.pdf,,2026-12-22,NH,FY2026 adopted budget
+ga-city-williamson,audit_online,pass,https://cityofwilliamsonga.org/budget,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-williamson,minutes,pass,https://cityofwilliamsonga.org/sites/default/files/uploads/minutes/minutes-november-2026-approved.pdf,,2026-12-22,NH,Council minutes Nov 2026
+ga-city-williamson,records_contact,pass,https://cityofwilliamsonga.org/sites/default/files/uploads/forms-applications/recordsrequest.pdf,,2026-12-22,NH,Public records request form
+ga-city-carnesville,website,pass,https://cityofcarnesville.com/,,2026-12-22,NH,City's own site
+ga-city-carnesville,budget,fail,https://cityofcarnesville.com/wp-content/uploads/2026/07/June-2-2026.pdf,,2026-12-22,NH,"Minutes June 2, 2026 adopt FY2027 budget without amounts; no budget document posted"
+ga-city-carnesville,audit_online,fail,https://cityofcarnesville.com/carnesville-meeting-minutes/,,2026-12-22,NH,FY2023 to FY2025 audits not posted
+ga-city-carnesville,minutes,pass,https://cityofcarnesville.com/wp-content/uploads/2026/12/November-3-2026-Minutes.pdf,,2026-12-22,NH,"Council minutes Nov 3, 2026"
+ga-city-carnesville,records_contact,fail,https://cityofcarnesville.com/contact-the-city-of-carnesville/,,2026-12-22,NH,No open records information found
+ga-city-danielsville,website,pass,https://www.danielsvillega.com/,,2026-12-22,NH,City's own site
+ga-city-danielsville,budget,fail,https://www.danielsvillega.com/city-council,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-danielsville,audit_online,fail,https://www.danielsvillega.com/city-council,,2026-12-22,NH,FY2023 to FY2025 audits not posted
+ga-city-danielsville,minutes,pass,https://www.danielsvillega.com/_files/ugd/6b4076_ca3d8414a4724d8d9eca3252a8405661.docx?dn=10.12.2026%20Regular%20Business%20Meeting.docx,,2026-12-22,NH,"Council minutes Oct 12, 2026"
+ga-city-danielsville,records_contact,fail,https://www.danielsvillega.com/,,2026-12-22,NH,No open records information found
+ga-city-white,website,pass,https://cityofwhitega.com/,,2026-12-22,NH,City's own site
+ga-city-white,budget,fail,https://cityofwhitega.com/,,2026-12-22,NH,No FY2026 adopted budget posted; only 2027 budget hearing notices
+ga-city-white,audit_online,fail,https://cityofwhitega.com/,,2026-12-22,NH,FY2022 to FY2024 audits not posted
+ga-city-white,minutes,pass,https://cityofwhitega.com/wp-content/uploads/2026/11/agenda-12-07-2026.docx,,2026-12-22,NH,"Council agenda Dec 7, 2026"
+ga-city-white,records_contact,fail,https://cityofwhitega.com/,,2026-12-22,NH,No open records information found
+ga-city-canon,website,pass,https://cityofcanon.com/,,2026-12-22,NH,City's own site
+ga-city-canon,budget,fail,https://cityofcanon.com/,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-canon,audit_online,fail,https://cityofcanon.com/,,2026-12-22,NH,FY2023 to FY2025 audits not posted
+ga-city-canon,minutes,fail,https://cityofcanon.com/,,2026-12-22,NH,Meeting schedule only; no agendas or minutes posted
+ga-city-canon,records_contact,fail,https://cityofcanon.com/,,2026-12-22,NH,No open records information found
+ga-city-colbert,website,pass,https://www.colbertga.gov/home,,2026-12-22,NH,City's own site
+ga-city-colbert,budget,pass,https://www.colbertga.gov/city-government/budget,,2026-12-22,NH,"2026 budget page says adopted, with amounts"
+ga-city-colbert,audit_online,fail,https://www.colbertga.gov/city-government/budget,,2026-12-22,NH,FY2023 to FY2025 audits not posted
+ga-city-colbert,minutes,pass,https://www.colbertga.gov/city-government/meeting-minutes,,2026-12-22,NH,"Approved council minutes through Nov 2, 2026"
+ga-city-colbert,records_contact,fail,https://www.colbertga.gov/contact-city-hall,,2026-12-22,NH,No open records information found
+ga-city-newborn,website,pass,https://www.newbornga.com/,,2026-12-22,NH,Town's own site
+ga-city-newborn,budget,fail,https://www.newbornga.com/s/Dec1_2025Minutes_pdf.pdf,,2026-12-22,NH,"Minutes Dec 1, 2025 approve the 2026 budget without amounts; no budget document posted"
+ga-city-newborn,audit_online,fail,https://www.newbornga.com/minutes-archive,,2026-12-22,NH,FY2023 to FY2025 audits not posted
+ga-city-newborn,minutes,pass,https://www.newbornga.com/s/Nov2_2026Minutes_pdf.pdf,,2026-12-22,NH,"Council minutes Nov 2, 2026"
+ga-city-newborn,records_contact,fail,https://www.newbornga.com/contact,,2026-12-22,NH,No open records information found
