@@ -15701,3 +15701,68 @@ ga-county-towns,budget,pass,https://nebula.wsimg.com/e7a7b7dc852064a4d27ba5edf96
 ga-county-towns,audit_online,fail,http://www.townscountyga.org/meeting-notices.html,,2026-12-22,NH,No audit reports found on the county site
 ga-county-towns,minutes,pass,https://nebula.wsimg.com/4f333675fedb7e543506430aedd6465f?AccessKeyId=B09468C1E15A673B8137&disposition=0&alloworigin=1,,2026-12-22,NH,"County meeting agenda Dec 15, 2026"
 ga-county-towns,records_contact,fail,http://www.townscountyga.org/commissioner2.html,,2026-12-22,NH,No open records contact or request form found
+ga-city-fort-oglethorpe,website,pass,https://fortogov.com/,,2026-12-22,NH,City official website
+ga-city-fort-oglethorpe,budget,fail,https://fortogov.com/departments/finance/,,2026-12-22,NH,FY2026 adopted budget not posted; finance page offers a proposed FY2025 budget
+ga-city-fort-oglethorpe,audit_online,pass,https://fortogov.com/departments/finance/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-fort-oglethorpe,minutes,fail,https://fortogov.com/mayor-council/,,2026-12-22,NH,Council page agenda links stop at March 2025; no page links a 2026 agenda or minutes
+ga-city-fort-oglethorpe,records_contact,pass,https://fortogov.com/city-clerk/,,2026-12-22,NH,Open records request form on City Clerk page
+ga-city-garden-city,website,pass,https://www.gardencity-ga.gov/Home,,2026-12-22,NH,City official website
+ga-city-garden-city,budget,pass,https://www.gardencity-ga.gov/files/assets/city/v/1/finance/documents/fy26-adopted-budget-book.pdf,,2026-12-22,NH,FY2026 adopted budget
+ga-city-garden-city,audit_online,pass,https://www.gardencity-ga.gov/Departments/Finance/Annual-City-Budget-and-Financial-Report,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual financial reports posted"
+ga-city-garden-city,minutes,pass,https://www.gardencity-ga.gov/files/assets/city/v/1/council/documents/council-meetings/agendas-amp-minutes/minutes/city-council-minutes-11-16-26.pdf,,2026-12-22,NH,"Council minutes Nov 16, 2026"
+ga-city-garden-city,records_contact,pass,https://www.gardencity-ga.gov/Services/Make-an-Open-Records-Request,,2026-12-22,NH,Online open records request portal and form
+ga-city-cedartown,website,pass,https://cedartowngeorgia.gov/,,2026-12-22,NH,City official website
+ga-city-cedartown,budget,fail,https://cedartowngeorgia.gov/wp-content/uploads/2026/02/2026-City-of-Cedartown-Budget.pdf,,2026-12-22,NH,"Posted 2026 budget shows Requested column, not marked adopted; Dec 8, 2025 minutes approve it without amounts"
+ga-city-cedartown,audit_online,pass,https://cedartowngeorgia.gov/wp-content/uploads/2026/08/City-of-Cedartown-Georgia-2024-Annual-Financial-Report.pdf,,2026-12-22,NH,"FY2022, FY2023 and FY2024 audited reports posted"
+ga-city-cedartown,minutes,pass,https://cedartowngeorgia.gov/wp-content/uploads/2026/12/December-7th-2026-Work-Session-Minutes-signed.pdf,,2026-12-22,NH,"Commission work session minutes Dec 7, 2026"
+ga-city-cedartown,records_contact,pass,https://cedartowngeorgia.gov/our-government/contact-us/,,2026-12-22,NH,Open records request contacts listed
+ga-city-flowery-branch,website,pass,http://www.flowerybranchga.org/,,2026-12-22,NH,City official website
+ga-city-flowery-branch,budget,pass,http://www.flowerybranchga.org/Documents/Departments/Finance/Audits%20&%20Budgets/FY2027%20Budget%20Book%20Final.pdf?t=202610071359510,,2026-12-22,NH,FY2027 approved annual budget
+ga-city-flowery-branch,audit_online,fail,http://www.flowerybranchga.org/departments/finance/financial_reports.php,,2026-12-22,NH,FY2025 audit not posted; latest listed is FY2024
+ga-city-flowery-branch,minutes,pass,http://www.flowerybranchga.org/government/agenda_and_minutes.php,,2026-12-22,NH,"Embedded meeting portal: Council meeting agenda Dec 17, 2026"
+ga-city-flowery-branch,records_contact,pass,http://www.flowerybranchga.org/departments/administration/open_records_request.php,,2026-12-22,NH,Open records page with request forms
+ga-city-cordele,website,pass,https://www.cordelega.gov/,,2026-12-22,NH,City official website
+ga-city-cordele,budget,fail,https://www.cordelega.gov/departments/finance-department/financial-reports,,2026-12-22,NH,Only a proposed FY2027 budget summary is posted
+ga-city-cordele,audit_online,fail,https://www.cordelega.gov/departments/finance-department/financial-reports,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits not posted; latest is FY2020"
+ga-city-cordele,minutes,pass,https://www.cordelega.gov/home/showpublisheddocument/1428/639253189700130000,,2026-12-22,NH,"Commission minutes Aug 4, 2026"
+ga-city-cordele,records_contact,pass,https://www.cordelega.gov/departments/city-clerk-s-office,,2026-12-22,NH,Open records request form on City Clerk page
+ga-county-pulaski,website,pass,https://hawkinsville-pulaski.org/,,2026-12-22,NH,Joint city and county official website
+ga-county-pulaski,budget,fail,https://hawkinsville-pulaski.org/county-budgets/,,2026-12-22,NH,Posted FY2026 budget is marked Proposed; FY2027 adopted summary is posted
+ga-county-pulaski,audit_online,fail,https://hawkinsville-pulaski.org/county-budgets/,,2026-12-22,NH,No county audit reports posted for FY2023 to FY2025
+ga-county-pulaski,minutes,pass,https://hawkinsville-pulaski.org/document/minutes-12-18-2026-fy27-budget-adoption/,,2026-12-22,NH,"Commissioner minutes Dec 18, 2026"
+ga-county-pulaski,records_contact,fail,https://hawkinsville-pulaski.org/forms/,,2026-12-22,NH,"No open records officer, email or request form found"
+ga-county-lanier,website,pass,https://laniercountyboc.com/wp/,,2026-12-22,NH,County commissioners official website
+ga-county-lanier,budget,pass,https://laniercountyboc.com/wp/wp-content/uploads/2026/08/FY27-Approved-Budget-1.pdf,,2026-12-22,NH,FY2027 approved budget
+ga-county-lanier,audit_online,fail,https://laniercountyboc.com/wp/budget/,,2026-12-22,NH,No audit reports posted for FY2023 to FY2025
+ga-county-lanier,minutes,pass,https://laniercountyboc.com/wp/download/87/regular-sessions/2586/approved-october-132026-mins.pdf,,2026-12-22,NH,"Commissioners minutes Oct 13, 2026"
+ga-county-lanier,records_contact,fail,https://laniercountyboc.com/wp/,,2026-12-22,NH,"No open records officer, email or request form found"
+ga-city-thomaston,website,pass,https://www.cityofthomaston.com/,,2026-12-22,NH,City official website
+ga-city-thomaston,budget,fail,https://www.cityofthomaston.com/DocumentCenter/View/3423,,2026-12-22,NH,Posted 2026 budget is marked draft
+ga-city-thomaston,audit_online,fail,https://www.cityofthomaston.com/Archive.aspx?AMID=38,,2026-12-22,NH,"FY2022, FY2023 and FY2024 audits not posted; latest listed is 2016"
+ga-city-thomaston,minutes,pass,https://www.cityofthomaston.com/AgendaCenter/ViewFile/Agenda/_12152026-492,,2026-12-22,NH,"Mayor and Council agenda Dec 15, 2026"
+ga-city-thomaston,records_contact,pass,https://www.cityofthomaston.com/195/Open-Records-Requests,,2026-12-22,NH,Open records officer and request form listed
+ga-city-locust-grove,website,pass,https://www.locustgrove-ga.gov/,,2026-12-22,NH,City official website
+ga-city-locust-grove,budget,fail,https://www.locustgrove-ga.gov/173/Administration,,2026-12-22,NH,FY2026 posted only as a proposed budget hearing item; no final adopted copy
+ga-city-locust-grove,audit_online,fail,https://www.locustgrove-ga.gov/173/Administration,,2026-12-22,NH,FY2024 audit not posted; latest is FY2023
+ga-city-locust-grove,minutes,pass,https://locustgrovega.portal.civicclerk.com/,,2026-12-22,NH,"Meeting portal: Council minutes Nov 16, 2026"
+ga-city-locust-grove,records_contact,pass,https://www.locustgrove-ga.gov/221/Open-Records-Request,,2026-12-22,NH,Open records request form and contact email
+ga-county-seminole,website,pass,https://www.seminolecountyga.com/,,2026-12-22,NH,County official website
+ga-county-seminole,budget,fail,https://www.seminolecountyga.com/Archive.aspx,,2026-12-22,NH,FY2027 adopted budget not posted; Budget Reports archive is empty
+ga-county-seminole,audit_online,fail,https://www.seminolecountyga.com/Archive.aspx,,2026-12-22,NH,No audit reports posted for FY2024 to FY2026
+ga-county-seminole,minutes,pass,https://www.seminolecountyga.com/129/Agendas-Minutes,,2026-12-22,NH,"Meeting portal: Commissioners minutes Nov 10, 2026"
+ga-county-seminole,records_contact,fail,https://www.seminolecountyga.com/190/Seminole-County-Commissioners-Office,,2026-12-22,NH,"No open records officer, email or request form found"
+ga-county-wilkes,website,pass,https://www.wilkescountyga.org/,,2026-12-22,NH,County official website
+ga-county-wilkes,budget,fail,https://www.wilkescountyga.org/1237/Board-of-Commissioners,,2026-12-22,NH,"No FY2027 budget found in menus, documents or site search"
+ga-county-wilkes,audit_online,fail,https://www.wilkescountyga.org/1237/Board-of-Commissioners,,2026-12-22,NH,No audit reports posted for FY2023 to FY2025
+ga-county-wilkes,minutes,fail,https://www.wilkescountyga.org/DocumentCenter/Index/31,,2026-12-22,NH,Posted minutes are from 2021; BOC Minutes link opens a sign-in page
+ga-county-wilkes,records_contact,fail,https://www.wilkescountyga.org/1237/Board-of-Commissioners,,2026-12-22,NH,"No open records officer, email or request form found"
+ga-city-toccoa,website,pass,https://www.cityoftoccoa.com/,,2026-12-22,NH,City official website
+ga-city-toccoa,budget,pass,https://www.cityoftoccoa.com/sites/default/files/fileattachments/finance/page/2314/fy2027_city_of_toccoa_approved_budget.pdf,,2026-12-22,NH,FY2027 approved budget
+ga-city-toccoa,audit_online,pass,https://www.cityoftoccoa.com/sites/default/files/fileattachments/finance/page/2314/city_of_toccoa_georgia_2025_annual_financial_report.pdf,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audited reports posted"
+ga-city-toccoa,minutes,pass,https://www.cityoftoccoa.com/sites/default/files/fileattachments/city_commission/meeting/6596/commission_meeting_minutes_9-14-2026_0001.pdf,,2026-12-22,NH,"Commission minutes Sep 14, 2026"
+ga-city-toccoa,records_contact,fail,https://www.cityoftoccoa.com/clerk,,2026-12-22,NH,City Clerk page and forms page do not mention open records
+ga-county-irwin,website,pass,https://irwincounty-ga.gov/,,2026-12-22,NH,County official website
+ga-county-irwin,budget,fail,https://irwincounty-ga.gov/wp-content/uploads/2026/08/FY-27-Proposed-Budget.pdf,,2026-12-22,NH,Only the proposed FY2027 budget is posted
+ga-county-irwin,audit_online,pass,https://irwincounty-ga.gov/information/financials/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-county-irwin,minutes,pass,https://irwincounty-ga.gov/wp-content/uploads/2026/10/IRWIN-COUNTY-BOARD-OF-COMMISSIONER-OCTOBER-05-2026.pdf,,2026-12-22,NH,"Commissioners agenda Oct 5, 2026"
+ga-county-irwin,records_contact,fail,https://irwincounty-ga.gov/information/forms/,,2026-12-22,NH,"No open records officer, email or request form found"
