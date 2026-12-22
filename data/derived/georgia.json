@@ -19157,7 +19157,7 @@
       "county": "Madison",
       "fips": "1319513212",
       "population": 259,
-      "website": null,
+      "website": "http://www.carltongeorgia.com/",
       "url": "/ga/city/carlton/",
       "status": {
         "key": "late",
@@ -19257,22 +19257,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 58,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-carlton",
+          "item": "website",
+          "result": "pass",
+          "url": "http://www.carltongeorgia.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City's own site"
+        },
+        "budget": {
+          "entity_id": "ga-city-carlton",
+          "item": "budget",
+          "result": "pass",
+          "url": "http://www.carltongeorgia.com/UserFiles/File/2026%20APPROVED%20GENERAL%20BUDGET.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "2026 approved general budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-carlton",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "http://www.carltongeorgia.com/Budget-v-12.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-carlton",
+          "item": "minutes",
+          "result": "pass",
+          "url": "http://www.carltongeorgia.com/UserFiles/File/11-3-26%20Council%20Meeting%20Minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Nov 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-carlton",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "http://www.carltongeorgia.com/Contact-Information-v-14.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -22425,22 +22470,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 53,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-chauncey",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-chauncey",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-chauncey",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-chauncey",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-chauncey",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -24326,7 +24416,7 @@
       "county": "Decatur",
       "fips": "1308716908",
       "population": 266,
-      "website": null,
+      "website": "https://www.cityofclimaxga.org/",
       "url": "/ga/city/climax/",
       "status": {
         "key": "late",
@@ -24426,22 +24516,67 @@
       "pts": [
         20,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-climax",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofclimaxga.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City's own site"
+        },
+        "budget": {
+          "entity_id": "ga-city-climax",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityofclimaxga.org/DocumentCenter/View/294/2026-Approved-Budget-PDF",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "2026 approved budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-climax",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.cityofclimaxga.org/209/Administration",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-climax",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.cityofclimaxga.org/AgendaCenter/ViewFile/Minutes/_11092026-10",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Nov 9, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-climax",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofclimaxga.org/FormCenter/General-Forms-4/OPEN-RECORDS-REQUEST-FORM-48",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -42262,22 +42397,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 27,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-fargo",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-fargo",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-fargo",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-fargo",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-fargo",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -46182,22 +46362,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 20,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-garfield",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-garfield",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-garfield",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-garfield",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-garfield",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -49020,7 +49245,7 @@
       "county": "Appling",
       "fips": "1300134260",
       "population": 264,
-      "website": null,
+      "website": "https://cityofgrahamga.com/",
       "url": "/ga/city/graham/",
       "status": {
         "key": "on_time",
@@ -49132,22 +49357,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 55,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-graham",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cityofgrahamga.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City's own site"
+        },
+        "budget": {
+          "entity_id": "ga-city-graham",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://cityofgrahamga.com/city-hall",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2027 adopted budget found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-graham",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cityofgrahamga.com/city-hall",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-graham",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://cityofgrahamga.com/minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Newest minutes and agendas posted are from 2017"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-graham",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://cityofgrahamga.com/public-information-request",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public information request page points to City Hall"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -73624,7 +73894,7 @@
       "county": "Pike",
       "fips": "1323150596",
       "population": 270,
-      "website": null,
+      "website": "https://cityofmeansville.org/",
       "url": "/ga/city/meansville/",
       "status": {
         "key": "on_time",
@@ -73736,22 +74006,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-meansville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cityofmeansville.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City's own site"
+        },
+        "budget": {
+          "entity_id": "ga-city-meansville",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://cityofmeansville.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Only a budget hearing notice, no adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-meansville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cityofmeansville.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-meansville",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://cityofmeansville.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-meansville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://cityofmeansville.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -78185,7 +78500,7 @@
       "county": "Fannin",
       "fips": "1311152724",
       "population": 294,
-      "website": null,
+      "website": "https://cityofmorgantonga.gov/",
       "url": "/ga/city/morganton/",
       "status": {
         "key": "on_time",
@@ -78285,22 +78600,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-morganton",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cityofmorgantonga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City's own site with mayor, council and city hall"
+        },
+        "budget": {
+          "entity_id": "ga-city-morganton",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://cityofmorgantonga.gov/misc-documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2027 adopted budget found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-morganton",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cityofmorgantonga.gov/misc-documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-morganton",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://cityofmorgantonga.gov/mayor-council/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-morganton",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://cityofmorgantonga.gov/departments/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -80857,22 +81217,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 30,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-newington",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.newingtonga.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town's own site"
+        },
+        "budget": {
+          "entity_id": "ga-city-newington",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.newingtonga.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2026 adopted budget found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-newington",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.newingtonga.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-newington",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.newingtonga.com/blog",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No agendas or minutes, only meeting notices"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-newington",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.newingtonga.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -94094,22 +94499,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 60,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-rhine",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-rhine",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-rhine",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-rhine",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-rhine",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -98460,7 +98910,7 @@
       "county": "Terrell",
       "fips": "1327368796",
       "population": 281,
-      "website": null,
+      "website": "https://townofsasserga.gov/",
       "url": "/ga/city/sasser/",
       "status": {
         "key": "overdue",
@@ -98584,22 +99034,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 10,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-sasser",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofsasserga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town's own .gov site"
+        },
+        "budget": {
+          "entity_id": "ga-city-sasser",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://townofsasserga.gov/announcements.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No FY2026 adopted budget found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-sasser",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofsasserga.gov/forms.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-sasser",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://townofsasserga.gov/announcements.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-sasser",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofsasserga.gov/contact.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -100013,22 +100508,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 40,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-shady-dale",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-shady-dale",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-shady-dale",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-shady-dale",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-shady-dale",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -108125,7 +108665,7 @@
       "county": "Jackson",
       "fips": "1315775412",
       "population": 282,
-      "website": "http://www.talmoga.com",
+      "website": null,
       "url": "/ga/city/talmo/",
       "status": {
         "key": "on_time",
@@ -108237,22 +108777,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 60,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-talmo",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-talmo",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-talmo",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-talmo",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-talmo",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -124727,22 +125312,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 0,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-woodville",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-woodville",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-woodville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-woodville",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-woodville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",

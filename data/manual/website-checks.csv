@@ -17306,3 +17306,73 @@ ga-city-bishop,budget,fail,https://drive.google.com/file/d/1XYC1Kg59duyXIaDkXGCy
 ga-city-bishop,audit_online,fail,https://www.townofbishop.org/meetings-minutes,,2026-12-22,NH,No audit reports found on the site
 ga-city-bishop,minutes,pass,https://drive.google.com/file/d/1wE3M5EeO0qbq6ifGZC_rgAUUekRsw3xX/view,,2026-12-22,NH,"Council minutes for Sep 2026, linked from Meetings and Minutes page"
 ga-city-bishop,records_contact,fail,https://www.townofbishop.org/bishop-mayor-and-council,,2026-12-22,NH,Clerk listed but no mention of open records found
+ga-city-rhine,website,fail,,,2026-12-22,NH,No official website found
+ga-city-rhine,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-rhine,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-rhine,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-rhine,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-chauncey,website,fail,,,2026-12-22,NH,No official website found
+ga-city-chauncey,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-chauncey,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-chauncey,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-chauncey,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-talmo,website,fail,,,2026-12-22,NH,No official website found
+ga-city-talmo,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-talmo,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-talmo,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-talmo,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-woodville,website,fail,,,2026-12-22,NH,No official website found
+ga-city-woodville,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-woodville,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-woodville,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-woodville,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-shady-dale,website,fail,,,2026-12-22,NH,No official website found
+ga-city-shady-dale,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-shady-dale,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-shady-dale,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-shady-dale,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-fargo,website,fail,,,2026-12-22,NH,No official website found
+ga-city-fargo,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-fargo,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-fargo,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-fargo,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-garfield,website,fail,,,2026-12-22,NH,No official website found
+ga-city-garfield,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-garfield,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-garfield,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-garfield,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-morganton,website,pass,https://cityofmorgantonga.gov/,,2026-12-22,NH,"City's own site with mayor, council and city hall"
+ga-city-morganton,budget,fail,https://cityofmorgantonga.gov/misc-documents/,,2026-12-22,NH,No FY2027 adopted budget found
+ga-city-morganton,audit_online,fail,https://cityofmorgantonga.gov/misc-documents/,,2026-12-22,NH,FY2025 audit not posted
+ga-city-morganton,minutes,fail,https://cityofmorgantonga.gov/mayor-council/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-morganton,records_contact,fail,https://cityofmorgantonga.gov/departments/,,2026-12-22,NH,No mention of open records
+ga-city-sasser,website,pass,https://townofsasserga.gov/,,2026-12-22,NH,Town's own .gov site
+ga-city-sasser,budget,fail,https://townofsasserga.gov/announcements.html,,2026-12-22,NH,No FY2026 adopted budget found
+ga-city-sasser,audit_online,fail,https://townofsasserga.gov/forms.html,,2026-12-22,NH,FY2025 audit not posted
+ga-city-sasser,minutes,fail,https://townofsasserga.gov/announcements.html,,2026-12-22,NH,No agendas or minutes posted
+ga-city-sasser,records_contact,fail,https://townofsasserga.gov/contact.html,,2026-12-22,NH,No mention of open records
+ga-city-newington,website,pass,https://www.newingtonga.com/,,2026-12-22,NH,Town's own site
+ga-city-newington,budget,fail,https://www.newingtonga.com/,,2026-12-22,NH,No FY2026 adopted budget found
+ga-city-newington,audit_online,fail,https://www.newingtonga.com/,,2026-12-22,NH,FY2025 audit not posted
+ga-city-newington,minutes,fail,https://www.newingtonga.com/blog,,2026-12-22,NH,"No agendas or minutes, only meeting notices"
+ga-city-newington,records_contact,fail,https://www.newingtonga.com/,,2026-12-22,NH,No mention of open records
+ga-city-meansville,website,pass,https://cityofmeansville.org/,,2026-12-22,NH,City's own site
+ga-city-meansville,budget,fail,https://cityofmeansville.org/,,2026-12-22,NH,"Only a budget hearing notice, no adopted budget"
+ga-city-meansville,audit_online,fail,https://cityofmeansville.org/,,2026-12-22,NH,FY2025 audit not posted
+ga-city-meansville,minutes,fail,https://cityofmeansville.org/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-meansville,records_contact,fail,https://cityofmeansville.org/,,2026-12-22,NH,No mention of open records
+ga-city-climax,website,pass,https://www.cityofclimaxga.org/,,2026-12-22,NH,City's own site
+ga-city-climax,budget,pass,https://www.cityofclimaxga.org/DocumentCenter/View/294/2026-Approved-Budget-PDF,,2026-12-22,NH,2026 approved budget
+ga-city-climax,audit_online,fail,https://www.cityofclimaxga.org/209/Administration,,2026-12-22,NH,FY2025 audit not posted
+ga-city-climax,minutes,pass,https://www.cityofclimaxga.org/AgendaCenter/ViewFile/Minutes/_11092026-10,,2026-12-22,NH,"Council minutes Nov 9, 2026"
+ga-city-climax,records_contact,pass,https://www.cityofclimaxga.org/FormCenter/General-Forms-4/OPEN-RECORDS-REQUEST-FORM-48,,2026-12-22,NH,Open records request form
+ga-city-graham,website,pass,https://cityofgrahamga.com/,,2026-12-22,NH,City's own site
+ga-city-graham,budget,fail,https://cityofgrahamga.com/city-hall,,2026-12-22,NH,No FY2027 adopted budget found
+ga-city-graham,audit_online,fail,https://cityofgrahamga.com/city-hall,,2026-12-22,NH,FY2025 audit not posted
+ga-city-graham,minutes,fail,https://cityofgrahamga.com/minutes,,2026-12-22,NH,Newest minutes and agendas posted are from 2017
+ga-city-graham,records_contact,pass,https://cityofgrahamga.com/public-information-request,,2026-12-22,NH,Public information request page points to City Hall
+ga-city-carlton,website,pass,http://www.carltongeorgia.com/,,2026-12-22,NH,City's own site
+ga-city-carlton,budget,pass,http://www.carltongeorgia.com/UserFiles/File/2026%20APPROVED%20GENERAL%20BUDGET.pdf,,2026-12-22,NH,2026 approved general budget
+ga-city-carlton,audit_online,fail,http://www.carltongeorgia.com/Budget-v-12.html,,2026-12-22,NH,FY2025 audit not posted
+ga-city-carlton,minutes,pass,http://www.carltongeorgia.com/UserFiles/File/11-3-26%20Council%20Meeting%20Minutes.pdf,,2026-12-22,NH,"Council minutes Nov 3, 2026"
+ga-city-carlton,records_contact,fail,http://www.carltongeorgia.com/Contact-Information-v-14.html,,2026-12-22,NH,No mention of open records
