@@ -16736,3 +16736,63 @@ ga-city-reynolds,budget,fail,https://www.reynoldsga.com/government.php,,2026-12-
 ga-city-reynolds,audit_online,fail,https://www.reynoldsga.com/government.php,,2026-12-22,NH,No audits posted; FY2025 audit not posted
 ga-city-reynolds,minutes,pass,"https://www.reynoldsga.com/pdf/APRIL%2020,%202026%20MTG.pdf",,2026-12-22,NH,"Council minutes April 20, 2026"
 ga-city-reynolds,records_contact,fail,https://www.reynoldsga.com/contact.php,,2026-12-22,NH,City clerk listed but open records not mentioned
+ga-city-homeland,website,pass,https://www.charltoncountyga.us/281/City-of-Homeland,,2026-12-22,NH,City section on the Charlton County site; no separate city site found
+ga-city-homeland,budget,fail,https://www.charltoncountyga.us/281/City-of-Homeland,,2026-12-22,NH,No city budget posted
+ga-city-homeland,audit_online,fail,https://www.charltoncountyga.us/281/City-of-Homeland,,2026-12-22,NH,No city audits posted
+ga-city-homeland,minutes,fail,https://www.charltoncountyga.us/AgendaCenter,,2026-12-22,NH,No Homeland council agendas or minutes in the linked county portals
+ga-city-homeland,records_contact,fail,https://www.charltoncountyga.us/281/City-of-Homeland,,2026-12-22,NH,Clerk listed but nothing about open records requests
+ga-city-crawford,website,fail,,,2026-12-22,NH,No official website found
+ga-city-crawford,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-crawford,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-crawford,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-crawford,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-glenwood,website,fail,,,2026-12-22,NH,No official website found
+ga-city-glenwood,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-glenwood,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-glenwood,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-glenwood,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-bowman,website,pass,https://cityofbowmanga.gov/,,2026-12-22,NH,Official city site
+ga-city-bowman,budget,fail,https://cityofbowmanga.gov/,,2026-12-22,NH,No budget posted
+ga-city-bowman,audit_online,fail,https://cityofbowmanga.gov/,,2026-12-22,NH,No audits posted
+ga-city-bowman,minutes,fail,https://cityofbowmanga.gov/agendas,,2026-12-22,NH,"Latest council agenda and minutes are dated Dec 10, 2025"
+ga-city-bowman,records_contact,fail,https://cityofbowmanga.gov/,,2026-12-22,NH,Nothing about open records requests
+ga-city-allenhurst,website,pass,https://allenhurst.municipalimpact.com/,,2026-12-22,NH,Official town site
+ga-city-allenhurst,budget,fail,https://allenhurst.municipalimpact.com/annual-budget,,2026-12-22,NH,Budget page has no budget document
+ga-city-allenhurst,audit_online,fail,https://allenhurst.municipalimpact.com/financial-reports-audits,,2026-12-22,NH,Audit page has no documents
+ga-city-allenhurst,minutes,fail,https://allenhurst.municipalimpact.com/minutes,,2026-12-22,NH,Minutes and agenda folders have no documents
+ga-city-allenhurst,records_contact,pass,https://allenhurst.municipalimpact.com/public-information-request,,2026-12-22,NH,"Page tells how to file a public information request, with a request form from town offices"
+ga-city-flemington,website,pass,https://cityofflemington.org/,,2026-12-22,NH,Official city site
+ga-city-flemington,budget,pass,https://cityofflemington.org/documents/602/FY27_Adopted_Budget.pdf,,2026-12-22,NH,"FY2027 adopted budget, adoption in June 9, 2026 minutes"
+ga-city-flemington,audit_online,pass,https://cityofflemington.org/audits,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-flemington,minutes,pass,https://cityofflemington.org/documents/602/November_2__2026_Meeting_Minutes-Millage_Rate_Public_Hearing__1.pdf,,2026-12-22,NH,"Council meeting minutes Nov 2, 2026"
+ga-city-flemington,records_contact,pass,https://cityofflemington.org/public-information-request,,2026-12-22,NH,Public information requests go to the Clerk's office
+ga-city-alamo,website,pass,https://www.cityofalamo.us/,,2026-12-22,NH,Official city site
+ga-city-alamo,budget,fail,https://www.cityofalamo.us/CityOrdinances.aspx,,2026-12-22,NH,Only a 2021 budget ordinance posted
+ga-city-alamo,audit_online,fail,https://www.cityofalamo.us/Sitemap.aspx,,2026-12-22,NH,No audits posted
+ga-city-alamo,minutes,pass,https://www.cityofalamo.us/Assets/Files/AgendasAndMinutes/2026/BRN94DDF8178939_011332.pdf,,2026-12-22,NH,"Council minutes Oct 19, 2026"
+ga-city-alamo,records_contact,fail,https://www.cityofalamo.us/ContactUs.aspx,,2026-12-22,NH,Nothing about open records requests
+ga-city-east-ellijay,website,pass,https://www.eastellijay.org/,,2026-12-22,NH,Official city site
+ga-city-east-ellijay,budget,fail,https://www.eastellijay.org/forms-documents/,,2026-12-22,NH,No budget posted
+ga-city-east-ellijay,audit_online,fail,https://www.eastellijay.org/forms-documents/,,2026-12-22,NH,No audits posted
+ga-city-east-ellijay,minutes,pass,https://www.eastellijay.org/wp-content/uploads/2026/10/minutes-august-2026.pdf,,2026-12-22,NH,Council minutes August 2026
+ga-city-east-ellijay,records_contact,fail,https://www.eastellijay.org/city-hall/,,2026-12-22,NH,Nothing about open records requests
+ga-city-woodbury,website,pass,https://www.cityofwoodburyga.gov/,,2026-12-22,NH,Official city site
+ga-city-woodbury,budget,fail,https://www.cityofwoodburyga.gov/s/FY2026-RECONSTRUCTION-BUDGET.pdf,,2026-12-22,NH,"Posted FY2026 budget is marked proposed; Aug 24, 2026 minutes show a revised version adopted, not posted"
+ga-city-woodbury,audit_online,fail,https://www.cityofwoodburyga.gov/,,2026-12-22,NH,"No FY2023, FY2024 or FY2025 audit posted; minutes say audits are in progress"
+ga-city-woodbury,minutes,pass,https://www.cityofwoodburyga.gov/s/82426-Minutes.pdf,,2026-12-22,NH,"Council minutes Aug 24, 2026"
+ga-city-woodbury,records_contact,fail,https://www.cityofwoodburyga.gov/contact,,2026-12-22,NH,Nothing about open records requests
+ga-city-baconton,website,pass,https://www.cityofbaconton.net/,,2026-12-22,NH,Official city site; listed domain does not resolve
+ga-city-baconton,budget,fail,https://www.cityofbaconton.net/citygovernment,,2026-12-22,NH,No budget posted
+ga-city-baconton,audit_online,fail,https://www.cityofbaconton.net/citygovernment,,2026-12-22,NH,No audits posted
+ga-city-baconton,minutes,fail,https://www.cityofbaconton.net/citygovernment,,2026-12-22,NH,No council agendas or minutes posted
+ga-city-baconton,records_contact,fail,https://www.cityofbaconton.net/contact-us,,2026-12-22,NH,Nothing about open records requests
+ga-city-eton,website,pass,https://www.etongeorgia.com/,,2026-12-22,NH,Official city site
+ga-city-eton,budget,fail,https://www.etongeorgia.com/budget-and-finance,,2026-12-22,NH,"No budget posted, only a link to a state university site"
+ga-city-eton,audit_online,fail,https://www.etongeorgia.com/budget-and-finance,,2026-12-22,NH,"No city audits posted, only a link to a state university site"
+ga-city-eton,minutes,pass,https://www.etongeorgia.com/_files/ugd/523620_e02d00c3f30143349c8da9581d2f001f.pdf,,2026-12-22,NH,"Council minutes Nov 3, 2026"
+ga-city-eton,records_contact,pass,https://www.etongeorgia.com/open-records-request,,2026-12-22,NH,Open records request form with city clerk email
+ga-city-rutledge,website,pass,https://www.rutledgega.us/,,2026-12-22,NH,Official city site
+ga-city-rutledge,budget,fail,https://www.rutledgega.us/docs,,2026-12-22,NH,No budget posted
+ga-city-rutledge,audit_online,fail,https://www.rutledgega.us/docs,,2026-12-22,NH,No audits posted
+ga-city-rutledge,minutes,pass,https://www.rutledgega.us/_files/ugd/cf24c6_47bd29d034e54290bab7db8cbb17846e.docx,,2026-12-22,NH,"Council minutes Nov 17, 2026"
+ga-city-rutledge,records_contact,fail,https://www.rutledgega.us/contact,,2026-12-22,NH,Nothing about open records requests
