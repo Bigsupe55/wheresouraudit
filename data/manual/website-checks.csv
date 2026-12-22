@@ -19111,3 +19111,73 @@ nc-city-pembroke,minutes,fail,https://www.pembrokenc.com/meetings/,,2026-12-22,N
 nc-city-pembroke,website,pass,https://www.pembrokenc.com/,,2026-12-22,NH,Official town site
 nc-city-pembroke,audit_online,fail,https://www.pembrokenc.com/finance-department/,,2026-12-22,NH,FY2025 audit not posted; newest audit on the page is FY2018
 nc-city-pembroke,records_contact,fail,https://www.pembrokenc.com/administration/,,2026-12-22,NH,"Clerk is named custodian of public records, but nothing about public records requests"
+nc-city-yadkinville,website,pass,https://www.yadkinville.org/,,2026-12-22,NH,Town website
+nc-city-yadkinville,budget,pass,https://www.yadkinville.org/sites/default/files/uploads/2026-2027-manager-s-approved-budget_final.pdf,,2026-12-22,NH,"FY2027 adopted budget with ordinance adopted June 26, 2026"
+nc-city-yadkinville,audit_online,fail,https://www.yadkinville.org/finance/financial-statements,,2026-12-22,NH,"Latest posted statements are for June 30, 2014; FY2025 audit not posted"
+nc-city-yadkinville,minutes,pass,https://www.yadkinville.org/sites/default/files/uploads/minutes/november-2-2026-boc-minutes_signed.pdf,,2026-12-22,NH,"Board of Commissioners minutes Nov 2, 2026"
+nc-city-yadkinville,records_contact,fail,https://www.yadkinville.org/administration,,2026-12-22,NH,No mention of public records requests found
+nc-city-carthage,website,pass,https://www.townofcarthage.org/Home,,2026-12-22,NH,Town website
+nc-city-carthage,budget,pass,https://www.townofcarthage.org/files/assets/public/v/1/boardscommittees/boc-files/2026-agendas/boc-agenda-packet_8-17-2026.pdf,,2026-12-22,NH,"June 29, 2026 minutes in this packet show the FY2027 budget approved; ordinance with amounts is in the June 29 packet"
+nc-city-carthage,audit_online,fail,https://www.townofcarthage.org/Document-Library,,2026-12-22,NH,Only the June 2024 audited statements are posted; FY2025 audit not posted
+nc-city-carthage,minutes,pass,https://www.townofcarthage.org/files/assets/public/v/1/boardscommittees/boc-files/2026-agendas/boc-agenda-packet_december-21-2026.pdf,,2026-12-22,NH,"Board of Commissioners agenda packet Dec 21, 2026"
+nc-city-carthage,records_contact,pass,https://www.townofcarthage.org/Government/Town-Departments/Administration,,2026-12-22,NH,Administration page says it processes public records requests; request form in Document Library
+nc-city-cajahs-mountain,website,pass,https://www.cajahsmtn.com/,,2026-12-22,NH,Town website
+nc-city-cajahs-mountain,budget,pass,https://town-of-cajahs-mtn.s3.amazonaws.com/files/1/finances/Caj%20Mtn%2020262027%20Budget%20info.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 1, 2026"
+nc-city-cajahs-mountain,audit_online,fail,https://www.cajahsmtn.com/documents/town-financials,,2026-12-22,NH,Only budgets posted; FY2025 audit not posted
+nc-city-cajahs-mountain,minutes,pass,https://town-of-cajahs-mtn.s3.amazonaws.com/files/1/minutes/2026/Minutes%20June%202026%20TC.docx,,2026-12-22,NH,Town Council minutes June 2026
+nc-city-cajahs-mountain,records_contact,fail,https://www.cajahsmtn.com/about/town-manager-town-clerk,,2026-12-22,NH,Clerk and contact pages do not mention public records requests
+nc-city-liberty,website,pass,https://liberty-nc.com/,,2026-12-22,NH,Town website; the old address now belongs to someone else
+nc-city-liberty,budget,pass,https://liberty-nc.com/government/budgets/2026-1/535-adopted-budget-ordinance-2026-2027/file,,2026-12-22,NH,"FY2027 budget ordinance adopted May 26, 2026"
+nc-city-liberty,audit_online,fail,https://liberty-nc.com/government/budgets/2025,,2026-12-22,NH,FY2023 and FY2024 audits posted; FY2025 audit not posted
+nc-city-liberty,minutes,pass,https://liberty-nc.com/government/documents/meeting-documents/mayor-council-meeting/2026-town-council-meeting-documents/minutes/568-9-14-2026-work-session-minutes/file,,2026-12-22,NH,"Town Council work session minutes Sep 14, 2026"
+nc-city-liberty,records_contact,fail,https://liberty-nc.com/government/directory,,2026-12-22,NH,No mention of public records requests found
+nc-city-la-grange,website,pass,http://www.lagrangenc.com/,,2026-12-22,NH,Town website
+nc-city-la-grange,budget,pass,http://www.lagrangenc.com/AgendaCenter/ViewFile/Minutes/_06292026-170,,2026-12-22,NH,"June 29, 2026 minutes show FY2027 budget adopted as proposed, about $11.34 million; full figures in that meeting's agenda packet"
+nc-city-la-grange,audit_online,fail,http://www.lagrangenc.com/759/Audits-and-Financial-Statements,,2026-12-22,NH,Latest posted audit is FY2022; FY2025 audit not posted
+nc-city-la-grange,minutes,pass,http://www.lagrangenc.com/AgendaCenter/ViewFile/Minutes/_11022026-176,,2026-12-22,NH,"Town Council minutes Nov 2, 2026"
+nc-city-la-grange,records_contact,fail,http://www.lagrangenc.com/700/Finance,,2026-12-22,NH,No mention of public records requests found
+nc-city-wilsons-mills,website,pass,https://www.wilsonsmillsnc.org/,,2026-12-22,NH,Town website
+nc-city-wilsons-mills,budget,pass,https://www.wilsonsmillsnc.org/sites/default/files/uploads/minutes/tc-minutes-june-15.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 15, 2026, in council minutes"
+nc-city-wilsons-mills,audit_online,fail,https://www.wilsonsmillsnc.org/finance,,2026-12-22,NH,No audited statements found; FY2025 audit not posted
+nc-city-wilsons-mills,minutes,pass,https://www.wilsonsmillsnc.org/sites/default/files/uploads/minutes/9.21-council-meeting-minutes.pdf,,2026-12-22,NH,"Town Council minutes Sep 21, 2026"
+nc-city-wilsons-mills,records_contact,pass,https://www.wilsonsmillsnc.org/administration,,2026-12-22,NH,Town Clerk is listed as custodian of Town records who responds to requests for information
+nc-city-wentworth,website,pass,https://www.townofwentworth.com/,,2026-12-22,NH,Town website
+nc-city-wentworth,budget,fail,https://www.townofwentworth.com/wp-content/uploads/2026/06/2026-JUNE-2-AGENDA.pdf,,2026-12-22,NH,Only the FY2027 proposed budget and ordinance in the June 2 packet; no adopted copy or June minutes posted
+nc-city-wentworth,audit_online,fail,https://www.townofwentworth.com/documents/,,2026-12-22,NH,No audited statements found; FY2025 audit not posted
+nc-city-wentworth,minutes,pass,https://www.townofwentworth.com/wp-content/uploads/2026/08/2026-AUGUST-4-AGENDA.pdf,,2026-12-22,NH,"Council agenda Aug 4, 2026 with July 7 minutes"
+nc-city-wentworth,records_contact,fail,https://www.townofwentworth.com/contact-us/,,2026-12-22,NH,No mention of public records requests found
+nc-city-tobaccoville,website,pass,https://tobaccovillenc.org/,,2026-12-22,NH,Village website
+nc-city-tobaccoville,budget,fail,https://tobaccovillenc.org/village-government/budget-plans-documents/,,2026-12-22,NH,"FY2027 budget link returns page not found; June 4, 2026 minutes show adoption without amounts"
+nc-city-tobaccoville,audit_online,fail,https://tobaccovillenc.org/village-government/budget-plans-documents/,,2026-12-22,NH,Only budgets and plans posted; FY2025 audit not posted
+nc-city-tobaccoville,minutes,pass,https://tobaccovillenc.org/wp-content/uploads/2026/12/110526-Council-Meeting-Minutes.pdf,,2026-12-22,NH,"Village Council minutes Nov 5, 2026"
+nc-city-tobaccoville,records_contact,fail,https://tobaccovillenc.org/village-government/village-hall/,,2026-12-22,NH,No mention of public records requests found
+nc-city-sylva,website,pass,https://townofsylva.org/,,2026-12-22,NH,Town website
+nc-city-sylva,budget,pass,https://mccmeetings.blob.core.usgovcloudapi.net/sylvanc-pubu/MEET-Minutes-080b14b3c2704dbda17f815e4561fc3e.pdf,,2026-12-22,NH,"FY2027 budget ordinance approved June 11, 2026; amounts in that meeting's agenda packet"
+nc-city-sylva,audit_online,pass,https://townofsylva.org/document-library/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-sylva,minutes,pass,https://mccmeetings.blob.core.usgovcloudapi.net/sylvanc-pubu/MEET-Minutes-f6d1401fd2a144669fe353e4639c8d0d.pdf,,2026-12-22,NH,"Board of Commissioners minutes July 9, 2026"
+nc-city-sylva,records_contact,fail,https://townofsylva.org/departments-services/,,2026-12-22,NH,No mention of public records requests found
+nc-city-franklinton,website,pass,https://www.franklintonnc.gov/,,2026-12-22,NH,Town website
+nc-city-franklinton,budget,pass,https://www.franklintonnc.gov/_files/ugd/9c6a2e_490844778a814b74b4b0b0f5429dcd5f.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted April 21, 2026"
+nc-city-franklinton,audit_online,pass,https://www.franklintonnc.gov/about-5,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-franklinton,minutes,pass,https://www.franklintonnc.gov/_files/ugd/9c6a2e_604181efa3994ea9a2c7e013a56b6042.pdf,,2026-12-22,NH,Board of Commissioners minutes November 2026
+nc-city-franklinton,records_contact,fail,https://www.franklintonnc.gov/general-administration,,2026-12-22,NH,Clerk is named custodian of records but public records requests are not mentioned
+nc-city-marshville,website,pass,https://www.marshville.org/,,2026-12-22,NH,Town website; the listed address no longer resolves
+nc-city-marshville,budget,pass,https://www.marshville.org/DocumentCenter/View/1353/2026-2027-Adopted-Budget,,2026-12-22,NH,"FY2027 budget adopted June 15, 2026"
+nc-city-marshville,audit_online,fail,https://www.marshville.org/1218/Annual-Audits,,2026-12-22,NH,FY2023 and FY2024 audits posted; FY2025 audit not posted
+nc-city-marshville,minutes,pass,https://www.marshville.org/AgendaCenter/ViewFile/Agenda/_12072026-75,,2026-12-22,NH,"Town Council agenda Dec 7, 2026"
+nc-city-marshville,records_contact,fail,https://www.marshville.org/1248/Town-Hall-Administration,,2026-12-22,NH,No mention of public records requests found
+nc-city-swepsonville,website,pass,https://swepsonvillenc.com/,,2026-12-22,NH,Town website
+nc-city-swepsonville,budget,pass,"https://swepsonvillenc.com/JUNE%2016,%202026%20MEETING%20MINUTES.docx?t=202607231211230",,2026-12-22,NH,"June 16, 2026 minutes adopt the proposed FY2027 ordinance; amounts are in the posted budget message and ordinance"
+nc-city-swepsonville,audit_online,fail,https://swepsonvillenc.com/departments/administration/town_clerk.php,,2026-12-22,NH,Only budget ordinances posted; FY2025 audit not posted
+nc-city-swepsonville,minutes,pass,"https://swepsonvillenc.com/NOVEMBER%2017,%202026%20MEETING%20MINUTES.docx?t=202612161519060",,2026-12-22,NH,"Town Council minutes Nov 17, 2026"
+nc-city-swepsonville,records_contact,fail,https://swepsonvillenc.com/departments/administration/town_clerk.php,,2026-12-22,NH,Ethics code mentions records requests but not who handles them or where to send them
+nc-city-murfreesboro,website,pass,https://townofmurfreesboro.com/,,2026-12-22,NH,Town website
+nc-city-murfreesboro,audit_online,fail,https://townofmurfreesboro.com/announcements,,2026-12-22,NH,No audited statements found on the site; FY2025 audit not posted
+nc-city-murfreesboro,records_contact,fail,https://townofmurfreesboro.com/town-administrator-1,,2026-12-22,NH,No mention of public records requests found
+nc-city-grifton,website,pass,https://www.grifton.com/,,2026-12-22,NH,Town website
+nc-city-grifton,records_contact,fail,https://www.grifton.com/newresidents,,2026-12-22,NH,Staff contacts listed; no mention of public records requests in readable text
+nc-city-grifton,budget,pass,https://www.grifton.com/reportbudgetprojects,,2026-12-22,NH,"FY2026-27 budget posted; June 9, 2026 minutes show the board approved it"
+nc-city-grifton,audit_online,fail,https://www.grifton.com/finance,,2026-12-22,NH,No audits posted on the town site; the finance page links only to the state audit search
+nc-city-grifton,minutes,pass,https://www.grifton.com/agendasandminutes,,2026-12-22,NH,"Board agendas posted through December 2026 and June 9, 2026 minutes"
+nc-city-murfreesboro,budget,fail,https://townofmurfreesboro.com/,,2026-12-22,NH,No FY2027 budget found on the site or in its shared meeting folder
+nc-city-murfreesboro,minutes,fail,https://drive.google.com/drive/folders/10_5dDI6kc_0s106H4heAGGM_9Zpdvw0J,,2026-12-22,NH,The 2026 folder of the shared meeting files is empty
