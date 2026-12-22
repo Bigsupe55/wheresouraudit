@@ -16531,3 +16531,68 @@ ga-city-clarkesville,budget,fail,https://www.clarkesvillega.com/how_do_i/documen
 ga-city-clarkesville,audit_online,fail,https://www.clarkesvillega.com/how_do_i/document_center.php,,2026-12-22,NH,No audit found; FY2024 audit not posted
 ga-city-clarkesville,minutes,pass,https://clarkesvillega.granicus.com/ViewPublisher.php?view_id=1,,2026-12-22,NH,"Council agenda Dec 7, 2026 on linked Granicus portal"
 ga-city-clarkesville,records_contact,pass,https://www.clarkesvillega.com/Documents/Government/City%20Manager%20and%20City%20Clerk/open_records_request_form.pdf,,2026-12-22,NH,Open records request form posted
+ga-city-brooklet,website,pass,https://cityofbrooklet.org/,,2026-12-22,NH,Official city site
+ga-city-brooklet,budget,fail,https://cityofbrooklet.org/annual-budget,,2026-12-22,NH,Only a tentative FY2027 budget posted; no adopted FY2027 budget found
+ga-city-brooklet,audit_online,pass,https://cityofbrooklet.org/financial-reports-audits,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-brooklet,minutes,pass,https://cityofbrooklet.org/documents/482/City_Council_Minutes_11-19-26.pdf,,2026-12-22,NH,"Council minutes Nov 19, 2026"
+ga-city-brooklet,records_contact,pass,https://cityofbrooklet.org/open-records,,2026-12-22,NH,Open records page names City Clerk with email
+ga-city-davisboro,website,pass,https://davisboroga.gov/,,2026-12-22,NH,Official city site
+ga-city-davisboro,budget,fail,https://davisboroga.gov/,,2026-12-22,NH,No FY2027 adopted budget found
+ga-city-davisboro,audit_online,fail,https://davisboroga.gov/,,2026-12-22,NH,No audits found on the site
+ga-city-davisboro,minutes,fail,https://davisboroga.gov/agendas-minutes,,2026-12-22,NH,Agendas and minutes page has no documents
+ga-city-davisboro,records_contact,fail,https://davisboroga.gov/departments,,2026-12-22,NH,No open records contact or request method found
+ga-city-pearson,website,fail,,,2026-12-22,NH,No official website found; the address on file no longer belongs to the city
+ga-city-pearson,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-pearson,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-pearson,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-pearson,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-nicholson,website,pass,https://nicholson-ga.com/,,2026-12-22,NH,Official city site
+ga-city-nicholson,budget,fail,https://nicholson-ga.com/?p=2924,,2026-12-22,NH,"Nov 3, 2025 minutes show the 2026 budget ordinance approved, but no amounts or budget document posted"
+ga-city-nicholson,audit_online,fail,https://nicholson-ga.com/?page_id=683,,2026-12-22,NH,No FY2022 to FY2024 audits found on the site
+ga-city-nicholson,minutes,pass,https://nicholson-ga.com/?p=3120,,2026-12-22,NH,"Council minutes Nov 2, 2026"
+ga-city-nicholson,records_contact,pass,https://nicholson-ga.com/wp-content/uploads/2024/09/Opens-Records-Request.pdf,,2026-12-22,NH,Open records request form
+ga-city-ellijay,website,pass,https://ellijay-ga.gov/,,2026-12-22,NH,Official city site
+ga-city-ellijay,budget,fail,https://ellijay-ga.gov/city-council/,,2026-12-22,NH,No adopted 2026 budget found; only budget workshop agendas and a 2022 proposed budget
+ga-city-ellijay,audit_online,partial,https://ellijay-ga.gov/events/city-council-monthly-meeting-january-26-2026-8/,,2026-12-22,NH,FY2024 and FY2025 audits posted on meeting pages; FY2023 audit not posted
+ga-city-ellijay,minutes,pass,https://ellijay-ga.gov/wp-content/uploads/2026/12/December-Council-Packet-2.pdf,,2026-12-22,NH,"Council meeting packet for Dec 21, 2026"
+ga-city-ellijay,records_contact,pass,https://ellijay-ga.gov/departments/freedom-of-information-requests/,,2026-12-22,NH,City Clerk named Open Records Officer
+ga-city-gordon,website,pass,https://cityofgordonga.org/,,2026-12-22,NH,Official city site
+ga-city-gordon,budget,fail,https://cityofgordonga.org/index.php/agenda-and-minutes/,,2026-12-22,NH,No adopted FY2027 budget posted; only budget workshop agendas
+ga-city-gordon,audit_online,fail,https://cityofgordonga.org/index.php/documents-forms/,,2026-12-22,NH,No audits found on the site
+ga-city-gordon,minutes,pass,https://cityofgordonga.org/wp-content/uploads/2026/12/20261204162521462.pdf,,2026-12-22,NH,"Council agenda Dec 7, 2026"
+ga-city-gordon,records_contact,fail,https://cityofgordonga.org/index.php/contact/,,2026-12-22,NH,No open records contact or request method found
+ga-city-pendergrass,website,pass,https://cityofpendergrass.net/,,2026-12-22,NH,Official city site
+ga-city-pendergrass,budget,pass,https://cityofpendergrass.net/wp-content/uploads/2025/12/FY2026-ADOPTED-BUDGET.pdf,,2026-12-22,NH,FY2026 adopted budget
+ga-city-pendergrass,audit_online,fail,https://cityofpendergrass.net/notices/,,2026-12-22,NH,No FY2022 to FY2024 audits found on the site
+ga-city-pendergrass,minutes,pass,https://cityofpendergrass.net/wp-content/uploads/2026/11/November-10-2026-Work-Session-Minutes-Approved.pdf,,2026-12-22,NH,"Council work session minutes Nov 10, 2026"
+ga-city-pendergrass,records_contact,pass,https://cityofpendergrass.net/how-do-i/,,2026-12-22,NH,Open records requests go to the City Clerk by email
+ga-city-warrenton,website,pass,https://www.warrentonga.gov/,,2026-12-22,NH,Official city site
+ga-city-warrenton,budget,fail,https://www.warrentonga.gov/notices.html,,2026-12-22,NH,No FY2026 adopted budget found on the site
+ga-city-warrenton,audit_online,fail,https://www.warrentonga.gov/city-clerk.html,,2026-12-22,NH,No audits found on the site
+ga-city-warrenton,minutes,fail,https://www.warrentonga.gov/city-council.html,,2026-12-22,NH,No agendas or minutes posted
+ga-city-warrenton,records_contact,pass,https://www.warrentonga.gov/city-clerk.html,,2026-12-22,NH,City Clerk page explains how to submit open records requests
+ga-city-twin-city,website,pass,https://twincityga.com/,,2026-12-22,NH,Official city site
+ga-city-twin-city,budget,fail,https://twincityga.com/Assets/Files/AgendasAndMinutes/2025/Dec%2018th%20Special%20Meeting%20minutes.pdf,,2026-12-22,NH,"Dec 18, 2025 minutes show a 2026 budget resolution approved, but no amounts or budget document posted"
+ga-city-twin-city,audit_online,fail,https://twincityga.com/Finance.aspx,,2026-12-22,NH,Only a link to a state site; no audits posted
+ga-city-twin-city,minutes,pass,https://twincityga.com/Assets/Files/AgendasAndMinutes/2026/2.1%20Minutes%20October%206%202026%20Regular%20Meeting.pdf,,2026-12-22,NH,"Commission minutes Oct 6, 2026"
+ga-city-twin-city,records_contact,pass,https://twincityga.com/MayorandCommission.aspx,,2026-12-22,NH,Page calls the city an open records community and says to request records at City Hall
+ga-city-hamilton,website,pass,https://hamiltoncityhall.net/,,2026-12-22,NH,Official city site
+ga-city-hamilton,budget,fail,https://hamiltoncityhall.net/city-council/,,2026-12-22,NH,No FY2026 adopted budget found on the site
+ga-city-hamilton,audit_online,fail,https://hamiltoncityhall.net/city-services/,,2026-12-22,NH,No audits found on the site
+ga-city-hamilton,minutes,pass,https://hamiltoncityhall.net/city/wp-content/uploads/2026/11/October-122026-Council-Meeting-Minutes.pdf,,2026-12-22,NH,"Council minutes Oct 12, 2026"
+ga-city-hamilton,records_contact,pass,https://hamiltoncityhall.net/city-services/forms-and-applications/,,2026-12-22,NH,Records request form posted
+ga-city-butler,website,pass,https://www.cityofbutlerga.com/,,2026-12-22,NH,Official city site
+ga-city-butler,budget,pass,https://www.cityofbutlerga.com/uploads/minutes-agenda_73_620868735.pdf,,2026-12-22,NH,"Sept 8, 2026 minutes adopt the FY2026-2027 budget with amounts"
+ga-city-butler,audit_online,fail,https://www.cityofbutlerga.com/forms-payments.php,,2026-12-22,NH,No audits found on the site
+ga-city-butler,minutes,pass,https://www.cityofbutlerga.com/uploads/minutes-agenda_73_3587678090.pdf,,2026-12-22,NH,"Council minutes Oct 13, 2026"
+ga-city-butler,records_contact,fail,https://www.cityofbutlerga.com/contact-us.php,,2026-12-22,NH,No open records contact or request method found
+ga-city-union-point,website,pass,https://unionpointga.org/,,2026-12-22,NH,Official city site
+ga-city-union-point,budget,fail,https://unionpointga.org/notices/,,2026-12-22,NH,Proposed FY2027 budget hearing posted; no adopted FY2027 budget found
+ga-city-union-point,audit_online,fail,https://unionpointga.org/notices/,,2026-12-22,NH,No audits posted; only a link to a state site
+ga-city-union-point,minutes,pass,https://unionpointga.org/wp-content/uploads/02-NOVEMBER-10-2026-MINUTES.pdf,,2026-12-22,NH,"Council draft minutes Nov 10, 2026"
+ga-city-union-point,records_contact,fail,https://unionpointga.org/notices/,,2026-12-22,NH,No open records contact or request method found
+ga-city-ludowici,website,fail,,,2026-12-22,NH,No official website found
+ga-city-ludowici,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-ludowici,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-ludowici,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-ludowici,records_contact,fail,,,2026-12-22,NH,No official website found
