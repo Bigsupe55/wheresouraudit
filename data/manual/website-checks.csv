@@ -16596,3 +16596,78 @@ ga-city-ludowici,budget,fail,,,2026-12-22,NH,No official website found
 ga-city-ludowici,audit_online,fail,,,2026-12-22,NH,No official website found
 ga-city-ludowici,minutes,fail,,,2026-12-22,NH,No official website found
 ga-city-ludowici,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-mccaysville,website,pass,https://cityofmccaysvillega.gov/,,2026-12-22,NH,Official city site
+ga-city-mccaysville,budget,fail,https://cityofmccaysvillega.gov/finance/,,2026-12-22,NH,FY2027 adopted budget not found on the site
+ga-city-mccaysville,audit_online,fail,https://cityofmccaysvillega.gov/finance/,,2026-12-22,NH,FY2025 audit not posted; FY2024 report is the one linked
+ga-city-mccaysville,minutes,pass,https://cityofmccaysvillega.gov/wp-content/uploads/2026/12/Agenda-12.08.26-UPDATED.pdf,,2026-12-22,NH,"Council agenda Dec 8, 2026"
+ga-city-mccaysville,records_contact,pass,https://cityofmccaysvillega.gov/city-clerk/,,2026-12-22,NH,City Clerk handles open records requests
+ga-city-resaca,website,pass,https://www.resacaga.org/,,2026-12-22,NH,Official town site
+ga-city-resaca,budget,fail,https://www.resacaga.org/government/,,2026-12-22,NH,No FY2027 adopted budget found on the site
+ga-city-resaca,audit_online,fail,https://www.resacaga.org/government/,,2026-12-22,NH,No audit reports found on the site
+ga-city-resaca,minutes,pass,https://www.resacaga.org/october-minutes-3/,,2026-12-22,NH,"Town Council minutes Oct 5, 2026"
+ga-city-resaca,records_contact,fail,https://www.resacaga.org/departments/,,2026-12-22,NH,No open records contact or request form found
+ga-city-lake-park,website,pass,https://www.cityoflakeparkga.com/,,2026-12-22,NH,Official city site
+ga-city-lake-park,budget,fail,https://www.cityoflakeparkga.com/wp-content/uploads/2025/01/December-18-2025-Minutes.pdf,,2026-12-22,NH,Minutes show FY2026 budget adopted but give no amounts; budget document not posted
+ga-city-lake-park,audit_online,fail,https://www.cityoflakeparkga.com/?s=audit,,2026-12-22,NH,No audit reports found on the site
+ga-city-lake-park,minutes,pass,https://www.cityoflakeparkga.com/wp-content/uploads/2026/02/November-3-2026-Minutes.pdf,,2026-12-22,NH,"Council minutes Nov 3, 2026"
+ga-city-lake-park,records_contact,pass,https://www.cityoflakeparkga.com/documents/open-records/,,2026-12-22,NH,Open records request form and email posted
+ga-city-nelson,website,pass,https://nelsongeorgia.com/,,2026-12-22,NH,Official city site
+ga-city-nelson,budget,fail,https://nelsongeorgia.com/fiscal-documents,,2026-12-22,NH,FY2027 adopted budget not posted
+ga-city-nelson,audit_online,pass,https://nelsongeorgia.com/fiscal-documents,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+ga-city-nelson,minutes,pass,https://img1.wsimg.com/blobby/go/6795e9ba-f85b-4869-835c-600781766896/DECEMBER%207%202026%20AGENDA.pdf,,2026-12-22,NH,"Council agenda Dec 7, 2026"
+ga-city-nelson,records_contact,pass,https://nelsongeorgia.com/open-records-request,,2026-12-22,NH,Open records email to the City Clerk
+ga-city-clermont,website,pass,https://www.clermontga.com/,,2026-12-22,NH,Official town site
+ga-city-clermont,budget,pass,https://www.clermontga.com/sites/default/files/uploads/minutes/june-2026-for-web.pdf,,2026-12-22,NH,"Council minutes June 2, 2026 adopt FY2027 budget of $739,400"
+ga-city-clermont,audit_online,fail,https://www.clermontga.com/search/node?keys=audit,,2026-12-22,NH,No audit reports found on the site
+ga-city-clermont,minutes,pass,https://www.clermontga.com/sites/default/files/uploads/november-minutes.pdf,,2026-12-22,NH,"Council minutes Nov 5, 2026"
+ga-city-clermont,records_contact,pass,https://www.clermontga.com/open-records-request,,2026-12-22,NH,Open records request form posted
+ga-city-franklin-springs,website,pass,https://cityoffranklinsprings.com/,,2026-12-22,NH,Official city site
+ga-city-franklin-springs,budget,fail,https://cityoffranklinsprings.com/Assets/Files/Minutes/2025/November%2020%202025%20Council%20Meeting%20Minutes%20.pdf,,2026-12-22,NH,Minutes show 2026 budget approved but give no amounts; budget document not posted
+ga-city-franklin-springs,audit_online,fail,https://cityoffranklinsprings.com/Sitemap.aspx,,2026-12-22,NH,No audit reports found on the site
+ga-city-franklin-springs,minutes,pass,https://cityoffranklinsprings.com/Assets/Files/Dec%2017%202026%20Council%20Agenda.pdf,,2026-12-22,NH,"Council agenda Dec 17, 2026"
+ga-city-franklin-springs,records_contact,pass,https://cityoffranklinsprings.com/OpenRecordsRequest.aspx,,2026-12-22,NH,Open records request form posted
+ga-city-woodbine,website,pass,https://woodbinegeorgia.net/,,2026-12-22,NH,Official city site
+ga-city-woodbine,budget,pass,https://woodbinegeorgia.net/wp-content/uploads/2026/01/2026-Adopted-Budget-Website.pdf,,2026-12-22,NH,2026 budget posted as adopted; council minutes of Jan 2026 adopt it
+ga-city-woodbine,audit_online,fail,https://woodbinegeorgia.net/?s=audit,,2026-12-22,NH,No audit reports found on the site
+ga-city-woodbine,minutes,pass,https://woodbinegeorgia.net/wp-content/uploads/2026/12/11-17-2026-Mins.pdf,,2026-12-22,NH,"Council minutes Nov 17, 2026"
+ga-city-woodbine,records_contact,pass,https://woodbinegeorgia.net/wp-content/uploads/2025/10/Open-Records-Request.pdf,,2026-12-22,NH,Georgia Open Records Act request form posted
+ga-city-broxton,website,pass,https://cityofbroxton.com/,,2026-12-22,NH,Official city site
+ga-city-broxton,budget,fail,https://cityofbroxton.com/?s=budget,,2026-12-22,NH,No budget found on the site
+ga-city-broxton,audit_online,fail,https://cityofbroxton.com/?s=audit,,2026-12-22,NH,No audit reports found on the site
+ga-city-broxton,minutes,fail,https://cityofbroxton.com/city-departments/broxton-city-hall/,,2026-12-22,NH,Only a meeting calendar; no agendas or minutes posted
+ga-city-broxton,records_contact,pass,https://cityofbroxton.com/open-records-request/,,2026-12-22,NH,Open records request form posted
+ga-city-ivey,website,fail,,,2026-12-22,NH,No working website found; the city's address leads to a page with only one link and no city information
+ga-city-ivey,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-ivey,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-ivey,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-ivey,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-hiawassee,website,pass,https://hiawasseega.gov/,,2026-12-22,NH,Official city site
+ga-city-hiawassee,budget,fail,https://hiawasseega.gov/notices/hiawassee-city-council-meeting-agenda-minutes-may-5-2026-600-pm/,,2026-12-22,NH,"Minutes of May 5, 2026 approve FY2027 budget but give no amounts; budget document not posted"
+ga-city-hiawassee,audit_online,fail,https://hiawasseega.gov/?s=audit,,2026-12-22,NH,No audit reports found on the site
+ga-city-hiawassee,minutes,pass,https://hiawasseega.gov/notices/hiawassee-city-council-agenda-december-1-2026-6-pm/,,2026-12-22,NH,"Council agenda Dec 1, 2026"
+ga-city-hiawassee,records_contact,pass,https://hiawasseega.gov/documents/,,2026-12-22,NH,Open records request form posted
+ga-city-oglethorpe,website,pass,https://cityofoglethorpe.com/,,2026-12-22,NH,Official city site
+ga-city-oglethorpe,budget,pass,https://cityofoglethorpe.com/documents/50/2026_CITY_OF_OGLETHORPE_BUDGET.pdf,,2026-12-22,NH,"2026 budget posted; council minutes of Oct 29, 2025 approve it"
+ga-city-oglethorpe,audit_online,fail,https://cityofoglethorpe.com/financial-reports-audits,,2026-12-22,NH,Audit page has no documents
+ga-city-oglethorpe,minutes,pass,https://cityofoglethorpe.com/documents/50/July_2nd__2026__Regular_Council_Session_Minutes.pdf,,2026-12-22,NH,"Council minutes July 2, 2026"
+ga-city-oglethorpe,records_contact,pass,https://cityofoglethorpe.com/public-information-request,,2026-12-22,NH,Public information request form posted
+ga-city-lumber-city,website,pass,https://lumbercityus.org/,,2026-12-22,NH,Official city site
+ga-city-lumber-city,budget,fail,https://lumbercityus.org/,,2026-12-22,NH,No budget found on the site
+ga-city-lumber-city,audit_online,fail,https://lumbercityus.org/,,2026-12-22,NH,No audit reports found on the site
+ga-city-lumber-city,minutes,fail,https://lumbercityus.org/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-lumber-city,records_contact,fail,https://lumbercityus.org/contact-us/,,2026-12-22,NH,No open records contact or request form found
+ga-city-marshallville,website,pass,https://www.cityofmarshallville.org/,,2026-12-22,NH,Official city site
+ga-city-marshallville,budget,fail,https://www.cityofmarshallville.org/search/node?keys=budget,,2026-12-22,NH,No budget found on the site
+ga-city-marshallville,audit_online,fail,https://www.cityofmarshallville.org/search/node?keys=audit,,2026-12-22,NH,No audit reports found on the site
+ga-city-marshallville,minutes,fail,https://www.cityofmarshallville.org/agendas-and-minutes,,2026-12-22,NH,One 2026 meeting listed with no agenda or minutes file
+ga-city-marshallville,records_contact,fail,https://www.cityofmarshallville.org/contact,,2026-12-22,NH,No open records contact or request form found
+ga-city-rochelle,website,fail,,,2026-12-22,NH,No official website found
+ga-city-rochelle,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-rochelle,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-rochelle,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-rochelle,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-enigma,website,fail,,,2026-12-22,NH,No official website found; one page under the town's name has no city information or contact
+ga-city-enigma,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-enigma,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-enigma,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-enigma,records_contact,fail,,,2026-12-22,NH,No official website found
