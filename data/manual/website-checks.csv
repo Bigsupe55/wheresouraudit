@@ -17436,3 +17436,73 @@ ga-city-sumner,budget,fail,https://sumnerga.com/city-hall/,,2026-12-22,NH,No bud
 ga-city-sumner,audit_online,fail,https://sumnerga.com/city-hall/,,2026-12-22,NH,No audit reports posted; FY2024 not found
 ga-city-sumner,minutes,fail,https://www.dropbox.com/sh/qk3g2qspz92apbs/AAAVD8QP9744QSVQMTiq_IDXa/Meeting%20Minutes?dl=0,,2026-12-22,NH,Newest minutes and agendas in the linked folders are from 2023
 ga-city-sumner,records_contact,fail,https://sumnerga.com/contact/,,2026-12-22,NH,No mention of open records found
+ga-city-taylorsville,website,fail,,,2026-12-22,NH,No official website found
+ga-city-taylorsville,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-taylorsville,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-taylorsville,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-taylorsville,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-white-plains,website,fail,,,2026-12-22,NH,No official website found
+ga-city-white-plains,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-white-plains,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-white-plains,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-white-plains,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-pitts,website,fail,,,2026-12-22,NH,No official website found
+ga-city-pitts,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-pitts,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-pitts,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-pitts,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-gum-branch,website,fail,,,2026-12-22,NH,No official website found
+ga-city-gum-branch,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-gum-branch,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-gum-branch,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-gum-branch,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-avalon,website,fail,,,2026-12-22,NH,No official website found
+ga-city-avalon,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-avalon,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-avalon,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-avalon,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-orchard-hill,website,fail,,,2026-12-22,NH,No official website found
+ga-city-orchard-hill,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-orchard-hill,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-orchard-hill,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-orchard-hill,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-avera,website,fail,,,2026-12-22,NH,No official website found
+ga-city-avera,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-avera,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-avera,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-avera,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-brinson,website,fail,,,2026-12-22,NH,No official website found
+ga-city-brinson,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-brinson,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-brinson,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-brinson,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-ellenton,website,fail,,,2026-12-22,NH,No official website found
+ga-city-ellenton,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-ellenton,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-ellenton,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-ellenton,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-hull,website,pass,https://hullga.com/,,2026-12-22,NH,Official city website
+ga-city-hull,budget,fail,https://hullga.com/assets/minutes/minutes_202512.pdf,,2026-12-22,NH,"Dec 23, 2025 minutes approve the 2026 budget without amounts; only the 2025 budget is posted"
+ga-city-hull,audit_online,fail,https://hullga.com/info.html,,2026-12-22,NH,No audit reports posted
+ga-city-hull,minutes,pass,https://hullga.com/assets/minutes/summary_202611.pdf,,2026-12-22,NH,"Council meeting summary Nov 23, 2026"
+ga-city-hull,records_contact,fail,https://hullga.com/about.html,,2026-12-22,NH,"Clerk listed, but no mention of open records"
+ga-city-andersonville,website,pass,https://cityofandersonville.com/,,2026-12-22,NH,Official city website
+ga-city-andersonville,budget,fail,https://cityofandersonville.com/wp-content/uploads/2026/11/FYE2026-27BALANCED-BUDGET.pdf,,2026-12-22,NH,FY2027 budget posted is marked proposed; no adoption shown
+ga-city-andersonville,audit_online,fail,https://cityofandersonville.com/forms/,,2026-12-22,NH,No audit reports posted
+ga-city-andersonville,minutes,pass,https://cityofandersonville.com/wp-content/uploads/2026/11/2026_September-14-Council-Minutes-.pdf,,2026-12-22,NH,"Council minutes Sep 14, 2026"
+ga-city-andersonville,records_contact,fail,https://cityofandersonville.com/city-council/,,2026-12-22,NH,No mention of open records requests
+ga-city-carl,website,pass,https://townofcarl.gov/,,2026-12-22,NH,Official town website
+ga-city-carl,budget,fail,https://img1.wsimg.com/blobby/go/7925e07c-44c9-42f1-8c31-3aa5a6cb8f2f/downloads/4b6cab76-2f58-4926-868b-4f2f234c58dc/Dec%202025.pdf?ver=1797536820539,,2026-12-22,NH,"Dec 18, 2025 minutes adopt the 2026 budget without amounts; only the proposed FY2027 budget document is posted"
+ga-city-carl,audit_online,fail,https://townofcarl.gov/,,2026-12-22,NH,No audit reports posted
+ga-city-carl,minutes,pass,https://img1.wsimg.com/blobby/go/7925e07c-44c9-42f1-8c31-3aa5a6cb8f2f/downloads/af3b75e3-1752-4787-be30-00b4a1b9f23d/2026-12-10%20Work%20Session%20Minutes.pdf?ver=1797536820498,,2026-12-22,NH,"Council work session minutes Dec 10, 2026"
+ga-city-carl,records_contact,fail,https://townofcarl.gov/town-staff,,2026-12-22,NH,No mention of open records requests
+ga-city-culloden,website,pass,https://cityofculloden.com/,,2026-12-22,NH,Official city website
+ga-city-culloden,budget,fail,https://cityofculloden.com/government,,2026-12-22,NH,No FY2026 budget posted
+ga-city-culloden,audit_online,fail,https://cityofculloden.com/government,,2026-12-22,NH,No audit reports posted
+ga-city-culloden,minutes,fail,https://cityofculloden.com/events,,2026-12-22,NH,No council agendas or minutes posted
+ga-city-culloden,records_contact,fail,https://cityofculloden.com/government,,2026-12-22,NH,"Clerk handles requests for documents, but open records are not mentioned"
+ga-city-oliver,website,pass,https://cityofoliverga.gov/,,2026-12-22,NH,Official city website
+ga-city-oliver,budget,fail,https://cityofoliverga.gov/city-hall,,2026-12-22,NH,No FY2026 budget posted
+ga-city-oliver,audit_online,fail,https://cityofoliverga.gov/city-hall,,2026-12-22,NH,No audit reports posted
+ga-city-oliver,minutes,pass,https://base44.app/api/apps/69d7c4e27c94080a3e1fb5aa/files/mp/public/69d7c4e27c94080a3e1fb5aa/1720fef1b_Oct2026Minutes.pdf,,2026-12-22,NH,"Council minutes Oct 5, 2026"
+ga-city-oliver,records_contact,fail,https://cityofoliverga.gov/city-hall,,2026-12-22,NH,No mention of open records requests
