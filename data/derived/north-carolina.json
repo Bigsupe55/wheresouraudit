@@ -37523,22 +37523,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-hillsborough",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.hillsboroughnc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-hillsborough",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.hillsboroughnc.gov/home/showpublisheddocument/1230/639184240690430000",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance adopted June 8, 2026"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-hillsborough",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://portal.laserfiche.com/Portal/browse.aspx?id=2700&repo=r-fee0604e",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 annual financial reports posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-hillsborough",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Minutes-358c0c4c4a194e3b934db04fe4f15a07.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners joint meeting minutes Nov 30, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-hillsborough",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.hillsboroughnc.gov/Home/Components/ServiceDirectory/ServiceDirectory/78",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Says to submit public records requests to the town clerk"
+        }
       },
       "letter": {
         "fy": "2025",
