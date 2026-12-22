@@ -16101,3 +16101,63 @@ ga-city-sandersville,budget,pass,https://www.sandersvillega.org/document_center.
 ga-city-sandersville,audit_online,pass,https://www.sandersvillega.org/document_center.cfm?fid=60&ysnDC=1,,2026-12-22,NH,"2023, 2024 and 2025 audits posted"
 ga-city-sandersville,minutes,pass,https://www.sandersvillega.org/files/Meeting5678_Minutes%2011-16-26.docx,,2026-12-22,NH,"Nov 16, 2026 council minutes"
 ga-city-sandersville,records_contact,pass,https://www.sandersvillega.org/documents/Forms/Open-Records-Request-Form-8-27-2025.docx,,2026-12-22,NH,Open records request form
+ga-city-west-point,website,pass,https://cityofwestpointga.com/,,2026-12-22,NH,Official city site
+ga-city-west-point,budget,fail,https://cityofwestpointga.com/document/2026-budget/,,2026-12-22,NH,Posted 2026 budget is marked Proposed; no adoption minutes or ordinance found
+ga-city-west-point,audit_online,fail,https://cityofwestpointga.com/city-administration/city-finances/,,2026-12-22,NH,No audits posted
+ga-city-west-point,minutes,pass,https://cityofwestpointga.com/wp-content/uploads/Council-minutes-December-14-2026.pdf,,2026-12-22,NH,"Council minutes Dec 14, 2026"
+ga-city-west-point,records_contact,pass,https://cityofwestpointga.com/document/request-for-open-records/,,2026-12-22,NH,Open records request form
+ga-city-ocilla,website,pass,https://cityofocillaga.gov/,,2026-12-22,NH,Official city site
+ga-city-ocilla,budget,fail,https://cityofocillaga.gov/news/,,2026-12-22,NH,Only a proposed 2025-2026 budget posted; no adopted FY2027 budget
+ga-city-ocilla,audit_online,fail,https://cityofocillaga.gov/information/,,2026-12-22,NH,No audits posted
+ga-city-ocilla,minutes,pass,https://cityofocillaga.gov/wp-content/uploads/2026/12/agendaregularmonthlymeeting-12212026.pdf,,2026-12-22,NH,"Council agenda Dec 21, 2026"
+ga-city-ocilla,records_contact,pass,https://cityofocillaga.gov/departments/wpbdp_category/administration/,,2026-12-22,NH,City Clerk handles open records requests
+ga-city-glennville,website,pass,https://glennvillega.gov/,,2026-12-22,NH,Official city site
+ga-city-glennville,budget,fail,https://glennvillega.gov/agendas-minutes/,,2026-12-22,NH,No FY2027 budget posted
+ga-city-glennville,audit_online,fail,https://glennvillega.gov/,,2026-12-22,NH,No audits posted
+ga-city-glennville,minutes,pass,https://glennvillega.gov/wp-content/uploads/2026/11/October-6-2026-Regular-Council-Meeting-Minutes.pdf,,2026-12-22,NH,"Council minutes Oct 6, 2026"
+ga-city-glennville,records_contact,pass,https://glennvillega.gov/departments/city-clerk/open-record-request-form/,,2026-12-22,NH,Open records request form
+ga-city-washington,website,pass,https://www.wga.gov/,,2026-12-22,NH,Official city site
+ga-city-washington,budget,pass,https://www.wga.gov/uploads/documents-center_141_357670995.pdf,,2026-12-22,NH,"FY2026 budget, approved Dec 8, 2025"
+ga-city-washington,audit_online,pass,https://www.wga.gov/documents-center.php,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-washington,minutes,pass,https://www.wga.gov/uploads/documents-center_26_1728311605.pdf,,2026-12-22,NH,"Council minutes June 8, 2026"
+ga-city-washington,records_contact,fail,https://www.wga.gov/contact-us.php,,2026-12-22,NH,"No open records officer, email or form found"
+ga-county-echols,website,pass,https://echolscountyga.com/,,2026-12-22,NH,Official county site
+ga-county-echols,budget,fail,https://echolscountyga.com/wp-content/uploads/2025/10/2025.10.02-Summary-Board-Meeting-Minutes.docx,,2026-12-22,NH,Minutes show FY2026 and FY2027 budgets adopted but no amounts or budget document posted
+ga-county-echols,audit_online,fail,https://echolscountyga.com/documents/,,2026-12-22,NH,No audits posted
+ga-county-echols,minutes,pass,https://echolscountyga.com/wp-content/uploads/2026/12/2026.11.05-Official-Meeting-Minutes.pdf,,2026-12-22,NH,"Commission minutes Nov 5, 2026"
+ga-county-echols,records_contact,pass,https://echolscountyga.com/wp-content/uploads/2014/10/01.23.2020-Pursuant-to-the-open-records-law.pdf,,2026-12-22,NH,Open records request form
+ga-city-leesburg,website,pass,https://www.leesburgga.gov/,,2026-12-22,NH,Official city site
+ga-city-leesburg,budget,fail,https://www.leesburgga.gov/1282/Fiscal-Year-Budgets,,2026-12-22,NH,"Posted FY2027 budget is the Recommended version; June 16, 2026 minutes adopt FY2027 budget without amounts"
+ga-city-leesburg,audit_online,fail,https://www.leesburgga.gov/1278/Finance,,2026-12-22,NH,No audits posted
+ga-city-leesburg,minutes,pass,https://www.leesburgga.gov/AgendaCenter/ViewFile/Minutes/_11032026-44,,2026-12-22,NH,"Council minutes Nov 3, 2026"
+ga-city-leesburg,records_contact,pass,https://www.leesburgga.gov/FormCenter/General-Forms-4/Open-Records-Request-56,,2026-12-22,NH,Open records request form
+ga-city-blackshear,website,pass,https://blackshearga.org/,,2026-12-22,NH,Official city site
+ga-city-blackshear,budget,fail,https://blackshearga.org/public-notices,,2026-12-22,NH,No FY2027 budget posted
+ga-city-blackshear,audit_online,fail,https://blackshearga.org/public-notices,,2026-12-22,NH,No audits posted
+ga-city-blackshear,minutes,pass,https://blackshearga.org/meeting-minutes%2Fagendas,,2026-12-22,NH,"Work session agenda Sep 1, 2026"
+ga-city-blackshear,records_contact,pass,https://blackshearga.org/forms,,2026-12-22,NH,Open records act request form
+ga-city-gray,website,pass,https://grayga.us/,,2026-12-22,NH,Official city site
+ga-city-gray,budget,fail,https://grayga.us/city-government/clerks-office-documents,,2026-12-22,NH,2026 budget posted as tables only; nothing shows it was adopted
+ga-city-gray,audit_online,pass,https://grayga.us/city-government/clerks-office-documents,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-gray,minutes,pass,http://grayga.us/wp-content/uploads/2026/11/10.05.26-COUNCIL.pdf,,2026-12-22,NH,"Council minutes Oct 5, 2026"
+ga-city-gray,records_contact,pass,https://grayga.us/city-government/open-records-request,,2026-12-22,NH,Open records request page and form
+ga-city-hoschton,website,pass,https://www.cityofhoschton.com/,,2026-12-22,NH,Official city site
+ga-city-hoschton,budget,pass,https://www.cityofhoschton.com/DocumentCenter/View/268/2026-Adopted-General--Water-and-Sewer-Budget,,2026-12-22,NH,FY2026 adopted budget
+ga-city-hoschton,audit_online,pass,https://www.cityofhoschton.com/1215/Financial-Statements,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audited statements posted"
+ga-city-hoschton,minutes,pass,https://www.cityofhoschton.com/AgendaCenter/ViewFile/Minutes/_11122026-137,,2026-12-22,NH,"Meeting minutes Nov 12, 2026"
+ga-city-hoschton,records_contact,pass,https://www.cityofhoschton.com/1209/Open-Records-Requests,,2026-12-22,NH,Email and request form for open records
+ga-city-avondale-estates,website,pass,https://www.avondaleestates.org/,,2026-12-22,NH,Official city site
+ga-city-avondale-estates,budget,pass,https://www.avondaleestates.org/DocumentCenter/View/5051/2025-12-10-ORD2025-08-FY2026-BUDGET-ORDINANCE-,,2026-12-22,NH,"FY2026 budget ordinance adopted Dec 10, 2025"
+ga-city-avondale-estates,audit_online,pass,https://www.avondaleestates.org/Archive.aspx?AMID=87,,2026-12-22,NH,"FY2022, FY2023, FY2024 and FY2025 annual financial reports posted"
+ga-city-avondale-estates,minutes,pass,https://www.avondaleestates.org/AgendaCenter/ViewFile/Minutes/_11042026-1673,,2026-12-22,NH,"Meeting minutes Nov 4, 2026"
+ga-city-avondale-estates,records_contact,pass,https://www.avondaleestates.org/876/How-Do-I,,2026-12-22,NH,Open records request form linked
+ga-city-ringgold,website,pass,https://www.cityofringgoldga.gov/,,2026-12-22,NH,Official city site
+ga-city-ringgold,budget,fail,https://www.cityofringgoldga.gov/departments/finance,,2026-12-22,NH,No FY2026 budget posted
+ga-city-ringgold,audit_online,fail,https://www.cityofringgoldga.gov/ordinances-resolutions/ordinances,,2026-12-22,NH,"Only a 2017 audit posted; FY2023, FY2024 and FY2025 audits not posted"
+ga-city-ringgold,minutes,pass,https://www.cityofringgoldga.gov/sites/default/files/uploads/post-agendas/11172026.pdf,,2026-12-22,NH,"Post agenda Nov 16, 2026"
+ga-city-ringgold,records_contact,pass,https://www.cityofringgoldga.gov/sites/default/files/uploads/government/open-rec-req-form-051614.pdf,,2026-12-22,NH,Open records request form
+ga-city-pelham,website,pass,https://cityofpelhamga.com/,,2026-12-22,NH,Official city site
+ga-city-pelham,budget,fail,https://cityofpelhamga.com/BudgetsandAudits.aspx,,2026-12-22,NH,Newest budget posted is FY2024; no FY2027 budget
+ga-city-pelham,audit_online,fail,https://cityofpelhamga.com/BudgetsandAudits.aspx,,2026-12-22,NH,FY2025 and FY2024 audits not posted
+ga-city-pelham,minutes,pass,https://cityofpelhamga.com/Assets/Files/Minutes/2026/MINUTES%20%20REGULAR%20MEETING%202026.10.22.pdf,,2026-12-22,NH,"Council minutes Oct 22, 2026"
+ga-city-pelham,records_contact,pass,https://cityofpelhamga.com/Assets/Files/Residents/Open%20Records%20Request.pdf,,2026-12-22,NH,Open records request form
