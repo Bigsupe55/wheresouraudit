@@ -19181,3 +19181,53 @@ nc-city-grifton,audit_online,fail,https://www.grifton.com/finance,,2026-12-22,NH
 nc-city-grifton,minutes,pass,https://www.grifton.com/agendasandminutes,,2026-12-22,NH,"Board agendas posted through December 2026 and June 9, 2026 minutes"
 nc-city-murfreesboro,budget,fail,https://townofmurfreesboro.com/,,2026-12-22,NH,No FY2027 budget found on the site or in its shared meeting folder
 nc-city-murfreesboro,minutes,fail,https://drive.google.com/drive/folders/10_5dDI6kc_0s106H4heAGGM_9Zpdvw0J,,2026-12-22,NH,The 2026 folder of the shared meeting files is empty
+nc-city-mayodan,website,pass,https://www.townofmayodan.com/,,2026-12-22,NH,Official town website
+nc-city-mayodan,budget,pass,https://irp.cdn-website.com/815bdd17/files/uploaded/2+FINAL+Budget+Book+FY26-27-9e8ff90f.pdf,,2026-12-22,NH,"FY2027 budget book with ordinance adopted June 8, 2026"
+nc-city-mayodan,audit_online,partial,https://irp.cdn-website.com/815bdd17/files/uploaded/Updated_2025+Town+of+Mayodan+Audit+Report+-+Copy.pdf,,2026-12-22,NH,FY2025 audit posted; FY2023 and FY2024 not posted
+nc-city-mayodan,minutes,pass,https://irp.cdn-website.com/815bdd17/files/uploaded/Agenda+packet+12112026-e5738d15.pdf,,2026-12-22,NH,"Town Council agenda Dec 14, 2026"
+nc-city-mayodan,records_contact,fail,https://www.townofmayodan.com/town-clerk,,2026-12-22,NH,Clerk page mentions public records law but not records requests
+nc-city-four-oaks,website,pass,https://www.fouroaks-nc.com/,,2026-12-22,NH,Official town website; the listed address does not load
+nc-city-four-oaks,budget,pass,https://www.fouroaks-nc.com/documents/646/ORC_FY_26-27_Approved_Budget.pdf,,2026-12-22,NH,FY2027 approved budget
+nc-city-four-oaks,audit_online,partial,https://www.fouroaks-nc.com/documents/646/ORC_2025_Four_Oaks_Audit_-_Resubmission.pdf,,2026-12-22,NH,FY2025 and FY2024 audits posted; FY2023 not posted
+nc-city-four-oaks,minutes,pass,https://www.fouroaks-nc.com/documents/646/October_Minutes__2_.pdf,,2026-12-22,NH,"Board of Commissioners minutes Oct 19, 2026"
+nc-city-four-oaks,records_contact,pass,https://www.fouroaks-nc.com/public-information-request,,2026-12-22,NH,Public information request page says how to submit requests
+nc-city-taylorsville,website,pass,https://www.taylorsvillenc.com/,,2026-12-22,NH,Official town website
+nc-city-taylorsville,budget,pass,https://www.taylorsvillenc.com/assets/pdfs/minutes/2026/060226Regular.pdf,,2026-12-22,NH,"Council minutes June 2, 2026 adopt the FY2027 budget ordinance (finance page file is still the preliminary budget)"
+nc-city-taylorsville,audit_online,fail,https://www.taylorsvillenc.com/finance-department,,2026-12-22,NH,FY2025 audit not posted; newest posted audit is FY2022
+nc-city-taylorsville,minutes,pass,https://www.taylorsvillenc.com/assets/pdfs/agendas/2026/120126Regular.pdf,,2026-12-22,NH,"Town Council agenda Dec 1, 2026"
+nc-city-taylorsville,records_contact,fail,https://www.taylorsvillenc.com/administration-department,,2026-12-22,NH,No mention of public records requests found
+nc-city-rockwell,website,pass,https://rockwellnc.gov/,,2026-12-22,NH,Official town website
+nc-city-rockwell,budget,fail,https://rockwellnc.gov/administration/,,2026-12-22,NH,No adopted FY2027 budget found on the town site
+nc-city-rockwell,audit_online,fail,https://rockwellnc.gov/administration/,,2026-12-22,NH,No audits found on the town site
+nc-city-rockwell,minutes,fail,https://rockwellnc.gov/town-council/,,2026-12-22,NH,Meeting schedule only; no agendas or minutes found
+nc-city-rockwell,records_contact,fail,https://rockwellnc.gov/administration/,,2026-12-22,NH,No mention of public records requests found
+nc-city-jonesville,website,pass,https://townofjonesvillenc.com/,,2026-12-22,NH,Official town website; the listed address does not load
+nc-city-jonesville,budget,pass,https://townofjonesvillenc.com/wp-content/uploads/2026/10/FY-2026-2027-BUDGET-ORDINANCE.pdf,,2026-12-22,NH,FY2027 signed budget ordinance adopted June 2026
+nc-city-jonesville,audit_online,pass,https://townofjonesvillenc.com/wp-content/uploads/2026/03/Town-of-Jonesville-North-Carolina-6-30-2025-FS.pdf,,2026-12-22,NH,FY2023 to FY2025 audits posted
+nc-city-jonesville,minutes,pass,https://townofjonesvillenc.com/wp-content/uploads/2026/12/November-9-2026-Regular-Meeting-Minutes.pdf,,2026-12-22,NH,"Town Council minutes Nov 9, 2026"
+nc-city-jonesville,records_contact,fail,https://townofjonesvillenc.com/administration/,,2026-12-22,NH,No mention of public records requests found
+nc-city-richlands,website,pass,https://www.richlandsnc.gov/,,2026-12-22,NH,Official town website
+nc-city-richlands,budget,pass,https://www.richlandsnc.gov/wp-content/uploads/2026/07/Adopted-Budget-FY-26-27-1.pdf,,2026-12-22,NH,FY2027 signed budget ordinance adopted June 2026
+nc-city-richlands,audit_online,fail,https://www.richlandsnc.gov/ordinances-forms/,,2026-12-22,NH,No audit reports found on the town site
+nc-city-richlands,minutes,pass,https://www.richlandsnc.gov/wp-content/uploads/2026/09/26-07-14.pdf,,2026-12-22,NH,"Board of Aldermen minutes July 14, 2026"
+nc-city-richlands,records_contact,fail,https://www.richlandsnc.gov/contact/,,2026-12-22,NH,No mention of public records requests found
+nc-city-haw-river,website,pass,https://townofhawriver.com/default,,2026-12-22,NH,Official town website
+nc-city-haw-river,budget,pass,https://townofhawriver.com/repository/BUDGET_ORDINANCE_FY_26-27_SIGNED_BY_MAYOR_AND_CLERK_6.1.2026.pdf,,2026-12-22,NH,"FY2027 signed budget ordinance, June 1, 2026"
+nc-city-haw-river,audit_online,pass,https://townofhawriver.com/repository/Town_of_Haw_River_6.30.25_-_Audit_amended.pdf,,2026-12-22,NH,FY2023 to FY2025 audits posted
+nc-city-haw-river,minutes,pass,https://townofhawriver.com/repository/Nov_2_2026_minutes.pdf,,2026-12-22,NH,"Town Council minutes Nov 2, 2026"
+nc-city-haw-river,records_contact,fail,https://townofhawriver.com/mcs?mcsid=204,,2026-12-22,NH,No page says where to make a public records request
+nc-city-calabash,website,pass,https://www.townofcalabash.net/,,2026-12-22,NH,Official town website
+nc-city-calabash,budget,fail,https://www.townofcalabash.net/government/mayor_commissioners.php,,2026-12-22,NH,Page names a FY2027 budget ordinance but no document is linked
+nc-city-calabash,audit_online,fail,https://www.townofcalabash.net/departments/administration_taxes.php,,2026-12-22,NH,No audits found on the town site
+nc-city-calabash,minutes,pass,https://www.townofcalabash.net/BOC%20RM%2012-8-2026%20draft%20Agenda.pdf,,2026-12-22,NH,"Board of Commissioners agenda Dec 8, 2026"
+nc-city-calabash,records_contact,fail,https://www.townofcalabash.net/government/mayor_commissioners.php,,2026-12-22,NH,No mention of public records requests found
+nc-city-coats,website,pass,http://www.coatsnc.org/,,2026-12-22,NH,Official town website
+nc-city-coats,budget,pass,http://www.coatsnc.org/Documents/Forms%20and%20Document/Finance/2026.07.21_Adopted_Full%20Budget%20Copy.pdf?t=202608190911480,,2026-12-22,NH,"FY2027 signed budget ordinance adopted July 21, 2026"
+nc-city-coats,audit_online,pass,http://www.coatsnc.org/Coats%202025%20Audit.pdf?t=202601150824330,,2026-12-22,NH,FY2023 to FY2025 audits posted
+nc-city-coats,minutes,pass,http://www.coatsnc.org/2026.12.10_BOC_Regular%20Session_Agenda%20Packet.pdf?t=202612041603510,,2026-12-22,NH,"Board of Commissioners agenda Dec 10, 2026"
+nc-city-coats,records_contact,pass,http://www.coatsnc.org/departments/human_resources/index.php,,2026-12-22,NH,Town Clerk handles public records requests; request form provided
+nc-city-wrightsville-beach,budget,pass,https://wrightsvillebeachnc.portal.civicclerk.com/event/156/files,,2026-12-22,NH,"June 9, 2026 minutes include the budget approval; the FY2027 budget book with its ordinance is posted on the town site"
+nc-city-wrightsville-beach,minutes,pass,https://wrightsvillebeachnc.portal.civicclerk.com/,,2026-12-22,NH,"Board of Aldermen agenda for Dec 9, 2026 on the meeting portal"
+nc-city-wrightsville-beach,website,pass,https://www.townofwrightsvillebeach.com/,,2026-12-22,NH,Official town website
+nc-city-wrightsville-beach,audit_online,pass,https://www.townofwrightsvillebeach.com/DocumentCenter/View/10346/Town-of-Wrightsville-Beach---FY-2025-ACFR,,2026-12-22,NH,FY2023 to FY2025 annual financial reports posted
+nc-city-wrightsville-beach,records_contact,fail,https://www.townofwrightsvillebeach.com/150/General-Administration,,2026-12-22,NH,No mention of public records requests found
