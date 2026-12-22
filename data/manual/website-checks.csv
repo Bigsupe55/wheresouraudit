@@ -17106,3 +17106,73 @@ ga-city-adrian,budget,fail,https://www.cityofadrian.org/files,,2026-12-22,NH,No 
 ga-city-adrian,audit_online,fail,https://www.cityofadrian.org/files,,2026-12-22,NH,Audit pages stop at 2022; FY2023 and FY2024 audits not posted
 ga-city-adrian,minutes,pass,https://www.cityofadrian.org/,,2026-12-22,NH,Meeting agendas dated December 2026 on home page
 ga-city-adrian,records_contact,fail,https://www.cityofadrian.org/,,2026-12-22,NH,No open records information
+ga-city-martin,website,pass,https://townofmartin.com/index.html,,2026-12-22,NH,Town website with officials and calendar. Its page code also held unrelated gambling links when we checked
+ga-city-martin,budget,fail,https://townofmartin.com/city-government.html,,2026-12-22,NH,No FY2026 budget posted
+ga-city-martin,audit_online,fail,https://townofmartin.com/city-government.html,,2026-12-22,NH,No FY2024 audit or earlier audits posted
+ga-city-martin,minutes,fail,https://townofmartin.com/calendar.html,,2026-12-22,NH,Only calendar meeting dates; no agendas or minutes posted
+ga-city-martin,records_contact,fail,https://townofmartin.com/contact-us.html,,2026-12-22,NH,General contact form only; no mention of open records
+ga-city-dillard,website,pass,https://www.cityofdillard.com/,,2026-12-22,NH,City website
+ga-city-dillard,budget,fail,https://www.cityofdillard.com/news-notices,,2026-12-22,NH,No FY2027 budget posted; site says budget documents are at City Hall
+ga-city-dillard,audit_online,fail,https://www.cityofdillard.com/news-notices,,2026-12-22,NH,No FY2025 audit or earlier audits posted
+ga-city-dillard,minutes,fail,https://www.cityofdillard.com/news-notices,,2026-12-22,NH,No agendas or minutes posted; site says they are available through the City Clerk
+ga-city-dillard,records_contact,pass,https://www.cityofdillard.com/news-notices,,2026-12-22,NH,"Public records requests go to the City Clerk office, address and phone given"
+ga-city-keysville,website,pass,http://keysvillega.org/,,2026-12-22,NH,City website; listed ckeysville.com address does not resolve
+ga-city-keysville,budget,fail,http://keysvillega.org/quicklinks.html,,2026-12-22,NH,No FY2026 budget posted
+ga-city-keysville,audit_online,fail,http://keysvillega.org/gov.html,,2026-12-22,NH,No FY2025 audit or earlier audits posted
+ga-city-keysville,minutes,pass,http://keysvillega.org/Keysville%20City%20Council%20Meeting%2006-08-2026%20Includes%20Sign-In%20Sheet%20(2).pdf,,2026-12-22,NH,"Council minutes June 8, 2026"
+ga-city-keysville,records_contact,fail,http://keysvillega.org/howdo.html,,2026-12-22,NH,No mention of open records
+ga-city-gillsville,website,pass,https://townofgillsville.com/,,2026-12-22,NH,Town website
+ga-city-gillsville,budget,fail,https://townofgillsville.com/documents/,,2026-12-22,NH,No FY2027 budget posted
+ga-city-gillsville,audit_online,fail,https://townofgillsville.com/documents/,,2026-12-22,NH,No FY2025 audit or earlier audits posted
+ga-city-gillsville,minutes,pass,https://townofgillsville.com/wp-content/uploads/2026/10/2026-September-Minutes.pdf,,2026-12-22,NH,Town Council minutes September 2026
+ga-city-gillsville,records_contact,fail,https://townofgillsville.com/city-council-and-staff/,,2026-12-22,NH,Town Clerk listed but no mention of open records
+ga-city-woodland,website,pass,http://cityofwoodlandga.org/,,2026-12-22,NH,City website
+ga-city-woodland,budget,pass,http://cityofwoodlandga.org/documents/misc_docs/FY%202026%20City%20of%20Woodland%20Budget.pdf,,2026-12-22,NH,FY2026 budget marked Adopted Budget
+ga-city-woodland,audit_online,fail,http://cityofwoodlandga.org/,,2026-12-22,NH,"No FY2024 audit statements posted, nor FY2022 or FY2023; only a scanned audit announcement"
+ga-city-woodland,minutes,pass,http://cityofwoodlandga.org/documents/minutes/2026/261012_Oct%2012%202026%20Minutes%20Regular%20Meeting.pdf,,2026-12-22,NH,"Council minutes Oct 12, 2026"
+ga-city-woodland,records_contact,fail,http://cityofwoodlandga.org/council.php,,2026-12-22,NH,City Clerk listed but no mention of open records
+ga-city-bronwood,website,pass,https://www.cityofbronwood.org/,,2026-12-22,NH,City website
+ga-city-bronwood,budget,fail,https://www.cityofbronwood.org/departments/,,2026-12-22,NH,No FY2026 budget posted
+ga-city-bronwood,audit_online,fail,https://www.cityofbronwood.org/departments/,,2026-12-22,NH,No FY2024 audit or earlier audits posted
+ga-city-bronwood,minutes,fail,https://www.cityofbronwood.org/events/,,2026-12-22,NH,Meeting schedule only; no agendas or minutes posted
+ga-city-bronwood,records_contact,fail,https://www.cityofbronwood.org/services/,,2026-12-22,NH,General contact only; no mention of open records
+ga-city-harrison,website,fail,,,2026-12-22,NH,No official website found
+ga-city-harrison,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-harrison,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-harrison,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-harrison,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-ambrose,website,fail,,,2026-12-22,NH,No official website found
+ga-city-ambrose,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-ambrose,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-ambrose,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-ambrose,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-cobbtown,website,fail,,,2026-12-22,NH,No official website found
+ga-city-cobbtown,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-cobbtown,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-cobbtown,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-cobbtown,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-higgston,website,fail,,,2026-12-22,NH,No official website found
+ga-city-higgston,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-higgston,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-higgston,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-higgston,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-hiltonia,website,fail,,,2026-12-22,NH,No official website found; an address once used for the town now belongs to someone else
+ga-city-hiltonia,budget,fail,,,2026-12-22,NH,No official website found; an address once used for the town now belongs to someone else
+ga-city-hiltonia,audit_online,fail,,,2026-12-22,NH,No official website found; an address once used for the town now belongs to someone else
+ga-city-hiltonia,minutes,fail,,,2026-12-22,NH,No official website found; an address once used for the town now belongs to someone else
+ga-city-hiltonia,records_contact,fail,,,2026-12-22,NH,No official website found; an address once used for the town now belongs to someone else
+ga-city-rentz,website,fail,,,2026-12-22,NH,No official website found
+ga-city-rentz,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-rentz,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-rentz,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-rentz,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-pinehurst,website,fail,,,2026-12-22,NH,No official website found; an address once used for the town now belongs to someone else
+ga-city-pinehurst,budget,fail,,,2026-12-22,NH,No official website found; an address once used for the town now belongs to someone else
+ga-city-pinehurst,audit_online,fail,,,2026-12-22,NH,No official website found; an address once used for the town now belongs to someone else
+ga-city-pinehurst,minutes,fail,,,2026-12-22,NH,No official website found; an address once used for the town now belongs to someone else
+ga-city-pinehurst,records_contact,fail,,,2026-12-22,NH,No official website found; an address once used for the town now belongs to someone else
+ga-city-sharpsburg,website,pass,https://sharpsburg-ga.gov/,,2026-12-22,NH,Official town website; listed address redirects here
+ga-city-sharpsburg,budget,pass,https://sharpsburg-ga.gov/Assets/Files/Government/Budgets/2026%20Signed%20Resolution%20with%20Approved%20Budget.pdf,,2026-12-22,NH,"FY2026 budget adoption resolution, January 2026"
+ga-city-sharpsburg,audit_online,fail,https://sharpsburg-ga.gov/Budgets.aspx,,2026-12-22,NH,No FY2025 audit or earlier audits posted
+ga-city-sharpsburg,minutes,pass,https://sharpsburg-ga.gov/Assets/Files/AgendasMinutes/2026/Signed-%20September%2014%202026%20Minutes.pdf,,2026-12-22,NH,"Council minutes Sept 14, 2026"
+ga-city-sharpsburg,records_contact,pass,https://sharpsburg-ga.gov/FormsandResources.aspx,,2026-12-22,NH,Open Records Request form posted
