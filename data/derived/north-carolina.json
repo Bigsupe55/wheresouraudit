@@ -80081,22 +80081,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 68,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-spruce-pine",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.sprucepine-nc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-spruce-pine",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.sprucepine-nc.gov/finance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2026-27 annual budget posted in the finance page's Budgets folder"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-spruce-pine",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.sprucepine-nc.gov/finance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted in the finance page's Audits folder"
+        },
+        "minutes": {
+          "entity_id": "nc-city-spruce-pine",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.sprucepine-nc.gov/agendasandminutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council agenda for Dec 14, 2026 and minutes through Oct 26, 2026 posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-spruce-pine",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.sprucepine-nc.gov/contactus",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of public records requests found"
+        }
       },
       "letter": {
         "fy": "2025",
