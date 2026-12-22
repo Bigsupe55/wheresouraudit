@@ -18781,3 +18781,68 @@ nc-city-bessemer-city,minutes,pass,https://bessemercitync.portal.civicclerk.com/
 nc-city-sawmills,minutes,pass,https://sawmillsnc.portal.civicclerk.com/event/14/files,,2026-12-22,NH,"Town Council agenda for Nov 17, 2026 on the meeting portal"
 nc-city-long-view,budget,pass,https://public.powerdms.com/LongViewNC/tree/documents/3383134,,2026-12-22,NH,"FY2027 budget; June 8, 2026 minutes on the same portal show the board adopted it as presented"
 nc-city-long-view,audit_online,fail,https://longviewnc.gov/government/finance.php,,2026-12-22,NH,No audit reports found on the finance page or in the public documents portal
+nc-city-granite-falls,website,pass,https://granitefallsnc.gov/,,2026-12-22,NH,Official town site
+nc-city-granite-falls,budget,pass,https://granitefallsnc.gov/vertical/sites/%7B4576E5AF-4719-425A-8B42-427EECA78B10%7D/uploads/07.15.2026_Council_Meeting_Minutes.pdf,,2026-12-22,NH,"June 15, 2026 minutes approve FY2027 budget ordinance, 19,320,114 dollars"
+nc-city-granite-falls,audit_online,pass,https://granitefallsnc.gov/vertical/sites/%7B4576E5AF-4719-425A-8B42-427EECA78B10%7D/uploads/Town_of_Granite_Falls_-_2025_Audit_Report_-_03.09.26.pdf,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-granite-falls,minutes,pass,https://granitefallsnc.gov/vertical/sites/%7B4576E5AF-4719-425A-8B42-427EECA78B10%7D/uploads/MINUTES_OF_REGULAR_MEETING_NOVEMBER_16_2026.pdf,,2026-12-22,NH,"Council minutes Nov 16, 2026"
+nc-city-granite-falls,records_contact,fail,https://granitefallsnc.gov/staffcontacts,,2026-12-22,NH,No public records request contact found
+nc-city-midway,website,pass,https://midway-nc.gov/,,2026-12-22,NH,Official town site
+nc-city-midway,budget,pass,https://midway-nc.gov/wp-content/uploads/2026/06/Budget-Ordinance-No-26-02.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 1, 2026"
+nc-city-midway,audit_online,pass,https://midway-nc.gov/town-government/town-audit/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-midway,minutes,pass,https://midway-nc.gov/wp-content/uploads/2026/12/Town-Council-Meeting-minutes-November-2-2026.pdf,,2026-12-22,NH,"Council minutes Nov 2, 2026"
+nc-city-midway,records_contact,fail,https://midway-nc.gov/town-government/town-staff/,,2026-12-22,NH,No public records request contact found on site pages
+nc-city-midland,website,pass,https://midlandnc.us/,,2026-12-22,NH,Official town site
+nc-city-midland,budget,pass,https://midlandnc.us/FY26-27%20Budget%20Message.pdf?t=20260513112954125,,2026-12-22,NH,"FY2027 budget with ordinance dated June 9, 2026; June 9 minutes show adoption"
+nc-city-midland,audit_online,fail,https://midlandnc.us/departments/finance/index.php,,2026-12-22,NH,"No audit posted for FY2023, FY2024 or FY2025"
+nc-city-midland,minutes,pass,https://midlandnc.us/2026-11-10%20Minutes%20-%20Signed.pdf?t=20261209074806952,,2026-12-22,NH,"Council minutes Nov 10, 2026"
+nc-city-midland,records_contact,fail,https://midlandnc.us/FY26-27%20Budget%20Message.pdf?t=20260513112954125,,2026-12-22,NH,Budget message mentions public records fees only; no page says who handles requests
+nc-city-raeford,website,pass,https://www.raefordcity.org/,,2026-12-22,NH,Official city site; the listed address is parked
+nc-city-raeford,budget,pass,http://www.raefordcity.org/wp-content/uploads/26.07.01-Approved-Budget.pdf,,2026-12-22,NH,"FY2027 budget, cover marked adopted"
+nc-city-raeford,audit_online,pass,https://www.raefordcity.org/city-council/administration-new/finance/finance-downloadable-documents/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-raeford,minutes,pass,http://www.raefordcity.org/wp-content/uploads/City-Council-minutes-09172026.pdf,,2026-12-22,NH,"Council minutes Sep 17, 2026"
+nc-city-raeford,records_contact,pass,http://www.raefordcity.org/wp-content/uploads/Public-Records-request-form.pdf,,2026-12-22,NH,"Public records request form, submitted to the City Clerk"
+nc-city-whiteville,website,pass,https://whitevillenc.gov/,,2026-12-22,NH,Official city site
+nc-city-whiteville,budget,pass,https://whitevillenc.gov/sites/default/files/uploads/approved-budget-schedule-of-fees-fy-2026-2027.pdf,,2026-12-22,NH,"FY2027 budget, adopted June 9, 2026"
+nc-city-whiteville,audit_online,pass,https://whitevillenc.gov/finance/audit,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-whiteville,minutes,pass,https://whiteville.granicus.com/ViewPublisher.php?view_id=1,,2026-12-22,NH,"Council minutes Nov 24, 2026"
+nc-city-whiteville,records_contact,pass,https://whitevillenc.gov/city-clerk,,2026-12-22,NH,City Clerk page links a public records request form
+nc-city-valdese,website,pass,https://www.townofvaldese.com/,,2026-12-22,NH,Official town site
+nc-city-valdese,budget,pass,https://www.townofvaldese.com/media/uploads/valdese_fy26-27_adopted_budget.pdf,,2026-12-22,NH,FY2027 adopted budget with budget ordinance
+nc-city-valdese,audit_online,pass,https://www.townofvaldese.com/government/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-valdese,minutes,pass,https://www.townofvaldese.com/media/uploads/6_a_11-2-2026.pdf,,2026-12-22,NH,"Council minutes Nov 2, 2026"
+nc-city-valdese,records_contact,fail,https://www.townofvaldese.com/government/town-hall/,,2026-12-22,NH,No public records request contact found
+nc-city-randleman,website,pass,https://cityofrandleman.com/,,2026-12-22,NH,Official city site
+nc-city-randleman,budget,pass,https://cityofrandleman.com/2026-2027%20Annual%20Operating%20Budget%20Document.pdf?t=202605211046070,,2026-12-22,NH,"FY2027 budget document; June 2, 2026 minutes show the proposed budget and ordinance adopted"
+nc-city-randleman,audit_online,fail,https://cityofrandleman.com/finance/cafr_documents/index.php,,2026-12-22,NH,FY2025 audit not posted (not filed with the state); latest posted is FY2023
+nc-city-randleman,minutes,pass,https://cityofrandleman.com/November%2004%202026%20Board%20of%20Alderman%20Meeting%20Minutes.pdf?t=202612091151390,,2026-12-22,NH,"Board of Aldermen minutes Nov 4, 2026"
+nc-city-randleman,records_contact,fail,https://cityofrandleman.com/departments/administration/staff.php,,2026-12-22,NH,Only a police records request page found; no city public records request contact
+nc-city-erwin,website,pass,https://www.erwin-nc.org/,,2026-12-22,NH,Official town site; the listed address is the chamber of commerce
+nc-city-erwin,budget,pass,https://www.erwin-nc.org/wp-content/uploads/2026-June-30-Special-Called.pdf,,2026-12-22,NH,"June 30, 2026 minutes with the signed FY2027 budget ordinance"
+nc-city-erwin,audit_online,pass,https://www.erwin-nc.org/wp-content/uploads/Erwin-2023-Audit-FB-.pdf,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits on the town site; FY2023 file found by search, not linked on the finance page"
+nc-city-erwin,minutes,pass,https://www.erwin-nc.org/wp-content/uploads/2026-September-28-Workshop.pdf,,2026-12-22,NH,"Board of Commissioners minutes Sep 28, 2026"
+nc-city-erwin,records_contact,fail,https://www.erwin-nc.org/departments-services/administration/,,2026-12-22,NH,No public records request contact found
+nc-city-pittsboro,website,pass,https://www.pittsboronc.gov/,,2026-12-22,NH,Official town site
+nc-city-pittsboro,budget,pass,https://www.pittsboronc.gov/DocumentCenter/View/7671/2026-to-2027-Adopted-Budget,,2026-12-22,NH,FY2027 adopted budget
+nc-city-pittsboro,audit_online,pass,https://www.pittsboronc.gov/DocumentCenter/View/7073,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-pittsboro,minutes,pass,https://www.pittsboronc.gov/AgendaCenter/ViewFile/Minutes/_11092026-579,,2026-12-22,NH,"Board of Commissioners minutes Nov 9, 2026"
+nc-city-pittsboro,records_contact,pass,https://www.pittsboronc.gov/463/Public-Records-Request,,2026-12-22,NH,Online public records request form; Town Clerk named for questions
+nc-city-ranlo,website,pass,https://townofranlo.org/,,2026-12-22,NH,Official town site
+nc-city-ranlo,budget,pass,https://townofranlo.org/wp-content/uploads/2026/07/Regular-Meeting-of-the-Board-June-2026-Minutes.pdf,,2026-12-22,NH,"June 11, 2026 minutes approve the FY2027 budget with no changes; posted file with amounts is still labeled proposed draft"
+nc-city-ranlo,audit_online,fail,https://townofranlo.org/departments/finance/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits not posted; latest found is FY2022"
+nc-city-ranlo,minutes,pass,https://townofranlo.org/wp-content/uploads/2026/11/2026-10-08-Regular-Meeting-Minutes.pdf,,2026-12-22,NH,"Board of Commissioners minutes Oct 8, 2026"
+nc-city-ranlo,records_contact,fail,https://townofranlo.org/departments/administration/,,2026-12-22,NH,No public records request contact found
+nc-city-carolina-shores,website,pass,https://www.carolinashoresnc.com/,,2026-12-22,NH,Official town site
+nc-city-carolina-shores,budget,pass,https://www.carolinashoresnc.com/vertical/sites/%7BF0CC8623-36AF-44BE-8374-2599BE01ADE2%7D/uploads/SignedBudget2026(1).pdf,,2026-12-22,NH,FY2027 signed budget ordinance 26-5
+nc-city-carolina-shores,audit_online,pass,https://www.carolinashoresnc.com/index.asp?SEC=9F1398EF-4E26-4FC6-ACD7-5286BD40AAD6&DE=F1F2A2B1-E3C2-4815-AE86-255A7A691601,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-carolina-shores,minutes,pass,https://www.carolinashoresnc.com/vertical/sites/%7BF0CC8623-36AF-44BE-8374-2599BE01ADE2%7D/uploads/TOCSNovPackage2026.pdf,,2026-12-22,NH,"Board of Commissioners agenda packet for Nov 9, 2026"
+nc-city-carolina-shores,records_contact,fail,https://www.carolinashoresnc.com/index.asp?SEC=812F8325-809A-4837-B50A-485B61CFD70F&DE=67AE35F4-56E5-4410-AF4F-E2A71AB879E8,,2026-12-22,NH,Public Records page does not say how or where to make a request
+nc-city-ahoskie,website,pass,https://www.ahoskienc.gov/,,2026-12-22,NH,Official town site
+nc-city-ahoskie,budget,fail,https://www.ahoskienc.gov/Budget,,2026-12-22,NH,Latest ordinance posted is FY2025-26; FY2027 not posted
+nc-city-ahoskie,audit_online,fail,https://www.ahoskienc.gov/Audit,,2026-12-22,NH,FY2025 audit not posted (not filed with the state); links labeled 2022 to 2024 open the 2021 file
+nc-city-ahoskie,records_contact,fail,https://www.ahoskienc.gov/departments/Administration/townclerk,,2026-12-22,NH,No public records request contact found
+nc-city-locust,website,pass,https://locustnc.com/,,2026-12-22,NH,Official city site
+nc-city-locust,budget,pass,https://locustnc.com/wp-content/uploads/2026/06/2026-Budget-Message.pdf,,2026-12-22,NH,"FY2027 budget with ordinance marked adopted June 11, 2026 (signature lines blank)"
+nc-city-locust,audit_online,pass,https://locustnc.com/budget/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted; page links FY2025 and the audit list"
+nc-city-locust,records_contact,fail,https://locustnc.com/administration-department/,,2026-12-22,NH,City Clerk listed but no mention of public records requests
+nc-city-ahoskie,minutes,fail,https://www.ahoskienc.gov/meetingdashboard,,2026-12-22,NH,2026 council meetings are listed with dates only; no agendas or minutes are attached
+nc-city-locust,minutes,pass,https://locustnc.portal.civicclerk.com/,,2026-12-22,NH,"City Council agenda for Dec 10, 2026 on the meeting portal"
