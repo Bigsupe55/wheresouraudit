@@ -15966,3 +15966,68 @@ ga-county-marion,budget,fail,https://www.marioncountyga.org/by-department/financ
 ga-county-marion,audit_online,fail,https://www.marioncountyga.org/by-department/finance/,,2026-12-22,NH,FY2024 audit not posted; newest is FY2020
 ga-county-marion,minutes,fail,https://www.marioncountyga.org/government-courts/board-of-commissioners/,,2026-12-22,NH,Newest agendas are April 2021
 ga-county-marion,records_contact,pass,https://www.marioncountyga.org/by-department/county-administration/,,2026-12-22,NH,Open records section and request form
+ga-city-jackson,website,pass,https://www.cityofjacksonga.com/,,2026-12-22,NH,Official city site
+ga-city-jackson,budget,fail,https://www.cityofjacksonga.com/AgendaCenter,,2026-12-22,NH,"FY2026 adoption not posted; only first reading in Nov 18, 2025 minutes"
+ga-city-jackson,audit_online,fail,https://www.cityofjacksonga.com/DocumentCenter,,2026-12-22,NH,No audits found in documents or site search
+ga-city-jackson,minutes,pass,https://www.cityofjacksonga.com/AgendaCenter/ViewFile/Agenda/_12152026-114,,2026-12-22,NH,"Council meeting Dec 15, 2026"
+ga-city-jackson,records_contact,pass,https://www.cityofjacksonga.com/246/Open-Records-Request,,2026-12-22,NH,"Requests go to City Clerk by email, with request form"
+ga-city-eastman,website,pass,https://eastmanga.gov/,,2026-12-22,NH,Official city site
+ga-city-eastman,budget,fail,https://eastmanga.gov/city-notices/,,2026-12-22,NH,"FY2026 budget approved Dec 22, 2025, but only the recommended summary is posted"
+ga-city-eastman,audit_online,partial,https://eastmanga.gov/wp-content/uploads/city-documents/Files/Notices/2024%20City%20of%20Eastman%20AuditSearch.pdf,,2026-12-22,NH,FY2024 audit posted; FY2022 and FY2023 not posted
+ga-city-eastman,minutes,pass,https://eastmanga.gov/wp-content/uploads/2026/12/Minutes-11-09-26.pdf,,2026-12-22,NH,"Council minutes Nov 9, 2026"
+ga-city-eastman,records_contact,fail,https://eastmanga.gov/contact-us/,,2026-12-22,NH,No open records contact found
+ga-city-sylvester,website,pass,https://cityofsylvester.com/,,2026-12-22,NH,Official city site
+ga-city-sylvester,budget,pass,https://cityofsylvester.com/city-officials/agendas-and-minutes/2026/Minutes/06-15-26%20Council%20Minutes.pdf,,2026-12-22,NH,"FY2027 budget resolution approved June 15, 2026, total just over $29 million"
+ga-city-sylvester,audit_online,fail,https://cityofsylvester.com/departments/finance-department,,2026-12-22,NH,No audits found on site
+ga-city-sylvester,minutes,pass,https://cityofsylvester.com/city-officials/agendas-and-minutes/2026/Agendas/12-14-26%20Council%20Agenda.pdf,,2026-12-22,NH,"Council agenda Dec 14, 2026"
+ga-city-sylvester,records_contact,fail,https://cityofsylvester.com/departments/city-hall,,2026-12-22,NH,No open records contact found
+ga-county-calhoun,website,pass,https://calhouncountyga.com/home/,,2026-12-22,NH,County commissioners site
+ga-county-calhoun,budget,fail,https://calhouncountyga.com/home/,,2026-12-22,NH,Annual Budgets menu item has no link; no budget posted
+ga-county-calhoun,audit_online,fail,https://calhouncountyga.com/home/,,2026-12-22,NH,No audits posted
+ga-county-calhoun,minutes,fail,https://calhouncountyga.com/home/,,2026-12-22,NH,Meeting Minutes menu item has no link; no minutes posted
+ga-county-calhoun,records_contact,fail,https://calhouncountyga.com/contacts/,,2026-12-22,NH,No open records contact found
+ga-city-adel,website,pass,https://www.cityofadelga.gov/,,2026-12-22,NH,Official city site
+ga-city-adel,budget,fail,https://www.cityofadelga.gov/documents/agendas-minutes,,2026-12-22,NH,No FY2027 budget posted; Sept 2026 meeting rows have no files
+ga-city-adel,audit_online,fail,https://www.cityofadelga.gov/documents,,2026-12-22,NH,No audits posted
+ga-city-adel,minutes,pass,https://www.cityofadelga.gov/sites/default/files/uploads/agendas/agenda-4-20-26_0.pdf,,2026-12-22,NH,"Council agenda Apr 20, 2026"
+ga-city-adel,records_contact,fail,https://www.cityofadelga.gov/administration,,2026-12-22,NH,No open records contact found
+ga-city-oakwood,website,pass,https://www.cityofoakwood.net/,,2026-12-22,NH,Official city site
+ga-city-oakwood,budget,pass,https://www.cityofoakwood.net/about_oakwood/budget.php,,2026-12-22,NH,"City lists the file as its adopted 2026 budget; the document itself is the Nov 5, 2025 proposal"
+ga-city-oakwood,audit_online,fail,https://www.cityofoakwood.net/about_oakwood/budget.php,,2026-12-22,NH,No audits posted
+ga-city-oakwood,minutes,fail,https://www.cityofoakwood.net/about_oakwood/council_agendas___minutes.php,,2026-12-22,NH,Newest council agenda posted is March 2020
+ga-city-oakwood,records_contact,pass,https://www.cityofoakwood.net/city_services/open_records_request.php,,2026-12-22,NH,"Open records page names City Clerk, email and form"
+ga-county-stewart,website,pass,https://stewartcountyga.gov/,,2026-12-22,NH,Official county site. Its page code also held unrelated gambling links when we checked
+ga-county-stewart,budget,pass,http://stewartcountyga.gov/stcowp/wp-content/uploads/2026/02/December-25-minutes.pdf,,2026-12-22,NH,"Dec 9, 2025 minutes approve 2026 budget of $6,645,560.55"
+ga-county-stewart,audit_online,fail,https://stewartcountyga.gov/?page_id=491,,2026-12-22,NH,Newest audit posted is FY2023; FY2024 not posted
+ga-county-stewart,minutes,pass,http://stewartcountyga.gov/stcowp/wp-content/uploads/2026/12/November2026Minutes.pdf,,2026-12-22,NH,Commission minutes November 2026
+ga-county-stewart,records_contact,fail,https://stewartcountyga.gov/?page_id=683,,2026-12-22,NH,No open records contact found
+ga-city-blakely,website,pass,https://cityofblakely.net/,,2026-12-22,NH,Official city site
+ga-city-blakely,budget,fail,https://cityofblakely.net/government/budgets/,,2026-12-22,NH,Newest budget posted is 2018
+ga-city-blakely,audit_online,fail,https://cityofblakely.net/government/audits/,,2026-12-22,NH,Newest audit posted is FY2021; FY2024 not posted
+ga-city-blakely,minutes,fail,https://cityofblakely.net/meetings/,,2026-12-22,NH,"Newest council agenda posted is April 2, 2024"
+ga-city-blakely,records_contact,fail,https://cityofblakely.net/departments/city-hall/,,2026-12-22,NH,No open records contact found
+ga-city-senoia,website,pass,https://www.senoia.com/,,2026-12-22,NH,Official city site
+ga-city-senoia,budget,pass,https://www.senoia.com/DocumentCenter/View/547/Operating-Budget-2027,,2026-12-22,NH,"FY2027 budget final adopted Sept 21, 2026"
+ga-city-senoia,audit_online,partial,https://www.senoia.com/DocumentCenter/View/262/Senoia-2025-Audit-Report,,2026-12-22,NH,FY2023 and FY2025 audits posted; FY2024 posted only as a preliminary draft
+ga-city-senoia,minutes,pass,https://senoiaga.civiccms.acsitefactory.com/media/18141,,2026-12-22,NH,"Council meeting Oct 19, 2026 agenda, city meeting portal"
+ga-city-senoia,records_contact,pass,https://www.senoia.com/1253/Request-for-Inspection-of-Records,,2026-12-22,NH,"Names City Clerk as Open Records Officer, email and form"
+ga-county-warren,website,pass,https://www.warrencountyga.com/board-of-commissioners.html,,2026-12-22,NH,"Official county site, shared with the chamber"
+ga-county-warren,budget,pass,https://records.warrencountyga.com/record/54,,2026-12-22,NH,"FY2027 budget adopted June 18, 2026"
+ga-county-warren,audit_online,fail,https://records.warrencountyga.com/record/48,,2026-12-22,NH,"Only FY2025 audit excerpts posted, no full audit report"
+ga-county-warren,minutes,pass,https://records.warrencountyga.com/document/211/pdf,,2026-12-22,NH,"Commission meeting agenda Dec 15, 2026"
+ga-county-warren,records_contact,fail,https://www.warrencountyga.com/board-of-commissioners.html,,2026-12-22,NH,No open records contact found
+ga-city-hiram,website,pass,https://www.cityofhiramga.gov/,,2026-12-22,NH,Official city site
+ga-city-hiram,budget,pass,https://www.cityofhiramga.gov/Ordinance%202026-09%20FY27%20Buudget.pdf?t=202608271250010,,2026-12-22,NH,"FY2027 budget ordinance adopted Aug 25, 2026"
+ga-city-hiram,audit_online,pass,https://www.cityofhiramga.gov/FY2025%20FINANCIAL%20AUDIT%20REPORT.pdf?t=202607280930490,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-hiram,minutes,pass,"https://www.cityofhiramga.gov/December%2016,%202026%20Summary%20Minutes.pdf?t=202612171613360",,2026-12-22,NH,"Council summary minutes Dec 16, 2026"
+ga-city-hiram,records_contact,pass,https://www.cityofhiramga.gov/how_do_i/open_records_request.php,,2026-12-22,NH,Open records request page and online request form
+ga-city-cochran,website,pass,https://www.cityofcochran.com/,,2026-12-22,NH,Official city site
+ga-city-cochran,budget,fail,https://www.cityofcochran.com/financeadmin.aspx,,2026-12-22,NH,Only the proposed FY2027 budget is posted; no adoption found in posted minutes
+ga-city-cochran,audit_online,fail,https://www.cityofcochran.com/financeadmin.aspx,,2026-12-22,NH,Newest audit posted is 2017; FY2025 not posted
+ga-city-cochran,minutes,pass,https://www.cityofcochran.com/Assets/Files/Regular%20Meeting%20Minutes%20-%20September%208%202026%20-%20APPROVED.pdf,,2026-12-22,NH,"Council minutes Sept 8, 2026"
+ga-city-cochran,records_contact,pass,https://www.cityofcochran.com/orr.aspx,,2026-12-22,NH,City Clerk named as contact for open records requests
+ga-city-camilla,website,pass,https://www.camillaga.net/,,2026-12-22,NH,Official city site
+ga-city-camilla,budget,pass,https://www.camillaga.net/FY%202026-2027%20Budget.pdf?t=202610050920060,,2026-12-22,NH,FY2027 budget posted as approved budget
+ga-city-camilla,audit_online,fail,https://www.camillaga.net/departments/finance_department/index.php,,2026-12-22,NH,Newest audit posted is FY2024; FY2025 not posted
+ga-city-camilla,minutes,pass,https://www.camillaga.net/November%209%202026%20Council%20Meeting%20Minutes.pdf?t=202612151435170,,2026-12-22,NH,"Council minutes Nov 9, 2026"
+ga-city-camilla,records_contact,pass,https://www.camillaga.net/departments/city_clerk/,,2026-12-22,NH,"Open records requests go to City Clerk, with form"
