@@ -16471,3 +16471,63 @@ ga-city-aragon,budget,fail,https://www.cityofaragon.com/AnnualApprovedBudget,,20
 ga-city-aragon,audit_online,fail,https://www.cityofaragon.com/AnnualApprovedBudget,,2026-12-22,NH,FY2024 and FY2025 audits not posted; newest is FY2023
 ga-city-aragon,minutes,pass,https://www.cityofaragon.com/_theme/files/Minutes/12-17-26_Minutes-1.pdf,,2026-12-22,NH,"Council minutes Dec 17, 2026"
 ga-city-aragon,records_contact,fail,https://www.cityofaragon.com/ContactUs,,2026-12-22,NH,General contact form only; no open records contact found
+ga-city-midway,website,pass,https://www.historicmidway.com/,,2026-12-22,NH,City's own site
+ga-city-midway,budget,fail,https://www.historicmidway.com/agendas_and_minutes/index.php,,2026-12-22,NH,FY2026 file posted is the proposed budget; no adopted version found
+ga-city-midway,audit_online,fail,https://www.historicmidway.com/departments/financial_statements.php,,2026-12-22,NH,Newest audit posted is 2018; FY2024 audit not posted
+ga-city-midway,minutes,fail,https://www.historicmidway.com/agendas_and_minutes/index.php,,2026-12-22,NH,"Newest agenda or minutes found is Nov 24, 2025"
+ga-city-midway,records_contact,pass,https://www.historicmidway.com/departments/clerks_office.php,,2026-12-22,NH,City Clerk serves as Open Records Custodian; request form posted
+ga-city-wrens,website,pass,https://cityofwrens.com/,,2026-12-22,NH,City's own site
+ga-city-wrens,budget,fail,https://cityofwrens.com/forms-reports/reports/,,2026-12-22,NH,No budget found on site or by site search
+ga-city-wrens,audit_online,fail,https://cityofwrens.com/forms-reports/reports/,,2026-12-22,NH,No audit found; FY2024 audit not posted
+ga-city-wrens,minutes,fail,https://cityofwrens.com/approved-council-meeting-minutes/,,2026-12-22,NH,"Newest minutes posted are June 3, 2025"
+ga-city-wrens,records_contact,fail,https://cityofwrens.com/departments/city-administration/,,2026-12-22,NH,No mention of open records found
+ga-city-bowdon,website,pass,https://www.bowdon.net/,,2026-12-22,NH,City's own site
+ga-city-bowdon,budget,fail,https://www.bowdon.net/agendasandminutes/,,2026-12-22,NH,FY2027 adopted budget not posted; June 2026 minutes show only the public hearing
+ga-city-bowdon,audit_online,fail,https://www.bowdon.net/city-clerk/,,2026-12-22,NH,No audit found; FY2025 audit not posted
+ga-city-bowdon,minutes,pass,https://www.bowdon.net/wp-content/uploads/2026/12/council-meeting-minutes-11-09-2026.pdf,,2026-12-22,NH,"Council minutes Nov 9, 2026"
+ga-city-bowdon,records_contact,pass,https://www.bowdon.net/city-clerk/,,2026-12-22,NH,Open records request form on City Clerk page
+ga-city-varnell,website,pass,https://cityofvarnell.com/,,2026-12-22,NH,City's own site
+ga-city-varnell,budget,pass,https://cityofvarnell.com/wp-content/uploads/2023/11/budget.pdf,,2026-12-22,NH,2026 budget posted; council minutes Nov 2025 show final approval
+ga-city-varnell,audit_online,fail,https://cityofvarnell.com/?page_id=257,,2026-12-22,NH,No audit found in open records files or links page; FY2025 audit not posted
+ga-city-varnell,minutes,pass,https://cityofvarnell.com/wp-content/uploads/OpenRecords/2026/10%20-%20October/October%2020%202026%20Council%20Meeting%20Minutes.pdf,,2026-12-22,NH,"Council minutes Oct 20, 2026"
+ga-city-varnell,records_contact,pass,https://cityofvarnell.com/?page_id=257,,2026-12-22,NH,Open records page with request policy and request form
+ga-city-berkeley-lake,website,pass,https://www.berkeleylake.com/,,2026-12-22,NH,City's own site
+ga-city-berkeley-lake,budget,pass,https://www.berkeleylake.com/Assets/Files/Docs/Finance/Budget/2026%20Budget%20-%20Approved.pdf,,2026-12-22,NH,FY2026 approved budget
+ga-city-berkeley-lake,audit_online,pass,https://www.berkeleylake.com/FinancialReportsArchive.aspx,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-berkeley-lake,minutes,pass,https://www.berkeleylake.com/Assets/Files/Docs/Archives/City-Council-Minutes/2026%2010%2028%20Council%20Meeting%20Minutes.pdf,,2026-12-22,NH,"Council minutes Oct 28, 2026"
+ga-city-berkeley-lake,records_contact,fail,https://www.berkeleylake.com/CityAdministratorClerk.aspx,,2026-12-22,NH,Clerk page calls the clerk custodian of records but does not mention open records requests
+ga-city-sparks,website,fail,,,2026-12-22,NH,No official website found
+ga-city-sparks,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-sparks,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-sparks,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-sparks,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-mount-vernon,website,pass,https://mtvernonga.org/,,2026-12-22,NH,City's own site
+ga-city-mount-vernon,budget,fail,https://mtvernonga.org/DocumentCenter,,2026-12-22,NH,No budget found in document center or site pages
+ga-city-mount-vernon,audit_online,fail,https://mtvernonga.org/DocumentCenter,,2026-12-22,NH,No audit found; FY2025 audit not posted
+ga-city-mount-vernon,minutes,fail,https://mtvernonga.org/DocumentCenter/Index/68,,2026-12-22,NH,Newest agenda or minutes posted are May 2024
+ga-city-mount-vernon,records_contact,fail,https://mtvernonga.org/2149/City-Hall,,2026-12-22,NH,City Clerk listed but no mention of open records
+ga-city-trion,website,pass,https://townoftrion.net/,,2026-12-22,NH,Town's own site
+ga-city-trion,budget,fail,https://townoftrion.net/Budget.aspx,,2026-12-22,NH,Only the 2022-2023 budget posted; FY2027 adopted budget not found
+ga-city-trion,audit_online,fail,https://townoftrion.net/Budget.aspx,,2026-12-22,NH,No audit found; FY2025 audit not posted
+ga-city-trion,minutes,fail,https://townoftrion.net/MeetingMinutes.aspx,,2026-12-22,NH,"Newest minutes are Mar 27, 2025; newest agenda is April 2025"
+ga-city-trion,records_contact,fail,https://townoftrion.net/TownHall.aspx,,2026-12-22,NH,Town Clerk listed but no mention of open records
+ga-city-colquitt,website,pass,https://www.colquittga.gov/,,2026-12-22,NH,City's own site
+ga-city-colquitt,budget,fail,https://m-and-a.colquittga.gov/files/4834a8d7-24a6-4b28-bce6-1b7d434e25c0/city-council-2026-11-05-minutes.pdf,,2026-12-22,NH,"FY2027 budget approved per Nov 5, 2026 minutes but no budget or amounts posted"
+ga-city-colquitt,audit_online,fail,https://www.colquittga.gov/copy-of-bids-rfps,,2026-12-22,NH,No audit found; FY2025 audit not posted
+ga-city-colquitt,minutes,pass,https://m-and-a.colquittga.gov/files/693b1ccc-4e45-45c8-83d0-3b7eb93d538a/city-council-2026-11-10-minutes.pdf,,2026-12-22,NH,"Council minutes Nov 10, 2026"
+ga-city-colquitt,records_contact,pass,https://forms.colquittga.gov/forms/open-records-request,,2026-12-22,NH,Online open records request form
+ga-city-demorest,website,pass,https://www.cityofdemorest.org/,,2026-12-22,NH,City's own site
+ga-city-demorest,budget,fail,https://www.cityofdemorest.org/10.30.25%20Special%20Called%20Meeting%20Minutes%20FINAL.pdf?t=202512051522490,,2026-12-22,NH,"FY2026 budget approved Oct 30, 2025 but no budget or amounts posted"
+ga-city-demorest,audit_online,fail,https://www.cityofdemorest.org/forms/index.php,,2026-12-22,NH,No audit found; FY2025 audit not posted
+ga-city-demorest,minutes,pass,https://www.cityofdemorest.org/7.9.26%20CC%20RS%20Minutes%20FINAL.pdf?t=202609140931570,,2026-12-22,NH,"Council minutes July 9, 2026"
+ga-city-demorest,records_contact,pass,https://www.cityofdemorest.org/contact/index.php,,2026-12-22,NH,Named open records officer on Contact page
+ga-city-maysville,website,pass,https://www.cityofmaysvillega.org/,,2026-12-22,NH,City's own site
+ga-city-maysville,budget,fail,https://www.cityofmaysvillega.org/AgendaCenter,,2026-12-22,NH,No budget found on site; FY2026 adopted budget not posted
+ga-city-maysville,audit_online,fail,https://www.cityofmaysvillega.org/DocumentCenter,,2026-12-22,NH,No audit found; FY2024 audit not posted
+ga-city-maysville,minutes,pass,https://www.cityofmaysvillega.org/AgendaCenter/ViewFile/Minutes/_10132026-201,,2026-12-22,NH,"Council minutes Oct 13, 2026"
+ga-city-maysville,records_contact,pass,https://www.cityofmaysvillega.org/210/Open-Records-Request,,2026-12-22,NH,Open records request page
+ga-city-clarkesville,website,pass,https://www.clarkesvillega.com/,,2026-12-22,NH,City's own site
+ga-city-clarkesville,budget,fail,https://www.clarkesvillega.com/how_do_i/document_center.php,,2026-12-22,NH,No budget found on site; FY2026 adopted budget not posted
+ga-city-clarkesville,audit_online,fail,https://www.clarkesvillega.com/how_do_i/document_center.php,,2026-12-22,NH,No audit found; FY2024 audit not posted
+ga-city-clarkesville,minutes,pass,https://clarkesvillega.granicus.com/ViewPublisher.php?view_id=1,,2026-12-22,NH,"Council agenda Dec 7, 2026 on linked Granicus portal"
+ga-city-clarkesville,records_contact,pass,https://www.clarkesvillega.com/Documents/Government/City%20Manager%20and%20City%20Clerk/open_records_request_form.pdf,,2026-12-22,NH,Open records request form posted
