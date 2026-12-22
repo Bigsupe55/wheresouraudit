@@ -17041,3 +17041,68 @@ ga-city-tiger,budget,fail,https://cityoftiger.com/,,2026-12-22,NH,No FY2026 adop
 ga-city-tiger,audit_online,fail,https://cityoftiger.com/,,2026-12-22,NH,No audits posted
 ga-city-tiger,minutes,fail,https://cityoftiger.com/Meetings.htm,,2026-12-22,NH,Newest minutes posted are from September 2020
 ga-city-tiger,records_contact,fail,https://cityoftiger.com/Contact%20Us.htm,,2026-12-22,NH,No mention of open records requests
+ga-city-ty-ty,website,pass,https://cityoftyty.org/,,2026-12-22,NH,Official city site
+ga-city-ty-ty,budget,fail,https://cityoftyty.org/,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-ty-ty,audit_online,fail,https://cityoftyty.org/,,2026-12-22,NH,No audits posted
+ga-city-ty-ty,minutes,fail,https://cityoftyty.org/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-ty-ty,records_contact,fail,https://cityoftyty.org/,,2026-12-22,NH,No open records information
+ga-city-pavo,website,pass,https://cityofpavo.com/,,2026-12-22,NH,Official city site
+ga-city-pavo,budget,fail,https://cityofpavo.com/wp-content/uploads/2023/10/2023Budget.pdf,,2026-12-22,NH,Only a 2023 budget found; FY2026 budget not posted
+ga-city-pavo,audit_online,fail,https://cityofpavo.com/,,2026-12-22,NH,No audits posted
+ga-city-pavo,minutes,fail,https://cityofpavo.com/meeting-minutes/,,2026-12-22,NH,Newest minutes posted are from May 2023
+ga-city-pavo,records_contact,pass,https://cityofpavo.com/city-hall/,,2026-12-22,NH,"City Hall page says it handles public records, with clerk office address and phone"
+ga-city-waverly-hall,website,pass,https://www.waverlyhallga.gov/,,2026-12-22,NH,Official town site
+ga-city-waverly-hall,budget,fail,https://www.waverlyhallga.gov/officials/minutes/,,2026-12-22,NH,June 2026 minutes show FY2027 budget adopted but give no amounts; budget document not posted
+ga-city-waverly-hall,audit_online,fail,https://www.waverlyhallga.gov/documents/,,2026-12-22,NH,No audits posted
+ga-city-waverly-hall,minutes,pass,https://www.waverlyhallga.gov/wp-content/uploads/2026/11/SeptemberCouncil-Meetings.pdf,,2026-12-22,NH,Council minutes September 2026
+ga-city-waverly-hall,records_contact,fail,https://www.waverlyhallga.gov/residents/how-do-i/,,2026-12-22,NH,Public records link goes nowhere; no page says where to send requests
+ga-city-smithville,website,pass,https://cityofsmithvillegeorgia.org/,,2026-12-22,NH,Official city site
+ga-city-smithville,budget,fail,https://cityofsmithvillegeorgia.org/government/,,2026-12-22,NH,No FY2026 adopted budget posted
+ga-city-smithville,audit_online,fail,https://cityofsmithvillegeorgia.org/government/,,2026-12-22,NH,No audits posted
+ga-city-smithville,minutes,fail,https://cityofsmithvillegeorgia.org/government/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-smithville,records_contact,fail,https://cityofsmithvillegeorgia.org/contact/,,2026-12-22,NH,No open records information
+ga-city-newton,website,pass,https://www.cityofnewtonga.com/,,2026-12-22,NH,Official city site
+ga-city-newton,budget,fail,https://www.cityofnewtonga.com/file-share,,2026-12-22,NH,No FY2026 adopted budget posted; file page holds only 2020 to 2024 minutes and agendas
+ga-city-newton,audit_online,fail,https://www.cityofnewtonga.com/file-share,,2026-12-22,NH,No audits posted
+ga-city-newton,minutes,pass,https://www.cityofnewtonga.com/_files/ugd/06e29d_184ec1466bd04cbeac0eedad26979779.docx,,2026-12-22,NH,"Council meeting agenda Nov 24, 2026"
+ga-city-newton,records_contact,pass,https://www.cityofnewtonga.com/_files/ugd/06e29d_616c019e2bab40a8bb4aa33f310e2337.pdf,,2026-12-22,NH,"Open records request form, returned to the City Clerk"
+ga-city-helen,website,pass,https://www.cityofhelen.org/,,2026-12-22,NH,Official city site
+ga-city-helen,budget,pass,https://www.cityofhelen.org/_files/ugd/2f40d9_8904baa85c914d748b78b96d69f8d2ed.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 25, 2026"
+ga-city-helen,audit_online,pass,https://www.cityofhelen.org/_files/ugd/2f40d9_117c6253390e4245bd6edcb5d3919a11.pdf,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted on finance page"
+ga-city-helen,minutes,pass,https://www.cityofhelen.org/_files/ugd/2f40d9_7f39aa727e2543cb9244764b7f9d3ffe.pdf,,2026-12-22,NH,"Commission meeting document listed under 2026, Nov 17"
+ga-city-helen,records_contact,pass,https://www.cityofhelen.org/city-forms,,2026-12-22,NH,City Hall open records request form
+ga-city-brooks,website,pass,https://www.brooksga.com/,,2026-12-22,NH,Official town site
+ga-city-brooks,budget,pass,https://www.brooksga.com/Assets/Files/FY2027%20Budget%20w%202%20COLA%20Approved%20on%2006152026.pdf,,2026-12-22,NH,"FY2027 budget adopted June 15, 2026"
+ga-city-brooks,audit_online,partial,https://www.brooksga.com/Assets/Files/BROOKS%202025%20AUDIT%20TO%20DEPT%20OF%20AUDITS.pdf,,2026-12-22,NH,FY2025 audit posted; FY2023 and FY2024 audits not posted
+ga-city-brooks,minutes,pass,https://www.brooksga.com/Assets/Files/November%204%202026%20Approved%20Council%20Minutes%2011172026.pdf,,2026-12-22,NH,"Council minutes Nov 4, 2026, approved Nov 17"
+ga-city-brooks,records_contact,pass,https://www.brooksga.com/Forms.aspx,,2026-12-22,NH,Open records request form posted
+ga-city-mcintyre,website,pass,https://www.mcintyrega.com/,,2026-12-22,NH,Official city site
+ga-city-mcintyre,budget,fail,https://www.mcintyrega.com/2022_budget/index.php,,2026-12-22,NH,Only the proposed 2026 budget is posted; no adopted version
+ga-city-mcintyre,audit_online,fail,https://www.mcintyrega.com/Town%20of%20McIntyre%202021.pdf,,2026-12-22,NH,Newest audit posted is 2021; FY2023 to FY2025 not posted
+ga-city-mcintyre,minutes,pass,https://www.mcintyrega.com/10052026%20council%20minutes.pdf?t=202611060901580,,2026-12-22,NH,"Council minutes Oct 5, 2026"
+ga-city-mcintyre,records_contact,fail,https://www.mcintyrega.com/contacts/index.php,,2026-12-22,NH,Contact page does not mention open records
+ga-city-riceboro,website,pass,https://www.cityofriceboro.org/,,2026-12-22,NH,Official city site
+ga-city-riceboro,budget,fail,https://www.cityofriceboro.org/official-government-website-budget,,2026-12-22,NH,Newest budget posted is FY2026; FY2027 adopted budget not posted
+ga-city-riceboro,audit_online,fail,https://www.cityofriceboro.org/official-government-website-document-library,,2026-12-22,NH,No audits posted
+ga-city-riceboro,minutes,pass,https://www.cityofriceboro.org/wp-admin/admin-ajax.php?action=aiis_agenda_view&item=0175S6ILC5LKJ33543RRC3QFP64DGK63GO,,2026-12-22,NH,"Council minutes Nov 3, 2026"
+ga-city-riceboro,records_contact,pass,https://www.cityofriceboro.org/official-government-website-budget,,2026-12-22,NH,Every page has a Georgia Open Records Act request form
+ga-city-dudley,website,fail,,,2026-12-22,NH,No official website found (cityofdudley.com calls itself an unofficial placeholder)
+ga-city-dudley,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-dudley,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-dudley,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-dudley,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-whitesburg,website,pass,https://www.whitesburg-ga.com/,,2026-12-22,NH,Official city site
+ga-city-whitesburg,budget,pass,https://www.whitesburg-ga.com/_files/ugd/afbd90_2764f7b6152c41018c2f09df0939a461.pdf,,2026-12-22,NH,"2026 budget marked adopted January 5, 2026"
+ga-city-whitesburg,audit_online,fail,https://www.whitesburg-ga.com/2026,,2026-12-22,NH,No audits posted
+ga-city-whitesburg,minutes,pass,https://www.whitesburg-ga.com/_files/ugd/afbd90_08b14808ab3a42568a91074c0189037a.pdf,,2026-12-22,NH,"Council meeting minutes Nov 9, 2026"
+ga-city-whitesburg,records_contact,pass,https://www.whitesburg-ga.com/copy-of-departments,,2026-12-22,NH,Open record request form posted
+ga-city-north-high-shoals,website,pass,https://northhighshoals.org/,,2026-12-22,NH,Official town site
+ga-city-north-high-shoals,budget,fail,https://cdn.townweb.com/northhighshoals.org/wp-content/uploads/2026/09/2026-0622-Public-Hearing-and-June-Council-meeting-APPROVED-Minutes.pdf,,2026-12-22,NH,"Minutes show FY2027 budget approved June 22, 2026 but no amounts or budget document posted"
+ga-city-north-high-shoals,audit_online,fail,https://northhighshoals.org/agendas-minutes/,,2026-12-22,NH,No audits posted
+ga-city-north-high-shoals,minutes,pass,https://cdn.townweb.com/northhighshoals.org/wp-content/uploads/2026/11/2026-1026-October-Council-meeting-APPROVED-Minutes-.pdf,,2026-12-22,NH,"Council minutes Oct 26, 2026"
+ga-city-north-high-shoals,records_contact,fail,https://northhighshoals.org/contact-us/,,2026-12-22,NH,No open records information
+ga-city-adrian,website,pass,https://www.cityofadrian.org/,,2026-12-22,NH,Official city site
+ga-city-adrian,budget,fail,https://www.cityofadrian.org/files,,2026-12-22,NH,No 2026 adopted budget posted; budget pages cover 2022 and 2024
+ga-city-adrian,audit_online,fail,https://www.cityofadrian.org/files,,2026-12-22,NH,Audit pages stop at 2022; FY2023 and FY2024 audits not posted
+ga-city-adrian,minutes,pass,https://www.cityofadrian.org/,,2026-12-22,NH,Meeting agendas dated December 2026 on home page
+ga-city-adrian,records_contact,fail,https://www.cityofadrian.org/,,2026-12-22,NH,No open records information
