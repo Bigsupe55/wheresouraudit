@@ -45032,7 +45032,7 @@
       "county": "Rowan",
       "fips": "3715936860",
       "population": 3712,
-      "website": "http://www.townoflanois.com",
+      "website": "https://townoflandisnc.gov/",
       "url": "/nc/city/landis/",
       "status": {
         "key": "late",
@@ -45111,22 +45111,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 63,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-landis",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townoflandisnc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-landis",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://townoflandisnc.gov/wp-content/uploads/2026/06/FY27-Adopted-Budget-Book.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget with ordinance adopted Jun 8, 2026"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-landis",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://townoflandisnc.gov/departments/finance/audit-budgeting/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-landis",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://townoflandisnc.gov/government/board-meeting-minutes-agendas/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Minutes page says it is under construction; no agenda or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-landis",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townoflandisnc.gov/departments/administration/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request information found"
+        }
       },
       "letter": {
         "fy": "2025",

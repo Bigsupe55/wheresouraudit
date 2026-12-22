@@ -18976,3 +18976,8 @@ nc-city-lillington,audit_online,fail,http://www.lillingtonnc.org/finance/,,2026-
 nc-city-lillington,minutes,pass,http://lillingtonnc.org/downloads/notice-of-special-meeting-062920261.pdf,,2026-12-22,NH,"Town Board special meeting notice and agenda, June 29, 2026"
 nc-city-lillington,records_contact,pass,http://www.lillingtonnc.org/administration/?btid=25&bid=2492,,2026-12-22,NH,Public records request form to Town Clerk
 nc-city-lillington,budget,pass,https://treefree.harnett.org/WebLink/DocView.aspx?id=6620215&dbid=0&repo=HarnettCounty,,2026-12-22,NH,"FY2027 budget ordinance in the June 24, 2026 agenda packet; June 29, 2026 minutes record the board taking it up for adoption"
+nc-city-landis,website,pass,https://townoflandisnc.gov/,,2026-12-22,NH,Official town website
+nc-city-landis,budget,pass,https://townoflandisnc.gov/wp-content/uploads/2026/06/FY27-Adopted-Budget-Book.pdf,,2026-12-22,NH,"FY2027 adopted budget with ordinance adopted Jun 8, 2026"
+nc-city-landis,audit_online,pass,https://townoflandisnc.gov/departments/finance/audit-budgeting/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-landis,minutes,fail,https://townoflandisnc.gov/government/board-meeting-minutes-agendas/,,2026-12-22,NH,Minutes page says it is under construction; no agenda or minutes posted
+nc-city-landis,records_contact,fail,https://townoflandisnc.gov/departments/administration/,,2026-12-22,NH,No public records request information found
