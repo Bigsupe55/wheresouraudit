@@ -4758,7 +4758,7 @@
       "county": "Beaufort",
       "fips": "3701399013",
       "population": 44468,
-      "website": null,
+      "website": "https://beaufortcountync.gov/",
       "url": "/nc/county/beaufort/",
       "status": {
         "key": "on_time",
@@ -4849,22 +4849,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-beaufort",
+          "item": "website",
+          "result": "pass",
+          "url": "https://beaufortcountync.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-beaufort",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://beaufortcountync.gov/DocumentCenter/View/2421/FY-26-27-Signed-Budget-Ordinance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 signed budget ordinance"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-beaufort",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://beaufortcountync.gov/225/Audits",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-beaufort",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://beaufortcountync.gov/AgendaCenter",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board agenda December 7, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-beaufort",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://beaufortcountync.gov/219/Clerk-to-the-Board",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Clerk to the Board provides public access to records"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -19545,7 +19590,7 @@
       "county": "Dare",
       "fips": "3705599055",
       "population": 37826,
-      "website": "http://www.darenc.com",
+      "website": "https://www.darenc.gov/",
       "url": "/nc/county/dare/",
       "status": {
         "key": "on_time",
@@ -19636,22 +19681,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-dare",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.darenc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-dare",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.darenc.gov/home/showpublisheddocument/17437/639168533531870000",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-dare",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.darenc.gov/departments/finance/annual-comprehensive-financial-reports",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-dare",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.darenc.gov/home/showpublisheddocument/18235/639325102885130000",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes November 2, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-dare",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.darenc.gov/departments/public-relations/public-records-requests",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request page and form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -19995,7 +20085,7 @@
       "county": "Davie",
       "fips": "3705999059",
       "population": 43533,
-      "website": "http://www.co.davie.nc.us/",
+      "website": "https://www.daviecountync.gov/",
       "url": "/nc/county/davie/",
       "status": {
         "key": "on_time",
@@ -20086,22 +20176,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-davie",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.daviecountync.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-davie",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.daviecountync.gov/DocumentCenter/View/18884/FY-2026-2027-Budget-Ordinance-Adopted-PDF",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget ordinance"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-davie",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.daviecountync.gov/223/Audits",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-davie",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.daviecountync.gov/264/Agendas-Minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board agenda December 7, 2026 in linked meeting portal"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-davie",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.daviecountync.gov/925/Public-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records policy and request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -32258,22 +32393,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 65,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-halifax",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.halifaxnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-halifax",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.halifaxnc.com/DocumentCenter/View/5360/FY26-27_BudgetOrdinance_FINAL",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget ordinance"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-halifax",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.halifaxnc.com/Archive.aspx?AMID=36",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023 and FY2024 audits posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-halifax",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://halifaxconc.portal.civicclerk.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board agenda December 7, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-halifax",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.halifaxnc.com/SiteMap",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request contact or form found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -34753,22 +34933,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-hickory",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.hickorync.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city website"
+        },
+        "budget": {
+          "entity_id": "nc-city-hickory",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.hickorync.gov/sites/default/files/hickoryncgov/Finance/Budget/Adopted%20Budget%20FY26-27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-hickory",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.hickorync.gov/accounting",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-hickory",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.hickorync.gov/sites/default/files/hickoryncgov/Council/Agendas/20261215%20-%20City%20Council%20Agenda%20-%20December%2015,%202026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council agenda December 15, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-hickory",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.hickorync.gov/legal",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Named role and email for public records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -36181,7 +36406,7 @@
       "county": "Wake",
       "fips": "3718332260",
       "population": 43524,
-      "website": "http://www.hollyspringsnc.us",
+      "website": "https://www.hollyspringsnc.gov/",
       "url": "/nc/city/holly-springs/",
       "status": {
         "key": "on_time",
@@ -36272,22 +36497,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-holly-springs",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.hollyspringsnc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-holly-springs",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.hollyspringsnc.gov/DocumentCenter/View/55037",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 approved budget book"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-holly-springs",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.hollyspringsnc.gov/174/Budget-and-Financial-Reports",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-holly-springs",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.hollyspringsnc.gov/2736/Agendas-Minutes-Videos",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council agenda December 15, 2026 in linked meeting portal"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-holly-springs",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.hollyspringsnc.gov/1709/Public-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town Clerk is records custodian; request page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -37284,22 +37554,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 87,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-indian-trail",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.indiantrail.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-indian-trail",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.indiantrail.org/1886/Fiscal-Year-2026-2027-Approved-Budget",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 approved budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-indian-trail",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.indiantrail.org/Archive.aspx?AMID=38",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-indian-trail",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.indiantrail.org/AgendaCenter/ViewFile/Agenda/_12212026-767",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council agenda December 21, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-indian-trail",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.indiantrail.org/440/Public-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town Clerk is records custodian; request form"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -37665,22 +37980,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-jackson",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.jacksonnc.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-jackson",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.jacksonnc.org/Archive.aspx?ADID=83",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 approved budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-jackson",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.jacksonnc.org/Archive.aspx?AMID=37",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-jackson",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.jacksonnc.org/AgendaCenter/ViewFile/Minutes/_12072026-227",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes December 7, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-jackson",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.jacksonnc.org/346/Public-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request form and email"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -47929,7 +48289,7 @@
       "county": "McDowell",
       "fips": "3711199111",
       "population": 44717,
-      "website": "http://www.mcdowellgov.com/",
+      "website": "https://mcdowellnc.gov/",
       "url": "/nc/county/mcdowell/",
       "status": {
         "key": "on_time",
@@ -48020,22 +48380,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 65,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-mcdowell",
+          "item": "website",
+          "result": "pass",
+          "url": "https://mcdowellnc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-mcdowell",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://mcdowellnc.gov/county/budget-information/FY%202027%20Budget%20Ordinance.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance; adoption shown in June 30, 2026 minutes"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-mcdowell",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://mcdowellnc.gov/county/facts-and-figures/audit",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Latest audit posted is FY2022; FY2023, FY2024 and FY2025 not posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-mcdowell",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://mcdowellnc.gov/commissioners/meeting-minutes/2026/11-30-26%20Minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes November 30, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-mcdowell",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://mcdowellnc.gov/county/facts-and-figures",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request contact or form found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -57156,7 +57561,7 @@
       "county": "Pasquotank",
       "fips": "3713999139",
       "population": 40821,
-      "website": "http://www.co.pasquotank.nc.us/",
+      "website": "https://www.pasquotankcountync.org/",
       "url": "/nc/county/pasquotank/",
       "status": {
         "key": "on_time",
@@ -57247,22 +57652,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-pasquotank",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.pasquotankcountync.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-pasquotank",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.pasquotankcountync.org/s/2026budgetordinance.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance; adopted per June 15, 2026 minutes"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-pasquotank",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.pasquotankcountync.org/finance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-pasquotank",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.pasquotankcountync.org/s/11-16-26-Commissioner-Minutes-Final.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes November 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-pasquotank",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.pasquotankcountync.org/clerk-to-the-board",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Only the elections board page gives a records request email; none for county government"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -58106,7 +58556,7 @@
       "county": "Person",
       "fips": "3714599145",
       "population": 39127,
-      "website": "http://www.personcounty.net/",
+      "website": "https://www.personcountync.gov/",
       "url": "/nc/county/person/",
       "status": {
         "key": "on_time",
@@ -63193,22 +63643,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 45,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-richmond",
+          "item": "website",
+          "result": "pass",
+          "url": "http://www.richmondnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-richmond",
+          "item": "budget",
+          "result": "pass",
+          "url": "http://www.richmondnc.com/DocumentCenter/View/7538/Richmond-County-FY-2026---2027-Budget-Approved",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget, posted as approved"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-richmond",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "http://www.richmondnc.com/684/Annual-Reports",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audited financial statements found; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-richmond",
+          "item": "minutes",
+          "result": "pass",
+          "url": "http://www.richmondnc.com/AgendaCenter/ViewFile/Minutes/_11092026-436",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes November 9, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-richmond",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "http://www.richmondnc.com/148/Administration",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request contact or form found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -72981,22 +73476,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-stokes",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.co.stokes.nc.us/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-stokes",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.co.stokes.nc.us/Finance/Documents/FY%202027%20Stokes%20County%20Operating%20Plan%20Final.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 operating plan with budget ordinance; adopted June 22, 2026"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-stokes",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.co.stokes.nc.us/departments/audit.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-stokes",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://stokescountync.granicus.com/ViewPublisher.php?view_id=1",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board meeting December 14, 2026 agenda"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-stokes",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.co.stokes.nc.us/commissioners/public_records_requests.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Clerk to the Board takes requests by email or mail"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -77560,22 +78100,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-vance",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.vancecounty.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-vance",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.vancecounty.org/wp-content/uploads/2026/06/BUDGET-ORDINANCE-FY26-27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance; adoption shown in June 1, 2026 minutes"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-vance",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.vancecounty.org/departments/board-of-commissioners/budget-ordinances-and-fee-schedules/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-vance",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.vancecounty.org/wp-content/uploads/2026/12/signed-November-2-minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes November 2, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-vance",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.vancecounty.org/about-vance/public-records-request-repository/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Records repository page does not say where to send a request"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -83596,22 +84181,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-wilson",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.wilsonnc.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city website"
+        },
+        "budget": {
+          "entity_id": "nc-city-wilson",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.wilsonnc.org/home/showpublisheddocument/8509/639190222125900000",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget report"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-wilson",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.wilsonnc.org/residents/all-departments/financial-services/financial-administration-and-accounting/annual-comprehensive-financial-report",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-wilson",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.wilsonnc.org/residents/all-departments/administration/agendas",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council agenda November 12, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-wilson",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.wilsonnc.org/residents/all-departments/administration/city-clerk/public-records-request",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Online public records request page"
+        }
       },
       "letter": {
         "fy": "2026",
