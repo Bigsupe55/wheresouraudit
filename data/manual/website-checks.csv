@@ -18521,3 +18521,63 @@ nc-city-fletcher,audit_online,pass,https://www.fletchernc.org/departments/financ
 nc-city-fletcher,records_contact,fail,https://www.fletchernc.org/town-government/town-council/,,2026-12-22,NH,Clerk listed; no mention of public records requests found
 nc-city-conover,minutes,pass,https://www.conovernc.gov/324/Agendas-Action-Reports,,2026-12-22,NH,"City Council agenda Dec 7, 2026 on the linked portal"
 nc-city-fletcher,minutes,pass,https://fletchernc.portal.civicclerk.com/,,2026-12-22,NH,"Town Council agenda Dec 14, 2026"
+nc-county-perquimans,website,pass,https://www.perquimanscountync.gov/,,2026-12-22,NH,Official county site
+nc-county-perquimans,budget,pass,https://www.perquimanscountync.gov/board-of-commissioners?download=4522:monday-june-15-2026-board-of-commissioners-special-called-meeting-minutes,,2026-12-22,NH,"Minutes of June 15, 2026 adopt FY2027 budget as presented; amounts are in the ordinance file on the same page, still labeled draft"
+nc-county-perquimans,audit_online,pass,https://www.perquimanscountync.gov/departments/finance-office/category/20-finance-office-audit-reports,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-county-perquimans,minutes,pass,https://www.perquimanscountync.gov/board-of-commissioners?download=4579:monday-november-2-2026-board-of-commissioners-regular-meeting-minutes,,2026-12-22,NH,"Commissioners minutes Nov 2, 2026"
+nc-county-perquimans,records_contact,fail,https://www.perquimanscountync.gov/departments/county-manager,,2026-12-22,NH,Only 911 and EMS records request forms found; no contact for county records generally
+nc-county-pamlico,website,pass,http://www.pamlicocounty.org/,,2026-12-22,NH,Official county site
+nc-county-pamlico,budget,pass,http://www.pamlicocounty.org/Documents/Departments/Finance/County%20Financial%20Reports/2026/FINAL%20FY%202026-27%20Budget%20Ordinance_presented%208-3-26.pdf?t=202608051003110,,2026-12-22,NH,Listed on the county budget page as Approved Budget Ordinance 2026-27
+nc-county-pamlico,audit_online,pass,http://www.pamlicocounty.org/departments/finance/audit_reports.php,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-county-pamlico,minutes,pass,http://www.pamlicocounty.org/Documents/Minutes%20And%20Agendas/Board%20of%20Commissioners%20Agendas%20And%20Minutes/2026/Minutes/11-16-2026%20BOC%20Minutes.pdf?t=202612111236240,,2026-12-22,NH,"Commissioners minutes Nov 16, 2026"
+nc-county-pamlico,records_contact,pass,http://www.pamlicocounty.org/residents/public_record_request.php,,2026-12-22,NH,Public records request page with email address and request form
+nc-city-spring-lake,website,pass,https://www.townofspringlake.com/,,2026-12-22,NH,Official town site
+nc-city-spring-lake,budget,pass,https://www.townofspringlake.com/wp-content/uploads/2026/12/TOSL-Budget-Book-FY2026-2027-Adopted-6-22-26-Amended-12-14-26.pdf,,2026-12-22,NH,"FY2027 budget adopted June 22, 2026, amended Dec 14, 2026"
+nc-city-spring-lake,audit_online,fail,https://www.townofspringlake.com/finance-department/,,2026-12-22,NH,No FY2025 audit posted; newest audited statements are FY2020 and FY2021 to FY2023 are marked unaudited (FY2023 to FY2025 audits not filed with the state)
+nc-city-spring-lake,minutes,pass,https://www.townofspringlake.com/wp-content/uploads/2026/12/BOC-Minutes-November-9-2026-Regular-Meeting-approved-12-14-26.pdf,,2026-12-22,NH,"Commissioners minutes Nov 9, 2026"
+nc-city-spring-lake,records_contact,pass,https://www.townofspringlake.com/town-clerk/,,2026-12-22,NH,"Town Clerk page covers public records requests, with request form and email"
+nc-city-archdale,website,pass,https://archdale-nc.gov/,,2026-12-22,NH,Official city site
+nc-city-archdale,budget,pass,https://archdale-nc.gov/AgendaCenter/ViewFile/Item/2107?fileID=3446,,2026-12-22,NH,"Council minutes May 26, 2026 approve FY2027 budget as presented"
+nc-city-archdale,audit_online,pass,https://archdale-nc.gov/Archive.aspx?AMID=39,,2026-12-22,NH,FY2023 and FY2024 reports in archive; FY2025 report linked from the Finance page
+nc-city-archdale,minutes,pass,https://archdale-nc.gov/AgendaCenter/ViewFile/Minutes/_11242026-283,,2026-12-22,NH,"Council minutes Nov 24, 2026"
+nc-city-archdale,records_contact,fail,https://archdale-nc.gov/FormCenter/City-Clerk-16/Contact-City-Clerk-123,,2026-12-22,NH,City Clerk contact form speaks of access to documents but does not mention public records requests
+nc-city-wendell,website,pass,https://townofwendellnc.gov/,,2026-12-22,NH,Official town site
+nc-city-wendell,budget,pass,https://townofwendellnc.granicus.com/services/minutes/reports/6a66d6a5-ba88-4f18-8601-ad47b429a89f/attachment,,2026-12-22,NH,"Board minutes June 8, 2026 adopt FY2027 budget and budget ordinance; totals shown in FY2027 Budget in Brief on the town budget page"
+nc-city-wendell,audit_online,pass,"https://townofwendellnc.gov/departments/finance/budget,_fees,_and_reports.php",,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-wendell,minutes,pass,https://townofwendellnc.granicus.com/services/minutes/reports/86e059fd-3685-41d8-bdbf-053ad6aa73c0/attachment,,2026-12-22,NH,"Board minutes Nov 23, 2026"
+nc-city-wendell,records_contact,pass,https://wendellnc.rja.revize.com/forms/9699,,2026-12-22,NH,Public records request form handled by the Town Clerk
+nc-city-kings-mountain,website,pass,https://www.cityofkm.com/,,2026-12-22,NH,Official city site
+nc-city-kings-mountain,budget,pass,https://www.cityofkm.com/Archive.aspx?ADID=337,,2026-12-22,NH,"FY2027 budget ordinance signed and adopted May 26, 2026"
+nc-city-kings-mountain,audit_online,pass,https://www.cityofkm.com/Archive.aspx?ADID=329,,2026-12-22,NH,FY2025 report posted; FY2023 and FY2024 reports also in the site archive
+nc-city-kings-mountain,minutes,pass,https://www.cityofkm.com/AgendaCenter/ViewFile/Minutes/_10272026-1008,,2026-12-22,NH,"Council minutes Oct 27, 2026"
+nc-city-kings-mountain,records_contact,pass,https://www.cityofkm.com/FormCenter/Administration-14/Request-for-Public-Records-Form-69,,2026-12-22,NH,Public records request form
+nc-city-elon,website,pass,https://www.elonnc.com/,,2026-12-22,NH,Official town site
+nc-city-elon,budget,pass,https://www.elonnc.com/Budget%20Ordinance%20FY2026-2027_Adopted%20June%209%202026.pdf?t=202606100824230,,2026-12-22,NH,"FY2027 budget ordinance adopted June 9, 2026"
+nc-city-elon,audit_online,pass,https://www.elonnc.com/services/finance/budget_ordinances_and_financial_statements.php,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audited statements posted"
+nc-city-elon,minutes,pass,https://townofelon.granicus.com/AgendaViewer.php?view_id=1&event_id=124,,2026-12-22,NH,"Town Council agenda Dec 14, 2026"
+nc-city-elon,records_contact,fail,https://www.elonnc.com/services/administration/index.php,,2026-12-22,NH,No page found that says who handles public records requests
+nc-city-summerfield,website,pass,https://www.summerfieldnc.gov/,,2026-12-22,NH,Official town site; the old address now belongs to someone else
+nc-city-summerfield,budget,pass,https://www.summerfieldnc.gov/vertical/sites/%7BC25D1811-CF89-415D-A5B8-0412F39A34CB%7D/uploads/ORD-2026-02_FY_26-27_Budget_Ordinance(1).pdf,,2026-12-22,NH,"FY2027 budget ordinance posted; council packet of Aug 11, 2026 calls it approved"
+nc-city-summerfield,audit_online,pass,https://www.summerfieldnc.gov/index.asp?SEC=D217C3F6-3D28-4500-9D25-2892B42D5A2B&DE=FFC28033-60E6-4B8C-A29E-4C4BB54F897B,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-city-summerfield,minutes,pass,https://www.summerfieldnc.gov/vertical/sites/%7BC25D1811-CF89-415D-A5B8-0412F39A34CB%7D/uploads/TC_2026-11-10_Meeting_Agenda.pdf,,2026-12-22,NH,"Town Council agenda Nov 10, 2026"
+nc-city-summerfield,records_contact,pass,https://www.summerfieldnc.gov/prr,,2026-12-22,NH,Public records request page with policy and request form
+nc-county-alleghany,website,pass,https://alleghanycounty-nc.gov/,,2026-12-22,NH,Official county site
+nc-county-alleghany,budget,pass,https://alleghanycounty-nc.gov/wp-content/uploads/2026/06/Signed-Budget-Ordinance-06302026104110.pdf,,2026-12-22,NH,FY2027 signed budget ordinance
+nc-county-alleghany,audit_online,pass,https://alleghanycounty-nc.gov/finance-office/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-county-alleghany,minutes,pass,https://drive.google.com/drive/folders/1A6tpDEO-mwcpDr9n5LdKWWEznWoIPbAc?usp=sharing,,2026-12-22,NH,"Commissioners approved minutes Nov 16, 2026, in the folder linked from the Minutes and Agendas page"
+nc-county-alleghany,records_contact,pass,https://alleghanycounty-nc.gov/wp-content/uploads/2025/01/Public-Records-Request-Form.pdf,,2026-12-22,NH,Public records request form with an email address for requests
+nc-county-washington,website,pass,https://washconc.org/,,2026-12-22,NH,Official county site
+nc-county-washington,budget,pass,https://washconc.org/wp-content/uploads/2026/06/Complete-FY27-Approved-Budget-Ordinance.pdf,,2026-12-22,NH,Listed as 2026-2027 Approved Budget with budget ordinance
+nc-county-washington,audit_online,pass,https://washconc.org/budget-and-finances/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual financial reports posted"
+nc-county-washington,minutes,pass,https://washconc.org/wp-content/uploads/2026/12/11-16-2026-Minutes.pdf,,2026-12-22,NH,"Commissioners minutes Nov 16, 2026"
+nc-county-washington,records_contact,fail,https://washconc.org/county-manager/,,2026-12-22,NH,No page found that mentions public records requests for county records
+nc-city-pineville,website,pass,https://www.pinevillenc.gov/,,2026-12-22,NH,Official town site
+nc-city-pineville,budget,pass,https://www.pinevillenc.gov/wp-content/uploads/2026/04/FY27-ToP-Budget-Ordinance.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 9, 2026 (the finance page link still says proposed)"
+nc-city-pineville,audit_online,fail,https://www.pinevillenc.gov/government/departments/finance/,,2026-12-22,NH,FY2025 audit not posted; newest on the finance page is FY2024
+nc-city-pineville,minutes,pass,https://www.pinevillenc.gov/wp-content/uploads/2026/12/Town-Council-Agenda-120826-ACTIONS.docx,,2026-12-22,NH,"Town Council agenda with actions Dec 8, 2026"
+nc-city-pineville,records_contact,pass,https://www.pinevillenc.gov/foia-requests/,,2026-12-22,NH,Public records request page with form and email instructions
+nc-city-lincolnton,website,pass,https://www.ci.lincolnton.nc.us/,,2026-12-22,NH,Official city site
+nc-city-lincolnton,budget,pass,https://www.ci.lincolnton.nc.us/DocumentCenter/View/7124/2026-27-Municipal-Capital-and-Operating-Budget,,2026-12-22,NH,"FY2027 budget document with budget ordinance adopted June 25, 2026"
+nc-city-lincolnton,audit_online,pass,https://www.ci.lincolnton.nc.us/163/Budgets-Financial-Reports,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual financial reports posted"
+nc-city-lincolnton,records_contact,pass,https://www.ci.lincolnton.nc.us/m/faq?cat=15,,2026-12-22,NH,FAQ says to request copies of records through the Submit a Request link
+nc-city-lincolnton,minutes,pass,https://www.ci.lincolnton.nc.us/624/Agendas-Minutes,,2026-12-22,NH,"City Council agenda Dec 3, 2026 on the linked portal"
