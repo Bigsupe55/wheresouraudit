@@ -18442,7 +18442,7 @@ nc-city-weddington,audit_online,fail,https://www.townofweddington.com/finance,,2
 nc-city-weddington,minutes,pass,https://www.townofweddington.com/file/4321/download?token=zTYxlIij,,2026-12-22,NH,"Town Council minutes Nov 9, 2026"
 nc-city-weddington,records_contact,fail,https://www.townofweddington.com/departments,,2026-12-22,NH,No mention of how to request public records found
 nc-city-laurinburg,website,pass,https://www.laurinburg.org/,,2026-12-22,NH,Official city website
-nc-city-laurinburg,budget,fail,https://www.laurinburg.org/documents-forms/,,2026-12-22,NH,Only the proposed FY2027 budget is posted; no adopted FY2027 budget or ordinance found
+nc-city-laurinburg,budget,fail,https://www.laurinburg.org/documents-forms/,,2026-12-22,NH,July 21 2026 minutes approve the FY2027 budget ordinance but the ordinance itself is not posted; only the proposed budget is
 nc-city-laurinburg,audit_online,pass,https://www.laurinburg.org/documents-forms/,,2026-12-22,NH,"Audits for FY2023, FY2024 and FY2025 posted"
 nc-city-laurinburg,records_contact,fail,https://www.laurinburg.org/government/,,2026-12-22,NH,"Clerk duties listed, no mention of public records requests"
 nc-city-laurinburg,minutes,pass,https://laurinburgnc.portal.civicclerk.com/,,2026-12-22,NH,"City Council agenda Sep 22, 2026"
