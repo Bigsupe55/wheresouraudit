@@ -44483,22 +44483,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-lenoir",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityoflenoir.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city website"
+        },
+        "budget": {
+          "entity_id": "nc-city-lenoir",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityoflenoir.com/DocumentCenter/View/5498/Fiscal-Year-2026-2027-City-of-Lenoir-Budget-Ordinance-PDF",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance posted as current budget (scanned document)"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-lenoir",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.cityoflenoir.com/Archive.aspx?AMID=37",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 annual comprehensive financial reports posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-lenoir",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://lenoirnc.portal.civicclerk.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Council agenda Dec 1, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-lenoir",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityoflenoir.com/FormCenter/City-Forms-4/Public-Records-Request-48",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request form"
+        }
       },
       "letter": {
         "fy": "2025",

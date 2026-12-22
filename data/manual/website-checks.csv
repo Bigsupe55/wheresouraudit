@@ -18456,3 +18456,8 @@ nc-city-lumberton,budget,fail,https://www.lumbertonnc.gov/162/Financial-Services
 nc-city-lumberton,audit_online,fail,https://www.lumbertonnc.gov/162/Financial-Services,,2026-12-22,NH,"No audit reports found on finance page, site map or search"
 nc-city-lumberton,records_contact,fail,https://www.lumbertonnc.gov/187/Administration,,2026-12-22,NH,No public records request contact or form found
 nc-city-lumberton,minutes,pass,https://lumbertonnc.portal.civicclerk.com/,,2026-12-22,NH,"City Council agenda Oct 5, 2026"
+nc-city-lenoir,website,pass,https://www.cityoflenoir.com/,,2026-12-22,NH,Official city website
+nc-city-lenoir,budget,pass,https://www.cityoflenoir.com/DocumentCenter/View/5498/Fiscal-Year-2026-2027-City-of-Lenoir-Budget-Ordinance-PDF,,2026-12-22,NH,FY2027 budget ordinance posted as current budget (scanned document)
+nc-city-lenoir,audit_online,pass,https://www.cityoflenoir.com/Archive.aspx?AMID=37,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual comprehensive financial reports posted"
+nc-city-lenoir,records_contact,pass,https://www.cityoflenoir.com/FormCenter/City-Forms-4/Public-Records-Request-48,,2026-12-22,NH,Public records request form
+nc-city-lenoir,minutes,pass,https://lenoirnc.portal.civicclerk.com/,,2026-12-22,NH,"City Council agenda Dec 1, 2026"
