@@ -398,7 +398,7 @@
     "ga-city-sugar-hill": "2020:on_time,2021:on_time,2022:on_time,2023:late,2024:late,2025:late,2026:not_due",
     "ga-city-summertown": "2020:overdue,2021:late,2022:late,2023:late,2024:late,2025:late,2026:not_due",
     "ga-city-summerville": "2020:on_time,2021:late,2022:late,2023:on_time,2024:late,2025:on_time,2026:not_due",
-    "ga-city-sunnyside": "2020:on_time,2021:on_time,2022:on_time,2023:on_time,2024:overdue,2025:overdue,2026:not_due",
+    "ga-city-sunnyside": "2020:on_time,2021:on_time,2022:on_time,2023:on_time,2024:not_due,2025:not_due,2026:not_due",
     "ga-city-suwanee": "2020:on_time,2021:on_time,2022:on_time,2023:on_time,2024:on_time,2025:on_time,2026:not_due",
     "ga-city-swainsboro": "2020:late,2021:late,2022:late,2023:late,2024:late,2025:late,2026:not_due",
     "ga-city-sycamore": "2020:late,2021:late,2022:late,2023:late,2024:late,2025:on_time,2026:not_due",

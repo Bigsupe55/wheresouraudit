@@ -21,6 +21,8 @@ const manual = name => { const f = p("data", "manual", name); return fs.existsSy
 const checks = manual("website-checks.csv");
 const replies = manual("replies.csv");
 const websites = new Map(manual("website-overrides.csv").map(r => [r.entity_id, r.website]));
+// Cities dissolved by state law, confirmed by hand from the signed act: no grade, and no report owed for later years.
+const endedManual = new Map(manual("dissolved-overrides.csv").map(r => [r.id, r]));
 // A person found no official website: drop the address on file, which may now belong to someone else.
 const noWebsite = new Set(checks.filter(r => r.item === "website" && r.result === "fail").map(r => r.entity_id));
 
@@ -61,12 +63,13 @@ for (const [govName, list] of byGov) {
   if (type !== "other" && !c && !alias) unmatched.push({ state: "GA", source: "Georgia Department of Audits and Accounts", sourceName: govName, reason: "no exact match in the Census list (its filing status is still shown)" });
   const county = type === "other" ? null : alias?.county || (c ? titleCounty(c.COUNTY_AREA_NAME) : type === "county" ? base : null);
 
+  const ended = endedManual.get(id) || null, dissolved = ended?.date || null;
   // One record per reporting year. A government that changes its fiscal year can owe two reports for one
   // reporting year: show the more serious status, or the later period when they tie.
   const byYear = new Map();
   for (const r of list) {
     const due = r.extension_date > r.statutory_due ? r.extension_date : r.statutory_due;
-    const y = { fy: r.reporting_year, fye: r.fiscal_year_end, due, statutoryDue: r.statutory_due, extended: due !== r.statutory_due, filed: r.received || null, status: STATE_STATUS[r.status], daysLate: r.status === "Late" ? +r.days_past_due : null };
+    const y = { fy: r.reporting_year, fye: r.fiscal_year_end, due, statutoryDue: r.statutory_due, extended: due !== r.statutory_due, filed: r.received || null, status: ended && !r.received && ended.date <= due ? "not_due" : STATE_STATUS[r.status], daysLate: r.status === "Late" ? +r.days_past_due : null };
     const was = byYear.get(y.fy);
     const d = was ? WORSE.indexOf(y.status) - WORSE.indexOf(was.status) : 1;
     if (d > 0 || (d === 0 && y.fye > was.fye)) byYear.set(y.fy, y);
@@ -88,12 +91,13 @@ for (const [govName, list] of byGov) {
   if (rejected.length) push(keyOf("not_accepted", rejected), "not_accepted", `${name} sent ${rejected.length > 1 ? "reports" : "a report"} for ${yearRange(rejected.map(y => y.fy))}, but ${DOAA} lists ${rejected.length > 1 ? "them" : "it"} as not accepted. The state uses that status when a report does not meet its requirements, for example when information is missing.`);
   if (late.length) push(keyOf("late", late), "late", `${name}'s annual audit report${s(late)} for ${yearRange(late.map(y => y.fy))} reached ${DOAA} after the deadline (${late.map(y => `FY${y.fy}: ${y.daysLate} ${y.daysLate === 1 ? "day" : "days"} after`).join("; ")}).`);
   if (latest?.status === "on_time") push(keyOf("on_time", [latest]), "on_time", `${name}'s annual audit report for fiscal year ${latest.fy} reached ${DOAA} on ${fmtDate(latest.filed)}, ${latest.filed > latest.statutoryDue ? `within the extension the state granted (from ${fmtDate(latest.statutoryDue)} to ${fmtDate(latest.due)})` : `${latest.filed === latest.statutoryDue ? "on the day of" : "before"} the ${fmtDate(latest.statutoryDue)} deadline`}.`);
-  const ineligible = list.some(r => r.eligibility === "Ineligible");
+  const ineligible = !dissolved && list.some(r => r.eligibility === "Ineligible");
   if (ineligible) push("ineligible", "overdue", `${DOAA.replace(/^t/, "T")} lists ${name} as ineligible to receive state grant funds.`, "The state marks a local government eligible when it has met its audit report and grant certification form requirements (O.C.G.A. s.36-81-8.1).", "Ineligible for state grants");
 
   let headline;
   const span = l => `FY${l[0].fy}${l.length > 1 ? ` to FY${l[l.length - 1].fy}` : ""}`;
-  if (overdue.length) headline = `${overdue.length} annual ${overdue.length > 1 ? "reports" : "report"} not filed (${span(overdue)})`;
+  if (dissolved) headline = `Dissolved on ${fmtDate(dissolved)}`;
+  else if (overdue.length) headline = `${overdue.length} annual ${overdue.length > 1 ? "reports" : "report"} not filed (${span(overdue)})`;
   else if (rejected.length) headline = `${rejected.length} annual ${rejected.length > 1 ? "reports" : "report"} not accepted by the state (${span(rejected)})`;
   else if (latest?.status === "late") headline = `Latest report filed ${latest.daysLate} ${latest.daysLate === 1 ? "day" : "days"} late (FY${latest.fy})`;
   else if (latest && late.length) headline = `FY${latest.fy} filed on time, after ${late.length} late ${late.length > 1 ? "years" : "year"}`;
@@ -101,7 +105,7 @@ for (const [govName, list] of byGov) {
   else headline = "No report due yet";
 
   // ---------- rubric (counties and cities; regional commissions get status only) ----------
-  const gradable = type !== "other";
+  const gradable = type !== "other" && !dissolved;
   const pts = ITEMS.map(() => null);
   pts[0] = latest ? item1Points(latest.status) : null;
   pts[1] = item2Points(prior.map(y => y.status));
@@ -122,6 +126,7 @@ for (const [govName, list] of byGov) {
     letter: { fy: ly.fy, fye: ly.fye, due: ly.due, missing: !ly.filed },
     contact: { office: `Open records officer, ${name}`, detail: "Georgia law says a government that names an open records officer must show it prominently on its website, if it has one (O.C.G.A. s.50-18-71). Look there first.", source: null },
     sourcePage: PAGE,
+    ...(dissolved ? { dissolved, endedSource: ended.document } : {}),
   });
 }
 

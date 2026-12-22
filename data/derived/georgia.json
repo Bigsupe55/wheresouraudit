@@ -107742,12 +107742,12 @@
       "website": null,
       "url": "/ga/city/sunnyside/",
       "status": {
-        "key": "overdue",
-        "cls": "bad",
-        "label": "Not filed, past the legal deadline"
+        "key": "on_time",
+        "cls": "good",
+        "label": "Filed on time"
       },
-      "worst": "overdue",
-      "headline": "2 annual reports not filed (FY2024 to FY2025)",
+      "worst": "on_time",
+      "headline": "Dissolved on January 1, 2024",
       "years": [
         {
           "fy": "2020",
@@ -107796,7 +107796,7 @@
           "statutoryDue": "2025-06-30",
           "extended": false,
           "filed": null,
-          "status": "overdue",
+          "status": "not_due",
           "daysLate": null
         },
         {
@@ -107806,7 +107806,7 @@
           "statutoryDue": "2026-06-30",
           "extended": false,
           "filed": null,
-          "status": "overdue",
+          "status": "not_due",
           "daysLate": null
         },
         {
@@ -107820,26 +107820,14 @@
           "daysLate": null
         }
       ],
-      "latestFy": "2025",
+      "latestFy": "2023",
       "flags": [
         {
-          "key": "overdue-2024-2025",
-          "cls": "bad",
-          "label": "Not filed, past the legal deadline",
-          "sentence": "The Georgia Department of Audits and Accounts lists Sunnyside's annual audit reports for fiscal years 2024 to 2025 as not submitted, and the deadline has passed (FY2024 was due June 30, 2025; FY2025 was due June 30, 2026).",
+          "key": "on_time-2023",
+          "cls": "good",
+          "label": "Filed on time",
+          "sentence": "Sunnyside's annual audit report for fiscal year 2023 reached the Georgia Department of Audits and Accounts on January 23, 2024, before the June 30, 2024 deadline.",
           "rule": "Due 180 days after the fiscal year ends, or by the later date if the state grants an extension (O.C.G.A. s.36-81-7).",
-          "ourRule": false,
-          "source": "https://www.audits2.ga.gov/local-government-compliance/",
-          "sourceCopy": "/sources/georgia/2026-12-22/",
-          "asOf": "2026-12-22",
-          "reply": null
-        },
-        {
-          "key": "ineligible",
-          "cls": "bad",
-          "label": "Ineligible for state grants",
-          "sentence": "The Georgia Department of Audits and Accounts lists Sunnyside as ineligible to receive state grant funds.",
-          "rule": "The state marks a local government eligible when it has met its audit report and grant certification form requirements (O.C.G.A. s.36-81-8.1).",
           "ourRule": false,
           "source": "https://www.audits2.ga.gov/local-government-compliance/",
           "sourceCopy": "/sources/georgia/2026-12-22/",
@@ -107847,10 +107835,10 @@
           "reply": null
         }
       ],
-      "ineligible": true,
+      "ineligible": false,
       "pts": [
-        0,
-        13,
+        40,
+        20,
         null,
         null,
         null,
@@ -107858,7 +107846,7 @@
         null
       ],
       "graded": false,
-      "gradable": true,
+      "gradable": false,
       "score": null,
       "grade": null,
       "evidence": {
@@ -107869,17 +107857,19 @@
         "records_contact": null
       },
       "letter": {
-        "fy": "2025",
-        "fye": "2025-12-31",
-        "due": "2026-06-30",
-        "missing": true
+        "fy": "2023",
+        "fye": "2023-12-31",
+        "due": "2024-06-30",
+        "missing": false
       },
       "contact": {
         "office": "Open records officer, Sunnyside",
         "detail": "Georgia law says a government that names an open records officer must show it prominently on its website, if it has one (O.C.G.A. s.50-18-71). Look there first.",
         "source": null
       },
-      "sourcePage": "https://www.audits2.ga.gov/local-government-compliance/"
+      "sourcePage": "https://www.audits2.ga.gov/local-government-compliance/",
+      "dissolved": "2024-01-01",
+      "endedSource": "Georgia House Bill 542 (2023), signed law repealing the city charter"
     },
     {
       "id": "ga-city-surrency",

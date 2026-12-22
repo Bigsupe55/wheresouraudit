@@ -426,7 +426,7 @@ ${[...groups.keys()].sort().map(c => {
 }
 
 {
-  const E = GA.entities, n = k => E.filter(e => e.worst === k).length;
+  const E = GA.entities.filter(e => !e.dissolved), n = k => E.filter(e => e.worst === k).length;
   const groups = countyGroups(GA), other = E.filter(e => e.type === "other"), fed = fedOnly.filter(e => e.state === "GA");
   const missing = E.filter(e => e.worst === "overdue" || e.worst === "not_accepted");
   const body = `
@@ -503,7 +503,7 @@ ${searchBox}
 <div class="stats">
   <div><a href="/me/"><b>Maine</b></a> ${ME.entities.length} governments · <b style="display:inline;font-size:inherit;color:var(--bad)">${nME}</b> with an audit not posted</div>
   <div><a href="/fl/"><b>Florida</b></a> ${FL.entities.filter(e => !e.dissolved).length} local governments · <b style="display:inline;font-size:inherit;color:var(--bad)">${nFL}</b> with a report not filed</div>
-  <div><a href="/ga/"><b>Georgia</b></a> ${GA.entities.length} local governments · <b style="display:inline;font-size:inherit;color:var(--bad)">${nGA}</b> with a report not filed</div>
+  <div><a href="/ga/"><b>Georgia</b></a> ${GA.entities.filter(e => !e.dissolved).length} local governments · <b style="display:inline;font-size:inherit;color:var(--bad)">${nGA}</b> with a report not filed</div>
   <div><a href="/us/"><b>Other states</b></a> federal single audit status for ${US ? US.entities.length.toLocaleString("en-US") : "every"} local governments and filers</div>
 </div>
 <h2>How it works</h2>
