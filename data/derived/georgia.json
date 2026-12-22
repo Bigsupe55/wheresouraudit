@@ -92082,7 +92082,7 @@
       "county": "Sumter",
       "fips": "1326161628",
       "population": 553,
-      "website": "http://www.plainsgeorgia.org",
+      "website": "https://plainsgeorgia.gov/",
       "url": "/ga/city/plains/",
       "status": {
         "key": "on_time",
@@ -92194,22 +92194,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-plains",
+          "item": "website",
+          "result": "pass",
+          "url": "https://plainsgeorgia.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-plains",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://plainsgeorgia.gov/public-notices",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Only a notice of a June 2026 budget meeting found; no adopted FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-plains",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://plainsgeorgia.gov/all-government-forms",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the site"
+        },
+        "minutes": {
+          "entity_id": "ga-city-plains",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://img1.wsimg.com/blobby/go/82212248-2739-4f89-8a61-cfb67928e0a6/October%2022%202026%20Council%20Minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Oct 22, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-plains",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://plainsgeorgia.gov/city-staff-%26-holidays",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records found"
+        }
       },
       "letter": {
         "fy": "2026",

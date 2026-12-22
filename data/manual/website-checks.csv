@@ -17766,3 +17766,8 @@ ga-city-mulberry,budget,fail,https://www.mulberryga.gov/AgendaCenter/ViewFile/Mi
 ga-city-mulberry,audit_online,fail,https://www.mulberryga.gov/197/Finance,,2026-12-22,NH,No FY2025 audit found on the finance page or by site search
 ga-city-mulberry,minutes,pass,https://www.mulberryga.gov/AgendaCenter/ViewFile/Minutes/_10012026-89,,2026-12-22,NH,"Council minutes Oct 1, 2026"
 ga-city-mulberry,records_contact,pass,https://www.mulberryga.gov/,,2026-12-22,NH,Home page links an online Open Records Request form
+ga-city-plains,website,pass,https://plainsgeorgia.gov/,,2026-12-22,NH,Official city site
+ga-city-plains,budget,fail,https://plainsgeorgia.gov/public-notices,,2026-12-22,NH,Only a notice of a June 2026 budget meeting found; no adopted FY2027 budget posted
+ga-city-plains,audit_online,fail,https://plainsgeorgia.gov/all-government-forms,,2026-12-22,NH,No audit reports found on the site
+ga-city-plains,minutes,pass,https://img1.wsimg.com/blobby/go/82212248-2739-4f89-8a61-cfb67928e0a6/October%2022%202026%20Council%20Minutes.pdf,,2026-12-22,NH,"Council minutes Oct 22, 2026"
+ga-city-plains,records_contact,fail,https://plainsgeorgia.gov/city-staff-%26-holidays,,2026-12-22,NH,No mention of open records found
