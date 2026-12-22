@@ -53182,22 +53182,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 35,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-jeff-davis",
+          "item": "website",
+          "result": "pass",
+          "url": "https://jeffdaviscountyga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county site"
+        },
+        "budget": {
+          "entity_id": "ga-county-jeff-davis",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://jeffdaviscountyga.gov/board-of-commissioners",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No adopted FY2027 budget found on the county site"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-jeff-davis",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://jeffdaviscountyga.gov/board-of-commissioners",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the county site"
+        },
+        "minutes": {
+          "entity_id": "ga-county-jeff-davis",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://jeffdaviscountyga.gov/board-of-commissioners",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Newest minutes posted are from April 2022"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-jeff-davis",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://jeffdaviscountyga.gov/open-records-request",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open Records Request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -99686,22 +99731,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 72,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-towns",
+          "item": "website",
+          "result": "pass",
+          "url": "http://www.townscountyga.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county site"
+        },
+        "budget": {
+          "entity_id": "ga-county-towns",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://nebula.wsimg.com/e7a7b7dc852064a4d27ba5edf964acd2?AccessKeyId=B09468C1E15A673B8137&disposition=0&alloworigin=1",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Dec 30, 2025 minutes adopt the 2026 budget, with amounts attached (scan)"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-towns",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "http://www.townscountyga.org/meeting-notices.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the county site"
+        },
+        "minutes": {
+          "entity_id": "ga-county-towns",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://nebula.wsimg.com/4f333675fedb7e543506430aedd6465f?AccessKeyId=B09468C1E15A673B8137&disposition=0&alloworigin=1",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "County meeting agenda Dec 15, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-towns",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "http://www.townscountyga.org/commissioner2.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No open records contact or request form found"
+        }
       },
       "letter": {
         "fy": "2024",

@@ -15691,3 +15691,13 @@ ga-county-telfair,budget,fail,,,2026-12-22,NH,No official website found
 ga-county-telfair,audit_online,fail,,,2026-12-22,NH,No official website found
 ga-county-telfair,minutes,fail,,,2026-12-22,NH,No official website found
 ga-county-telfair,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-county-jeff-davis,website,pass,https://jeffdaviscountyga.gov/,,2026-12-22,NH,Official county site
+ga-county-jeff-davis,budget,fail,https://jeffdaviscountyga.gov/board-of-commissioners,,2026-12-22,NH,No adopted FY2027 budget found on the county site
+ga-county-jeff-davis,audit_online,fail,https://jeffdaviscountyga.gov/board-of-commissioners,,2026-12-22,NH,No audit reports found on the county site
+ga-county-jeff-davis,minutes,fail,https://jeffdaviscountyga.gov/board-of-commissioners,,2026-12-22,NH,Newest minutes posted are from April 2022
+ga-county-jeff-davis,records_contact,pass,https://jeffdaviscountyga.gov/open-records-request,,2026-12-22,NH,Open Records Request form
+ga-county-towns,website,pass,http://www.townscountyga.org/,,2026-12-22,NH,Official county site
+ga-county-towns,budget,pass,https://nebula.wsimg.com/e7a7b7dc852064a4d27ba5edf964acd2?AccessKeyId=B09468C1E15A673B8137&disposition=0&alloworigin=1,,2026-12-22,NH,"Dec 30, 2025 minutes adopt the 2026 budget, with amounts attached (scan)"
+ga-county-towns,audit_online,fail,http://www.townscountyga.org/meeting-notices.html,,2026-12-22,NH,No audit reports found on the county site
+ga-county-towns,minutes,pass,https://nebula.wsimg.com/4f333675fedb7e543506430aedd6465f?AccessKeyId=B09468C1E15A673B8137&disposition=0&alloworigin=1,,2026-12-22,NH,"County meeting agenda Dec 15, 2026"
+ga-county-towns,records_contact,fail,http://www.townscountyga.org/commissioner2.html,,2026-12-22,NH,No open records contact or request form found
