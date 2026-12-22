@@ -4,3 +4,4 @@ node_modules/
 data/derived/us.json
 refresh-summary.md
 data/review/
+.cache/

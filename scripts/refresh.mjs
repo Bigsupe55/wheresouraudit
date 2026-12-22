@@ -24,11 +24,11 @@ const finish = code => {
 };
 
 if (!args.has("--skip-fetch")) {
-  for (const [label, script] of [["Fetch Maine", "fetch-maine.mjs"], ["Fetch Florida", "fetch-florida.mjs"], ["Fetch Georgia", "fetch-georgia.mjs"], ["Fetch federal audits", "fetch-us.mjs"]]) {
+  for (const [label, script] of [["Fetch Maine", "fetch-maine.mjs"], ["Fetch Florida", "fetch-florida.mjs"], ["Fetch Georgia", "fetch-georgia.mjs"], ["Fetch North Carolina", "fetch-north-carolina.mjs"], ["Fetch federal audits", "fetch-us.mjs"]]) {
     if (step(label, script) !== 0) finish(1);
   }
 }
-for (const [label, script] of [["Maine data", "build-maine-data.mjs"], ["Florida data", "build-florida-data.mjs"], ["Georgia data", "build-georgia-data.mjs"], ["Federal data", "build-us-data.mjs"]]) {
+for (const [label, script] of [["Maine data", "build-maine-data.mjs"], ["Florida data", "build-florida-data.mjs"], ["Georgia data", "build-georgia-data.mjs"], ["North Carolina data", "build-north-carolina-data.mjs"], ["Federal data", "build-us-data.mjs"]]) {
   const s = step(label, script, approve);
   if (s === 2) finish(2);
   if (s !== 0) finish(1);
@@ -37,7 +37,7 @@ if (step("Build site", "build-site.mjs") !== 0) finish(1);
 if (step("Checks", "check.mjs") !== 0) finish(1);
 
 // Keep only the newest federal copy in git: each is about 17 MB, and federal flags link to fac.gov report pages,
-// not to our copy. Maine, Florida and Georgia copies are small and every one is kept.
+// not to our copy. Maine, Florida, Georgia and North Carolina copies are small and every one is kept.
 const usDir = p("data", "raw", "us");
 if (fs.existsSync(usDir)) {
   const keep = latestDir(usDir);

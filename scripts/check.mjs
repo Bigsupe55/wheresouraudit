@@ -95,8 +95,36 @@ ok(!GA.entities.some(e => e.graded && (e.gradable === false || e.pts.some(v => v
   const bad = new Set(src.filter(r => r.status === "Delinquent" && !gone.has(r.government)).map(r => r.government)), ours = new Set(GA.entities.filter(e => e.worst === "overdue").map(e => e.sourceName));
   ok(bad.size === ours.size && [...bad].every(g => ours.has(g)), `Georgia: the ${ours.size} governments we show as not filed are exactly the state's delinquent ones (${gone.size} dissolved left out)`);
 }
+// 4b-3. North Carolina data. Statuses are recounted here from the raw rows with dates written out, not with the build's own rules.
+const NC = readJSON(p("data", "derived", "north-carolina.json"));
+{
+  const { csvObjects } = await import("./lib/util.mjs");
+  const labels = new Set(["Filed on time", "Filed late", "Not on the state's list, past due", "Filed, first date not shown", "No audit counted"]);
+  const badNC = NC.entities.flatMap(e => e.flags.filter(f => !(f.label && f.sentence && f.rule && f.source && f.asOf) || !labels.has(f.label)).map(f => `${e.id}/${f.key}`));
+  ok(!badNC.length, `North Carolina: every flag has all parts and an allowed label${badNC.length ? ": " + badNC.slice(0, 5) : ""}`);
+  ok(NC.entities.filter(e => e.type === "county").length === 100, "North Carolina: all 100 counties");
+  ok(NC.entities.every(e => e.county && e.fips), "North Carolina: every government is placed in a county and matched to the Census list");
+  ok(!NC.entities.some(e => e.graded && (e.dissolved || e.pts.some(v => v === null))), "North Carolina: no grade for dissolved towns or before all 7 items are checked");
+  const src = csvObjects(readText(p("data", "raw", "north-carolina", NC.snapshot, "audits.csv"))).filter(r => r.unit_type === "County" || r.unit_type === "Municipality");
+  const norm = s => s.replace(/ \(\d+\)$| & TDA$|['’]/g, "").toLowerCase();
+  const DUE = { 2022: ["2022-10-31", "2022-10-31"], 2023: ["2023-10-31", "2023-10-31"], 2024: ["2024-10-31", "2024-10-31"], 2025: ["2026-02-12", "2026-02-12"], 2026: ["2027-02-28", "2027-01-31"] };
+  const wrong = [];
+  let seen = 0;
+  for (const e of NC.entities) for (const y of e.years) {
+    const due = DUE[y.fy]?.[e.type === "county" ? 0 : 1];
+    if (!due) continue;
+    const mine = src.filter(r => r.fiscal_year === y.fy && (r.unit_type === "County") === (e.type === "county") && norm(r.unit_name) === norm(e.name)).sort((a, b) => a.submitted < b.submitted ? -1 : 1);
+    seen += mine.length;
+    const want = mine.length ? (mine[0].submitted <= due ? "on_time" : mine[0].reissued === "Yes" ? "unclear" : "late")
+      : y.exempt || (e.dissolved && e.dissolved <= due) || Date.parse(NC.snapshot) <= Date.parse(due) + 45 * 86400000 ? "not_due" : "overdue";
+    if (want !== y.status) wrong.push(`${e.name} FY${y.fy}: ${y.status}, expected ${want}`);
+  }
+  ok(!wrong.length, `North Carolina: every status matches a recount from the state's own rows${wrong.length ? ": " + wrong.slice(0, 5).join("; ") : ""}`);
+  const counted = src.filter(r => DUE[r.fiscal_year]).length;
+  ok(seen === counted, `North Carolina: every county, city and town audit on the state's list is on a page (${seen} of ${counted})`);
+}
 const urls = ALLURLS();
-function ALLURLS() { const s = new Set(); let dup = 0; for (const e of [...ME.entities, ...FL.entities, ...GA.entities]) { if (s.has(e.url)) dup++; s.add(e.url); } return dup; }
+function ALLURLS() { const s = new Set(); let dup = 0; for (const e of [...ME.entities, ...FL.entities, ...GA.entities, ...NC.entities]) { if (s.has(e.url)) dup++; s.add(e.url); } return dup; }
 ok(urls === 0, "every entity page has its own address");
 const flget = n => FL.entities.find(e => e.name === n);
 const baker = flget("Baker County"), raiford = flget("Raiford");
@@ -112,22 +140,22 @@ if (fs.existsSync(p("data", "derived", "us.json"))) {
   const badUS = US.entities.flatMap(e => e.flags.filter(f => !(f.label && f.sentence && f.source && f.asOf) || !US_LABELS.has(f.label)).map(() => e.id));
   ok(!badUS.length, `nationwide: every flag has all parts and an allowed label${badUS.length ? ": " + badUS.slice(0, 5) : ""}`);
   ok(!US.entities.some(e => e.flags.some(f => /\bmissing\b|\bnot filed\b/i.test(f.label + " " + f.sentence))), `nationwide flags never say "missing" or "not filed"`);
-  ok(!US.entities.some(e => ["ME", "FL", "GA"].includes(e.state)), "nationwide data skips Maine, Florida and Georgia (they have full pages)");
+  ok(!US.entities.some(e => ["ME", "FL", "GA", "NC"].includes(e.state)), "nationwide data skips Maine, Florida, Georgia and North Carolina (they have full pages)");
   ok(!US.entities.some(e => e.years.some(y => y.status === "late" && +y.fy < US.firstJudgedYear)), `no lateness judged before fiscal year ${US.firstJudgedYear}`);
   const ids = new Set(); let dupIds = 0; for (const e of US.entities) { if (ids.has(e.id)) dupIds++; ids.add(e.id); }
   ok(dupIds === 0, "nationwide: every entity has its own id");
   const govs = US.entities.filter(e => e.typeLabel !== "Other local entity").length;
-  ok(govs > 36500 && govs < 38500, `nationwide: ${govs} Census general-purpose governments (Census 2022 lists 38,736 including ME, FL and GA)`);
+  ok(govs > 35800 && govs < 38500, `nationwide: ${govs} Census general-purpose governments (Census 2022 lists 38,736 including ME, FL, GA and NC)`);
   const cols = readJSON(p("dist", "data", "us", "oh.json"));
   ok(cols.e.some(e => e.i === "oh-city-of-columbus" && e.s === "on_time"), "Columbus, OH: federal audit on file, latest on time");
 }
 
-// 4d. Federal single audit sections on Maine, Florida and Georgia pages.
+// 4d. Federal single audit sections on Maine, Florida, Georgia and North Carolina pages.
 {
-  const statePages = [...ME.entities, ...FL.entities, ...GA.entities].map(e => p("dist", ...e.url.split("/").filter(Boolean), "index.html"));
+  const statePages = [...ME.entities, ...FL.entities, ...GA.entities, ...NC.entities].map(e => p("dist", ...e.url.split("/").filter(Boolean), "index.html"));
   const noFed = statePages.filter(f => !readText(f).includes("<h2>Federal single audit</h2>"));
-  ok(!noFed.length, `every Maine, Florida and Georgia page has a federal single audit section${noFed.length ? ": " + noFed.slice(0, 3).join(", ") : ""}`);
-  const fedDirs = ["me", "fl", "ga"].flatMap(st => { const d = p("dist", st, "federal"); return fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).filter(x => x.isDirectory()).map(x => p("dist", st, "federal", x.name, "index.html")) : []; });
+  ok(!noFed.length, `every Maine, Florida, Georgia and North Carolina page has a federal single audit section${noFed.length ? ": " + noFed.slice(0, 3).join(", ") : ""}`);
+  const fedDirs = ["me", "fl", "ga", "nc"].flatMap(st => { const d = p("dist", st, "federal"); return fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).filter(x => x.isDirectory()).map(x => p("dist", st, "federal", x.name, "index.html")) : []; });
   ok(fedDirs.length > 0 && fedDirs.every(f => readText(f).includes('<div class="grade ng">Status only</div>')), `${fedDirs.length} federal-only pages, none graded`);
   const brun = readText(p("dist", "me", "town", "brunswick", "index.html"));
   ok(/Federal single audit[\s\S]*Brunswick(&#39;|')s federal single audits/.test(brun) && !/Town of Brunswick/.test(brun), "Brunswick: federal flags use the page's own name");

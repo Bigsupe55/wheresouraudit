@@ -60,7 +60,7 @@ MIT for the code. The data comes from public sources: the Maine State Auditor, M
 
 - **Safety brake:** if more than 10% of statuses change, nothing is committed or deployed. The job opens an issue with the summary instead. After reviewing, run the workflow by hand with "approve" ticked.
 - **Stored status:** the brake compares against `data/derived/*-status.json`, which are committed, so it works on a fresh checkout.
-- **Storage:** only the newest federal copy (about 17 MB) is kept in git. Every Maine, Florida and Georgia copy is kept.
+- **Storage:** only the newest federal copy (about 17 MB) is kept in git. Every Maine, Florida, Georgia and North Carolina copy is kept.
 - **Deploys:** they need two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`, and a Cloudflare Pages project named `wheresouraudit`. Without them, the job still refreshes and commits the data.
 - **Run it locally:** `node scripts/refresh.mjs` (add `--skip-fetch` to rebuild from the copies you already have).
 

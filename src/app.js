@@ -20,7 +20,7 @@
           .slice(0, 12);
         list.innerHTML = hits.length ? hits.map(function (e) {
           return '<li><a href="' + e.u + '">' + e.n.replace(/</g, "&lt;") + ", " + e.s + ' <span class="muted small">' + e.t + "</span></a></li>";
-        }).join("") : '<li><a href="#" onclick="return false">No match yet. We cover Maine, Florida and Georgia in full; other states are under "Other states".</a></li>';
+        }).join("") : '<li><a href="#" onclick="return false">No match yet. We cover Maine, Florida, Georgia and North Carolina in full; other states are under "Other states".</a></li>';
         list.classList.remove("hidden");
       });
     });
@@ -72,7 +72,7 @@
       detailEl.innerHTML = '<div class="card" style="margin:16px 0"><p class="crumb">' + esc(D.name) + " › " + esc(e.t) + (e.c ? " · " + esc(e.c) + " County" : "") + '</p><h2 style="margin:0 0 6px">' + esc(e.n) + ", " + D.st + '</h2><span class="pill s-' + CLS[e.s] + '">' + LABEL[e.s] + '</span><p>' + esc(e.h) + ".</p>" +
         (e.p ? '<p class="small muted">Population ' + (+e.p).toLocaleString("en-US") + (e.w ? ' · <a href="' + esc(/^https?:/.test(e.w) ? e.w : "http://" + e.w) + '" rel="noopener nofollow">Website</a>' : "") + "</p>" : "") +
         "<h3>What we found</h3>" + flags + years +
-        '<h3>Report card</h3><p class="small muted">Not graded yet. We grade Maine, Florida and Georgia so far.</p>' +
+        '<h3>Report card</h3><p class="small muted">Not graded yet. We grade Maine, Florida, Georgia and North Carolina so far.</p>' +
         '<h3>Ask for it</h3><p class="small muted">Send it yourself. We never send anything for you. Fill in the bracketed parts, then copy it into an email to the records office.</p><textarea readonly>' + esc(letterFor(e)) + '</textarea><div class="actions"><button type="button" data-us-copy>Copy letter</button></div>' +
         '<p class="small"><a href="#">Back to the list</a></p></div>';
       detailEl.classList.remove("hidden");
@@ -189,6 +189,36 @@
       today(),
     ].join("\n");
   }
+  function northCarolina() {
+    var name = val("name") || "[YOUR NAME]", email = val("email") || "[YOUR EMAIL]", cap = val("cap") || "25";
+    return [
+      "Subject: Public records request: " + L.entity + " annual audit for fiscal year " + L.fy,
+      "",
+      "To the public records custodian of " + L.entity + ",",
+      "",
+      "Under the North Carolina Public Records Law (G.S. Chapter 132), I am asking for copies of these public records:",
+      "",
+      "1. The annual audit report of " + L.entity + " for the fiscal year that ended " + L.fyeText + " (required by G.S. 159-34).",
+      "2. If that audit is not finished: the audit contract and any amendments to it, and any letter, email or memo that gives the expected completion date or explains the delay.",
+      "",
+      "The Local Government Commission's due date for this audit was " + L.dueText + ", unless it gave a later date.",
+      "",
+      "Please send the records electronically, as PDF files by email to " + email + ". If the audit is already posted online, a link is enough.",
+      "",
+      "The law asks for copies as promptly as possible (G.S. 132-6(a)). Please confirm you received this request and tell me when you expect to respond.",
+      "",
+      "Please tell me the cost before you start if it will be more than $" + cap + ". The law limits the fee for an uncertified copy to the actual cost of making it (G.S. 132-6.2(b))." +
+        (val("waive") ? " Because this report is already required by law and serves the public, I ask that any fee be waived." : ""),
+      "",
+      "If you deny any part of this request, please release the rest and explain the reason in writing (G.S. 132-6.2(c)).",
+      "",
+      "Thank you,",
+      "",
+      name,
+      email,
+      today(),
+    ].join("\n");
+  }
   function generic() {
     var name = val("name") || "[YOUR NAME]", email = val("email") || "[YOUR EMAIL]", cap = val("cap") || "25";
     return [
@@ -216,7 +246,7 @@
       today(),
     ].join("\n");
   }
-  var render = function () { out.value = L.state === "GEN" ? generic() : L.state === "FL" ? florida() : L.state === "GA" ? georgia() : maine(); };
+  var render = function () { out.value = L.state === "GEN" ? generic() : L.state === "FL" ? florida() : L.state === "GA" ? georgia() : L.state === "NC" ? northCarolina() : maine(); };
   form.addEventListener("input", render);
   render();
 
