@@ -19236,3 +19236,68 @@ nc-city-spruce-pine,records_contact,fail,https://www.sprucepine-nc.gov/contactus
 nc-city-spruce-pine,budget,pass,https://www.sprucepine-nc.gov/finance,,2026-12-22,NH,FY2026-27 annual budget posted in the finance page's Budgets folder
 nc-city-spruce-pine,audit_online,pass,https://www.sprucepine-nc.gov/finance,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted in the finance page's Audits folder"
 nc-city-spruce-pine,minutes,pass,https://www.sprucepine-nc.gov/agendasandminutes,,2026-12-22,NH,"Council agenda for Dec 14, 2026 and minutes through Oct 26, 2026 posted"
+nc-city-kure-beach,website,pass,https://www.townofkurebeach.org/,,2026-12-22,NH,Official town site
+nc-city-kure-beach,budget,pass,https://www.townofkurebeach.org/sites/default/files/uploads/signed-budget-ordinance-fy-2026-2027.pdf,,2026-12-22,NH,"FY2027 budget ordinance, adopted June 15, 2026"
+nc-city-kure-beach,audit_online,pass,https://www.townofkurebeach.org/sites/default/files/uploads/6-30-25-audit-report.pdf,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-kure-beach,minutes,pass,https://www.townofkurebeach.org/sites/default/files/uploads/other-agenda-files/2026-12-14_council_actions_0.pdf,,2026-12-22,NH,Council actions summary posted December 2026
+nc-city-kure-beach,records_contact,pass,https://www.townofkurebeach.org/administration,,2026-12-22,NH,Administration page says the department processes public records requests
+nc-city-hertford,website,pass,https://townofhertfordnc.com/,,2026-12-22,NH,Official town site
+nc-city-hertford,budget,pass,https://townofhertfordnc.com/vertical/sites/%7B143CFF3A-672B-44D4-B23C-E6364EF3CC86%7D/uploads/Approved_Annual_Budget_FY26-27.pdf,,2026-12-22,NH,"FY2027 approved budget; adopted per June 8, 2026 council minutes"
+nc-city-hertford,audit_online,pass,https://townofhertfordnc.com/vertical/sites/%7B143CFF3A-672B-44D4-B23C-E6364EF3CC86%7D/uploads/2025_Audit.pdf,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-hertford,minutes,pass,https://townofhertfordnc.com/vertical/sites/%7B143CFF3A-672B-44D4-B23C-E6364EF3CC86%7D/uploads/11-09-2026_Regular_Session_Minutes.pdf,,2026-12-22,NH,"Council minutes Nov 9, 2026"
+nc-city-hertford,records_contact,pass,https://townofhertfordnc.com/public-records,,2026-12-22,NH,Records request page with Town Clerk email and request form
+nc-city-mars-hill,website,pass,https://townofmarshill.org/,,2026-12-22,NH,Official town site
+nc-city-mars-hill,budget,pass,https://townofmarshill.org/BUDGET%20-%20Mars%20Hill%202026%20-%202027%20Budget%20Ordinance%20-%20Adopted%20Version%20(1).pdf?t=202607020858450,,2026-12-22,NH,"FY2027 budget ordinance adopted June 1, 2026"
+nc-city-mars-hill,audit_online,pass,https://townofmarshill.org/AUDIT%20-%202025%20-%20Financial%20Statements%20-%20Issued.pdf?t=202607020858450,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-mars-hill,minutes,pass,"https://townofmarshill.org/MINUTES%20-%20October%205,%202026.pdf?t=202611050940220",,2026-12-22,NH,"Board minutes Oct 5, 2026"
+nc-city-mars-hill,records_contact,fail,https://townofmarshill.org/how_do_i/contact_us.php,,2026-12-22,NH,No public records request contact or procedure found
+nc-city-fairmont,website,pass,https://www.fairmontnc.gov/,,2026-12-22,NH,Official town site
+nc-city-fairmont,budget,pass,https://www.fairmontnc.gov/sites/default/files/uploads/documents/2026-07/ord-26-298.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 23, 2026"
+nc-city-fairmont,audit_online,partial,https://www.fairmontnc.gov/sites/default/files/uploads/Audits/audit-2024-2025.pdf,,2026-12-22,NH,FY2024 and FY2025 audits posted; FY2023 audit not posted
+nc-city-fairmont,minutes,pass,https://www.fairmontnc.gov/sites/default/files/uploads/minutes/dec12026.pdf,,2026-12-22,NH,Board minutes Dec 2026
+nc-city-fairmont,records_contact,fail,https://www.fairmontnc.gov/departments/town-clerk-finance-hr,,2026-12-22,NH,No public records request contact or procedure found
+nc-city-oakboro,website,pass,https://oakboro.gov/,,2026-12-22,NH,Official town site
+nc-city-oakboro,budget,pass,https://oakboro.gov/wp-content/uploads/2026/06/FY27-BUDGET-ORDINANCE-ADOPTED-6-15-26.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 15, 2026"
+nc-city-oakboro,audit_online,pass,https://oakboro.gov/wp-content/uploads/2026/05/oakboro-audit-2025.pdf,,2026-12-22,NH,FY2025 audit on finance page; FY2023 and FY2024 audits on the town's older site oakboro.com
+nc-city-oakboro,minutes,pass,https://oakboro.gov/wp-content/uploads/2026/10/Board-of-Commissioners-9-21-26-Regular.pdf,,2026-12-22,NH,"Board minutes Sept 21, 2026"
+nc-city-oakboro,records_contact,pass,https://oakboro.gov/forms-applications/,,2026-12-22,NH,Public records request form posted
+nc-city-pine-level,website,pass,https://pinelevel.org/,,2026-12-22,NH,Official town site
+nc-city-pine-level,budget,pass,https://pinelevel.org/wp-content/uploads/2026/08/FY-2026-2027-BUDGET-AMENDED-7-20-2026-1.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 15, 2026, amended July 20, 2026"
+nc-city-pine-level,audit_online,partial,https://pinelevel.org/wp-content/uploads/2025/11/Pine-Level-2025-Audit-1.pdf,,2026-12-22,NH,"FY2024 and FY2025 audits on the site, found by search; FY2023 audit not found"
+nc-city-pine-level,minutes,pass,https://pinelevel.org/wp-content/uploads/2026/09/August10_2026.pdf,,2026-12-22,NH,"Board minutes Aug 10, 2026"
+nc-city-pine-level,records_contact,fail,https://pinelevel.org/contact/,,2026-12-22,NH,No public records request contact or procedure found
+nc-city-madison,website,pass,https://www.townofmadison.org/,,2026-12-22,NH,Official town site
+nc-city-madison,budget,pass,https://www.townofmadison.org/vertical/sites/%7B449FA307-7C3E-4DEB-92C5-D8FA7720D621%7D/uploads/July_9_2026_Agenda_Packet.pdf,,2026-12-22,NH,"July 2026 packet has June 29, 2026 minutes with the adopted FY2027 budget ordinance"
+nc-city-madison,audit_online,fail,https://www.townofmadison.org/index.asp?SEC=D4FA3A29-56ED-495D-A37A-7C92B90F1EF3&Type=B_BASIC,,2026-12-22,NH,"No audit posted, including FY2025"
+nc-city-madison,minutes,pass,https://www.townofmadison.org/vertical/sites/%7B449FA307-7C3E-4DEB-92C5-D8FA7720D621%7D/uploads/December_2026_Packet_NO_CS.pdf,,2026-12-22,NH,Board agenda packet Dec 2026
+nc-city-madison,records_contact,fail,https://www.townofmadison.org/index.asp?SEC=ECDA5779-F24D-4D0F-828F-57D93381BD2A&Type=B_BASIC,,2026-12-22,NH,No public records request contact or procedure found
+nc-city-maxton,website,pass,https://www.ci.maxton.nc.us/,,2026-12-22,NH,Official town site
+nc-city-maxton,budget,fail,https://www.ci.maxton.nc.us/agenda-minutes-2025/,,2026-12-22,NH,No FY2027 adopted budget found
+nc-city-maxton,audit_online,fail,https://www.ci.maxton.nc.us/notifications/,,2026-12-22,NH,Audits posted only through 2017; FY2025 audit not posted
+nc-city-maxton,records_contact,fail,https://www.ci.maxton.nc.us/town-clerk/,,2026-12-22,NH,No public records request contact or procedure found
+nc-city-badin,website,pass,http://www.badin.org/,,2026-12-22,NH,Official town site
+nc-city-badin,budget,fail,http://www.badin.org/minutes/Minutes%20-%20June%209%202026.pdf,,2026-12-22,NH,"June 9, 2026 minutes adopt the FY2027 budget ordinance, but no ordinance or amounts are posted"
+nc-city-badin,audit_online,fail,http://www.badin.org/town_manager.html,,2026-12-22,NH,"No audit posted, including FY2025"
+nc-city-badin,minutes,pass,http://www.badin.org/minutes/Minutes%20-%20November%2010%202026.pdf,,2026-12-22,NH,"Council minutes Nov 10, 2026"
+nc-city-badin,records_contact,fail,http://www.badin.org/contact_us.html,,2026-12-22,NH,No public records request contact or procedure found
+nc-city-polkton,website,pass,https://www.townofpolkton.org/,,2026-12-22,NH,Official town site
+nc-city-polkton,budget,fail,https://www.townofpolkton.org/reports--forms.html,,2026-12-22,NH,No budget posted
+nc-city-polkton,audit_online,fail,https://www.townofpolkton.org/reports--forms.html,,2026-12-22,NH,"No audit posted, including FY2025"
+nc-city-polkton,minutes,fail,https://www.townofpolkton.org/administration--services.html,,2026-12-22,NH,No agendas or minutes posted
+nc-city-polkton,records_contact,fail,https://www.townofpolkton.org/contact.html,,2026-12-22,NH,No public records request contact or procedure found
+nc-city-enfield,website,pass,https://www.enfieldnc.org/,,2026-12-22,NH,Official town site
+nc-city-enfield,budget,pass,https://www.enfieldnc.org/documents/175/toebudget26.27.pdf,,2026-12-22,NH,FY2027 adopted annual budget
+nc-city-enfield,audit_online,fail,https://www.enfieldnc.org/financial-reports-audits,,2026-12-22,NH,Only a state site link and a 2021 audit presentation; FY2025 audit not posted
+nc-city-enfield,minutes,fail,https://www.enfieldnc.org/minutes,,2026-12-22,NH,Newest minutes and agendas posted are from October 2025
+nc-city-enfield,records_contact,pass,https://www.enfieldnc.org/public-information-request,,2026-12-22,NH,Page explains how to submit a records request at City Hall or in writing
+nc-city-yanceyville,website,pass,https://yanceyvillenc.gov/,,2026-12-22,NH,Official town site
+nc-city-yanceyville,budget,pass,https://res2.yourwebsite.life/res/69026283b3d56ad59f4422f5/6a924640ad34ef76d28573db,,2026-12-22,NH,"June 23, 2026 council minutes with the adopted FY2027 budget ordinance attached"
+nc-city-yanceyville,audit_online,fail,https://yanceyvillenc.gov/services,,2026-12-22,NH,Newest audit posted is FY2023; FY2025 audit not posted
+nc-city-yanceyville,minutes,pass,https://res2.yourwebsite.life/res/69026283b3d56ad59f4422f5/6a92468dad34ef76d2857444,,2026-12-22,NH,"Council minutes July 7, 2026"
+nc-city-yanceyville,records_contact,fail,https://yanceyvillenc.gov/government,,2026-12-22,NH,No public records request contact or procedure found
+nc-city-saint-pauls,website,pass,https://www.stpaulsnc.gov/,,2026-12-22,NH,Official town site
+nc-city-saint-pauls,records_contact,fail,https://www.stpaulsnc.gov/contact,,2026-12-22,NH,No public records request contact or procedure found
+nc-city-saint-pauls,budget,pass,https://www.stpaulsnc.gov/documents,,2026-12-22,NH,FY2026-27 budget ordinance posted under Budget Items
+nc-city-saint-pauls,audit_online,partial,https://www.stpaulsnc.gov/documents,,2026-12-22,NH,2025 audit posted; FY2023 and FY2024 not posted
+nc-city-saint-pauls,minutes,pass,https://www.stpaulsnc.gov/documents,,2026-12-22,NH,"Town Board workshop agenda for May 4, 2026 posted under Meeting Agendas"
+nc-city-maxton,minutes,pass,https://www.ci.maxton.nc.us/wp-content/uploads/2026/07/Special-ameeting-Agenda-2.pdf,,2026-12-22,NH,"Board of Commissioners special meeting agenda for July 29, 2026 posted"
