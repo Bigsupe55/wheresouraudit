@@ -17506,3 +17506,63 @@ ga-city-oliver,budget,fail,https://cityofoliverga.gov/city-hall,,2026-12-22,NH,N
 ga-city-oliver,audit_online,fail,https://cityofoliverga.gov/city-hall,,2026-12-22,NH,No audit reports posted
 ga-city-oliver,minutes,pass,https://base44.app/api/apps/69d7c4e27c94080a3e1fb5aa/files/mp/public/69d7c4e27c94080a3e1fb5aa/1720fef1b_Oct2026Minutes.pdf,,2026-12-22,NH,"Council minutes Oct 5, 2026"
 ga-city-oliver,records_contact,fail,https://cityofoliverga.gov/city-hall,,2026-12-22,NH,No mention of open records requests
+ga-city-damascus,website,fail,,,2026-12-22,NH,No official website found
+ga-city-damascus,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-damascus,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-damascus,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-damascus,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-norwood,website,fail,,,2026-12-22,NH,No official website found
+ga-city-norwood,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-norwood,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-norwood,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-norwood,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-rebecca,website,fail,,,2026-12-22,NH,No official website found
+ga-city-rebecca,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-rebecca,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-rebecca,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-rebecca,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-montrose,website,fail,,,2026-12-22,NH,No official website found
+ga-city-montrose,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-montrose,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-montrose,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-montrose,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-pulaski,website,fail,,,2026-12-22,NH,No official website found
+ga-city-pulaski,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-pulaski,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-pulaski,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-pulaski,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-siloam,website,fail,,,2026-12-22,NH,No official website found
+ga-city-siloam,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-siloam,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-siloam,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-siloam,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-surrency,website,fail,,,2026-12-22,NH,No official website found
+ga-city-surrency,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-surrency,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-surrency,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-surrency,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-lexington,website,pass,https://lexingtonga.org/,,2026-12-22,NH,City site with city hall and council directory
+ga-city-lexington,budget,fail,https://lexingtonga.org/forms/,,2026-12-22,NH,No FY2027 budget posted
+ga-city-lexington,audit_online,fail,https://lexingtonga.org/forms/,,2026-12-22,NH,No audits posted
+ga-city-lexington,minutes,fail,https://lexingtonga.org/contact/,,2026-12-22,NH,"Meeting times listed, no agendas or minutes posted"
+ga-city-lexington,records_contact,fail,https://lexingtonga.org/contact/,,2026-12-22,NH,"Only a state open records guide posted, no word on where to ask"
+ga-city-santa-claus,website,pass,https://cityofsantaclaus.org/,,2026-12-22,NH,Official city site
+ga-city-santa-claus,budget,fail,https://cityofsantaclaus.org/assets/docs/meetings/2026-01-minutes.pdf,,2026-12-22,NH,"Jan 20, 2026 minutes accept the 2026 budget, but no budget or amounts posted"
+ga-city-santa-claus,audit_online,fail,https://cityofsantaclaus.org/agenda-minutes/,,2026-12-22,NH,No audits posted
+ga-city-santa-claus,minutes,pass,https://cityofsantaclaus.org/assets/docs/meetings/2026-01-minutes.pdf,,2026-12-22,NH,"Council minutes Jan 20, 2026"
+ga-city-santa-claus,records_contact,fail,https://cityofsantaclaus.org/contact/,,2026-12-22,NH,Contact page does not mention open records
+ga-city-woolsey,website,pass,https://woolseyga.com/,,2026-12-22,NH,Official town site
+ga-city-woolsey,budget,pass,https://img1.wsimg.com/blobby/go/d9351732-f975-4b5d-9075-b3974a6a404e/downloads/7265b3b1-ebf9-403b-8697-c88df316d048/January%20Minutes.pdf?ver=1796650985948,,2026-12-22,NH,"Council approved FY2026 budgets Jan 12, 2026, amounts in minutes"
+ga-city-woolsey,audit_online,fail,https://woolseyga.com/agendas-%26-minutes,,2026-12-22,NH,"No audits posted, only monthly financial reports"
+ga-city-woolsey,minutes,pass,https://img1.wsimg.com/blobby/go/d9351732-f975-4b5d-9075-b3974a6a404e/downloads/7265b3b1-ebf9-403b-8697-c88df316d048/January%20Minutes.pdf?ver=1796650985948,,2026-12-22,NH,"Council minutes Jan 12, 2026"
+ga-city-woolsey,records_contact,fail,https://woolseyga.com/contact-us,,2026-12-22,NH,Contact page does not mention open records
+ga-city-maxeys,website,pass,https://cityofmaxeys.com/,,2026-12-22,NH,Official city site
+ga-city-maxeys,budget,pass,https://img1.wsimg.com/blobby/go/c396d68f-ede4-4d03-aed2-aef6fb4c895f/downloads/17bf47e1-0db7-4542-920c-2f6a7355e2d8/2026%20City%20Operating%20%26%20Water%20Budget.FINAL.pdf?ver=1794859698661,,2026-12-22,NH,FY2026 final budget; Council approval in Dec 2025 minutes
+ga-city-maxeys,audit_online,fail,https://cityofmaxeys.com/city-council-1,,2026-12-22,NH,No audits posted
+ga-city-maxeys,minutes,pass,https://img1.wsimg.com/blobby/go/c396d68f-ede4-4d03-aed2-aef6fb4c895f/downloads/4c90fe06-f0fa-483b-b8be-e4b0d5f8dcfb/City%20of%20Maxeys%20Council%20Meeting%20Minutes%200113202.pdf?ver=1794859698518,,2026-12-22,NH,"Council minutes Jan 13, 2026"
+ga-city-maxeys,records_contact,pass,https://img1.wsimg.com/blobby/go/c396d68f-ede4-4d03-aed2-aef6fb4c895f/downloads/19236ed7-a8ec-4518-8e65-4d7d65eb3a0d/Public%20Records%20Request%20Fees%20-%20Website%20copy%20FIN.pdf?ver=1794859698042,,2026-12-22,NH,"Open records policy: requests go to the city, inspection at City Hall"
+ga-city-buckhead,website,pass,https://townofbuckhead.org/,,2026-12-22,NH,Official town site
+ga-city-buckhead,budget,fail,https://townofbuckhead.org/,,2026-12-22,NH,No FY2027 adopted budget linked
+ga-city-buckhead,audit_online,fail,https://townofbuckhead.org/,,2026-12-22,NH,No audits posted
+ga-city-buckhead,minutes,fail,https://townofbuckhead.org/calendar/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-buckhead,records_contact,fail,https://townofbuckhead.org/,,2026-12-22,NH,No mention of open records
