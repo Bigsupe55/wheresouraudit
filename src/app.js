@@ -20,7 +20,7 @@
           .slice(0, 12);
         list.innerHTML = hits.length ? hits.map(function (e) {
           return '<li><a href="' + e.u + '">' + e.n.replace(/</g, "&lt;") + ", " + e.s + ' <span class="muted small">' + e.t + "</span></a></li>";
-        }).join("") : '<li><a href="#" onclick="return false">No match yet. We cover Maine and Florida today.</a></li>';
+        }).join("") : '<li><a href="#" onclick="return false">No match yet. We cover Maine, Florida and Georgia in full; other states are under "Other states".</a></li>';
         list.classList.remove("hidden");
       });
     });
@@ -72,7 +72,7 @@
       detailEl.innerHTML = '<div class="card" style="margin:16px 0"><p class="crumb">' + esc(D.name) + " › " + esc(e.t) + (e.c ? " · " + esc(e.c) + " County" : "") + '</p><h2 style="margin:0 0 6px">' + esc(e.n) + ", " + D.st + '</h2><span class="pill s-' + CLS[e.s] + '">' + LABEL[e.s] + '</span><p>' + esc(e.h) + ".</p>" +
         (e.p ? '<p class="small muted">Population ' + (+e.p).toLocaleString("en-US") + (e.w ? ' · <a href="' + esc(/^https?:/.test(e.w) ? e.w : "http://" + e.w) + '" rel="noopener nofollow">Website</a>' : "") + "</p>" : "") +
         "<h3>What we found</h3>" + flags + years +
-        '<h3>Report card</h3><p class="small muted">Not graded yet. We grade Maine and Florida so far.</p>' +
+        '<h3>Report card</h3><p class="small muted">Not graded yet. We grade Maine, Florida and Georgia so far.</p>' +
         '<h3>Ask for it</h3><p class="small muted">Send it yourself. We never send anything for you. Fill in the bracketed parts, then copy it into an email to the records office.</p><textarea readonly>' + esc(letterFor(e)) + '</textarea><div class="actions"><button type="button" data-us-copy>Copy letter</button></div>' +
         '<p class="small"><a href="#">Back to the list</a></p></div>';
       detailEl.classList.remove("hidden");
@@ -159,6 +159,36 @@
       "",
     ].concat(name ? [name] : []).concat([email, today()]).join("\n");
   }
+  function georgia() {
+    var name = val("name") || "[YOUR NAME]", email = val("email") || "[YOUR EMAIL]", cap = val("cap") || "25";
+    return [
+      "Subject: Open records request: " + L.entity + " annual audit for fiscal year " + L.fy,
+      "",
+      "To the Open Records Officer of " + L.entity + ",",
+      "",
+      "Under the Georgia Open Records Act (O.C.G.A. sections 50-18-70 and following), I am asking for copies of these public records:",
+      "",
+      "1. The annual audit report of " + L.entity + " for the fiscal year that ended " + L.fyeText + ", or the agreed-upon procedures report if state law allowed one in place of an audit (O.C.G.A. section 36-81-7).",
+      "2. If that report is not finished: the engagement letter or contract with the auditor, and any letter, email or memo that gives the expected completion date or explains the delay.",
+      "",
+      "State law sets a deadline of 180 days after the fiscal year ends, unless the state grants an extension. The state's records show this report was due " + L.dueText + ".",
+      "",
+      "Please send the records electronically, as PDF files by email to " + email + ". If a report is already posted online, a link is enough.",
+      "",
+      "The Act asks for records within 3 business days of receiving a request. If they can't be ready by then, please send me a description of the records and the date they will be available (O.C.G.A. section 50-18-71(b)).",
+      "",
+      "Please tell me the estimated cost before you start if it will be more than $" + cap + "." +
+        (val("waive") ? " Because these reports are already required by law and serve the public, I ask that any fee be waived." : ""),
+      "",
+      "If you withhold any part, please release the rest and cite the exact law you rely on.",
+      "",
+      "Thank you,",
+      "",
+      name,
+      email,
+      today(),
+    ].join("\n");
+  }
   function generic() {
     var name = val("name") || "[YOUR NAME]", email = val("email") || "[YOUR EMAIL]", cap = val("cap") || "25";
     return [
@@ -186,7 +216,7 @@
       today(),
     ].join("\n");
   }
-  var render = function () { out.value = L.state === "GEN" ? generic() : L.state === "FL" ? florida() : maine(); };
+  var render = function () { out.value = L.state === "GEN" ? generic() : L.state === "FL" ? florida() : L.state === "GA" ? georgia() : maine(); };
   form.addEventListener("input", render);
   render();
 

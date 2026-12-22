@@ -75,8 +75,25 @@ const FL_LABELS = new Set(["Filed on time", "Filed late", "Not filed, past the l
 const badFL = FL.entities.flatMap(e => e.flags.filter(f => !(f.label && f.sentence && f.rule && f.source && f.asOf) || !FL_LABELS.has(f.label)).map(f => `${e.id}/${f.key}`));
 ok(!badFL.length, `Florida: every flag has all parts and an allowed label${badFL.length ? ": " + badFL.slice(0, 5) : ""}`);
 ok(!FL.entities.some(e => (e.gradable === false || e.dissolved) && e.graded), "Florida: 'other' entities and dissolved ones are never graded");
+// 4b-2. Georgia data.
+const GA = readJSON(p("data", "derived", "georgia.json"));
+const GA_LABELS = new Set(["Filed on time", "Filed late", "Not filed, past the legal deadline", "Filed, not accepted by the state", "Ineligible for state grants"]);
+const badGA = GA.entities.flatMap(e => e.flags.filter(f => !(f.label && f.sentence && f.rule && f.source && f.asOf) || !GA_LABELS.has(f.label)).map(f => `${e.id}/${f.key}`));
+ok(!badGA.length, `Georgia: every flag has all parts and an allowed label${badGA.length ? ": " + badGA.slice(0, 5) : ""}`);
+ok(GA.entities.filter(e => e.type === "county").length === 159, "Georgia: all 159 counties");
+ok(GA.entities.every(e => e.type === "other" || e.county), "Georgia: every county and city is placed in a county");
+ok(!GA.entities.some(e => e.graded && (e.gradable === false || e.pts.some(v => v === null))), "Georgia: no grade for regional commissions or before all 7 items are checked");
+{
+  // Our per-year statuses must agree with the state's own rows, and with its due and received dates.
+  const { csvObjects } = await import("./lib/util.mjs");
+  const src = csvObjects(readText(p("data", "raw", "georgia", GA.snapshot, "compliance.csv")));
+  const eff = r => r.extension_date > r.statutory_due ? r.extension_date : r.statutory_due;
+  ok(!src.some(r => (r.status === "On Time" && r.received > eff(r)) || (r.status === "Late" && r.received <= eff(r))), `Georgia: the state's on-time and late labels agree with its dates (${src.length} rows)`);
+  const bad = new Set(src.filter(r => r.status === "Delinquent").map(r => r.government)), ours = new Set(GA.entities.filter(e => e.worst === "overdue").map(e => e.sourceName));
+  ok(bad.size === ours.size && [...bad].every(g => ours.has(g)), `Georgia: the ${ours.size} governments we show as not filed are exactly the state's delinquent ones`);
+}
 const urls = ALLURLS();
-function ALLURLS() { const s = new Set(); let dup = 0; for (const e of [...ME.entities, ...FL.entities]) { if (s.has(e.url)) dup++; s.add(e.url); } return dup; }
+function ALLURLS() { const s = new Set(); let dup = 0; for (const e of [...ME.entities, ...FL.entities, ...GA.entities]) { if (s.has(e.url)) dup++; s.add(e.url); } return dup; }
 ok(urls === 0, "every entity page has its own address");
 const flget = n => FL.entities.find(e => e.name === n);
 const baker = flget("Baker County"), raiford = flget("Raiford");
@@ -92,22 +109,22 @@ if (fs.existsSync(p("data", "derived", "us.json"))) {
   const badUS = US.entities.flatMap(e => e.flags.filter(f => !(f.label && f.sentence && f.source && f.asOf) || !US_LABELS.has(f.label)).map(() => e.id));
   ok(!badUS.length, `nationwide: every flag has all parts and an allowed label${badUS.length ? ": " + badUS.slice(0, 5) : ""}`);
   ok(!US.entities.some(e => e.flags.some(f => /\bmissing\b|\bnot filed\b/i.test(f.label + " " + f.sentence))), `nationwide flags never say "missing" or "not filed"`);
-  ok(!US.entities.some(e => e.state === "ME" || e.state === "FL"), "nationwide data skips Maine and Florida (they have full pages)");
+  ok(!US.entities.some(e => ["ME", "FL", "GA"].includes(e.state)), "nationwide data skips Maine, Florida and Georgia (they have full pages)");
   ok(!US.entities.some(e => e.years.some(y => y.status === "late" && +y.fy < US.firstJudgedYear)), `no lateness judged before fiscal year ${US.firstJudgedYear}`);
   const ids = new Set(); let dupIds = 0; for (const e of US.entities) { if (ids.has(e.id)) dupIds++; ids.add(e.id); }
   ok(dupIds === 0, "nationwide: every entity has its own id");
   const govs = US.entities.filter(e => e.typeLabel !== "Other local entity").length;
-  ok(govs > 37000 && govs < 39000, `nationwide: ${govs} Census general-purpose governments (Census 2022 lists 38,736 including ME and FL)`);
+  ok(govs > 36500 && govs < 38500, `nationwide: ${govs} Census general-purpose governments (Census 2022 lists 38,736 including ME, FL and GA)`);
   const cols = readJSON(p("dist", "data", "us", "oh.json"));
   ok(cols.e.some(e => e.i === "oh-city-of-columbus" && e.s === "on_time"), "Columbus, OH: federal audit on file, latest on time");
 }
 
-// 4d. Federal single audit sections on Maine and Florida pages.
+// 4d. Federal single audit sections on Maine, Florida and Georgia pages.
 {
-  const statePages = [...ME.entities, ...FL.entities].map(e => p("dist", ...e.url.split("/").filter(Boolean), "index.html"));
+  const statePages = [...ME.entities, ...FL.entities, ...GA.entities].map(e => p("dist", ...e.url.split("/").filter(Boolean), "index.html"));
   const noFed = statePages.filter(f => !readText(f).includes("<h2>Federal single audit</h2>"));
-  ok(!noFed.length, `every Maine and Florida page has a federal single audit section${noFed.length ? ": " + noFed.slice(0, 3).join(", ") : ""}`);
-  const fedDirs = ["me", "fl"].flatMap(st => { const d = p("dist", st, "federal"); return fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).filter(x => x.isDirectory()).map(x => p("dist", st, "federal", x.name, "index.html")) : []; });
+  ok(!noFed.length, `every Maine, Florida and Georgia page has a federal single audit section${noFed.length ? ": " + noFed.slice(0, 3).join(", ") : ""}`);
+  const fedDirs = ["me", "fl", "ga"].flatMap(st => { const d = p("dist", st, "federal"); return fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).filter(x => x.isDirectory()).map(x => p("dist", st, "federal", x.name, "index.html")) : []; });
   ok(fedDirs.length > 0 && fedDirs.every(f => readText(f).includes('<div class="grade ng">Status only</div>')), `${fedDirs.length} federal-only pages, none graded`);
   const brun = readText(p("dist", "me", "town", "brunswick", "index.html"));
   ok(/Federal single audit[\s\S]*Brunswick(&#39;|')s federal single audits/.test(brun) && !/Town of Brunswick/.test(brun), "Brunswick: federal flags use the page's own name");

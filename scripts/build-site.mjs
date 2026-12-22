@@ -1,4 +1,4 @@
-// Build the static site into dist/ from data/derived/*.json (Maine and Florida).
+// Build the static site into dist/ from data/derived/*.json (Maine, Florida, Georgia and federal audits).
 // Usage: node scripts/build-site.mjs
 import fs from "node:fs";
 import { p, readJSON, readText, writeFile, esc, fmtDate, slug, csvObjects } from "./lib/util.mjs";
@@ -14,6 +14,7 @@ const MAILTO = CONFIG.correctionsEmail;
 const BUILT = new Date().toISOString().slice(0, 10);
 const ME = readJSON(p("data", "derived", "maine.json"));
 const FL = readJSON(p("data", "derived", "florida.json"));
+const GA = readJSON(p("data", "derived", "georgia.json"));
 const US = fs.existsSync(p("data", "derived", "us.json")) ? readJSON(p("data", "derived", "us.json")) : null;
 
 // ---------- per-state settings ----------
@@ -46,8 +47,21 @@ const STATES = {
     sentNote: "Florida law requires a prompt, good faith response. Keep your dated copy: the 5-business-day notice in s.119.12 counts from when the office receives it.",
     legend: [["bad", "10% or more not filed (at least 2)"], ["warn", "Some not filed"], ["good", "All filed"]],
   },
+  GA: {
+    code: "GA", slug: "ga", name: "Georgia", data: GA,
+    deadline: "180 days, plus any state extension (Georgia law)",
+    basis: (e, n) => n <= 2 ? law("s.36-81-7")
+      : n === 4 || n === 5 ? "Best practice here. Georgia sends budgets and audits to a state university site when the budget is over $1 million (s.36-80-21)"
+      : n === 7 ? "Required by law here once it names an open records officer and has a website (s.50-18-71)"
+      : BEST,
+    ombudsman: "Stuck? The Georgia Attorney General's Office runs an Open Government Mediation Program for records disputes with local governments.",
+    sentNote: "Georgia law gives the office 3 business days to produce the records, or to describe them and say when they will be ready.",
+    legend: [["bad", "10% or more not filed (at least 2)"], ["warn", "Some not filed"], ["good", "All filed"]],
+  },
 };
-// ---------- federal single audits for Maine and Florida (from build-us-data.mjs) ----------
+// The state office whose filing records drive each state's pages.
+const STATE_RECORDS = { ME: "the State Auditor's records", FL: "Florida's state filing records", GA: "the Georgia Department of Audits and Accounts' records" };
+// ---------- federal single audits for the states with full pages (from build-us-data.mjs) ----------
 // Attach each federal record to the matching state page by exact keys only:
 // Maine towns by Census GEOID, Florida cities by Census place code, counties by name,
 // Florida districts by exact name. Filers with no state page get a federal-only page.
@@ -59,6 +73,7 @@ if (US?.mefl) {
   const countyKey = n => norm(n.replace(/^county of /i, "").replace(/ county$/i, ""));
   const meByGeoid = new Map(ME.entities.filter(e => e.geoid).map(e => [e.geoid, e]));
   const counties = { ME: new Map(ME.entities.filter(e => e.type === "county").map(e => [countyKey(e.name), e])), FL: new Map(FL.entities.filter(e => e.type === "county").map(e => [countyKey(e.name), e])) };
+  const gaByFips = new Map(GA.entities.filter(e => e.fips).map(e => [e.fips, e]));
   const flByPlace = new Map(FL.entities.filter(e => e.placeFips).map(e => [e.placeFips, e]));
   const flByName = new Map();
   for (const e of FL.entities) { const k = norm(e.sourceName); flByName.set(k, flByName.has(k) ? null : e); } // null marks a duplicate name: never attach
@@ -68,7 +83,8 @@ if (US?.mefl) {
   for (const r of US.mefl) {
     if (schoolFed.has(r)) continue;
     let target = null;
-    if (r.fips) target = r.typeLabel === "County" ? counties[r.state].get(countyKey(r.name)) : r.state === "ME" ? meByGeoid.get(r.fips) : flByPlace.get(r.fips);
+    if (r.state === "GA") target = (r.fips ? gaByFips.get(r.fips) : GA.entities.find(e => e.type === "other" && norm(e.name) === norm(r.name))) || null;
+    else if (r.fips) target = r.typeLabel === "County" ? counties[r.state].get(countyKey(r.name)) : r.state === "ME" ? meByGeoid.get(r.fips) : flByPlace.get(r.fips);
     else if (r.state === "FL") target = flByName.get(norm(r.name)) || null;
     if (target && !FED.has(target.id)) { if (r.years.length) FED.set(target.id, r); continue; }
     if (!r.years.length) continue; // Census unit with no filing and no state page: nothing to show
@@ -98,7 +114,7 @@ const schools = schoolUnits.map(({ unit, slug: s, typeLabel, fed }) => {
     sourcePage: "https://app.fac.gov/dissemination/search/", fedRecord: fed,
   };
 });
-const ALL = [...ME.entities, ...FL.entities, ...fedOnly, ...schools];
+const ALL = [...ME.entities, ...FL.entities, ...GA.entities, ...fedOnly, ...schools];
 const FED_NOTE = "A federal single audit is required only when a government spends $1 million or more in federal money in a year ($750,000 for years that began before October 1, 2024). It is due 9 months after the year ends (2 CFR 200.512).";
 function federalHTML(e) {
   const r = e.fedRecord || FED.get(e.id);
@@ -107,7 +123,7 @@ function federalHTML(e) {
   return `<h2>Federal single audit</h2>
 ${e.fedRecord ? "" : r.flags.map((f, i) => flagHTML({ ...f, key: `federal-${i}`, sourceCopy: null, sentence: f.sentence.split(r.name).join(e.name) })).join("\n")}
 <table><tr><th>Fiscal year</th><th>Year ended</th><th>Due</th><th>Filed</th><th>Federal money spent</th></tr>${rows}</table>
-<p class="small muted">${esc(FED_NOTE)} Lateness is judged from fiscal year ${US.firstJudgedYear}; an agency may have granted an extension we can't see. This does not change the grade, which uses ${e.state === "ME" ? "the State Auditor's records" : "Florida's state filing records"}.</p>`;
+<p class="small muted">${esc(FED_NOTE)} Lateness is judged from fiscal year ${US.firstJudgedYear}; an agency may have granted an extension we can't see. This does not change the grade, which uses ${STATE_RECORDS[e.state]}.</p>`;
 }
 
 // ---------- layout ----------
@@ -146,7 +162,7 @@ function page({ title, description, body, path, image = "/share/default.png", im
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><a class="logo" href="/">Where's Our Audit?</a>
-<nav><a href="/me/">Maine</a><a href="/fl/">Florida</a><a href="/us/">Other states</a><a href="/how-we-grade/">How we grade</a><a href="/corrections/">Corrections</a></nav></header>
+<nav><a href="/me/">Maine</a><a href="/fl/">Florida</a><a href="/ga/">Georgia</a><a href="/us/">Other states</a><a href="/how-we-grade/">How we grade</a><a href="/corrections/">Corrections</a></nav></header>
 <main id="main" tabindex="-1">
 ${body}
 </main>
@@ -253,7 +269,7 @@ for (const e of ALL) {
     : e.gradable === false ? '<div class="grade ng">Status only</div>'
     : `<div class="grade ${e.graded ? "" : "ng"}">${e.graded ? e.grade : "Not graded yet"}</div>`;
   const d = e.district;
-  const where = (e.state === "FL" && e.county && e.type !== "county" ? ` · ${esc(e.county)} County` : "")
+  const where = ((e.state === "FL" || e.state === "GA") && e.county && e.type !== "county" ? ` · ${esc(e.county)} County` : "")
     + (d && !e.county && d.counties.length > 1 ? ` · ${esc(d.counties.join(", "))} counties` : "")
     + (d?.dependent ? ` · Part of ${d.parentUrl ? `<a href="${d.parentUrl}">${esc(d.parentLabel)}</a>` : esc(d.parentName)}` : "");
   const body = `
@@ -266,7 +282,7 @@ for (const e of ALL) {
     <p style="margin:10px 0 0">${esc(e.headline)}.</p>
     ${e.type === "village" ? '<p class="small muted">A village corporation is a small local district inside a town, with its own budget.</p>' : ""}
     ${e.type === "school" ? `<p class="small muted">Maine school units send their annual audit to the Maine Department of Education by December 30 (20-A M.R.S. s.6051). The department doesn't publish which audits it has received, so this page shows the federal single audit only, and no grade.</p>` : ""}
-    ${e.type === "federal" ? `<p class="small muted">We know about ${esc(e.name)} only from its federal single audits. It has no ${e.state === "ME" ? "State Auditor" : "Florida state filing"} record we could match, so it isn't graded.</p>` : ""}
+    ${e.type === "federal" ? `<p class="small muted">We know about ${esc(e.name)} only from its federal single audits. It has no ${{ ME: "State Auditor", FL: "Florida state filing", GA: "Georgia state filing" }[e.state]} record we could match, so it isn't graded.</p>` : ""}
     ${e.type === "district" ? '<p class="small muted">A special district is a local government with one job, such as water, fire, roads or a community development district.</p>' : ""}
     <p class="small muted">${e.graded ? `Score ${e.score} / 100 · ` : ""}As of ${esc(S.data.asOf)} · <a href="/how-we-grade/">How we grade</a></p>
   </div>
@@ -314,7 +330,7 @@ function geoSVG(features, { label, fillFor, hrefFor, titleFor }) {
   });
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">${paths.join("")}</svg>`;
 }
-const CLS = { overdue: "bad", late: "warn", on_time: "good", not_due: "none" };
+const CLS = { overdue: "bad", not_accepted: "bad", late: "warn", on_time: "good", not_due: "none" };
 function maineMap() {
   const geo = readJSON(p("data", "reference", "me-municipalities.geojson"));
   const byGeoid = new Map(ME.entities.filter(e => e.geoid).map(e => [e.geoid, e]));
@@ -325,28 +341,28 @@ function maineMap() {
     titleFor: f => { const e = byGeoid.get(f.properties.GEOID); return e ? `${e.name}: ${e.headline}` : `${f.properties.NAME}: no town government on the State Auditor's list`; },
   });
 }
-const flCounties = () => {
+const countyGroups = data => {
   const groups = new Map();
-  for (const e of FL.entities.filter(e => e.county && !e.dissolved)) { if (!groups.has(e.county)) groups.set(e.county, []); groups.get(e.county).push(e); }
+  for (const e of data.entities.filter(e => e.county && !e.dissolved)) { if (!groups.has(e.county)) groups.set(e.county, []); groups.get(e.county).push(e); }
   return groups;
 };
 const countySlug = n => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-function floridaMap(groups) {
-  const geo = readJSON(p("data", "reference", "fl-counties.geojson"));
+function countyMap(groups, { file, state, what }) {
+  const geo = readJSON(p("data", "reference", file));
   const key = n => n.replace(/^St\.? /, "St. ").toLowerCase();
   const byName = new Map([...groups].map(([k, v]) => [key(k), v]));
   return geoSVG(geo.features, {
-    label: "Map of Florida counties colored by how many local governments have not filed",
+    label: `Map of ${state} counties colored by how many local governments have not filed`,
     // Share, not count: a county with 170 governments shouldn't turn red for 3 misses (1.8%). The minimum of 2
     // keeps one late district from turning a small county red. Decided 2026-11-24.
     fillFor: f => { const g = byName.get(key(f.properties.NAME)) || []; const n = g.filter(e => e.worst === "overdue").length; return n >= 2 && n / g.length >= 0.10 ? "bad" : n >= 1 ? "warn" : g.length ? "good" : "none"; },
     hrefFor: f => byName.has(key(f.properties.NAME)) ? `#county-${countySlug(f.properties.NAME)}` : null,
-    titleFor: f => { const g = byName.get(key(f.properties.NAME)) || []; return `${f.properties.NAME} County: ${g.filter(e => e.worst === "overdue").length} of ${g.length} local governments (county, cities and special districts) with a report not filed`; },
+    titleFor: f => { const g = byName.get(key(f.properties.NAME)) || []; return `${f.properties.NAME} County: ${g.filter(e => e.worst === "overdue").length} of ${g.length} local governments (${what}) with a report not filed`; },
   });
 }
 
 // ---------- state pages ----------
-const ORDER = { overdue: 0, late: 1, on_time: 2, not_due: 3, none: 4 };
+const ORDER = { overdue: 0, not_accepted: 0.5, late: 1, on_time: 2, not_due: 3, none: 4 };
 const rowHTML = e => `<tr><td><a href="${e.url}">${esc(e.name)}</a></td><td><span class="pill s-${e.status.cls}">${esc(e.status.label)}</span></td><td class="small">${esc(e.headline)}</td><td>${e.dissolved ? `<span class="muted small">${e.inactive ? "Inactive" : "Dissolved"}</span>` : e.gradable === false ? '<span class="muted small">Status only</span>' : e.graded ? e.grade : '<span class="muted small">Not graded yet</span>'}</td></tr>`;
 const tableOf = list => `<table><tr><th>Name</th><th>Latest due</th><th>Summary</th><th>Grade</th></tr>${list.sort((a, b) => ORDER[a.worst] - ORDER[b.worst] || a.name.localeCompare(b.name)).map(rowHTML).join("")}</table>`;
 const searchBox = `<div class="search sans" data-search="/data/search.json"><label for="q">Find your town</label><input id="q" type="search" placeholder="Start typing a town, county or district" autocomplete="off"><ul class="hidden"></ul></div>`;
@@ -375,7 +391,7 @@ ${fedOnly.some(e => e.state === "ME") ? `<h2>Other local bodies with a federal a
 }
 {
   const E = FL.entities.filter(e => !e.dissolved), n = k => E.filter(e => e.worst === k).length;
-  const groups = flCounties();
+  const groups = countyGroups(FL);
   const districts = E.filter(e => e.type === "district"), other = E.filter(e => e.type === "other");
   const overdueDistricts = districts.filter(e => e.worst === "overdue");
   const body = `
@@ -390,7 +406,7 @@ ${fedOnly.some(e => e.state === "ME") ? `<h2>Other local bodies with a federal a
 ${searchBox}
 <h2>Map: counties, cities and special districts</h2>
 ${legendHTML(STATES.FL)}
-<div class="map-wrap">${floridaMap(groups)}</div>
+<div class="map-wrap">${countyMap(groups, { file: "fl-counties.geojson", state: "Florida", what: "county, cities and special districts" })}</div>
 <p class="small muted">Each county is colored by the share of its local governments (the county, its cities and its special districts) that have a report not filed: red when it's 10% or more and at least 2 governments, amber when any have not filed. Hover or tap a county for the exact count. Districts that span several counties are not counted on the map. Duval County and Jacksonville are one consolidated government, listed as Jacksonville. Sources: Florida DFS LOGERx public reports, copied ${esc(FL.snapshot)}; district counties from FloridaCommerce's Official List of Special Districts.</p>
 <h2>Special districts with a report not filed (${overdueDistricts.length} of ${districts.length})</h2>
 ${tableOf(overdueDistricts)}
@@ -407,6 +423,36 @@ ${[...groups.keys()].sort().map(c => {
   out("/fl/other/", page({ title: "Other Florida local entities", path: "/fl/other/", description: "Other Florida local entities that file annual financial reports.", body: `<p class="crumb"><a href="/fl/">Florida</a></p><h1>Other local entities (${other.length})</h1><p>Planning organizations, workforce boards and similar bodies that file with the state. We show their filing status but don't grade them.</p>${tableOf(other)}` }));
   const gone = FL.entities.filter(e => e.dissolved);
   out("/fl/dissolved/", page({ title: "Dissolved and inactive Florida entities", path: "/fl/dissolved/", description: "Florida local governments dissolved or declared inactive in the years we show.", body: `<p class="crumb"><a href="/fl/">Florida</a></p><h1>Dissolved or inactive (${gone.length})</h1><p>These pages stay up for the record. No new flags appear after the date a government was dissolved or declared inactive. Dates come from the state finance department or from FloridaCommerce's Official List of Special Districts.</p>${tableOf(gone)}` }));
+}
+
+{
+  const E = GA.entities, n = k => E.filter(e => e.worst === k).length;
+  const groups = countyGroups(GA), other = E.filter(e => e.type === "other"), fed = fedOnly.filter(e => e.state === "GA");
+  const missing = E.filter(e => e.worst === "overdue" || e.worst === "not_accepted");
+  const body = `
+<h1>Georgia: who filed on time?</h1>
+<p>Georgia law gives every county, city and town <b>180 days</b> after its fiscal year ends to send its annual audit report to the state (O.C.G.A. s.36-81-7). The state can grant an extension, and we count a report filed within one as on time. Places with 1,500 people or fewer that spend less than $550,000 a year may choose an audit every two years or a simpler yearly review. The Department of Audits and Accounts records when each report arrives. We show fiscal years ${GA.reportYears[0]} to ${GA.reportYears.at(-1)}.</p>
+<div class="stats">
+  <div><b>${E.length}</b> local governments</div>
+  <div><b style="color:var(--bad)">${n("overdue")}</b> with a report not filed, past the legal deadline</div>
+  <div><b style="color:var(--warn)">${n("late")}</b> filed at least one recent report late</div>
+  <div><b style="color:var(--good)">${n("on_time")}</b> filed every recent report on time</div>
+</div>
+${searchBox}
+<h2>Map: counties and cities</h2>
+${legendHTML(STATES.GA)}
+<div class="map-wrap">${countyMap(groups, { file: "ga-counties.geojson", state: "Georgia", what: "county, cities and towns" })}</div>
+<p class="small muted">Each county is colored by the share of its local governments (the county, its cities and its towns) that have a report not filed: red when it's 10% or more and at least 2 governments, amber when any have not filed. A city that crosses county lines is listed in its main county. Source: Georgia Department of Audits and Accounts, <a href="${GA.sources.dashboard}">Local Government Compliance Dashboard</a>, copied ${esc(GA.snapshot)}. Special districts, authorities and school systems aren't in that dashboard.</p>
+<h2>Report not filed or not accepted (${missing.length})</h2>
+${tableOf(missing)}
+<h2>By county</h2>
+${[...groups.keys()].sort().map(c => `<h3 id="county-${countySlug(c)}">${esc(c)} County</h3>${tableOf(groups.get(c))}`).join("\n")}
+<h2>Regional commissions (${other.length})</h2>
+<p class="small muted">Planning bodies shared by several counties. We show their filing status but don't grade them.</p>
+${tableOf(other)}
+<p class="small"><a href="/ga/federal/">Bodies known only from federal audits (${fed.length})</a></p>`;
+  out("/ga/", page({ title: "Georgia", description: `${n("overdue")} Georgia local governments have a report not filed past the legal deadline. Find yours.`, body, path: "/ga/", image: shareImage("ga", { title: "Georgia: who filed on time?", subtitle: `${n("overdue")} of ${E.length} Georgia local governments have a report not filed past the legal deadline.`, cls: "bad", path: "/ga/" }) }));
+  out("/ga/federal/", page({ title: "Georgia bodies known from federal audits", path: "/ga/federal/", description: "Georgia school districts, housing authorities and similar bodies with federal single audits.", body: `<p class="crumb"><a href="/ga/">Georgia</a></p><h1>Bodies known only from federal audits (${fed.length})</h1><p>School districts, housing authorities, charter schools and similar bodies that filed a federal single audit but aren't in the state's local government dashboard. Status only, no grade.</p>${tableOf(fed)}` }));
 }
 
 // ---------- other states (federal single audit status; one page per state, data loaded in the browser) ----------
@@ -440,8 +486,8 @@ if (US) {
   }
   out("/us/", page({ title: "Other states", path: "/us/", description: "Federal single audit status for local governments in every state.",
     body: `<h1>Other states</h1>
-<p>Maine and Florida have full pages, with state filing records and the report card. For every other state we show federal single audit status from the Federal Audit Clearinghouse, for every county, city, town and township in the Census list, plus other local bodies that filed one (school districts, authorities and similar).</p>
-<p><a href="/me/">Maine</a> · <a href="/fl/">Florida</a></p>
+<p>Maine, Florida and Georgia have full pages, with state filing records and the report card. For every other state we show federal single audit status from the Federal Audit Clearinghouse, for every county, city, town and township in the Census list, plus other local bodies that filed one (school districts, authorities and similar).</p>
+<p><a href="/me/">Maine</a> · <a href="/fl/">Florida</a> · <a href="/ga/">Georgia</a></p>
 <table><tr><th>State</th><th>Governments</th><th>With a federal audit on file</th><th>Other local filers</th><th>Latest filed late</th></tr>${rows.join("")}</table>` }));
 }
 
@@ -449,6 +495,7 @@ if (US) {
 {
   const nME = ME.entities.filter(e => e.worst === "overdue").length;
   const nFL = FL.entities.filter(e => e.worst === "overdue" && !e.dissolved).length;
+  const nGA = GA.entities.filter(e => e.worst === "overdue").length;
   const body = `
 <h1 style="font-size:42px;margin-bottom:6px">Where's our audit?</h1>
 <p style="font-size:20px">See if your town filed its audit. If it didn't, ask for it in one click.</p>
@@ -456,16 +503,17 @@ ${searchBox}
 <div class="stats">
   <div><a href="/me/"><b>Maine</b></a> ${ME.entities.length} governments · <b style="display:inline;font-size:inherit;color:var(--bad)">${nME}</b> with an audit not posted</div>
   <div><a href="/fl/"><b>Florida</b></a> ${FL.entities.filter(e => !e.dissolved).length} local governments · <b style="display:inline;font-size:inherit;color:var(--bad)">${nFL}</b> with a report not filed</div>
+  <div><a href="/ga/"><b>Georgia</b></a> ${GA.entities.length} local governments · <b style="display:inline;font-size:inherit;color:var(--bad)">${nGA}</b> with a report not filed</div>
   <div><a href="/us/"><b>Other states</b></a> federal single audit status for ${US ? US.entities.length.toLocaleString("en-US") : "every"} local governments and filers</div>
 </div>
 <h2>How it works</h2>
 <ol>
-<li>We copy public records: the Maine State Auditor's list of posted audits and Florida's state record of filed annual reports.</li>
+<li>We copy public records: the Maine State Auditor's list of posted audits, and Florida's and Georgia's state records of filed annual reports.</li>
 <li>We show, for every government, which audits are on time, late, or missing.</li>
 <li>If one is missing, we write the public records request for you. You send it.</li>
 </ol>
 <p>Every fact links to its source and to our dated copy. Officials can reply on their page, and we fix mistakes within 5 business days. <a href="/how-we-grade/">How we grade</a>.</p>`;
-  out("/", page({ title: "Where's Our Audit?", description: "See if your town filed its audit. If it didn't, ask for it in one click.", body, path: "/", image: shareImage("home", { title: "See if your town filed its audit.", subtitle: "If it didn't, ask for it in one click. Maine, Florida, and federal audits in every state.", cls: "none", path: "/" }) }));
+  out("/", page({ title: "Where's Our Audit?", description: "See if your town filed its audit. If it didn't, ask for it in one click.", body, path: "/", image: shareImage("home", { title: "See if your town filed its audit.", subtitle: "If it didn't, ask for it in one click. Maine, Florida, Georgia, and federal audits in every state.", cls: "none", path: "/" }) }));
 }
 
 // ---------- methodology ----------
@@ -492,6 +540,7 @@ ${ITEMS.map(it => `<tr><td>${it.n}</td><td>${esc(it.label)}</td><td>${it.max}</t
 <li>Maine State Auditor, municipal audit reports: <a href="${ME.sources.municipal}">${ME.sources.municipal}</a>, and county audit reports: <a href="${ME.sources.county}">${ME.sources.county}</a>. Last copied ${esc(ME.snapshot)}.</li>
 <li>Florida Department of Financial Services, LOGERx public Compliant and Non-Compliant reports, fiscal years ${FL.reportYears[0]} to ${FL.reportYears.at(-1)}: <a href="${FL.sources.logerx}">${FL.sources.logerx}</a>. Last copied ${esc(FL.snapshot)}.</li>
 <li>Florida Auditor General, yearly report on local governments' late and missing audits (Report No. 2026-049, status as of October 10, 2025): <a href="https://flauditor.gov/pages/pdf_files/2026-049.pdf">https://flauditor.gov/pages/pdf_files/2026-049.pdf</a>. Shown as a dated second source. Where it disagrees with the state finance department, both dates are shown.</li>
+<li>Georgia Department of Audits and Accounts, Local Government Compliance Dashboard, fiscal years ${GA.reportYears[0]} to ${GA.reportYears.at(-1)}: <a href="${GA.sources.dashboard}">${GA.sources.dashboard}</a>. Last copied ${esc(GA.snapshot)}.</li>
 <li>Names, IDs and map shapes: US Census Bureau (2024 Gazetteer, 2020 place-by-county file, TIGER/Line and cartographic boundary files). Maine clerk contacts: Maine Secretary of State clerk list.</li>
 </ul>
 <p>We copy these sources weekly and keep every dated copy, so each fact can be checked against what the source showed that day.</p>
@@ -507,8 +556,15 @@ ${ITEMS.map(it => `<tr><td>${it.n}</td><td>${esc(it.label)}</td><td>${it.max}</t
 <li><b>Filed late</b>: received after the 9-month deadline. We count the days from the later of the two receipt dates.</li>
 <li><b>Not filed, past the legal deadline</b>: the state has no annual financial report and the deadline has passed.</li></ul>
 <p>The 9-month deadline is Florida law (s.218.39 and s.218.32, Florida Statutes). A fiscal year labelled 2024 by the state is the one ending in the state's 2023-24 year (for example September 30, 2024, or December 31, 2023).</p>
+<h3>Georgia</h3>
+<ul><li><b>Filed on time</b>: the state received the annual audit report within 180 days of year end, or by the later date if it granted an extension.</li>
+<li><b>Filed late</b>: received after that date. We show the state's own count of days.</li>
+<li><b>Not filed, past the legal deadline</b>: the state lists the report as delinquent.</li>
+<li><b>Filed, not accepted by the state</b>: a report was sent, but the state says it does not meet its requirements. It earns no points until the state accepts a report.</li>
+<li><b>Ineligible for state grants</b>: the state's own label for a government that has not met its reporting requirements. It does not change the grade.</li></ul>
+<p>The deadline is Georgia law (O.C.G.A. s.36-81-7). We show the state's own status and dates and do not recalculate them. When a government changed its fiscal year and owed two reports for one year, we show the more serious status of the two.</p>
 <h2>4. What we can't know</h2>
-<p>In Maine, "not posted" is not the same as "not filed": a town may have sent its audit and the State Auditor's office may not have posted it yet. In Florida, the state's records show when reports arrived; they don't show extensions or the reasons for a delay. If a government posts an audit on its own website, we count it from the date of its earliest archived copy.</p>
+<p>In Maine, "not posted" is not the same as "not filed": a town may have sent its audit and the State Auditor's office may not have posted it yet. In Florida, the state's records show when reports arrived; they don't show extensions or the reasons for a delay. Georgia's records do show extensions, but not why a report is late. If a government posts an audit on its own website, we count it from the date of its earliest archived copy.</p>
 <h2>5. Corrections</h2>
 <p>If something is wrong, use the "Report a correction" link on any flag. Evidence-backed corrections get an "Under review" badge right away and are fixed or answered within 5 business days. Every change is listed on the <a href="/corrections/">corrections log</a>. Officials writing from a government email can add a reply of up to 300 words, shown word for word.</p>
 <h2>6. Who built this, and how it's funded</h2>
@@ -518,7 +574,7 @@ ${ITEMS.map(it => `<tr><td>${it.n}</td><td>${esc(it.label)}</td><td>${it.max}</t
 // ---------- trust pages ----------
 out("/corrections/", page({ title: "Corrections log", path: "/corrections/", description: "Every change we make to a flag, with its date.",
   body: `<h1>Corrections log</h1><p>Every change to a flag or grade is listed here with its date and reason.</p><p class="muted">No corrections yet.</p>` }));
-const unmatched = [...ME.unmatched, ...FL.unmatched, ...(US ? US.unmatched : [])];
+const unmatched = [...ME.unmatched, ...FL.unmatched, ...GA.unmatched, ...(US ? US.unmatched : [])];
 out("/unmatched/", page({ title: "Records we couldn't match", path: "/unmatched/", description: "Source records we could not tie to exactly one government.",
   body: `<h1>Records we couldn't match</h1><p>We only attach a record to a government when the names or IDs match exactly, or a person has confirmed the match. These records didn't, so we show them here instead of guessing.</p>
 <table><tr><th>State</th><th>Source</th><th>Name in the source</th><th>Why</th></tr>${unmatched.map(u => `<tr><td>${u.state}</td><td>${esc(u.source)}</td><td>${esc(u.sourceName)}</td><td>${esc(u.reason)}</td></tr>`).join("") || '<tr><td colspan="4" class="muted">None.</td></tr>'}</table>` }));
@@ -532,23 +588,26 @@ out("/unmatched/", page({ title: "Records we couldn't match", path: "/unmatched/
 ${rows.length ? `<table><tr><th>Date seen</th><th>Government</th><th>Fiscal year</th></tr>${rows.map(r => { const e = byId.get(r[1]); return `<tr><td>${r[0]}</td><td>${e ? `<a href="${e.url}">${esc(e.name)}, ${e.state}</a>` : esc(r[1])}</td><td>${r[2]}</td></tr>`; }).join("")}</table>` : '<p class="muted">None yet. This list starts with our first weekly update.</p>'}` }));
 }
 out("/sent/", page({ title: "Thank you", path: "/sent/", description: "Thank you for asking for your town's records.",
-  body: `<h1>Thank you for asking.</h1><p>Keep a dated copy of your request. ${esc(STATES.ME.sentNote)} ${esc(STATES.FL.sentNote)}</p><p><a href="/">Back to the start</a></p>` }));
+  body: `<h1>Thank you for asking.</h1><p>Keep a dated copy of your request. ${esc(STATES.ME.sentNote)} ${esc(STATES.FL.sentNote)} ${esc(STATES.GA.sentNote)}</p><p><a href="/">Back to the start</a></p>` }));
 
 // ---------- data, assets, dated source copies ----------
 writeFile(p("dist", "data", "search.json"), JSON.stringify(ALL.map(e => ({ n: e.name, s: e.state, t: e.typeLabel + (e.county && e.type !== "county" ? `, ${e.county} County` : ""), u: e.url }))));
 writeFile(p("dist", "assets", "site.css"), readText(p("src", "site.css")));
 writeFile(p("dist", "assets", "app.js"), readText(p("src", "app.js")));
-for (const [st, dirName] of [["maine", "maine"], ["florida", "florida"]]) {
+for (const [st, dirName] of [["maine", "maine"], ["florida", "florida"], ["georgia", "georgia"]]) {
   const base = p("data", "raw", dirName);
   if (!fs.existsSync(base)) continue;
   for (const day of fs.readdirSync(base).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d))) {
-    const files = fs.readdirSync(p("data", "raw", dirName, day)).filter(f => /\.(x?html|txt)$/.test(f));
+    const files = fs.readdirSync(p("data", "raw", dirName, day)).filter(f => /\.(x?html|txt|csv)$/.test(f));
     fs.mkdirSync(p("dist", "sources", st, day), { recursive: true });
     for (const f of files) fs.copyFileSync(p("data", "raw", dirName, day, f), p("dist", "sources", st, day, f));
+    if (st === "georgia") out(`/sources/georgia/${day}/`, page({ title: `Georgia source copy, ${day}`, path: `/sources/georgia/${day}/`, description: "Dated copy of the Georgia Local Government Compliance Dashboard data.", body: `<h1>Georgia source copy, ${day}</h1><p>The data shown in the Georgia Department of Audits and Accounts' Local Government Compliance Dashboard, as we copied it on ${day}, saved as a table. The live dashboard is at <a href="${GA.sources.dashboard}">${GA.sources.dashboard}</a>.</p><ul>${files.map(f => `<li><a href="/sources/georgia/${day}/${f}">${f}</a></li>`).join("")}</ul>` }));
     if (st === "florida") out(`/sources/florida/${day}/`, page({ title: `Florida source copies, ${day}`, path: `/sources/florida/${day}/`, description: "Dated copies of the Florida DFS LOGERx public reports.", body: `<h1>Florida source copies, ${day}</h1><p>Exact copies of the Florida Department of Financial Services LOGERx public reports as we downloaded them on ${day}. The live versions are at <a href="${FL.sources.logerx}">${FL.sources.logerx}</a>.</p><ul>${files.map(f => `<li><a href="/sources/florida/${day}/${f}">${f}</a></li>`).join("")}</ul>` }));
   }
 }
 writeFile(p("dist", "404.html"), page({ title: "Not found", path: "/404", description: "Page not found.", body: `<h1>We couldn't find that page.</h1><p><a href="/">Find your town</a></p>` }));
+// Georgia moved from the "other states" pages to its own section.
+writeFile(p("dist", "_redirects"), "/us/ga/ /ga/ 301\n");
 writeFile(p("dist", "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /sent/\nSitemap: https://${SITE}/sitemap.xml\n`);
 writeFile(p("dist", "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${SITEMAP.map(u => `<url><loc>https://${SITE}${esc(u)}</loc><lastmod>${BUILT}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 shareImage("default", { title: "Where's our audit?", subtitle: "See if your town filed its audit. If it didn't, ask for it in one click.", cls: "none" });
@@ -557,4 +616,4 @@ writeFile(p("dist", "favicon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" vie
 let count = 0;
 const walk = d => { for (const f of fs.readdirSync(d, { withFileTypes: true })) f.isDirectory() ? walk(`${d}/${f.name}`) : count++; };
 walk(DIST);
-console.log(`built ${count} files into dist/ (${ME.entities.length} Maine + ${FL.entities.length} Florida entity pages, ${imageCount} share images), ${BUILT}`);
+console.log(`built ${count} files into dist/ (${ME.entities.length} Maine + ${FL.entities.length} Florida + ${GA.entities.length} Georgia entity pages, ${imageCount} share images), ${BUILT}`);

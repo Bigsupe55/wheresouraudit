@@ -1,6 +1,6 @@
 // Nationwide: federal single audit status from the Federal Audit Clearinghouse (FAC), attached to the
 // Census of Governments general-purpose list (counties, municipalities, townships).
-// Maine and Florida are skipped here: they have full state pages.
+// Maine, Florida and Georgia are skipped here: they have full state pages.
 // FAC can show "filed on time" and "filed late", never "missing" (an entity under the federal threshold files nothing).
 // Usage: node scripts/build-us-data.mjs [--snapshot=YYYY-MM-DD] [--approve]
 import fs from "node:fs";
@@ -11,7 +11,7 @@ const args = Object.fromEntries(process.argv.slice(2).map(a => a.replace(/^--/, 
 const snapshot = args.snapshot || latestDir(p("data", "raw", "us"));
 const asOf = snapshot;
 const FIRST_JUDGED_YEAR = 2022; // pandemic-era extensions (OMB M-21-20) make earlier lateness unreliable
-const SKIP = new Set(["ME", "FL"]);
+const SKIP = new Set(["ME", "FL", "GA"]);
 export const US_LABELS = { on_time: "Filed on time", late: "Filed late", none: "No federal audit on file" };
 const CLS = { on_time: "good", late: "warn", none: "none" };
 const STATE_NAMES = { AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut", DE: "Delaware", DC: "District of Columbia", FL: "Florida", GA: "Georgia", HI: "Hawaii", ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", ME: "Maine", MD: "Maryland", MA: "Massachusetts", MI: "Michigan", MN: "Minnesota", MS: "Mississippi", MO: "Missouri", MT: "Montana", NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey", NM: "New Mexico", NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont", VA: "Virginia", WA: "Washington", WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming" };
@@ -216,7 +216,7 @@ const OUT = p("data", "derived", "us.json");
 // The brake compares per-year statuses; "none" years don't exist, so reuse it with the same shape.
 brakeAndLog({ scope: "us", snapshot, entities: entities.map(e => ({ id: e.id, years: e.years })), approve: args.approve, overdueKey: "__never__" });
 entities.sort((a, b) => a.state.localeCompare(b.state) || a.name.localeCompare(b.name));
-// Maine and Florida have full state pages: their federal records are merged into those pages by build-site.mjs.
+// States with full pages: their federal records are merged into those pages by build-site.mjs.
 const national = entities.filter(e => !SKIP.has(e.state)), mefl = entities.filter(e => SKIP.has(e.state));
 writeJSON(OUT, { scope: "US", snapshot, asOf, firstJudgedYear: FIRST_JUDGED_YEAR, stateNames: STATE_NAMES, skipped: [...SKIP], entities: national, mefl, unmatched });
 
