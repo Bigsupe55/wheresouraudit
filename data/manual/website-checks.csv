@@ -16671,3 +16671,68 @@ ga-city-enigma,budget,fail,,,2026-12-22,NH,No official website found
 ga-city-enigma,audit_online,fail,,,2026-12-22,NH,No official website found
 ga-city-enigma,minutes,fail,,,2026-12-22,NH,No official website found
 ga-city-enigma,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-nahunta,website,pass,https://cityofnahunta.org/,,2026-12-22,NH,Official city site
+ga-city-nahunta,budget,fail,https://cityofnahunta.org/annual-budget,,2026-12-22,NH,FY2027 budget posted only as proposed
+ga-city-nahunta,audit_online,fail,https://cityofnahunta.org/financial-reports-audits,,2026-12-22,NH,Audit page has no documents; FY2025 audit not posted
+ga-city-nahunta,minutes,fail,https://cityofnahunta.org/2025-agendas-and-minutes,,2026-12-22,NH,"Latest posted agenda and minutes dated Dec 1, 2025"
+ga-city-nahunta,records_contact,pass,https://cityofnahunta.org/documents/692/OpenRecordsRequest.pdf,,2026-12-22,NH,Open records request form posted
+ga-city-fort-gaines,website,pass,https://www.fortgainesga.org/,,2026-12-22,NH,Official city site; listed site is blank
+ga-city-fort-gaines,budget,fail,https://www.fortgainesga.org/city-hall,,2026-12-22,NH,No budget posted
+ga-city-fort-gaines,audit_online,fail,https://www.fortgainesga.org/city-administration,,2026-12-22,NH,No audits posted; FY2025 audit not posted
+ga-city-fort-gaines,minutes,fail,https://www.fortgainesga.org/meetings-minutes,,2026-12-22,NH,"Only a Jan 4, 2022 agenda and election information posted"
+ga-city-fort-gaines,records_contact,fail,https://www.fortgainesga.org/city-administration,,2026-12-22,NH,Staff emails listed but no open records handling stated
+ga-city-alto,website,pass,https://townofaltoga.org/,,2026-12-22,NH,Official town site
+ga-city-alto,budget,fail,https://townofaltoga.org/Assets/Files/Agendas%20and%20Minutes/2026/Minutes/Minutes%205-12-26.pdf,,2026-12-22,NH,"Minutes show 2026 budget adopted May 12, 2026 but no budget document or amounts posted"
+ga-city-alto,audit_online,fail,https://townofaltoga.org/AgendasandMinutes.aspx,,2026-12-22,NH,No audits posted; FY2025 audit not posted
+ga-city-alto,minutes,pass,https://townofaltoga.org/Assets/Files/Agendas%20and%20Minutes/2026/Minutes/Minutes%207-14-26.pdf,,2026-12-22,NH,"Council minutes July 14, 2026"
+ga-city-alto,records_contact,fail,https://townofaltoga.org/TownHall.aspx,,2026-12-22,NH,No open records contact or request form found
+ga-city-sardis,website,pass,https://sardisga.com/,,2026-12-22,NH,Official city site
+ga-city-sardis,budget,fail,https://sardisga.com/publicnotice.php,,2026-12-22,NH,No 2026 budget document posted
+ga-city-sardis,audit_online,fail,https://sardisga.com/publicnotice.php,,2026-12-22,NH,No audits posted; FY2024 audit not posted
+ga-city-sardis,minutes,pass,https://sardisga.com/uploads/pdfs/meetings/minutes_43.pdf,,2026-12-22,NH,"Council minutes Oct 20, 2026"
+ga-city-sardis,records_contact,fail,https://sardisga.com/cityhall.php,,2026-12-22,NH,No open records contact or request form found
+ga-city-lumpkin,website,pass,https://cityoflumpkin.org/,,2026-12-22,NH,Official city site
+ga-city-lumpkin,budget,fail,https://cityoflumpkin.org/,,2026-12-22,NH,City Budget link is a 2020-21 draft; FY2027 adopted budget not posted
+ga-city-lumpkin,audit_online,fail,https://cityoflumpkin.org/,,2026-12-22,NH,No audits posted; FY2025 audit not posted
+ga-city-lumpkin,minutes,pass,https://cityoflumpkin.org/minutes/,,2026-12-22,NH,"Council minutes Aug 11, 2026"
+ga-city-lumpkin,records_contact,fail,https://cityoflumpkin.org/contact/,,2026-12-22,NH,Clerk listed but open records not mentioned
+ga-city-ray-city,website,pass,https://raycityga.gov/,,2026-12-22,NH,Official city site; listed site does not load
+ga-city-ray-city,budget,fail,https://raycityga.gov/announcements/,,2026-12-22,NH,No 2026 budget posted; only a notice of a 2027 budget meeting
+ga-city-ray-city,audit_online,fail,https://raycityga.gov/city-hall/,,2026-12-22,NH,No audits posted; FY2025 audit not posted
+ga-city-ray-city,minutes,fail,https://raycityga.gov/announcements/,,2026-12-22,NH,No agenda or minutes linked from site pages; meeting notices and calendar only
+ga-city-ray-city,records_contact,fail,https://raycityga.gov/open-records-request/,,2026-12-22,NH,Open records page is blank with no form or named handler
+ga-city-norman-park,website,pass,https://normanparkga.gov/,,2026-12-22,NH,Official city site
+ga-city-norman-park,budget,fail,https://normanparkga.gov/norman-park-georgia-city-officials/,,2026-12-22,NH,No budget posted
+ga-city-norman-park,audit_online,fail,https://normanparkga.gov/,,2026-12-22,NH,No audits posted; FY2025 audit not posted
+ga-city-norman-park,minutes,fail,https://normanparkga.gov/norman-park-georgia-city-officials/,,2026-12-22,NH,No agendas or minutes posted
+ga-city-norman-park,records_contact,fail,https://normanparkga.gov/contact-us/,,2026-12-22,NH,No open records contact or request form found
+ga-city-tunnel-hill,website,fail,,,2026-12-22,NH,No official website found
+ga-city-tunnel-hill,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-tunnel-hill,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-tunnel-hill,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-tunnel-hill,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-hagan,website,fail,,,2026-12-22,NH,No official website found
+ga-city-hagan,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-hagan,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-hagan,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-hagan,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-mountain-city,website,fail,,,2026-12-22,NH,No official website found
+ga-city-mountain-city,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-mountain-city,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-mountain-city,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-mountain-city,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-meigs,website,pass,https://cityofmeigs.gov/,,2026-12-22,NH,Official city site
+ga-city-meigs,budget,fail,https://cityofmeigs.gov/agendasandminutes,,2026-12-22,NH,No budget posted
+ga-city-meigs,audit_online,fail,https://cityofmeigs.gov/publicnotices,,2026-12-22,NH,No audits posted; FY2025 audit not posted
+ga-city-meigs,minutes,pass,https://cityofmeigs.gov/publicnotices,,2026-12-22,NH,"City Council workshop agenda Dec 8, 2026"
+ga-city-meigs,records_contact,fail,https://cityofmeigs.gov/contactus,,2026-12-22,NH,General contact form only; open records not mentioned
+ga-city-buchanan,website,pass,https://www.buchananga.gov/,,2026-12-22,NH,Official city site; listed address now redirects to an unrelated gambling page
+ga-city-buchanan,budget,pass,https://www.buchananga.gov/uploads/city-clerk_58_3449466478.pdf,,2026-12-22,NH,"FY2027 budget, signed; council minutes show approval June 2026"
+ga-city-buchanan,audit_online,fail,https://www.buchananga.gov/city-clerk.php,,2026-12-22,NH,No audits posted; FY2025 audit not posted
+ga-city-buchanan,minutes,pass,https://www.buchananga.gov/uploads/city-clerk_71_244371286.pdf,,2026-12-22,NH,"Council minutes Dec 14, 2026"
+ga-city-buchanan,records_contact,pass,https://www.buchananga.gov/pdf/Open%20Records%20Request%20Form-updated.pdf,,2026-12-22,NH,Open records request form posted
+ga-city-reynolds,website,pass,https://www.reynoldsga.com/,,2026-12-22,NH,Official city site
+ga-city-reynolds,budget,fail,https://www.reynoldsga.com/government.php,,2026-12-22,NH,No budget posted
+ga-city-reynolds,audit_online,fail,https://www.reynoldsga.com/government.php,,2026-12-22,NH,No audits posted; FY2025 audit not posted
+ga-city-reynolds,minutes,pass,"https://www.reynoldsga.com/pdf/APRIL%2020,%202026%20MTG.pdf",,2026-12-22,NH,"Council minutes April 20, 2026"
+ga-city-reynolds,records_contact,fail,https://www.reynoldsga.com/contact.php,,2026-12-22,NH,City clerk listed but open records not mentioned

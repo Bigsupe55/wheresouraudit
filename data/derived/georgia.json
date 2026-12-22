@@ -2432,7 +2432,7 @@
       "county": "Habersham",
       "fips": "1313701948",
       "population": 985,
-      "website": null,
+      "website": "https://townofaltoga.org/",
       "url": "/ga/city/alto/",
       "status": {
         "key": "on_time",
@@ -2544,22 +2544,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 62,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-alto",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofaltoga.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "ga-city-alto",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://townofaltoga.org/Assets/Files/Agendas%20and%20Minutes/2026/Minutes/Minutes%205-12-26.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Minutes show 2026 budget adopted May 12, 2026 but no budget document or amounts posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-alto",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofaltoga.org/AgendasandMinutes.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-alto",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofaltoga.org/Assets/Files/Agendas%20and%20Minutes/2026/Minutes/Minutes%207-14-26.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes July 14, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-alto",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofaltoga.org/TownHall.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No open records contact or request form found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -14510,7 +14555,7 @@
       "county": "Haralson",
       "fips": "1314311616",
       "population": 937,
-      "website": "http://www.buchananga.com",
+      "website": "https://www.buchananga.gov/",
       "url": "/ga/city/buchanan/",
       "status": {
         "key": "on_time",
@@ -14622,22 +14667,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 77,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-buchanan",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.buchananga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site; listed address now redirects to an unrelated gambling page"
+        },
+        "budget": {
+          "entity_id": "ga-city-buchanan",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.buchananga.gov/uploads/city-clerk_58_3449466478.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget, signed; council minutes show approval June 2026"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-buchanan",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.buchananga.gov/city-clerk.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-buchanan",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.buchananga.gov/uploads/city-clerk_71_244371286.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Dec 14, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-buchanan",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.buchananga.gov/pdf/Open%20Records%20Request%20Form-updated.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request form posted"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -42294,7 +42384,7 @@
       "county": "Clay",
       "fips": "1306130816",
       "population": 999,
-      "website": "http://www.fortgaines.com/",
+      "website": "https://www.fortgainesga.org/",
       "url": "/ga/city/fort-gaines/",
       "status": {
         "key": "late",
@@ -42394,22 +42484,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 30,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-fort-gaines",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.fortgainesga.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site; listed site is blank"
+        },
+        "budget": {
+          "entity_id": "ga-city-fort-gaines",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.fortgainesga.org/city-hall",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-fort-gaines",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.fortgainesga.org/city-administration",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-fort-gaines",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.fortgainesga.org/meetings-minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Only a Jan 4, 2022 agenda and election information posted"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-fort-gaines",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.fortgainesga.org/city-administration",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Staff emails listed but no open records handling stated"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -49215,22 +49350,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 0,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-hagan",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-hagan",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-hagan",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-hagan",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-hagan",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -66198,7 +66378,7 @@
       "county": "Stewart",
       "fips": "1325947980",
       "population": 972,
-      "website": null,
+      "website": "https://cityoflumpkin.org/",
       "url": "/ga/city/lumpkin/",
       "status": {
         "key": "on_time",
@@ -66310,22 +66490,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 68,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-lumpkin",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cityoflumpkin.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-lumpkin",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://cityoflumpkin.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Budget link is a 2020-21 draft; FY2027 adopted budget not posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-lumpkin",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cityoflumpkin.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-lumpkin",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://cityoflumpkin.org/minutes/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Aug 11, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-lumpkin",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://cityoflumpkin.org/contact/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Clerk listed but open records not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -70581,7 +70806,7 @@
       "county": "Thomas",
       "fips": "1327550680",
       "population": 927,
-      "website": null,
+      "website": "https://cityofmeigs.gov/",
       "url": "/ga/city/meigs/",
       "status": {
         "key": "on_time",
@@ -70693,22 +70918,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 68,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-meigs",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cityofmeigs.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-meigs",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://cityofmeigs.gov/agendasandminutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-meigs",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cityofmeigs.gov/publicnotices",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-meigs",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://cityofmeigs.gov/publicnotices",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Council workshop agenda Dec 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-meigs",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://cityofmeigs.gov/contactus",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "General contact form only; open records not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -76073,22 +76343,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 33,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-mountain-city",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-mountain-city",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-mountain-city",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-mountain-city",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-mountain-city",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2024",
@@ -76528,7 +76843,7 @@
       "county": "Brantley",
       "fips": "1302554124",
       "population": 1004,
-      "website": null,
+      "website": "https://cityofnahunta.org/",
       "url": "/ga/city/nahunta/",
       "status": {
         "key": "late",
@@ -76628,22 +76943,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 42,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-nahunta",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cityofnahunta.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-nahunta",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://cityofnahunta.org/annual-budget",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget posted only as proposed"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-nahunta",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cityofnahunta.org/financial-reports-audits",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Audit page has no documents; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-nahunta",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://cityofnahunta.org/2025-agendas-and-minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Latest posted agenda and minutes dated Dec 1, 2025"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-nahunta",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://cityofnahunta.org/documents/692/OpenRecordsRequest.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request form posted"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -78422,7 +78782,7 @@
       "county": "Colquitt",
       "fips": "1307155860",
       "population": 960,
-      "website": null,
+      "website": "https://normanparkga.gov/",
       "url": "/ga/city/norman-park/",
       "status": {
         "key": "on_time",
@@ -78534,22 +78894,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-norman-park",
+          "item": "website",
+          "result": "pass",
+          "url": "https://normanparkga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-norman-park",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://normanparkga.gov/norman-park-georgia-city-officials/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-norman-park",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://normanparkga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-norman-park",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://normanparkga.gov/norman-park-georgia-city-officials/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-norman-park",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://normanparkga.gov/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No open records contact or request form found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -88031,7 +88436,7 @@
       "county": "Berrien",
       "fips": "1301963728",
       "population": 969,
-      "website": "http://www.raycityga.com",
+      "website": "https://raycityga.gov/",
       "url": "/ga/city/ray-city/",
       "status": {
         "key": "on_time",
@@ -88143,22 +88548,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 57,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-ray-city",
+          "item": "website",
+          "result": "pass",
+          "url": "https://raycityga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site; listed site does not load"
+        },
+        "budget": {
+          "entity_id": "ga-city-ray-city",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://raycityga.gov/announcements/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No 2026 budget posted; only a notice of a 2027 budget meeting"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-ray-city",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://raycityga.gov/city-hall/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-ray-city",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://raycityga.gov/announcements/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No agenda or minutes linked from site pages; meeting notices and calendar only"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-ray-city",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://raycityga.gov/open-records-request/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records page is blank with no form or named handler"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -89589,22 +90039,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-reynolds",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.reynoldsga.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-reynolds",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.reynoldsga.com/government.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-reynolds",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.reynoldsga.com/government.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-reynolds",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.reynoldsga.com/pdf/APRIL%2020,%202026%20MTG.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes April 20, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-reynolds",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.reynoldsga.com/contact.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City clerk listed but open records not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -93763,7 +94258,7 @@
       "county": "Burke",
       "fips": "1303368740",
       "population": 983,
-      "website": null,
+      "website": "https://sardisga.com/",
       "url": "/ga/city/sardis/",
       "status": {
         "key": "on_time",
@@ -93875,22 +94370,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 68,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-sardis",
+          "item": "website",
+          "result": "pass",
+          "url": "https://sardisga.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-sardis",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://sardisga.com/publicnotice.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No 2026 budget document posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-sardis",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://sardisga.com/publicnotice.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted; FY2024 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-sardis",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://sardisga.com/uploads/pdfs/meetings/minutes_43.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Oct 20, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-sardis",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://sardisga.com/cityhall.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No open records contact or request form found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -108473,22 +109013,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 60,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-tunnel-hill",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "ga-city-tunnel-hill",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-tunnel-hill",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-tunnel-hill",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-tunnel-hill",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
