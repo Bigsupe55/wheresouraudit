@@ -10395,7 +10395,7 @@
       "county": "Berrien",
       "fips": "1301999019",
       "population": 18147,
-      "website": "http://www.berriencountygeorgia.com",
+      "website": "https://berriencountygeorgia.com/",
       "url": "/ga/county/berrien/",
       "status": {
         "key": "late",
@@ -10495,22 +10495,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 45,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-berrien",
+          "item": "website",
+          "result": "pass",
+          "url": "https://berriencountygeorgia.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county site"
+        },
+        "budget": {
+          "entity_id": "ga-county-berrien",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://berriencountygeorgia.com/wp-content/uploads/2026/10/Special-Called-Meeting-Minutes-061826.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "June 18, 2026 minutes adopt the FY2027 budget with amounts by fund"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-berrien",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://berriencountygeorgia.com/documents-and-notices/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the site"
+        },
+        "minutes": {
+          "entity_id": "ga-county-berrien",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://berriencountygeorgia.com/wp-content/uploads/2026/10/Special-Called-Meeting-Minutes-061826.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners minutes June 18, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-berrien",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://berriencountygeorgia.com/contact-directory/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No mention of open records requests found"
+        }
       },
       "letter": {
         "fy": "2025",
