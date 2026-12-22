@@ -8518,7 +8518,7 @@
       "county": "Cleveland",
       "fips": "3704506800",
       "population": 4536,
-      "website": "http://WWW.BOILINGSPRINGSNC.NET",
+      "website": "http://www.boilingspringsnc.gov/",
       "url": "/nc/city/boiling-springs/",
       "status": {
         "key": "on_time",
@@ -8609,22 +8609,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-boiling-springs",
+          "item": "website",
+          "result": "pass",
+          "url": "http://www.boilingspringsnc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-boiling-springs",
+          "item": "budget",
+          "result": "pass",
+          "url": "http://www.boilingspringsnc.gov/DocumentCenter/View/2437/FY-2026-2027-Budget-Ordinance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance posted as current budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-boiling-springs",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "http://www.boilingspringsnc.gov/Archive.aspx?AMID=38",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-boiling-springs",
+          "item": "minutes",
+          "result": "pass",
+          "url": "http://www.boilingspringsnc.gov/AgendaCenter/ViewFile/Minutes/_11102026-230",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town Council minutes Nov 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-boiling-springs",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "http://www.boilingspringsnc.gov/173/Public-Records-Documents",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Request form or email to Town Clerk"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -12634,22 +12679,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-canton",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cantonnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-canton",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cantonnc.com/wp-content/uploads/2026-2027-proposed-annual-budget-book.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Posted as 2026-2027 Approved Budget; June 11, 2026 minutes show adoption"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-canton",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.cantonnc.com/administration-finance/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-canton",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.cantonnc.com/wp-content/uploads/december-10-2026-1.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board agenda Dec 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-canton",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.cantonnc.com/contact/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request contact; only a note on getting older minutes"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -16168,22 +16258,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-china-grove",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.chinagrovenc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-china-grove",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.chinagrovenc.gov/FY27_Budget_Ordinance_Adopted.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget ordinance"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-china-grove",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.chinagrovenc.gov/services/administration/finance_director/town_audit.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-china-grove",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.chinagrovenc.gov/Documents/Government/Agendas%20And%20Minutes/Town%20Council/2026/Agenda/12012026%20Town%20Council%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town Council agenda Dec 1, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-china-grove",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.chinagrovenc.gov/government/town_clerk_assistant_to_the_manager/public_information_request.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request email and online form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -27824,7 +27959,7 @@
       "county": "Pitt",
       "fips": "3714722820",
       "population": 4469,
-      "website": "http://www.farmville-nc.com/",
+      "website": "https://www.farmvillenc.gov/",
       "url": "/nc/city/farmville/",
       "status": {
         "key": "on_time",
@@ -27915,22 +28050,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-farmville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.farmvillenc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site; listed address is now a parked page"
+        },
+        "budget": {
+          "entity_id": "nc-city-farmville",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.farmvillenc.gov/wp-content/uploads/2026/09/Farmville2026Budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 board approved budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-farmville",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.farmvillenc.gov/departments/finance/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-farmville",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.farmvillenc.gov/government/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners minutes Oct 5, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-farmville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.farmvillenc.gov/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request contact found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -29422,22 +29602,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-franklin",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.franklinnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-franklin",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.franklinnc.com/Documents/Government/Budget/Approved%20Budget%20FY%2026-27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 approved budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-franklin",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.franklinnc.com/services/finance.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Latest audit posted is FY2024; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-franklin",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.franklinnc.com/Documents/Government/Agenda%20and%20Minutes/Minutes%20November%202,%202026.pdf?t=202612091539580",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town Council minutes Nov 2, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-franklin",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.franklinnc.com/government/town_clerk.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town Clerk page with public records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -39008,7 +39233,7 @@
       "county": "Onslow",
       "fips": "3713332180",
       "population": 4420,
-      "website": "http://www.townofhollyridge.net",
+      "website": "https://www.hollyridgenc.gov/",
       "url": "/nc/city/holly-ridge/",
       "status": {
         "key": "on_time",
@@ -39111,22 +39336,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 82,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-holly-ridge",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.hollyridgenc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site; listed address does not resolve"
+        },
+        "budget": {
+          "entity_id": "nc-city-holly-ridge",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.hollyridgenc.gov/DocumentCenter/View/2256/FY-26-27-Executed-Budget-Ordinance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 executed budget ordinance and adopted budget posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-holly-ridge",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.hollyridgenc.gov/245/Finance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit posted; FY2023 and FY2024 audits not posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-holly-ridge",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.hollyridgenc.gov/m/newsflash/Home/Detail/635",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town Council agenda Dec 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-holly-ridge",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.hollyridgenc.gov/188/Request",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -47311,22 +47581,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-lillington",
+          "item": "website",
+          "result": "pass",
+          "url": "http://www.lillingtonnc.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-lillington",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://treefree.harnett.org/WebLink/DocView.aspx?id=6620215&dbid=0&repo=HarnettCounty",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance in the June 24, 2026 agenda packet; June 29, 2026 minutes record the board taking it up for adoption"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-lillington",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "http://www.lillingtonnc.org/finance/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audited financial statements found on the town site"
+        },
+        "minutes": {
+          "entity_id": "nc-city-lillington",
+          "item": "minutes",
+          "result": "pass",
+          "url": "http://lillingtonnc.org/downloads/notice-of-special-meeting-062920261.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town Board special meeting notice and agenda, June 29, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-lillington",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "http://www.lillingtonnc.org/administration/?btid=25&bid=2492",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request form to Town Clerk"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -59667,22 +59982,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 65,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-north-wilkesboro",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.north-wilkesboro.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-north-wilkesboro",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.north-wilkesboro.com/DocumentCenter/View/1917/FY-2026-2027-Adopted-Budget",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-north-wilkesboro",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.north-wilkesboro.com/186/Forms-Documents",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Latest audit posted is FY2022; FY2023, FY2024 and FY2025 not posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-north-wilkesboro",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.north-wilkesboro.com/AgendaCenter/ViewFile/Minutes/_12102026-424",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners minutes Dec 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-north-wilkesboro",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.north-wilkesboro.com/358/Administration",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Clerk page does not mention public records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -75572,22 +75932,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-shallotte",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.townofshallotte.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-shallotte",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.townofshallotte.org/vertical/sites/%7B84A9E943-E9D6-4534-99F0-B6F654F25036%7D/uploads/ORD_26-07.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance 26-07"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-shallotte",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.townofshallotte.org/index.asp?SEC=E1D05F7E-CE1F-4346-BA83-308C0E4F2537",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-shallotte",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://mccmeetings.blob.core.usgovcloudapi.net/shllottenc-pubu/MEET-Minutes-7389f343dd014b40bb1d0f30a4b8dc97.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Aldermen work session minutes Nov 17, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-shallotte",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.townofshallotte.org/administration",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town Clerk listed; no mention of public records requests"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -76857,7 +77262,7 @@
       "county": "Brunswick",
       "fips": "3701963400",
       "population": 4124,
-      "website": "http://www.cityofsouthport.com",
+      "website": "https://www.cityofsouthport.gov/",
       "url": "/nc/city/southport/",
       "status": {
         "key": "on_time",
@@ -76948,22 +77353,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-southport",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofsouthport.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "nc-city-southport",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityofsouthport.gov/Documents/City%20Departments/Finance%20and%20Utilities/Taxes,%20Budget%20and%20Audit/Budgets/Final%20Adopted%20Budget%201.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-southport",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.cityofsouthport.gov/departments/finance_utilities/taxes_budget_audit.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-southport",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://southportnc.portal.civicclerk.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Aldermen agenda for Dec 10, 2026 on the meeting portal"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-southport",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofsouthport.gov/departments/public-records-request.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Clerk public records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -77450,22 +77900,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-spindale",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.spindalenc.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-spindale",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.spindalenc.net/DocumentCenter/View/513/FY26-27-Budget-PDF",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget with ordinance; June 1, 2026 minutes show it was approved as presented"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-spindale",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.spindalenc.net/1209/Finance-Department",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audits posted; page says check back soon"
+        },
+        "minutes": {
+          "entity_id": "nc-city-spindale",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.spindalenc.net/AgendaCenter/ViewFile/Agenda/_12072026-32",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners agenda Dec 7, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-spindale",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.spindalenc.net/1262/Town-Clerk",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request form on Town Clerk page"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -80468,22 +80963,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-sunset-beach",
+          "item": "website",
+          "result": "pass",
+          "url": "https://sunsetbeachnc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-sunset-beach",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://sunsetbeachnc.gov/vertical/sites/%7BC59DF5BC-1B90-44CB-AD2A-9DAE0D811CD0%7D/uploads/ADOPTED_Budget_FY_26_27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget with amendments"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-sunset-beach",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://sunsetbeachnc.gov/index.asp?SEC={7BE63488-2004-4E3B-A393-BE5C49F30FAD}",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-sunset-beach",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://sunsetbeachnc.govofficemeetings.com/pubs/publicMinutes.aspx?minutesID=46833289-FF70-4FFE-8537-BFA99F047D5D",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Town Council minutes Nov 2, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-sunset-beach",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://sunsetbeachnc.gov/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request link and online form"
+        }
       },
       "letter": {
         "fy": "2026",
