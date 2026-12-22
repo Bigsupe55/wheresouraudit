@@ -58647,22 +58647,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-person",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.personcountync.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county website"
+        },
+        "budget": {
+          "entity_id": "nc-county-person",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.personcountync.gov/home/showpublisheddocument/19929/639220606999870000",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-person",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.personcountync.gov/government/departments-a-h/finance/annual-comprehensive-financial-reports",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-person",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://laserfiche.personcountync.gov/WebLink/Browse.aspx?id=40623&dbid=0&repo=PersonCounty",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners minutes June 15, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-person",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.personcountync.gov/government/public-records",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request portal"
+        }
       },
       "letter": {
         "fy": "2025",
