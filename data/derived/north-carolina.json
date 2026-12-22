@@ -63980,7 +63980,7 @@
       "county": "Robeson",
       "fips": "3715551080",
       "population": 2812,
-      "website": "http://www.pembrokenc.com/leadership.htm",
+      "website": "https://www.pembrokenc.com/",
       "url": "/nc/city/pembroke/",
       "status": {
         "key": "on_time",
@@ -64071,22 +64071,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-pembroke",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.pembrokenc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-pembroke",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.pembrokenc.com/finance-department/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No budget posted; newest council packet on the meetings page is Aug 4, 2025"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-pembroke",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.pembrokenc.com/finance-department/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted; newest audit on the page is FY2018"
+        },
+        "minutes": {
+          "entity_id": "nc-city-pembroke",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.pembrokenc.com/meetings/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Newest council agenda and minutes posted are Aug 4, 2025"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-pembroke",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.pembrokenc.com/administration/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Clerk is named custodian of public records, but nothing about public records requests"
+        }
       },
       "letter": {
         "fy": "2025",

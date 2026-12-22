@@ -19106,3 +19106,8 @@ nc-city-burgaw,audit_online,pass,https://burgawnc.gov/Archive.aspx?AMID=36,,2026
 nc-city-burgaw,records_contact,fail,https://burgawnc.gov/154/Administration,,2026-12-22,NH,"Clerk is named custodian of public records, but nothing about public records requests"
 nc-city-southern-shores,minutes,pass,https://southernshoresnc.portal.civicclerk.com/,,2026-12-22,NH,"Town Council agenda for Dec 1, 2026 on the meeting portal"
 nc-city-burgaw,minutes,pass,https://burgawnc.portal.civicclerk.com/,,2026-12-22,NH,"Board of Commissioners agenda for Dec 8, 2026 on the meeting portal"
+nc-city-pembroke,budget,fail,https://www.pembrokenc.com/finance-department/,,2026-12-22,NH,"No budget posted; newest council packet on the meetings page is Aug 4, 2025"
+nc-city-pembroke,minutes,fail,https://www.pembrokenc.com/meetings/,,2026-12-22,NH,"Newest council agenda and minutes posted are Aug 4, 2025"
+nc-city-pembroke,website,pass,https://www.pembrokenc.com/,,2026-12-22,NH,Official town site
+nc-city-pembroke,audit_online,fail,https://www.pembrokenc.com/finance-department/,,2026-12-22,NH,FY2025 audit not posted; newest audit on the page is FY2018
+nc-city-pembroke,records_contact,fail,https://www.pembrokenc.com/administration/,,2026-12-22,NH,"Clerk is named custodian of public records, but nothing about public records requests"
