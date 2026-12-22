@@ -16161,3 +16161,68 @@ ga-city-pelham,budget,fail,https://cityofpelhamga.com/BudgetsandAudits.aspx,,202
 ga-city-pelham,audit_online,fail,https://cityofpelhamga.com/BudgetsandAudits.aspx,,2026-12-22,NH,FY2025 and FY2024 audits not posted
 ga-city-pelham,minutes,pass,https://cityofpelhamga.com/Assets/Files/Minutes/2026/MINUTES%20%20REGULAR%20MEETING%202026.10.22.pdf,,2026-12-22,NH,"Council minutes Oct 22, 2026"
 ga-city-pelham,records_contact,pass,https://cityofpelhamga.com/Assets/Files/Residents/Open%20Records%20Request.pdf,,2026-12-22,NH,Open records request form
+ga-city-euharlee,website,pass,https://euharlee.com/,,2026-12-22,NH,Official city website
+ga-city-euharlee,budget,pass,https://euharlee.com/wp-content/uploads/2024/04/Approved-FY-2026-Budget-Summary.pdf,,2026-12-22,NH,FY2026 summary listed as approved; 2025 minutes show council adopted it on second reading
+ga-city-euharlee,audit_online,pass,https://euharlee.com/wp-content/uploads/2024/04/2025-City-of-Euharlee.pdf,,2026-12-22,NH,FY2022 to FY2025 audit reports posted
+ga-city-euharlee,minutes,pass,https://euharlee.com/wp-content/uploads/2024/04/City-Council-Work-Session-City-Council-Meeting-Minutes-11.17.26.pdf,,2026-12-22,NH,"Council minutes Nov 17, 2026"
+ga-city-euharlee,records_contact,pass,https://euharlee.com/city-clerks-office/,,2026-12-22,NH,City Clerk handles open records requests
+ga-city-harlem,website,pass,https://www.harlemga.org/,,2026-12-22,NH,Official city website
+ga-city-harlem,budget,fail,https://www.harlemga.org/230/Audits-Budgets,,2026-12-22,NH,No adopted FY2026 budget found; minutes show only the proposed FY2026 budget
+ga-city-harlem,audit_online,pass,https://www.harlemga.org/DocumentCenter/View/1570/2025-Audited-Financial-Report,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-harlem,minutes,pass,https://www.harlemga.org/AgendaCenter/ViewFile/Agenda/_11232026-120,,2026-12-22,NH,"Council agenda Nov 23, 2026"
+ga-city-harlem,records_contact,pass,https://www.harlemga.org/177/Administration,,2026-12-22,NH,Open records requests go to the City Manager or City Clerk
+ga-city-walthourville,website,pass,https://www.cityofwalthourville.com/,,2026-12-22,NH,Official city website
+ga-city-walthourville,budget,pass,https://www.cityofwalthourville.com/sites/default/files/uploads/minutes/2025-city-of-walthourville-mayor-and-council-meeting-minutes.pdf,,2026-12-22,NH,"Resolution 121825-01 adopting the FY2026 budget, in the 2025 council minutes"
+ga-city-walthourville,audit_online,fail,https://www.cityofwalthourville.com/fiscal-year-budget,,2026-12-22,NH,No audit reports found on the site; FY2025 audit not posted
+ga-city-walthourville,minutes,pass,https://www.cityofwalthourville.com/sites/default/files/uploads/agendas/cow-mayor-and-council-agenda-and-packet-for-12-08-2026.pdf,,2026-12-22,NH,"Council agenda Dec 8, 2026"
+ga-city-walthourville,records_contact,pass,https://www.cityofwalthourville.com/open-records-request,,2026-12-22,NH,Open records request page with request form
+ga-city-dawsonville,website,pass,https://www.dawsonville-ga.gov/,,2026-12-22,NH,Official city website
+ga-city-dawsonville,budget,pass,https://www.dawsonville-ga.gov/sites/default/files/fileattachments/finance/page/1441/r2026-03_adoption_of_fy2027_budget.pdf,,2026-12-22,NH,"Resolution R2026-03 adopting FY2027 budget, June 15, 2026"
+ga-city-dawsonville,audit_online,pass,https://www.dawsonville-ga.gov/finance/page/financial-statements,,2026-12-22,NH,"FY2023, FY2024 and FY2025 financial statements posted"
+ga-city-dawsonville,minutes,pass,https://www.dawsonville-ga.gov/sites/default/files/fileattachments/city_council/meeting/10488/12.07.2026_agenda_city_council_regular_meeting_1.pdf,,2026-12-22,NH,"Council agenda Dec 7, 2026"
+ga-city-dawsonville,records_contact,pass,https://www.dawsonville-ga.gov/sites/default/files/fileattachments/city_clerk/page/1401/open_records_request_form.pdf,,2026-12-22,NH,Open records request form with City Clerk email
+ga-city-hawkinsville,website,pass,https://hawkinsville-pulaski.org/,,2026-12-22,NH,Official joint city and county website
+ga-city-hawkinsville,budget,fail,https://hawkinsville-pulaski.org/wp-content/uploads/2026/06/06-16-2026-Called-Meeting-Minutes.pdf,,2026-12-22,NH,"Minutes show FY2027 budget adopted June 16, 2026 but give no amounts; city budget document not posted"
+ga-city-hawkinsville,audit_online,fail,https://hawkinsville-pulaski.org/city-agendas-and-minutes/,,2026-12-22,NH,No city audit reports found on the site
+ga-city-hawkinsville,minutes,pass,https://hawkinsville-pulaski.org/wp-content/uploads/2026/11/11-02-2026-Regular-Meeting-Minutes.pdf,,2026-12-22,NH,"City commission minutes Nov 2, 2026"
+ga-city-hawkinsville,records_contact,fail,https://hawkinsville-pulaski.org/government/city-hall/,,2026-12-22,NH,No open records contact for the city found
+ga-city-rossville,website,pass,https://www.rossvillega.gov/,,2026-12-22,NH,Official city website; listed rossvillegagov.us is not the city's
+ga-city-rossville,budget,fail,https://www.rossvillega.gov/city-clerks-office,,2026-12-22,NH,Only the FY2027 proposed budget posted
+ga-city-rossville,audit_online,fail,https://www.rossvillega.gov/city-clerks-office,,2026-12-22,NH,No audit reports found on the site; FY2025 audit not posted
+ga-city-rossville,minutes,fail,https://www.rossvillega.gov/mayor-city-council,,2026-12-22,NH,No council agenda or minutes from the last year posted; the linked agenda is for the Planning Commission
+ga-city-rossville,records_contact,pass,https://www.rossvillega.gov/city-clerks-office,,2026-12-22,NH,City Clerk's office handles open records requests
+ga-city-baldwin,website,pass,https://www.cityofbaldwin.org/,,2026-12-22,NH,Official city website
+ga-city-baldwin,budget,fail,https://www.cityofbaldwin.org/DocumentCenter/View/514,,2026-12-22,NH,"June 23, 2026 minutes approve the FY2027 budget without amounts; the FY2027 budget file posted is marked proposed"
+ga-city-baldwin,audit_online,fail,https://www.cityofbaldwin.org/1212/Documents,,2026-12-22,NH,Newest audit posted is FY2024; FY2025 audit not posted
+ga-city-baldwin,minutes,pass,https://www.cityofbaldwin.org/AgendaCenter/ViewFile/Agenda/_12152026-99,,2026-12-22,NH,"Council agenda Dec 15, 2026"
+ga-city-baldwin,records_contact,pass,https://www.cityofbaldwin.org/1213/Open-Records-Request,,2026-12-22,NH,Open records request page with request form
+ga-city-quitman,website,pass,https://quitmanga.gov/,,2026-12-22,NH,Official city website
+ga-city-quitman,budget,pass,https://quitmanga.gov/sites/default/files/uploads/budget-resolution.pdf,,2026-12-22,NH,Resolution 349-26 adopting the FY2027 budget
+ga-city-quitman,audit_online,fail,https://quitmanga.gov/government/financial-reports,,2026-12-22,NH,No audit reports posted; FY2025 audit not found
+ga-city-quitman,minutes,pass,https://quitmanga.gov/sites/default/files/uploads/agendas/city-council-meeting-agenda-and-pending-resolutions-12-2-2026.pdf,,2026-12-22,NH,"Council agenda Dec 2, 2026"
+ga-city-quitman,records_contact,pass,https://quitmanga.gov/,,2026-12-22,NH,Site links an open records request form
+ga-city-lyons,website,pass,https://www.lyonsga.gov/,,2026-12-22,NH,Official city website
+ga-city-lyons,budget,fail,https://www.lyonsga.gov/government/policies.php,,2026-12-22,NH,Newest budget posted is FY2023; no FY2026 adopted budget found
+ga-city-lyons,audit_online,fail,https://www.lyonsga.gov/government/policies.php,,2026-12-22,NH,No audit reports found on the site; FY2025 audit not posted
+ga-city-lyons,minutes,pass,https://lyonsga.granicus.com/AgendaViewer.php?view_id=1&clip_id=503,,2026-12-22,NH,"Council agenda Dec 1, 2026"
+ga-city-lyons,records_contact,pass,https://www.lyonsga.gov/government/open_record_request_.php,,2026-12-22,NH,Open records request page names a city contact
+ga-city-dawson,website,pass,https://cityofdawson.org/,,2026-12-22,NH,Official city website
+ga-city-dawson,budget,fail,https://cityofdawson.org/government/,,2026-12-22,NH,No budget found on the site
+ga-city-dawson,audit_online,fail,https://cityofdawson.org/government/,,2026-12-22,NH,No audit reports found on the site
+ga-city-dawson,minutes,fail,https://cityofdawson.org/government/,,2026-12-22,NH,Agendas and minutes button leads to the contact page; none posted
+ga-city-dawson,records_contact,fail,https://cityofdawson.org/contact/,,2026-12-22,NH,No open records contact on any page
+ga-city-ashburn,website,pass,https://cityofashburn.net/,,2026-12-22,NH,Official city website
+ga-city-ashburn,budget,fail,https://cityofashburn.net/City_Councile_Meeting_Files/Minutes%2007-02-2026.docx,,2026-12-22,NH,"July 2, 2026 minutes approve the FY2027 budget without amounts; budget document not posted"
+ga-city-ashburn,audit_online,fail,https://cityofashburn.net/agendas-documents/,,2026-12-22,NH,No audit reports found on the site; FY2025 audit not posted
+ga-city-ashburn,minutes,pass,https://cityofashburn.net/City_Councile_Meeting_Files/Agenda%2010-08-2026.docx,,2026-12-22,NH,"Council agenda Oct 8, 2026"
+ga-city-ashburn,records_contact,fail,https://cityofashburn.net/city-departments/,,2026-12-22,NH,No open records contact found
+ga-city-hazlehurst,website,pass,https://www.hazlehurstga.gov/,,2026-12-22,NH,Official city website
+ga-city-hazlehurst,budget,fail,https://www.hazlehurstga.gov/,,2026-12-22,NH,No adopted budget found on the site
+ga-city-hazlehurst,audit_online,fail,https://www.hazlehurstga.gov/,,2026-12-22,NH,No audit reports found on the site; FY2025 audit not posted
+ga-city-hazlehurst,minutes,fail,https://www.hazlehurstga.gov/meetings,,2026-12-22,NH,No agendas or minutes posted; meeting video posts only
+ga-city-hazlehurst,records_contact,pass,https://www.hazlehurstga.gov/administration-legal,,2026-12-22,NH,City Clerk handles open records requests
+ga-city-hephzibah,website,pass,https://hephzibahga.gov/,,2026-12-22,NH,Official city website
+ga-city-hephzibah,budget,fail,https://hephzibahga.gov/index.php/city-hall/board-of-commissioners,,2026-12-22,NH,No budget found on the site
+ga-city-hephzibah,audit_online,fail,https://hephzibahga.gov/index.php/city-hall/board-of-commissioners,,2026-12-22,NH,No audit reports found on the site
+ga-city-hephzibah,minutes,fail,https://hephzibahga.gov/index.php/city-hall/board-of-commissioners,,2026-12-22,NH,No agendas or minutes posted
+ga-city-hephzibah,records_contact,fail,https://hephzibahga.gov/,,2026-12-22,NH,No open records contact found on the site
