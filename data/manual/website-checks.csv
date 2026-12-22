@@ -15896,3 +15896,73 @@ ga-city-folkston,budget,fail,https://www.charltoncountyga.us/271/Administration-
 ga-city-folkston,audit_online,fail,https://www.charltoncountyga.us/271/Administration---Folkston,,2026-12-22,NH,"No city audits posted, only a link to a state university site"
 ga-city-folkston,minutes,fail,https://www.charltoncountyga.us/AgendaCenter,,2026-12-22,NH,"Latest Folkston Mayor and Council agenda is Oct 20, 2025"
 ga-city-folkston,records_contact,fail,https://www.charltoncountyga.us/270/City-of-Folkston,,2026-12-22,NH,No open records contact found
+ga-county-twiggs,website,pass,https://www.twiggscounty.us/,,2026-12-22,NH,Official county site
+ga-county-twiggs,budget,fail,https://www.twiggscounty.us/wp-content/uploads/2026/01/December182025MeetingMinutes.pdf,,2026-12-22,NH,Dec 18 2025 minutes adopt FY2026 budget but the amounts exhibit is not posted; only FY2027 proposed notice otherwise
+ga-county-twiggs,audit_online,fail,https://www.twiggscounty.us/?s=audit,,2026-12-22,NH,No audit reports found on site
+ga-county-twiggs,minutes,pass,https://www.twiggscounty.us/wp-content/uploads/2026/12/MeetingMinutes12032026.pdf,,2026-12-22,NH,"Commission minutes Dec 3, 2026"
+ga-county-twiggs,records_contact,pass,https://www.twiggscounty.us/administration/,,2026-12-22,NH,Deputy Clerk position listed as processing public records requests
+ga-city-tyrone,website,pass,https://tyronega.gov/,,2026-12-22,NH,Official town site
+ga-city-tyrone,budget,pass,https://www.tyronega.gov/sites/default/files/uploads/fy-26-27-adopted-budget.pdf,,2026-12-22,NH,FY2027 (2026-2027) adopted budget
+ga-city-tyrone,audit_online,pass,https://tyronega.gov/finance,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual financial reports posted"
+ga-city-tyrone,minutes,pass,https://tyronega.portal.civicclerk.com/,,2026-12-22,NH,"Town Council agenda Dec 17, 2026 on meeting portal"
+ga-city-tyrone,records_contact,pass,https://tyronega.gov/find/open-records-request,,2026-12-22,NH,Open records request link
+ga-county-taylor,website,pass,https://taylorcountyga.com/,,2026-12-22,NH,Official county site; listed taylorga.us timed out
+ga-county-taylor,budget,fail,https://taylorcountyga.com/departments-administration_85_3145649271.pdf,,2026-12-22,NH,Only June 2026 minutes approving an interim FY2027 budget; no final adopted budget posted
+ga-county-taylor,audit_online,fail,https://taylorcountyga.com/departments-administration.php,,2026-12-22,NH,No audit reports found on site
+ga-county-taylor,minutes,pass,https://taylorcountyga.com/departments-administration_85_3145649271.pdf,,2026-12-22,NH,Commission minutes June 2026
+ga-county-taylor,records_contact,fail,https://taylorcountyga.com/departments-administration.php,,2026-12-22,NH,"No open records officer, request email or form found"
+ga-city-austell,website,pass,https://austellga.gov/,,2026-12-22,NH,Official city site
+ga-city-austell,budget,fail,https://austellga.gov/Budget.aspx,,2026-12-22,NH,FY2027 adopted budget not posted; newest listed is 2025-2026
+ga-city-austell,audit_online,fail,https://austellga.gov/ComprehensiveAnnualFinancialReport.aspx,,2026-12-22,NH,FY2025 audit not posted; newest is 2024
+ga-city-austell,minutes,pass,https://austellga.portal.civicclerk.com/,,2026-12-22,NH,"Council minutes Nov 2, 2026 on meeting portal"
+ga-city-austell,records_contact,pass,https://austellga.gov/OpenRecordsRequestGeneral.aspx,,2026-12-22,NH,"Records custodians, request email and online form"
+ga-city-commerce,website,pass,https://commercega.gov/,,2026-12-22,NH,Official city site
+ga-city-commerce,budget,fail,https://commercega.gov/departments/finance/financial-reports/Budget/Fiscal%20Year%202027%20Budget%20Document.pdf,,2026-12-22,NH,"FY2027 budget document posted but nothing on it shows adoption; June 15, 2026 minutes not posted"
+ga-city-commerce,audit_online,fail,https://commercega.gov/departments/finance/financial-reports/Audits/Fiscal%20Year%202025%20Audit.pdf,,2026-12-22,NH,"FY2025 file is only the auditor's 5 page letter, not the audited statements; FY2023 and FY2024 posted"
+ga-city-commerce,minutes,pass,https://commercega.granicus.com/ViewPublisher.php?view_id=1,,2026-12-22,NH,"City Council agenda Oct 19, 2026 on meeting portal"
+ga-city-commerce,records_contact,pass,https://commercega.gov/open-records,,2026-12-22,NH,Open records officer and request portal
+ga-county-lincoln,website,pass,https://lincolncountyga.com/,,2026-12-22,NH,Official county site
+ga-county-lincoln,budget,pass,https://storage.googleapis.com/wzukusers/user-31986706/documents/52bcaa550ee04d7c8cc8bd8e980feda4/2026-06-09%20BOC%20Meeting%20Minutes2.pdf,,2026-12-22,NH,"June 9, 2026 minutes adopt FY2027 budgets with amounts"
+ga-county-lincoln,audit_online,fail,https://lincolncountyga.com/finance,,2026-12-22,NH,No audit documents posted; only a link to a state data site
+ga-county-lincoln,minutes,pass,https://storage.googleapis.com/wzukusers/user-31986706/documents/f22c59ce1532427bac48896756686ff7/2026-11-10%20BOC%20Meeting%20Minutes.pdf,,2026-12-22,NH,"Commission minutes Nov 10, 2026"
+ga-county-lincoln,records_contact,pass,https://lincolncountyga.com/,,2026-12-22,NH,Open records officer and request form
+ga-city-swainsboro,website,pass,https://cityofswainsboro.org/,,2026-12-22,NH,Official city site
+ga-city-swainsboro,budget,fail,https://cityofswainsboro.org/?s=budget,,2026-12-22,NH,No budget posted
+ga-city-swainsboro,audit_online,fail,https://cityofswainsboro.org/?s=audit,,2026-12-22,NH,No audit reports posted
+ga-city-swainsboro,minutes,fail,https://cityofswainsboro.org/citycouncil/council-meetings/,,2026-12-22,NH,Newest minutes posted are April 2025
+ga-city-swainsboro,records_contact,fail,https://cityofswainsboro.org/government/departments/administrative/,,2026-12-22,NH,"No open records officer, request email or form found"
+ga-city-cumming,website,pass,https://www.cityofcumming.net/,,2026-12-22,NH,Official city site
+ga-city-cumming,budget,fail,https://www.cityofcumming.net/wp-content/uploads/2025/12/12.16.25-Council-Meeting-Minutes-FINAL.pdf,,2026-12-22,NH,"Dec 16, 2025 minutes approve the 2026 budget without amounts; no budget document posted"
+ga-city-cumming,audit_online,fail,https://www.cityofcumming.net/?s=audit,,2026-12-22,NH,No audit reports posted
+ga-city-cumming,minutes,pass,https://www.cityofcumming.net/wp-content/uploads/2026/12/Agenda-December-15-2026-Regular-meeting.pdf,,2026-12-22,NH,"Council agenda Dec 15, 2026"
+ga-city-cumming,records_contact,pass,https://www.cityofcumming.net/public-information,,2026-12-22,NH,Open records request form
+ga-city-dacula,website,pass,https://www.daculaga.gov/,,2026-12-22,NH,Official city site
+ga-city-dacula,budget,pass,https://dacula.teammunicode.com/sites/default/files/fileattachments/finance/page/2263/2026_budget_final.pdf,,2026-12-22,NH,"FY2026 budget marked final; Dec 4, 2025 minutes adopt it"
+ga-city-dacula,audit_online,pass,https://www.daculaga.gov/279/Financial-Statements,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual financial reports posted"
+ga-city-dacula,minutes,pass,https://mccmeetings.blob.core.usgovcloudapi.net/daculaga-pubu/MEET-Minutes-a1337e613ffa4e7990d0d2f05dda55c8.pdf,,2026-12-22,NH,"Council minutes Dec 3, 2026"
+ga-city-dacula,records_contact,pass,https://www.daculaga.gov/252/Open-Records-Request,,2026-12-22,NH,Open records request page
+ga-city-lafayette,website,pass,https://mycityoflafayettega.org/,,2026-12-22,NH,Official city site; listed address shows temporarily disabled
+ga-city-lafayette,budget,fail,https://mycityoflafayettega.org/government/agendas_minutes.php,,2026-12-22,NH,"Sept 14, 2026 minutes adopt 2026-2027 budget without amounts; no budget document posted"
+ga-city-lafayette,audit_online,fail,https://mycityoflafayettega.org/city_services/administration.php,,2026-12-22,NH,No audit reports posted; only a link to a state data site
+ga-city-lafayette,minutes,pass,https://cityoflafayettega.sharepoint.com/:f:/g/citycouncil/EuKc0m_YjoNAk4vebrFW74sBlFkBC85MhltNsyE3iZFtug?e=HTLdYH,,2026-12-22,NH,"Council minutes Nov 9, 2026 in linked shared folder"
+ga-city-lafayette,records_contact,fail,https://mycityoflafayettega.org/government/administrators.php,,2026-12-22,NH,"No open records officer, request email or form found"
+ga-city-thomson,website,pass,https://www.thomson-mcduffie.gov/410/City-of-Thomson,,2026-12-22,NH,Official joint city and county site
+ga-city-thomson,budget,pass,https://www.thomson-mcduffie.gov/DocumentCenter/View/1058/2026-City-of-Thomson-Approved-Budget-PDF,,2026-12-22,NH,FY2026 final approved budget
+ga-city-thomson,audit_online,fail,https://www.thomson-mcduffie.gov/209/City-of-Thomson-Finance-Department,,2026-12-22,NH,FY2025 audit not posted; newest is FY2023
+ga-city-thomson,minutes,fail,https://www.thomson-mcduffie.gov/181/Thomson-City-Council,,2026-12-22,NH,Agendas and minutes link leads to a page with none for the City Council
+ga-city-thomson,records_contact,pass,https://www.thomson-mcduffie.gov/364/Contact-Us,,2026-12-22,NH,Open records request form
+ga-county-clinch,website,pass,https://clinchcountyga.gov/,,2026-12-22,NH,Official county site
+ga-county-clinch,budget,fail,https://clinchcountyga.gov/board-of-commissioners.html,,2026-12-22,NH,No budget posted
+ga-county-clinch,audit_online,fail,https://clinchcountyga.gov/government.html,,2026-12-22,NH,No audit reports posted
+ga-county-clinch,minutes,fail,https://clinchcountyga.gov/schedule-of-meetings.html,,2026-12-22,NH,Only a meeting schedule; no agendas or minutes posted
+ga-county-clinch,records_contact,pass,https://clinchcountyga.gov/uploads/1/2/7/1/127184196/open_records_request_for_clinch_county_records_form_v.2.pdf,,2026-12-22,NH,Open records request form
+ga-county-wheeler,website,fail,,,2026-12-22,NH,No official website found
+ga-county-wheeler,budget,fail,,,2026-12-22,NH,No official website found
+ga-county-wheeler,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-county-wheeler,minutes,fail,,,2026-12-22,NH,No official website found
+ga-county-wheeler,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-county-marion,website,pass,https://www.marioncountyga.org/,,2026-12-22,NH,Official county site
+ga-county-marion,budget,fail,https://www.marioncountyga.org/by-department/finance/,,2026-12-22,NH,FY2026 budget not posted; newest listed is FY2021
+ga-county-marion,audit_online,fail,https://www.marioncountyga.org/by-department/finance/,,2026-12-22,NH,FY2024 audit not posted; newest is FY2020
+ga-county-marion,minutes,fail,https://www.marioncountyga.org/government-courts/board-of-commissioners/,,2026-12-22,NH,Newest agendas are April 2021
+ga-county-marion,records_contact,pass,https://www.marioncountyga.org/by-department/county-administration/,,2026-12-22,NH,Open records section and request form
