@@ -27634,15 +27634,15 @@
         40,
         13,
         10,
-        0,
+        10,
         10,
         5,
         0
       ],
       "graded": true,
       "gradable": true,
-      "score": 78,
-      "grade": "C",
+      "score": 88,
+      "grade": "B",
       "evidence": {
         "website": {
           "entity_id": "nc-city-fletcher",
@@ -27657,12 +27657,12 @@
         "budget": {
           "entity_id": "nc-city-fletcher",
           "item": "budget",
-          "result": "fail",
-          "url": "https://www.fletchernc.org/departments/finance/budget/",
+          "result": "pass",
+          "url": "https://fletchernc.portal.civicclerk.com/event/310/files",
           "archive_url": "",
           "checked_on": "2026-12-22",
           "checked_by": "NH",
-          "note": "Budget page lists the FY2026 ordinance; adopted FY2027 budget page from search returns not found"
+          "note": "FY2027 budget ordinance posted with the June 8, 2026 meeting where Town Council approved it"
         },
         "audit_online": {
           "entity_id": "nc-city-fletcher",
@@ -47960,14 +47960,14 @@
         20,
         0,
         10,
-        0,
+        10,
         0,
         5,
         0
       ],
       "graded": true,
       "gradable": true,
-      "score": 35,
+      "score": 45,
       "grade": "F",
       "evidence": {
         "website": {
@@ -47983,12 +47983,12 @@
         "budget": {
           "entity_id": "nc-city-lumberton",
           "item": "budget",
-          "result": "fail",
-          "url": "https://www.lumbertonnc.gov/162/Financial-Services",
+          "result": "pass",
+          "url": "https://lumbertonnc.portal.civicclerk.com/event/301/files",
           "archive_url": "",
           "checked_on": "2026-12-22",
           "checked_by": "NH",
-          "note": "No adopted FY2027 budget found on finance page, site map or search"
+          "note": "Final FY2027 budget ordinance posted with the June 22, 2026 meeting; minutes show it passed"
         },
         "audit_online": {
           "entity_id": "nc-city-lumberton",

@@ -18452,7 +18452,7 @@ nc-city-newton,audit_online,pass,https://www.newtonnc.gov/departments/finance/fi
 nc-city-newton,minutes,pass,https://www.newtonnc.gov/city_government/city_council_agendas.php,,2026-12-22,NH,"City Council minutes Aug 4, 2026"
 nc-city-newton,records_contact,pass,https://www.newtonnc.gov/residents/about_us/index.php,,2026-12-22,NH,Contacts page lists the Public Information Office for public record requests
 nc-city-lumberton,website,pass,https://www.lumbertonnc.gov/,,2026-12-22,NH,Official city website
-nc-city-lumberton,budget,fail,https://www.lumbertonnc.gov/162/Financial-Services,,2026-12-22,NH,"No adopted FY2027 budget found on finance page, site map or search"
+nc-city-lumberton,budget,pass,https://lumbertonnc.portal.civicclerk.com/event/301/files,,2026-12-22,NH,"Final FY2027 budget ordinance posted with the June 22, 2026 meeting; minutes show it passed"
 nc-city-lumberton,audit_online,fail,https://www.lumbertonnc.gov/162/Financial-Services,,2026-12-22,NH,"No audit reports found on finance page, site map or search"
 nc-city-lumberton,records_contact,fail,https://www.lumbertonnc.gov/187/Administration,,2026-12-22,NH,No public records request contact or form found
 nc-city-lumberton,minutes,pass,https://lumbertonnc.portal.civicclerk.com/,,2026-12-22,NH,"City Council agenda Oct 5, 2026"
@@ -18516,7 +18516,7 @@ nc-city-conover,budget,pass,https://www.conovernc.gov/DocumentCenter/View/871/Or
 nc-city-conover,audit_online,pass,https://nc-conover.civicplus.com/Archive.aspx?AMID=38,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audited reports posted"
 nc-city-conover,records_contact,fail,https://www.conovernc.gov/281/City-Hall,,2026-12-22,NH,No mention of public records requests found
 nc-city-fletcher,website,pass,https://www.fletchernc.org/,,2026-12-22,NH,Official town site
-nc-city-fletcher,budget,fail,https://www.fletchernc.org/departments/finance/budget/,,2026-12-22,NH,Budget page lists the FY2026 ordinance; adopted FY2027 budget page from search returns not found
+nc-city-fletcher,budget,pass,https://fletchernc.portal.civicclerk.com/event/310/files,,2026-12-22,NH,"FY2027 budget ordinance posted with the June 8, 2026 meeting where Town Council approved it"
 nc-city-fletcher,audit_online,pass,https://www.fletchernc.org/departments/finance/annual-financial-report/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted, plus FY2026"
 nc-city-fletcher,records_contact,fail,https://www.fletchernc.org/town-government/town-council/,,2026-12-22,NH,Clerk listed; no mention of public records requests found
 nc-city-conover,minutes,pass,https://www.conovernc.gov/324/Agendas-Action-Reports,,2026-12-22,NH,"City Council agenda Dec 7, 2026 on the linked portal"
