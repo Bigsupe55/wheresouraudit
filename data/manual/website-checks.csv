@@ -18381,3 +18381,73 @@ nc-city-elizabeth-city,budget,pass,https://elizabethcitync.gov/vertical/sites/%7
 nc-city-elizabeth-city,audit_online,fail,https://elizabethcitync.gov/index.asp?SEC=88ACB6F7-6813-4C0A-98D3-2E8537ED6B5B&DE=0AA388F2-DBB5-4340-B41C-54E36D018A4E,,2026-12-22,NH,FY2025 audit not posted; newest is FY2024
 nc-city-elizabeth-city,minutes,pass,https://elizabethcitync.gov/index.asp?SEC=19E93106-40E6-43E3-A3F3-B2FDD999752E,,2026-12-22,NH,"Council agenda Dec 14, 2026"
 nc-city-elizabeth-city,records_contact,pass,https://elizabethcitync.gov/city-clerk,,2026-12-22,NH,City Clerk page says the clerk responds to public records requests
+nc-city-southern-pines,website,pass,https://www.southernpines.net/,,2026-12-22,NH,Official town website
+nc-city-southern-pines,budget,pass,https://www.southernpines.net/Archive.aspx?ADID=1211,,2026-12-22,NH,"FY2027 budget, adopted June 9, 2026"
+nc-city-southern-pines,audit_online,pass,https://www.southernpines.net/Archive.aspx?ADID=1185,,2026-12-22,NH,"FY2025 report posted; FY2023, FY2024 and FY2026 also posted"
+nc-city-southern-pines,minutes,pass,https://www.southernpines.net/235/Council-Agendas,,2026-12-22,NH,"Town Council agenda Dec 15, 2026 on the linked portal"
+nc-city-southern-pines,records_contact,pass,https://www.southernpines.net/167/Public-Records-Request,,2026-12-22,NH,Public records request page with online request portal
+nc-city-eden,website,pass,https://www.edennc.us/,,2026-12-22,NH,Official city website
+nc-city-eden,budget,pass,https://www.edennc.us/home/showpublisheddocument/6222/639167940931970000,,2026-12-22,NH,FY2027 adopted budget message and ordinance
+nc-city-eden,audit_online,pass,https://www.edennc.us/departments/finance-human-resources/-folder-332,,2026-12-22,NH,"Audit reports for FY2023, FY2024 and FY2025 posted"
+nc-city-eden,minutes,pass,https://www.edennc.us/home/showpublisheddocument/6782/639330218623230000,,2026-12-22,NH,"Council minutes Nov 17, 2026"
+nc-city-eden,records_contact,fail,https://www.edennc.us/departments/administration,,2026-12-22,NH,"Clerk is described as keeping public records, but no mention of how to request them"
+nc-city-belmont,website,pass,https://www.cityofbelmont.org/,,2026-12-22,NH,Official city website
+nc-city-belmont,budget,pass,https://www.cityofbelmont.org/documents/2026-2027-budget/,,2026-12-22,NH,"FY2027 budget, shows adopted FY26-27 figures"
+nc-city-belmont,audit_online,pass,https://www.cityofbelmont.org/annual-audit-information/,,2026-12-22,NH,"Audits for FY2023, FY2024 and FY2025 posted"
+nc-city-belmont,minutes,pass,https://cityofbelmont.civicweb.net/Portal/MeetingTypeList.aspx,,2026-12-22,NH,"Meeting portal; City Council meeting Dec 7, 2026"
+nc-city-belmont,records_contact,pass,https://www.cityofbelmont.org/city-clerk/,,2026-12-22,NH,City Clerk page says to complete a public records request
+nc-city-davidson,website,pass,https://www.townofdavidson.org/,,2026-12-22,NH,Official town website
+nc-city-davidson,budget,pass,https://www.townofdavidson.org/DocumentCenter/View/17393/Ordinance-2026-03-FY27-Budget,,2026-12-22,NH,"Approved FY2027 budget ordinance, June 2026"
+nc-city-davidson,audit_online,pass,https://www.townofdavidson.org/1470/Financials-Statements,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual comprehensive financial reports posted"
+nc-city-davidson,minutes,pass,https://davidsonnc.portal.civicclerk.com/,,2026-12-22,NH,"Board of Commissioners agenda Dec 8, 2026"
+nc-city-davidson,records_contact,pass,https://www.townofdavidson.org/FormCenter/Administration-12/Town-of-Davidson-Public-Records-Request-403,,2026-12-22,NH,Online public records request form
+nc-city-roanoke-rapids,website,pass,https://roanokerapidsnc.gov/,,2026-12-22,NH,Official city website
+nc-city-roanoke-rapids,budget,pass,https://roanokerapidsnc.gov/budget-and-fee-schedule.html?download=1514:fy2026-2027-adopted-budget-and-fee-schedule,,2026-12-22,NH,FY2027 adopted budget and fee schedule
+nc-city-roanoke-rapids,audit_online,pass,https://roanokerapidsnc.gov/audit-reports-by-fiscal-year.html,,2026-12-22,NH,"Audit reports for FY2023, FY2024 and FY2025 posted"
+nc-city-roanoke-rapids,minutes,pass,https://roanokerapidsnc.gov/city-administration/city-minutes-documents.html?download=1555:december-1-2026-city-council-work-session-minutes,,2026-12-22,NH,"Council work session minutes Dec 1, 2026"
+nc-city-roanoke-rapids,records_contact,fail,https://roanokerapidsnc.gov/city-administration/city-clerk-office.html,,2026-12-22,NH,Clerk page does not mention public records requests
+nc-city-hendersonville,website,pass,https://www.hendersonvillenc.gov/,,2026-12-22,NH,Official city website
+nc-city-hendersonville,budget,pass,https://www.hendersonvillenc.gov/sites/default/files/uploads/departments/administration/budget/fy2026-2027_adopted_budget.pdf,,2026-12-22,NH,FY2027 adopted budget
+nc-city-hendersonville,audit_online,pass,https://www.hendersonvillenc.gov/finance/annual-comprehensive-financial-reports,,2026-12-22,NH,"FY2023, FY2024 and FY2025 reports posted"
+nc-city-hendersonville,minutes,pass,https://hendersonville-nc.municodemeetings.com/,,2026-12-22,NH,"Meeting portal; City Council documents dated Nov 5, 2026"
+nc-city-hendersonville,records_contact,fail,https://www.hendersonvillenc.gov/administration,,2026-12-22,NH,"City Clerk is described as custodian of records, but requests are addressed only for police records"
+nc-county-mitchell,website,pass,https://www.mitchellcountync.gov/,,2026-12-22,NH,Official county website
+nc-county-mitchell,budget,pass,https://www.mitchellcountync.gov/2026-2027-budget-ordinance/,,2026-12-22,NH,FY2027 budget ordinance with appropriations
+nc-county-mitchell,audit_online,pass,https://www.mitchellcountync.gov/departments/finance-officer/,,2026-12-22,NH,"Financial statements for FY2023, FY2024 and FY2025 posted"
+nc-county-mitchell,minutes,pass,https://www.mitchellcountync.gov/minutes-of-the-october-5-2026-county-commission-regular-session/,,2026-12-22,NH,"Commission minutes Oct 5, 2026"
+nc-county-mitchell,records_contact,fail,https://www.mitchellcountync.gov/departments/county-manager/,,2026-12-22,NH,No mention of how to request county public records found
+nc-city-henderson,website,pass,https://henderson.nc.gov/,,2026-12-22,NH,Official city website
+nc-city-henderson,budget,fail,https://henderson.nc.gov/departments/finance/index.php,,2026-12-22,NH,"Only the recommended FY2027 budget is posted; June 24, 2026 minutes record adoption without the budget amounts"
+nc-city-henderson,audit_online,pass,https://henderson.nc.gov/departments/finance/index.php,,2026-12-22,NH,"FY2023, FY2024 and FY2025 reports posted"
+nc-city-henderson,minutes,pass,"https://henderson.nc.gov/Documents/Government/Agenda%20&%20Minutes/2023%20&%202024/Minutes/November%209,%202026%20Minutes.pdf",,2026-12-22,NH,"Council minutes Nov 9, 2026"
+nc-city-henderson,records_contact,pass,https://henderson.nc.gov/how_do_i/forms_application.php,,2026-12-22,NH,Public records request form linked on the forms page
+nc-county-swain,website,pass,https://www.swaincountync.gov/,,2026-12-22,NH,Official county website
+nc-county-swain,budget,pass,https://www.swaincountync.gov/download/commissioners-2026-2027-budget-approved/,,2026-12-22,NH,Approved 2026-2027 budget posted
+nc-county-swain,audit_online,fail,https://www.swaincountync.gov/documents/,,2026-12-22,NH,FY2025 audit not posted; FY2023 and FY2024 posted
+nc-county-swain,minutes,pass,https://www.swaincountync.gov/download/commissioners-meeting-minutes-sept-15-2026/,,2026-12-22,NH,"Commissioners minutes Sept 15, 2026"
+nc-county-swain,records_contact,pass,https://www.swaincountync.gov/administration/,,2026-12-22,NH,"Public records request process, form and records request email address"
+nc-county-chowan,website,pass,https://www.chowancounty-nc.gov/,,2026-12-22,NH,Official county website
+nc-county-chowan,budget,pass,https://www.chowancounty-nc.gov/vertical/sites/%7B10E82D50-AAE0-43D7-A98A-42E82683885E%7D/uploads/20260728084200.pdf,,2026-12-22,NH,"FY2027 final adopted budget ordinance, adopted July 27, 2026"
+nc-county-chowan,audit_online,pass,https://www.chowancounty-nc.gov/index.asp?SEC=D7D60880-ECF6-422A-8FB8-B910AA6891A1,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-county-chowan,minutes,pass,https://www.chowancounty-nc.gov/vertical/sites/%7B10E82D50-AAE0-43D7-A98A-42E82683885E%7D/uploads/November_23_Minutes.pdf,,2026-12-22,NH,"Commissioners special meeting minutes Nov 23, 2026"
+nc-county-chowan,records_contact,fail,https://www.chowancounty-nc.gov/manager-office,,2026-12-22,NH,"Clerk is described as maintaining records, no mention of public records requests"
+nc-city-lewisville,website,pass,https://www.lewisvillenc.net/,,2026-12-22,NH,Official town website
+nc-city-lewisville,budget,pass,https://www.lewisvillenc.net/sites/default/files/uploads/finance/budget-book-published.pdf,,2026-12-22,NH,"Budget ordinance for year ending June 30, 2027 (scanned)"
+nc-city-lewisville,audit_online,pass,https://www.lewisvillenc.net/finance,,2026-12-22,NH,FY2023 through FY2026 annual comprehensive financial reports posted
+nc-city-lewisville,minutes,pass,https://www.lewisvillenc.net/sites/default/files/uploads/agendas/december-10-2026-town-council-regular-meeting-agenda-packet.pdf,,2026-12-22,NH,"Town Council agenda packet Dec 10, 2026"
+nc-city-lewisville,records_contact,fail,https://www.lewisvillenc.net/administration,,2026-12-22,NH,"Town Clerk is described as custodian of records, no mention of public records requests"
+nc-city-weddington,website,pass,https://www.townofweddington.com/,,2026-12-22,NH,Official town website
+nc-city-weddington,budget,pass,https://www.townofweddington.com/sites/default/files/uploads/Finance/o-2026-03_budget.pdf,,2026-12-22,NH,"FY2026-2027 budget ordinance, adoption shown in June 8, 2026 minutes"
+nc-city-weddington,audit_online,fail,https://www.townofweddington.com/finance,,2026-12-22,NH,FY2025 audit not posted; FY2023 and FY2024 posted
+nc-city-weddington,minutes,pass,https://www.townofweddington.com/file/4321/download?token=zTYxlIij,,2026-12-22,NH,"Town Council minutes Nov 9, 2026"
+nc-city-weddington,records_contact,fail,https://www.townofweddington.com/departments,,2026-12-22,NH,No mention of how to request public records found
+nc-city-laurinburg,website,pass,https://www.laurinburg.org/,,2026-12-22,NH,Official city website
+nc-city-laurinburg,budget,fail,https://www.laurinburg.org/documents-forms/,,2026-12-22,NH,Only the proposed FY2027 budget is posted; no adopted FY2027 budget or ordinance found
+nc-city-laurinburg,audit_online,pass,https://www.laurinburg.org/documents-forms/,,2026-12-22,NH,"Audits for FY2023, FY2024 and FY2025 posted"
+nc-city-laurinburg,records_contact,fail,https://www.laurinburg.org/government/,,2026-12-22,NH,"Clerk duties listed, no mention of public records requests"
+nc-city-laurinburg,minutes,pass,https://laurinburgnc.portal.civicclerk.com/,,2026-12-22,NH,"City Council agenda Sep 22, 2026"
+nc-city-newton,website,pass,https://www.newtonnc.gov/,,2026-12-22,NH,Official city website
+nc-city-newton,budget,pass,https://www.newtonnc.gov/city_government/budget.php,,2026-12-22,NH,FY2027 approved budget ordinance posted
+nc-city-newton,audit_online,pass,https://www.newtonnc.gov/departments/finance/finance_documents.php,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-city-newton,minutes,pass,https://www.newtonnc.gov/city_government/city_council_agendas.php,,2026-12-22,NH,"City Council minutes Aug 4, 2026"
+nc-city-newton,records_contact,pass,https://www.newtonnc.gov/residents/about_us/index.php,,2026-12-22,NH,Contacts page lists the Public Information Office for public record requests
