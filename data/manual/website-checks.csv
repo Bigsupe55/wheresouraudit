@@ -15371,3 +15371,73 @@ ga-county-long,budget,fail,https://www.longcountyga.gov/budget,,2026-12-22,NH,Po
 ga-county-long,audit_online,fail,https://www.longcountyga.gov/budget,,2026-12-22,NH,FY2025 audit not posted
 ga-county-long,minutes,pass,https://www.longcountyga.gov/s/Long_BOC_2026-11-05-Minutes.pdf,,2026-12-22,NH,"Commission minutes Nov 5, 2026"
 ga-county-long,records_contact,pass,https://www.longcountyga.gov/administration,,2026-12-22,NH,Open records request form
+ga-city-griffin,website,pass,https://www.cityofgriffin.com/,,2026-12-22,NH,Official government site
+ga-city-griffin,budget,pass,https://www.cityofgriffin.com/home/showpublisheddocument/2221/639204752554730000,,2026-12-22,NH,FY2027 approved operating and capital budget
+ga-city-griffin,audit_online,pass,https://www.cityofgriffin.com/government/departments/support-services/finance,,2026-12-22,NH,"FY2023, FY2024 and FY2025 ACFRs posted"
+ga-city-griffin,minutes,pass,https://cityofgriffin.granicus.com/AgendaViewer.php?view_id=1&event_id=626,,2026-12-22,NH,"Board of Commissioners agenda Dec 8, 2026"
+ga-city-griffin,records_contact,pass,https://www.cityofgriffin.com/services/open-records,,2026-12-22,NH,Open Records Officer and request portal listed
+ga-county-tattnall,website,pass,https://www.tattnallcountyga.com/,,2026-12-22,NH,Official government site
+ga-county-tattnall,budget,fail,https://www.tattnallcountyga.com/meetings.cfm,,2026-12-22,NH,Only FY2027 proposed budget hearing and workshop records found; no adopted budget posted
+ga-county-tattnall,audit_online,partial,https://www.tattnallcountyga.com/documents/Finance/Tattnall-Co-FS-2025.pdf,,2026-12-22,NH,FY2025 audit linked; FY2023 and FY2024 audits not linked from the site
+ga-county-tattnall,minutes,pass,https://www.tattnallcountyga.com/files/Meeting5603_SPECIAL%20CALLED%20MEETING%20MINUTES%20NOVEMBER%2016-%202026.pdf,,2026-12-22,NH,"Commission minutes Nov 16, 2026"
+ga-county-tattnall,records_contact,pass,https://www.tattnallcountyga.com/open-records-request.cfm,,2026-12-22,NH,"Open Records Request page, linked from the site menu"
+ga-county-emanuel,website,pass,https://www.emanuelco-ga.gov/,,2026-12-22,NH,Official government site
+ga-county-emanuel,budget,fail,https://www.emanuelco-ga.gov/AgendaCenter/ViewFile/Minutes/_09212026-211,,2026-12-22,NH,"Minutes show FY2027 budget resolution adopted Sep 21, 2026 but no amounts or budget document posted"
+ga-county-emanuel,audit_online,fail,https://www.emanuelco-ga.gov/187/County-Budgets-and-Audits,,2026-12-22,NH,Newest audit posted is FY2014
+ga-county-emanuel,minutes,pass,https://www.emanuelco-ga.gov/AgendaCenter/ViewFile/Minutes/_11092026-202,,2026-12-22,NH,"Board of Commissioners workshop record Nov 9, 2026"
+ga-county-emanuel,records_contact,pass,https://www.emanuelco-ga.gov/313/Open-Records-Request,,2026-12-22,NH,Open records request form
+ga-county-putnam,website,pass,https://www.putnamcountyga.us/,,2026-12-22,NH,Official government site
+ga-county-putnam,budget,pass,https://www.putnamcountyga.us/DocumentCenter/View/1232,,2026-12-22,NH,FY2027 approved budget
+ga-county-putnam,audit_online,fail,https://www.putnamcountyga.us/258/Popular-Annual-Financial-Reports,,2026-12-22,NH,"Only popular annual reports posted, no audited statements; finance page links a state site for audits"
+ga-county-putnam,minutes,pass,"https://putnamcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5123,plainText=false)",,2026-12-22,NH,"Board of Commissioners minutes Dec 4, 2026"
+ga-county-putnam,records_contact,pass,https://www.putnamcountyga.us/243/County-Records,,2026-12-22,NH,County Clerk is Open Records Officer; request portal
+ga-city-acworth,website,pass,https://acworth-ga.gov/,,2026-12-22,NH,Official government site
+ga-city-acworth,budget,fail,https://acworth-ga.granicus.com/services/minutes/reports/1b147ec2-e1fd-4030-8305-67fac5ce704a/attachment,,2026-12-22,NH,"Minutes Jun 18, 2026 adopt FY2027 budget but show no amounts; no budget document posted"
+ga-city-acworth,audit_online,fail,https://acworth-ga.gov/finance/,,2026-12-22,NH,No audit posted; finance page links only to a state site
+ga-city-acworth,minutes,pass,https://acworth-ga.granicus.com/services/minutes/reports/55071d1a-7625-4b22-a0b2-47f316757fd5/attachment,,2026-12-22,NH,"Board of Aldermen minutes Dec 3, 2026"
+ga-city-acworth,records_contact,pass,https://acworth-ga.gov/clerks-office/,,2026-12-22,NH,City Clerk processes open records requests; request portal
+ga-city-perry,website,pass,https://perry-ga.gov/,,2026-12-22,NH,Official government site
+ga-city-perry,budget,pass,https://perry-ga.gov/uploads/files/11/4e/114e336df9d5f8f1370530533528d275.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted Jun 16, 2026"
+ga-city-perry,audit_online,pass,https://perry-ga.gov/business-services/administration/annual-comprehensive-financial-report,,2026-12-22,NH,"FY2023, FY2024 and FY2025 ACFRs posted"
+ga-city-perry,minutes,pass,https://pub-perry.escribemeetings.com/Meeting.aspx?Id=6780a868-fd9d-4e0d-b113-56cb8bc30a8e&Agenda=Agenda&lang=English,,2026-12-22,NH,"Council agenda Dec 1, 2026"
+ga-city-perry,records_contact,pass,https://perry-ga.gov/government/city-clerk,,2026-12-22,NH,City Clerk is records custodian; email and request form
+ga-city-suwanee,website,pass,https://www.suwanee.com/,,2026-12-22,NH,Official government site
+ga-city-suwanee,budget,pass,https://www.suwanee.com/home/showpublisheddocument/7729/639221270222230000,,2026-12-22,NH,FY2027 adopted annual budget
+ga-city-suwanee,audit_online,pass,https://www.suwanee.com/government/budget/current-budget,,2026-12-22,NH,FY2023 through FY2026 ACFRs posted in yearly folders
+ga-city-suwanee,minutes,pass,https://www.suwanee.com/home/showpublisheddocument/7841/639329585340956164,,2026-12-22,NH,"Council minutes Nov 17, 2026"
+ga-city-suwanee,records_contact,pass,https://www.suwanee.com/government/open-records-requests,,2026-12-22,NH,Public Records Center for requests
+ga-county-mcduffie,website,pass,https://www.thomson-mcduffie.gov/,,2026-12-22,NH,Official government site
+ga-county-mcduffie,budget,pass,https://www.thomson-mcduffie.gov/DocumentCenter/View/799/Approved-Budget-Book-2026-FINAL,,2026-12-22,NH,FY2026 approved budget book
+ga-county-mcduffie,audit_online,pass,https://www.thomson-mcduffie.gov/210/McDuffie-County-Finance-Department,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-county-mcduffie,minutes,pass,"https://mcduffiecoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1647,plainText=false)",,2026-12-22,NH,"Board of Commissioners agenda Dec 15, 2026"
+ga-county-mcduffie,records_contact,pass,https://www.thomson-mcduffie.gov/FormCenter/Administration-8/Thomson-McDuffie-County-Open-RecordsFOIA-49,,2026-12-22,NH,Open records request form
+ga-county-mitchell,website,pass,https://www.mitchellcountyga.net/,,2026-12-22,NH,Official government site
+ga-county-mitchell,budget,fail,https://www.mitchellcountyga.net/board-meetings/,,2026-12-22,NH,No budget found on the site
+ga-county-mitchell,audit_online,fail,https://www.mitchellcountyga.net/administrative-office/,,2026-12-22,NH,No audit found; only five year levy history posted
+ga-county-mitchell,minutes,fail,https://www.mitchellcountyga.net/board-meetings/,,2026-12-22,NH,"No agenda or minutes dated after Dec 22, 2025 found; archive link opens a vendor thank-you page"
+ga-county-mitchell,records_contact,pass,https://www.mitchellcountyga.net/administrative-office/,,2026-12-22,NH,County Clerk listed as Open Records Officer
+ga-county-meriwether,website,pass,https://meriwethercountyga.gov/,,2026-12-22,NH,Official government site
+ga-county-meriwether,budget,pass,https://meriwethercountyga.gov/AgendaCenter/ViewFile/Minutes/_09292026-659,,2026-12-22,NH,"Minutes Sep 29, 2026 adopt FY2027 budget with fund totals (scanned); posted budget document is marked proposed"
+ga-county-meriwether,audit_online,pass,https://meriwethercountyga.gov/DocumentCenter/View/1478/Meriwether-County-Georgia-2025-Annual-Financial-Report,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audited reports posted"
+ga-county-meriwether,minutes,pass,https://meriwethercountyga.gov/AgendaCenter/ViewFile/Minutes/_11302026-664,,2026-12-22,NH,"Board of Commissioners minutes Nov 30, 2026"
+ga-county-meriwether,records_contact,pass,https://meriwethercountyga.gov/397/County-Clerks-Office,,2026-12-22,NH,County Clerk office handles open records requests
+ga-city-snellville,website,pass,https://www.snellville.gov/,,2026-12-22,NH,Official government site
+ga-city-snellville,budget,pass,https://www.snellville.gov/sites/default/files/uploads/administration/budget/ord-2026-02-adoption-of-fy-2027-budget.pdf,,2026-12-22,NH,"FY2027 budget adoption ordinance, Jun 8, 2026"
+ga-city-snellville,audit_online,pass,https://www.snellville.gov/administration/budget-finance,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+ga-city-snellville,minutes,pass,https://www.snellville.gov/sites/default/files/uploads/minutes/november-9-2026-ph-rm.pdf,,2026-12-22,NH,"Council minutes Nov 9, 2026"
+ga-city-snellville,records_contact,pass,https://www.snellville.gov/administration/open-records-requests,,2026-12-22,NH,Open records request instructions by department
+ga-county-morgan,website,pass,https://www.morgancountyga.gov/,,2026-12-22,NH,Official government site
+ga-county-morgan,budget,pass,https://www.morgancountyga.gov/DocumentCenter/View/5207,,2026-12-22,NH,FY2027 adopted budget
+ga-county-morgan,audit_online,fail,https://www.morgancountyga.gov/122/Financial-Information,,2026-12-22,NH,FY2025 audit not posted; FY2023 and FY2024 are
+ga-county-morgan,minutes,pass,https://www.morgancountyga.gov/AgendaCenter/ViewFile/Minutes/_11172026-889,,2026-12-22,NH,"Board of Commissioners minutes Nov 17, 2026"
+ga-county-morgan,records_contact,pass,https://www.morgancountyga.gov/FormCenter/BOC-Forms-10/Open-Records-Request-Form-45,,2026-12-22,NH,Open records request form
+ga-county-worth,website,pass,https://www.worthcountyboc.com/,,2026-12-22,NH,Official government site
+ga-county-worth,budget,fail,https://www.worthcountyboc.com/AgendaCenter/ViewFile/Minutes/_06182026-25,,2026-12-22,NH,"Minutes Jun 18, 2026 adopt FY2027 budget but show no amounts; no budget document found"
+ga-county-worth,audit_online,pass,https://www.worthcountyboc.com/DocumentCenter/View/886/2025-audit,,2026-12-22,NH,"FY2025 audit posted, with FY2023 and FY2024"
+ga-county-worth,minutes,pass,https://www.worthcountyboc.com/AgendaCenter/ViewFile/Minutes/_08112026-23,,2026-12-22,NH,"Board of Commissioners minutes Aug 11, 2026"
+ga-county-worth,records_contact,pass,https://www.worthcountyboc.com/1492/Board-of-Commissioners,,2026-12-22,NH,County Clerk named for open records requests
+ga-county-pierce,website,pass,https://piercecountyga.gov/,,2026-12-22,NH,Official government site
+ga-county-pierce,budget,pass,https://piercecountyga.gov/2026ApprovedBudget.pdf,,2026-12-22,NH,2026 approved budget
+ga-county-pierce,audit_online,fail,https://piercecountyga.gov/finance-department/,,2026-12-22,NH,No audit found on the site
+ga-county-pierce,minutes,pass,https://piercecountyga.gov/CommissionerMeetings/10-06-26-regular-meeting.pdf,,2026-12-22,NH,"Commission minutes Oct 6, 2026"
+ga-county-pierce,records_contact,fail,https://piercecountyga.gov/contact/,,2026-12-22,NH,No open records contact or request method found

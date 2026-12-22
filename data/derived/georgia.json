@@ -166,7 +166,7 @@
       "county": "Cobb",
       "fips": "1306700408",
       "population": 22284,
-      "website": "http://www.acworth.org/",
+      "website": "https://acworth-ga.gov/",
       "url": "/ga/city/acworth/",
       "status": {
         "key": "on_time",
@@ -266,22 +266,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-acworth",
+          "item": "website",
+          "result": "pass",
+          "url": "https://acworth-ga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-acworth",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://acworth-ga.granicus.com/services/minutes/reports/1b147ec2-e1fd-4030-8305-67fac5ce704a/attachment",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Minutes Jun 18, 2026 adopt FY2027 budget but show no amounts; no budget document posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-acworth",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://acworth-ga.gov/finance/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit posted; finance page links only to a state site"
+        },
+        "minutes": {
+          "entity_id": "ga-city-acworth",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://acworth-ga.granicus.com/services/minutes/reports/55071d1a-7625-4b22-a0b2-47f316757fd5/attachment",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Aldermen minutes Dec 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-acworth",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://acworth-ga.gov/clerks-office/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Clerk processes open records requests; request portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -34849,7 +34894,7 @@
       "county": "Emanuel",
       "fips": "1310799107",
       "population": 22716,
-      "website": "http://www.emanuelchamber.org",
+      "website": "https://www.emanuelco-ga.gov/",
       "url": "/ga/county/emanuel/",
       "status": {
         "key": "on_time",
@@ -34961,22 +35006,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 73,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-emanuel",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.emanuelco-ga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-county-emanuel",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.emanuelco-ga.gov/AgendaCenter/ViewFile/Minutes/_09212026-211",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Minutes show FY2027 budget resolution adopted Sep 21, 2026 but no amounts or budget document posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-emanuel",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.emanuelco-ga.gov/187/County-Budgets-and-Audits",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Newest audit posted is FY2014"
+        },
+        "minutes": {
+          "entity_id": "ga-county-emanuel",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.emanuelco-ga.gov/AgendaCenter/ViewFile/Minutes/_11092026-202",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners workshop record Nov 9, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-emanuel",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.emanuelco-ga.gov/313/Open-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -43614,22 +43704,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-griffin",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofgriffin.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-griffin",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityofgriffin.com/home/showpublisheddocument/2221/639204752554730000",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 approved operating and capital budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-griffin",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.cityofgriffin.com/government/departments/support-services/finance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 ACFRs posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-griffin",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://cityofgriffin.granicus.com/AgendaViewer.php?view_id=1&event_id=626",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners agenda Dec 8, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-griffin",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofgriffin.com/services/open-records",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open Records Officer and request portal listed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -62927,7 +63062,7 @@
       "county": "McDuffie",
       "fips": "1318999189",
       "population": 21633,
-      "website": "http://www.thomson-mcduffie.com/",
+      "website": "https://www.thomson-mcduffie.gov/",
       "url": "/ga/county/mcduffie/",
       "status": {
         "key": "on_time",
@@ -63027,22 +63162,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-mcduffie",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.thomson-mcduffie.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-county-mcduffie",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.thomson-mcduffie.gov/DocumentCenter/View/799/Approved-Budget-Book-2026-FINAL",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2026 approved budget book"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-mcduffie",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.thomson-mcduffie.gov/210/McDuffie-County-Finance-Department",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "ga-county-mcduffie",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://mcduffiecoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1647,plainText=false)",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners agenda Dec 15, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-mcduffie",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.thomson-mcduffie.gov/FormCenter/Administration-8/Thomson-McDuffie-County-Open-RecordsFOIA-49",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -63943,7 +64123,7 @@
       "county": "Meriwether",
       "fips": "1319999199",
       "population": 20793,
-      "website": null,
+      "website": "https://meriwethercountyga.gov/",
       "url": "/ga/county/meriwether/",
       "status": {
         "key": "on_time",
@@ -64055,22 +64235,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 87,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-meriwether",
+          "item": "website",
+          "result": "pass",
+          "url": "https://meriwethercountyga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-county-meriwether",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://meriwethercountyga.gov/AgendaCenter/ViewFile/Minutes/_09292026-659",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Minutes Sep 29, 2026 adopt FY2027 budget with fund totals (scanned); posted budget document is marked proposed"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-meriwether",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://meriwethercountyga.gov/DocumentCenter/View/1478/Meriwether-County-Georgia-2025-Annual-Financial-Report",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audited reports posted"
+        },
+        "minutes": {
+          "entity_id": "ga-county-meriwether",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://meriwethercountyga.gov/AgendaCenter/ViewFile/Minutes/_11302026-664",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners minutes Nov 30, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-meriwether",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://meriwethercountyga.gov/397/County-Clerks-Office",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "County Clerk office handles open records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -65852,22 +66077,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-mitchell",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.mitchellcountyga.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-county-mitchell",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.mitchellcountyga.net/board-meetings/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No budget found on the site"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-mitchell",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.mitchellcountyga.net/administrative-office/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit found; only five year levy history posted"
+        },
+        "minutes": {
+          "entity_id": "ga-county-mitchell",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.mitchellcountyga.net/board-meetings/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No agenda or minutes dated after Dec 22, 2025 found; archive link opens a vendor thank-you page"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-mitchell",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.mitchellcountyga.net/administrative-office/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "County Clerk listed as Open Records Officer"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -67233,7 +67503,7 @@
       "county": "Morgan",
       "fips": "1321199211",
       "population": 20635,
-      "website": "http://www.morganga.org",
+      "website": "https://www.morgancountyga.gov/",
       "url": "/ga/county/morgan/",
       "status": {
         "key": "on_time",
@@ -67345,22 +67615,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 83,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-morgan",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.morgancountyga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-county-morgan",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.morgancountyga.gov/DocumentCenter/View/5207",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-morgan",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.morgancountyga.gov/122/Financial-Information",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted; FY2023 and FY2024 are"
+        },
+        "minutes": {
+          "entity_id": "ga-county-morgan",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.morgancountyga.gov/AgendaCenter/ViewFile/Minutes/_11172026-889",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners minutes Nov 17, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-morgan",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.morgancountyga.gov/FormCenter/BOC-Forms-10/Open-Records-Request-Form-45",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -75742,22 +76057,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-perry",
+          "item": "website",
+          "result": "pass",
+          "url": "https://perry-ga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-perry",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://perry-ga.gov/uploads/files/11/4e/114e336df9d5f8f1370530533528d275.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance adopted Jun 16, 2026"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-perry",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://perry-ga.gov/business-services/administration/annual-comprehensive-financial-report",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 ACFRs posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-perry",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://pub-perry.escribemeetings.com/Meeting.aspx?Id=6780a868-fd9d-4e0d-b113-56cb8bc30a8e&Agenda=Agenda&lang=English",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council agenda Dec 1, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-perry",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://perry-ga.gov/government/city-clerk",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Clerk is records custodian; email and request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -75979,7 +76339,7 @@
       "county": "Pierce",
       "fips": "1322999229",
       "population": 19976,
-      "website": "http://www.piercecountyga.org",
+      "website": "https://piercecountyga.gov/",
       "url": "/ga/county/pierce/",
       "status": {
         "key": "on_time",
@@ -76091,22 +76451,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 65,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-pierce",
+          "item": "website",
+          "result": "pass",
+          "url": "https://piercecountyga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-county-pierce",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://piercecountyga.gov/2026ApprovedBudget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "2026 approved budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-pierce",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://piercecountyga.gov/finance-department/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit found on the site"
+        },
+        "minutes": {
+          "entity_id": "ga-county-pierce",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://piercecountyga.gov/CommissionerMeetings/10-06-26-regular-meeting.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Commission minutes Oct 6, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-pierce",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://piercecountyga.gov/contact/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No open records contact or request method found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -79009,22 +79414,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-putnam",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.putnamcountyga.us/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-county-putnam",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.putnamcountyga.us/DocumentCenter/View/1232",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 approved budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-putnam",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.putnamcountyga.us/258/Popular-Annual-Financial-Reports",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Only popular annual reports posted, no audited statements; finance page links a state site for audits"
+        },
+        "minutes": {
+          "entity_id": "ga-county-putnam",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://putnamcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5123,plainText=false)",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners minutes Dec 4, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-putnam",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.putnamcountyga.us/243/County-Records",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "County Clerk is Open Records Officer; request portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -87508,7 +87958,7 @@
       "county": "Gwinnett",
       "fips": "1313571604",
       "population": 20753,
-      "website": "http://www.snellville.org/",
+      "website": "https://www.snellville.gov/",
       "url": "/ga/city/snellville/",
       "status": {
         "key": "on_time",
@@ -87620,22 +88070,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 93,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-snellville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.snellville.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-snellville",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.snellville.gov/sites/default/files/uploads/administration/budget/ord-2026-02-adoption-of-fy-2027-budget.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget adoption ordinance, Jun 8, 2026"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-snellville",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.snellville.gov/administration/budget-finance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audit reports posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-snellville",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.snellville.gov/sites/default/files/uploads/minutes/november-9-2026-ph-rm.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Nov 9, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-snellville",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.snellville.gov/administration/open-records-requests",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request instructions by department"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -91943,22 +92438,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-suwanee",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.suwanee.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-city-suwanee",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.suwanee.com/home/showpublisheddocument/7729/639221270222230000",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted annual budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-suwanee",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.suwanee.com/government/budget/current-budget",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023 through FY2026 ACFRs posted in yearly folders"
+        },
+        "minutes": {
+          "entity_id": "ga-city-suwanee",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.suwanee.com/home/showpublisheddocument/7841/639329585340956164",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Nov 17, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-suwanee",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.suwanee.com/government/open-records-requests",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public Records Center for requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -93759,7 +94299,7 @@
       "county": "Tattnall",
       "fips": "1326799267",
       "population": 23052,
-      "website": null,
+      "website": "https://www.tattnallcountyga.com/",
       "url": "/ga/county/tattnall/",
       "status": {
         "key": "on_time",
@@ -93871,22 +94411,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 72,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-tattnall",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.tattnallcountyga.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-county-tattnall",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.tattnallcountyga.com/meetings.cfm",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Only FY2027 proposed budget hearing and workshop records found; no adopted budget posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-tattnall",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.tattnallcountyga.com/documents/Finance/Tattnall-Co-FS-2025.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit linked; FY2023 and FY2024 audits not linked from the site"
+        },
+        "minutes": {
+          "entity_id": "ga-county-tattnall",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.tattnallcountyga.com/files/Meeting5603_SPECIAL%20CALLED%20MEETING%20MINUTES%20NOVEMBER%2016-%202026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Commission minutes Nov 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-tattnall",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.tattnallcountyga.com/open-records-request.cfm",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open Records Request page, linked from the site menu"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -107841,22 +108426,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 83,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-county-worth",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.worthcountyboc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official government site"
+        },
+        "budget": {
+          "entity_id": "ga-county-worth",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.worthcountyboc.com/AgendaCenter/ViewFile/Minutes/_06182026-25",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Minutes Jun 18, 2026 adopt FY2027 budget but show no amounts; no budget document found"
+        },
+        "audit_online": {
+          "entity_id": "ga-county-worth",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.worthcountyboc.com/DocumentCenter/View/886/2025-audit",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit posted, with FY2023 and FY2024"
+        },
+        "minutes": {
+          "entity_id": "ga-county-worth",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.worthcountyboc.com/AgendaCenter/ViewFile/Minutes/_08112026-23",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners minutes Aug 11, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-county-worth",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.worthcountyboc.com/1492/Board-of-Commissioners",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "County Clerk named for open records requests"
+        }
       },
       "letter": {
         "fy": "2025",
