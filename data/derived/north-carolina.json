@@ -11893,22 +11893,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-county-camden",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.camdencountync.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official county site"
+        },
+        "budget": {
+          "entity_id": "nc-county-camden",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://camdenconc.portal.civicclerk.com/event/514/files",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "June 23, 2026 minutes adopt the FY2027 budget ordinance and include its amounts"
+        },
+        "audit_online": {
+          "entity_id": "nc-county-camden",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.camdencountync.gov/Archive.aspx?AMID=37",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-county-camden",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.camdencountync.gov/129/Agendas-Minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners agenda Dec 7, 2026 on the linked portal"
+        },
+        "records_contact": {
+          "entity_id": "nc-county-camden",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.camdencountync.gov/310/Public-Records-Request",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request page says to ask the county office that holds the record, in person or by phone"
+        }
       },
       "letter": {
         "fy": "2025",
