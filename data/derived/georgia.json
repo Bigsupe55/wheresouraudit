@@ -20333,22 +20333,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 80,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-chattahoochee-hills",
+          "item": "website",
+          "result": "pass",
+          "url": "http://www.chatthillsga.us/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-chattahoochee-hills",
+          "item": "budget",
+          "result": "pass",
+          "url": "http://www.chatthillsga.us/FY2027%20Budget%20(Final).pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 final budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-chattahoochee-hills",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "http://www.chatthillsga.us/departments/financial_reports.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audited financial reports posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-chattahoochee-hills",
+          "item": "minutes",
+          "result": "pass",
+          "url": "http://www.chatthillsga.us/12.03.26%20Regular%20Agenda.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council agenda Dec 3, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-chattahoochee-hills",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "http://www.chatthillsga.us/departments/city_clerk.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records requests go to the City Clerk; online request portal"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -27930,7 +27975,7 @@
       "county": "Randolph",
       "fips": "1324321072",
       "population": 3091,
-      "website": "http://www.cityofcuthbert.georgia.gov",
+      "website": "https://www.cuthbertga.org/",
       "url": "/ga/city/cuthbert/",
       "status": {
         "key": "overdue",
@@ -28054,22 +28099,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 20,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-cuthbert",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cuthbertga.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-cuthbert",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.cuthbertga.org/agenda-center.cfm",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget not posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-cuthbert",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.cuthbertga.org/your-government.cfm",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the city site"
+        },
+        "minutes": {
+          "entity_id": "ga-city-cuthbert",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.cuthbertga.org/files/Meeting5587_IMG_2608.jpeg",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council meeting document Oct 12, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-cuthbert",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cuthbertga.org/your-government.cfm",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Clerk office assists with public records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -45717,22 +45807,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 90,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-grantville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.grantvillega.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-grantville",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.grantvillega.org/administration/page/proposed-fy2027-2028-budget",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Only the proposed budget posted; Aug 31, 2026 minutes approve it without amounts"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-grantville",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.grantvillega.org/administration/page/city-grantville-audited-financial-statements-fy2023",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted on their own pages"
+        },
+        "minutes": {
+          "entity_id": "ga-city-grantville",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.grantvillega.org/sites/default/files/fileattachments/city_council/meeting/5872/city_council_work_session_typed_meeting_november_9_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council work session minutes Nov 9, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-grantville",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.grantvillega.org/administration/page/city-clerk",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Records retention clerk named for open records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -47860,7 +47995,7 @@
       "county": "Lowndes",
       "fips": "1318536052",
       "population": 3406,
-      "website": "http://www.hahira.ga.us/",
+      "website": "https://www.hahiraga.gov/",
       "url": "/ga/city/hahira/",
       "status": {
         "key": "on_time",
@@ -47972,22 +48107,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-hahira",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.hahiraga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-hahira",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.hahiraga.gov/AgendaCenter",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2026 adopted budget not found on the city site"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-hahira",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.hahiraga.gov/1197/Administrative-Department",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the city site"
+        },
+        "minutes": {
+          "entity_id": "ga-city-hahira",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.hahiraga.gov/AgendaCenter/ViewFile/Minutes/_10012026-157",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Oct 1, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-hahira",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.hahiraga.gov/1197/Administrative-Department",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No open records officer, request email or form found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -52479,22 +52659,67 @@
       "pts": [
         0,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 27,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-hogansville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofhogansville.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-hogansville",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.cityofhogansville.org/Finance.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget adopted June 22, 2026 but no budget document or amounts posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-hogansville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.cityofhogansville.org/Finance.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted; newest posted is FY2024"
+        },
+        "minutes": {
+          "entity_id": "ga-city-hogansville",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.cityofhogansville.org/Assets/Files/Work%20Session%20Packet_12212026_Final.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Work session packet Dec 21, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-hogansville",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofhogansville.org/Finance.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records requests go to the City Clerk"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -58987,7 +59212,7 @@
       "county": "Clayton",
       "fips": "1306344508",
       "population": 3071,
-      "website": null,
+      "website": "https://lakecityga.net/",
       "url": "/ga/city/lake-city/",
       "status": {
         "key": "on_time",
@@ -59099,22 +59324,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 67,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-lake-city",
+          "item": "website",
+          "result": "pass",
+          "url": "https://lakecityga.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-lake-city",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://lakecityga.net/government-budgetreports/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2026 adopted budget not posted; newest budget report is January 2025"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-lake-city",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://lakecityga.net/departments-finance/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the city site"
+        },
+        "minutes": {
+          "entity_id": "ga-city-lake-city",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://lakecityga.net/wp-content/uploads/2026/06/2026-05-11-Minutes-Council-Meeting.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes May 11, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-lake-city",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://lakecityga.net/government-openrecordsrequestform/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -71274,7 +71544,7 @@
       "county": "Macon",
       "fips": "1319352304",
       "population": 3076,
-      "website": "http://www.montezumaga.org",
+      "website": "https://montezuma-ga.org/",
       "url": "/ga/city/montezuma/",
       "status": {
         "key": "on_time",
@@ -71386,22 +71656,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 88,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-montezuma",
+          "item": "website",
+          "result": "pass",
+          "url": "https://montezuma-ga.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-montezuma",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://montezuma-ga.org/Assets/Files/fy27%20FINAL%20DEPARTMENTAL%20BUDGET.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 final departmental budget"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-montezuma",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://montezuma-ga.org/AnnualFinancialReports.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audit reports posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-montezuma",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://montezuma-ga.org/Assets/Files/Meeting%20Minutes/2026/October%2001%202026%20Minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Oct 1, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-montezuma",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://montezuma-ga.org/administration.aspx",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No open records officer, request email or form found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -75290,7 +75605,7 @@
       "county": "Coffee",
       "fips": "1306955440",
       "population": 3205,
-      "website": null,
+      "website": "https://cityofnichollsga.gov/",
       "url": "/ga/city/nicholls/",
       "status": {
         "key": "late",
@@ -75390,22 +75705,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 35,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-nicholls",
+          "item": "website",
+          "result": "pass",
+          "url": "https://cityofnichollsga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-nicholls",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://cityofnichollsga.gov/government/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget not posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-nicholls",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://cityofnichollsga.gov/government/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the city site"
+        },
+        "minutes": {
+          "entity_id": "ga-city-nicholls",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://cityofnichollsga.gov/event-meeting-schedule/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No agendas or minutes posted, only a meeting schedule"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-nicholls",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://cityofnichollsga.gov/forms/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Open records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -99755,22 +100115,67 @@
       "pts": [
         20,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 48,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-tallapoosa",
+          "item": "website",
+          "result": "pass",
+          "url": "https://tallapoosaga.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-tallapoosa",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://tallapoosaga.gov/2026/08/tallapoosa-action-summary-from-august-10-2026/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council approved FY2027 budget Aug 10, 2026 but no budget document or amounts posted"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-tallapoosa",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://tallapoosaga.gov/news/reports/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the city site"
+        },
+        "minutes": {
+          "entity_id": "ga-city-tallapoosa",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://tallapoosaga.gov/2026/12/tallapoosa-action-summary-from-december-14-2026/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council meeting action summary Dec 14, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-tallapoosa",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://tallapoosaga.gov/city-hall/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No open records officer, request email or form found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -111059,22 +111464,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 100,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-watkinsville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.cityofwatkinsville.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official city site"
+        },
+        "budget": {
+          "entity_id": "ga-city-watkinsville",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.cityofwatkinsville.com/DocumentCenter/View/1475/Memo-to-Council-with-Recommended-FY27-Budget-5-1-2026-FINAL-w-ATTACHMENTS-signed",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Listed on the budget page as the approved FY2027 budget; adopted per June 17, 2026 minutes"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-watkinsville",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.cityofwatkinsville.com/DocumentCenter/Index/120",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 annual financial reports posted"
+        },
+        "minutes": {
+          "entity_id": "ga-city-watkinsville",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.cityofwatkinsville.com/AgendaCenter/ViewFile/Agenda/_12162026-104",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Mayor and Council agenda Dec 16, 2026"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-watkinsville",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.cityofwatkinsville.com/176/City-Clerk",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "City Clerk handles open records requests"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -115816,22 +116266,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 60,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "ga-city-wrightsville",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No working website found; the city's .gov address shows only a parked page"
+        },
+        "budget": {
+          "entity_id": "ga-city-wrightsville",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "ga-city-wrightsville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "ga-city-wrightsville",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "ga-city-wrightsville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",

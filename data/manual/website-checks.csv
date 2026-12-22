@@ -16226,3 +16226,58 @@ ga-city-hephzibah,budget,fail,https://hephzibahga.gov/index.php/city-hall/board-
 ga-city-hephzibah,audit_online,fail,https://hephzibahga.gov/index.php/city-hall/board-of-commissioners,,2026-12-22,NH,No audit reports found on the site
 ga-city-hephzibah,minutes,fail,https://hephzibahga.gov/index.php/city-hall/board-of-commissioners,,2026-12-22,NH,No agendas or minutes posted
 ga-city-hephzibah,records_contact,fail,https://hephzibahga.gov/,,2026-12-22,NH,No open records contact found on the site
+ga-city-montezuma,website,pass,https://montezuma-ga.org/,,2026-12-22,NH,Official city site
+ga-city-montezuma,budget,pass,https://montezuma-ga.org/Assets/Files/fy27%20FINAL%20DEPARTMENTAL%20BUDGET.pdf,,2026-12-22,NH,FY2027 final departmental budget
+ga-city-montezuma,audit_online,pass,https://montezuma-ga.org/AnnualFinancialReports.aspx,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+ga-city-montezuma,minutes,pass,https://montezuma-ga.org/Assets/Files/Meeting%20Minutes/2026/October%2001%202026%20Minutes.pdf,,2026-12-22,NH,"Council minutes Oct 1, 2026"
+ga-city-montezuma,records_contact,fail,https://montezuma-ga.org/administration.aspx,,2026-12-22,NH,"No open records officer, request email or form found"
+ga-city-lake-city,website,pass,https://lakecityga.net/,,2026-12-22,NH,Official city site
+ga-city-lake-city,budget,fail,https://lakecityga.net/government-budgetreports/,,2026-12-22,NH,FY2026 adopted budget not posted; newest budget report is January 2025
+ga-city-lake-city,audit_online,fail,https://lakecityga.net/departments-finance/,,2026-12-22,NH,No audit reports found on the city site
+ga-city-lake-city,minutes,pass,https://lakecityga.net/wp-content/uploads/2026/06/2026-05-11-Minutes-Council-Meeting.pdf,,2026-12-22,NH,"Council minutes May 11, 2026"
+ga-city-lake-city,records_contact,pass,https://lakecityga.net/government-openrecordsrequestform/,,2026-12-22,NH,Open records request form
+ga-city-cuthbert,website,pass,https://www.cuthbertga.org/,,2026-12-22,NH,Official city site
+ga-city-cuthbert,budget,fail,https://www.cuthbertga.org/agenda-center.cfm,,2026-12-22,NH,FY2027 adopted budget not posted
+ga-city-cuthbert,audit_online,fail,https://www.cuthbertga.org/your-government.cfm,,2026-12-22,NH,No audit reports found on the city site
+ga-city-cuthbert,minutes,pass,https://www.cuthbertga.org/files/Meeting5587_IMG_2608.jpeg,,2026-12-22,NH,"Council meeting document Oct 12, 2026"
+ga-city-cuthbert,records_contact,pass,https://www.cuthbertga.org/your-government.cfm,,2026-12-22,NH,City Clerk office assists with public records requests
+ga-city-hahira,website,pass,https://www.hahiraga.gov/,,2026-12-22,NH,Official city site
+ga-city-hahira,budget,fail,https://www.hahiraga.gov/AgendaCenter,,2026-12-22,NH,FY2026 adopted budget not found on the city site
+ga-city-hahira,audit_online,fail,https://www.hahiraga.gov/1197/Administrative-Department,,2026-12-22,NH,No audit reports found on the city site
+ga-city-hahira,minutes,pass,https://www.hahiraga.gov/AgendaCenter/ViewFile/Minutes/_10012026-157,,2026-12-22,NH,"Council minutes Oct 1, 2026"
+ga-city-hahira,records_contact,fail,https://www.hahiraga.gov/1197/Administrative-Department,,2026-12-22,NH,"No open records officer, request email or form found"
+ga-city-nicholls,website,pass,https://cityofnichollsga.gov/,,2026-12-22,NH,Official city site
+ga-city-nicholls,budget,fail,https://cityofnichollsga.gov/government/,,2026-12-22,NH,FY2027 adopted budget not posted
+ga-city-nicholls,audit_online,fail,https://cityofnichollsga.gov/government/,,2026-12-22,NH,No audit reports found on the city site
+ga-city-nicholls,minutes,fail,https://cityofnichollsga.gov/event-meeting-schedule/,,2026-12-22,NH,"No agendas or minutes posted, only a meeting schedule"
+ga-city-nicholls,records_contact,pass,https://cityofnichollsga.gov/forms/,,2026-12-22,NH,Open records request form
+ga-city-wrightsville,website,fail,,,2026-12-22,NH,No working website found; the city's .gov address shows only a parked page
+ga-city-wrightsville,budget,fail,,,2026-12-22,NH,No official website found
+ga-city-wrightsville,audit_online,fail,,,2026-12-22,NH,No official website found
+ga-city-wrightsville,minutes,fail,,,2026-12-22,NH,No official website found
+ga-city-wrightsville,records_contact,fail,,,2026-12-22,NH,No official website found
+ga-city-grantville,website,pass,https://www.grantvillega.org/,,2026-12-22,NH,Official city site
+ga-city-grantville,budget,fail,https://www.grantvillega.org/administration/page/proposed-fy2027-2028-budget,,2026-12-22,NH,"Only the proposed budget posted; Aug 31, 2026 minutes approve it without amounts"
+ga-city-grantville,audit_online,pass,https://www.grantvillega.org/administration/page/city-grantville-audited-financial-statements-fy2023,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted on their own pages"
+ga-city-grantville,minutes,pass,https://www.grantvillega.org/sites/default/files/fileattachments/city_council/meeting/5872/city_council_work_session_typed_meeting_november_9_2026.pdf,,2026-12-22,NH,"Council work session minutes Nov 9, 2026"
+ga-city-grantville,records_contact,pass,https://www.grantvillega.org/administration/page/city-clerk,,2026-12-22,NH,Records retention clerk named for open records requests
+ga-city-tallapoosa,website,pass,https://tallapoosaga.gov/,,2026-12-22,NH,Official city site
+ga-city-tallapoosa,budget,fail,https://tallapoosaga.gov/2026/08/tallapoosa-action-summary-from-august-10-2026/,,2026-12-22,NH,"Council approved FY2027 budget Aug 10, 2026 but no budget document or amounts posted"
+ga-city-tallapoosa,audit_online,fail,https://tallapoosaga.gov/news/reports/,,2026-12-22,NH,No audit reports found on the city site
+ga-city-tallapoosa,minutes,pass,https://tallapoosaga.gov/2026/12/tallapoosa-action-summary-from-december-14-2026/,,2026-12-22,NH,"Council meeting action summary Dec 14, 2026"
+ga-city-tallapoosa,records_contact,fail,https://tallapoosaga.gov/city-hall/,,2026-12-22,NH,"No open records officer, request email or form found"
+ga-city-hogansville,website,pass,https://www.cityofhogansville.org/,,2026-12-22,NH,Official city site
+ga-city-hogansville,budget,fail,https://www.cityofhogansville.org/Finance.aspx,,2026-12-22,NH,"FY2027 budget adopted June 22, 2026 but no budget document or amounts posted"
+ga-city-hogansville,audit_online,fail,https://www.cityofhogansville.org/Finance.aspx,,2026-12-22,NH,FY2025 audit not posted; newest posted is FY2024
+ga-city-hogansville,minutes,pass,https://www.cityofhogansville.org/Assets/Files/Work%20Session%20Packet_12212026_Final.pdf,,2026-12-22,NH,"Work session packet Dec 21, 2026"
+ga-city-hogansville,records_contact,pass,https://www.cityofhogansville.org/Finance.aspx,,2026-12-22,NH,Public records requests go to the City Clerk
+ga-city-chattahoochee-hills,website,pass,http://www.chatthillsga.us/,,2026-12-22,NH,Official city site
+ga-city-chattahoochee-hills,budget,pass,http://www.chatthillsga.us/FY2027%20Budget%20(Final).pdf,,2026-12-22,NH,FY2027 final budget
+ga-city-chattahoochee-hills,audit_online,pass,http://www.chatthillsga.us/departments/financial_reports.php,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audited financial reports posted"
+ga-city-chattahoochee-hills,minutes,pass,http://www.chatthillsga.us/12.03.26%20Regular%20Agenda.pdf,,2026-12-22,NH,"Council agenda Dec 3, 2026"
+ga-city-chattahoochee-hills,records_contact,pass,http://www.chatthillsga.us/departments/city_clerk.php,,2026-12-22,NH,Open records requests go to the City Clerk; online request portal
+ga-city-watkinsville,website,pass,https://www.cityofwatkinsville.com/,,2026-12-22,NH,Official city site
+ga-city-watkinsville,budget,pass,https://www.cityofwatkinsville.com/DocumentCenter/View/1475/Memo-to-Council-with-Recommended-FY27-Budget-5-1-2026-FINAL-w-ATTACHMENTS-signed,,2026-12-22,NH,"Listed on the budget page as the approved FY2027 budget; adopted per June 17, 2026 minutes"
+ga-city-watkinsville,audit_online,pass,https://www.cityofwatkinsville.com/DocumentCenter/Index/120,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual financial reports posted"
+ga-city-watkinsville,minutes,pass,https://www.cityofwatkinsville.com/AgendaCenter/ViewFile/Agenda/_12162026-104,,2026-12-22,NH,"Mayor and Council agenda Dec 16, 2026"
+ga-city-watkinsville,records_contact,pass,https://www.cityofwatkinsville.com/176/City-Clerk,,2026-12-22,NH,City Clerk handles open records requests
