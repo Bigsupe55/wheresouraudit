@@ -16281,3 +16281,58 @@ ga-city-watkinsville,budget,pass,https://www.cityofwatkinsville.com/DocumentCent
 ga-city-watkinsville,audit_online,pass,https://www.cityofwatkinsville.com/DocumentCenter/Index/120,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual financial reports posted"
 ga-city-watkinsville,minutes,pass,https://www.cityofwatkinsville.com/AgendaCenter/ViewFile/Agenda/_12162026-104,,2026-12-22,NH,"Mayor and Council agenda Dec 16, 2026"
 ga-city-watkinsville,records_contact,pass,https://www.cityofwatkinsville.com/176/City-Clerk,,2026-12-22,NH,City Clerk handles open records requests
+ga-city-vienna,website,pass,https://www.cityofvienna.org/,,2026-12-22,NH,City's own site
+ga-city-vienna,budget,fail,https://www.cityofvienna.org/city-government/forms-documents,,2026-12-22,NH,Only FY2026 budget posted; FY2027 adopted budget not found
+ga-city-vienna,audit_online,fail,https://www.cityofvienna.org/city-government/forms-documents,,2026-12-22,NH,No audit reports found
+ga-city-vienna,minutes,fail,https://www.cityofvienna.org/city-government/city-officials,,2026-12-22,NH,No council agendas or minutes found
+ga-city-vienna,records_contact,pass,https://www.cityofvienna.org/city-government/forms-documents/open-records-request-form,,2026-12-22,NH,Open records request form posted
+ga-city-statham,website,pass,https://www.cityofstatham.com/,,2026-12-22,NH,City's own site
+ga-city-statham,budget,pass,https://www.cityofstatham.com/Assets/Files/Finance/FY27%20Adopted%20Budget.pdf,,2026-12-22,NH,FY2027 adopted budget
+ga-city-statham,audit_online,pass,https://www.cityofstatham.com/Assets/Files/Finance/city-statham-fy2025-financial-report.pdf,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+ga-city-statham,minutes,pass,https://www.cityofstatham.com/Assets/Files/AgendasAndMinutes/2026/APPROVED%2012.01.2026%20MINUTES.pdf,,2026-12-22,NH,"Council minutes Dec 1, 2026"
+ga-city-statham,records_contact,pass,https://www.cityofstatham.com/OpenRecordsRequest.aspx,,2026-12-22,NH,"Open records officer named by role, with request form"
+ga-city-ball-ground,website,pass,https://cityofballground.com/,,2026-12-22,NH,City's own site
+ga-city-ball-ground,budget,pass,https://cityofballground.com/pdf/FY27_Budget.pdf,,2026-12-22,NH,"FY2027 budget, marked adopted June 11, 2026"
+ga-city-ball-ground,audit_online,pass,https://cityofballground.com/pdf/2025%20Annual%20Comprehensive%20Financial%20Report.pdf,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audited reports posted"
+ga-city-ball-ground,minutes,pass,"https://cityofballground.com/pdf/DRAFT%20December%2010,%202026%20Regular%20Meeting%20Minutes.pdf",,2026-12-22,NH,"Council minutes (draft) Dec 10, 2026"
+ga-city-ball-ground,records_contact,pass,https://cityofballground.com/contact-us/,,2026-12-22,NH,Open records request form
+ga-city-millen,website,pass,https://jenkinscountyga.com/city-of-millen.php,,2026-12-22,NH,City pages on the site shared with Jenkins County
+ga-city-millen,budget,fail,https://jenkinscountyga.com/city-of-millen-administration.php,,2026-12-22,NH,Only a proposed FY2027 budget posted; June 2026 minutes adopt it without amounts
+ga-city-millen,audit_online,fail,https://jenkinscountyga.com/city-of-millen-administration.php,,2026-12-22,NH,No audit reports found
+ga-city-millen,minutes,pass,https://jenkinscountyga.com/city-of-millen-minutes-agendas_381_1204707764.pdf,,2026-12-22,NH,"Council minutes Dec 1, 2026"
+ga-city-millen,records_contact,pass,https://jenkinscountyga.com/city-of-millen-minutes-agendas.php,,2026-12-22,NH,"Open records requests directed to City Manager, with email"
+ga-city-sylvania,website,pass,https://www.cityofsylvaniaga.com/,,2026-12-22,NH,City's own site
+ga-city-sylvania,budget,fail,https://www.cityofsylvaniaga.com/document_center.cfm?fid=192&ysnDC=1,,2026-12-22,NH,No FY2026 adopted budget found
+ga-city-sylvania,audit_online,fail,https://www.cityofsylvaniaga.com/document_center.cfm?fid=192&ysnDC=1,,2026-12-22,NH,No audit reports found
+ga-city-sylvania,minutes,pass,https://www.cityofsylvaniaga.com/agenda-and-minutes.cfm,,2026-12-22,NH,"Council minutes Oct 20, 2026"
+ga-city-sylvania,records_contact,pass,https://www.cityofsylvaniaga.com/city-clerk.cfm,,2026-12-22,NH,City Clerk accepts open records requests
+ga-city-lakeland,website,pass,https://lakelandga.gov/,,2026-12-22,NH,City's own site
+ga-city-lakeland,budget,fail,https://lakelandga.gov/2027-proposed-budget/,,2026-12-22,NH,Only a proposed 2027 budget posted; FY2026 adopted budget not found
+ga-city-lakeland,audit_online,fail,https://lakelandga.gov/,,2026-12-22,NH,No audit reports found
+ga-city-lakeland,minutes,fail,https://lakelandga.gov/mayor-council/,,2026-12-22,NH,Page says agendas and minutes will be posted; none found
+ga-city-lakeland,records_contact,pass,https://lakelandga.gov/open-records/,,2026-12-22,NH,Says to request records through City Hall or the contact form
+ga-city-abbeville,website,pass,https://cityofabbevillega.gov/,,2026-12-22,NH,City's own site
+ga-city-abbeville,budget,fail,https://cityofabbevillega.gov/mayor-and-council/,,2026-12-22,NH,No budget posted
+ga-city-abbeville,audit_online,fail,https://cityofabbevillega.gov/city-clerk/,,2026-12-22,NH,No audit reports found
+ga-city-abbeville,minutes,fail,https://cityofabbevillega.gov/mayor-and-council/,,2026-12-22,NH,No council agendas or minutes found
+ga-city-abbeville,records_contact,fail,https://cityofabbevillega.gov/city-clerk/,,2026-12-22,NH,Clerk page calls the office records custodian but does not mention open records or requests
+ga-county-baker,website,pass,https://www.bakercountyga.com/,,2026-12-22,NH,County's own site
+ga-county-baker,budget,pass,https://www.bakercountyga.com/_files/ugd/551ef8_33a92f13244b49e292f0d56675122276.pdf,,2026-12-22,NH,"FY2027 budget with approved column (title says tentative); April 29, 2026 minutes on site adopt the FY 2026-2027 budget"
+ga-county-baker,audit_online,fail,https://www.bakercountyga.com/budget-reports,,2026-12-22,NH,No audit reports found
+ga-county-baker,minutes,pass,https://www.bakercountyga.com/_files/ugd/551ef8_474e0f3c7d84498b86e2154983d0cfbe.doc?dn=Regular%20Meeting%20Agenda%20-%2012-01-2026.doc,,2026-12-22,NH,"Commission agenda Dec 1, 2026"
+ga-county-baker,records_contact,fail,https://www.bakercountyga.com/open-records-request,,2026-12-22,NH,Open records page is blank apart from the site-wide message form and is not in the visible menu
+ga-city-unadilla,website,pass,https://www.cityofunadillaga.com/,,2026-12-22,NH,City's own site
+ga-city-unadilla,budget,fail,https://www.cityofunadillaga.com/city-administration,,2026-12-22,NH,No budget posted
+ga-city-unadilla,audit_online,fail,https://www.cityofunadillaga.com/city-administration,,2026-12-22,NH,No audit reports found
+ga-city-unadilla,minutes,fail,https://www.cityofunadillaga.com/city-council,,2026-12-22,NH,No council agendas or minutes found
+ga-city-unadilla,records_contact,fail,https://www.cityofunadillaga.com/contact-us,,2026-12-22,NH,"No open records officer, email or form found"
+ga-city-soperton,website,pass,https://sopertoncityga.com/,,2026-12-22,NH,City's own site
+ga-city-soperton,budget,fail,https://sopertoncityga.com/1244/City-Clerk,,2026-12-22,NH,No FY2026 adopted budget found
+ga-city-soperton,audit_online,fail,https://sopertoncityga.com/1244/City-Clerk,,2026-12-22,NH,No audit reports found
+ga-city-soperton,minutes,pass,https://sopertoncityga.com/AgendaCenter/ViewFile/Agenda/_02162026-6,,2026-12-22,NH,"Council meeting agenda (draft) Feb 16, 2026"
+ga-city-soperton,records_contact,pass,https://sopertoncityga.com/1255/Open-Records-Requests,,2026-12-22,NH,Open records request form and in-person process
+ga-city-bloomingdale,website,pass,https://www.bloomingdale-ga.gov/,,2026-12-22,NH,City's own site
+ga-city-bloomingdale,budget,fail,https://www.bloomingdale-ga.gov/finance,,2026-12-22,NH,Latest posted is FY2026 adopted budget; FY2027 not posted
+ga-city-bloomingdale,audit_online,fail,https://www.bloomingdale-ga.gov/finance,,2026-12-22,NH,FY2025 audit not posted (FY2023 and FY2024 are)
+ga-city-bloomingdale,minutes,pass,https://www.bloomingdale-ga.gov/_files/ugd/010365_de9da1145a354bceb3237cadffca3f96.pdf,,2026-12-22,NH,"Special council meeting agenda Dec 17, 2026"
+ga-city-bloomingdale,records_contact,fail,https://www.bloomingdale-ga.gov/contact,,2026-12-22,NH,"No open records officer, email or form found"
