@@ -19946,3 +19946,63 @@ nc-city-high-shoals,audit_online,fail,https://cityofhighshoals.com/city-hall/,,2
 nc-city-high-shoals,records_contact,fail,https://cityofhighshoals.com/city-hall/,,2026-12-22,NH,No mention of public records requests found
 nc-city-high-shoals,minutes,pass,https://cityofhighshoals.com/meetings/,,2026-12-22,NH,"City Council agenda and minutes for Dec 8, 2026 posted"
 nc-city-high-shoals,budget,fail,https://files.heygov.com/cityofhighshoals.com/meetings/me_01ktcsme1d26fsf1bf7c2x96z6/9-june-2026meeting.docx,,2026-12-22,NH,"June 9, 2026 minutes approve the FY2027 budget ordinance but show no amounts; no FY2027 budget found posted"
+nc-city-woodland,website,pass,https://www.townofwoodlandnc.com/,,2026-12-22,NH,Town government site
+nc-city-woodland,budget,fail,https://www.townofwoodlandnc.com/government/budget.html,,2026-12-22,NH,Newest budget ordinance posted is FY2022-23; no FY2027 budget
+nc-city-woodland,audit_online,fail,https://www.townofwoodlandnc.com/government/budget.html,,2026-12-22,NH,No audited financial statements found
+nc-city-woodland,minutes,fail,https://www.townofwoodlandnc.com/government/town-board-minutes/board-minutes-2024.html,,2026-12-22,NH,"Newest minutes posted Aug 1, 2024"
+nc-city-woodland,records_contact,fail,https://www.townofwoodlandnc.com/contact-woodland-nc.html,,2026-12-22,NH,No public records request information found
+nc-city-ossipee,website,pass,https://townofossipeenc.com/,,2026-12-22,NH,Town government site
+nc-city-ossipee,budget,fail,https://townofossipeenc.com/,,2026-12-22,NH,No adopted FY2027 budget found
+nc-city-ossipee,audit_online,fail,https://townofossipeenc.com/,,2026-12-22,NH,No audited financial statements found
+nc-city-ossipee,minutes,fail,https://townofossipeenc.com/events,,2026-12-22,NH,No agendas or minutes found
+nc-city-ossipee,records_contact,fail,https://townofossipeenc.com/contact,,2026-12-22,NH,No public records request information found
+nc-city-robbinsville,website,pass,https://townofrobbinsville.com/,,2026-12-22,NH,Town government site
+nc-city-robbinsville,budget,fail,https://www.townofrobbinsville.com/MDB%20Blog/administration.html,,2026-12-22,NH,Newest budget posted is FY2023-24
+nc-city-robbinsville,audit_online,fail,https://www.townofrobbinsville.com/MDB%20Blog/administration.html,,2026-12-22,NH,No audited financial statements found
+nc-city-robbinsville,minutes,fail,https://townofrobbinsville.com/,,2026-12-22,NH,Newest board minutes posted are from 2023
+nc-city-robbinsville,records_contact,fail,https://www.townofrobbinsville.com/MDB%20Blog/administration.html,,2026-12-22,NH,No public records request information found
+nc-city-seaboard,website,pass,https://www.townofseaboardnc.org/,,2026-12-22,NH,Town government site
+nc-city-seaboard,budget,fail,https://www.townofseaboardnc.org/government.php,,2026-12-22,NH,Newest budget ordinance posted is FY2025-26 (public hearing); no adopted FY2027 budget
+nc-city-seaboard,audit_online,fail,https://www.townofseaboardnc.org/government.php,,2026-12-22,NH,No audited financial statements found
+nc-city-seaboard,minutes,pass,https://www.townofseaboardnc.org/October%2011%202026%20Board%20Meeting%20Minutes.pdf?t=202611121222440,,2026-12-22,NH,Board minutes Oct 2026
+nc-city-seaboard,records_contact,fail,https://www.townofseaboardnc.org/government.php,,2026-12-22,NH,No public records request information found
+nc-city-varnamtown,website,pass,https://www.townofvarnamtown.gov/,,2026-12-22,NH,Town government site
+nc-city-varnamtown,budget,fail,https://www.townofvarnamtown.gov/news,,2026-12-22,NH,No adopted FY2027 budget found
+nc-city-varnamtown,audit_online,fail,https://www.townofvarnamtown.gov/town-council,,2026-12-22,NH,No audited financial statements found
+nc-city-varnamtown,minutes,fail,https://www.townofvarnamtown.gov/town-council,,2026-12-22,NH,No agendas or minutes found
+nc-city-varnamtown,records_contact,fail,https://www.townofvarnamtown.gov/contact-us,,2026-12-22,NH,No public records request information found
+nc-city-hot-springs,website,pass,https://townofhotsprings.org/,,2026-12-22,NH,Town government site
+nc-city-hot-springs,budget,pass,https://townofhotsprings.org/wp-content/uploads/2026/07/Budget-Oridnance-Approved-26-27.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 25, 2026"
+nc-city-hot-springs,audit_online,fail,https://townofhotsprings.org/documents/,,2026-12-22,NH,FY2025 audit not posted; FY2023 and FY2024 posted
+nc-city-hot-springs,minutes,pass,https://townofhotsprings.org/wp-content/uploads/2026/11/Town-of-Hot-Springs-NC-Board-of-Alderman-Meeting-Minutes-10_12_2026.pdf,,2026-12-22,NH,"Board of Aldermen minutes Oct 12, 2026"
+nc-city-hot-springs,records_contact,pass,https://townofhotsprings.org/departments/town-hall/,,2026-12-22,NH,Town Hall page says Administration handles public records
+nc-city-polkville,website,pass,https://polkvillenc.gov/,,2026-12-22,NH,Town government site
+nc-city-polkville,budget,fail,https://polkvillenc.gov/meetings/,,2026-12-22,NH,No adopted FY2027 budget found
+nc-city-polkville,audit_online,fail,https://polkvillenc.gov/meetings/,,2026-12-22,NH,No audited financial statements found
+nc-city-polkville,minutes,fail,https://polkvillenc.gov/meetings/,,2026-12-22,NH,Meeting schedule only; no agendas or minutes posted
+nc-city-polkville,records_contact,fail,https://polkvillenc.gov/elected-officials/,,2026-12-22,NH,No public records request information found
+nc-city-parkton,website,pass,https://www.townofparkton.org/,,2026-12-22,NH,Town government site
+nc-city-parkton,budget,fail,https://www.townofparkton.org/s/622026-Meeting-Minutes.docx,,2026-12-22,NH,"Minutes of June 2, 2026 approve the FY2027 budget but no budget or amounts are posted"
+nc-city-parkton,audit_online,fail,https://www.townofparkton.org/documents,,2026-12-22,NH,No audited financial statements found
+nc-city-parkton,minutes,pass,https://www.townofparkton.org/s/September-1-2026-Meeting-Minutes.docx,,2026-12-22,NH,"Board minutes Sept 1, 2026"
+nc-city-parkton,records_contact,fail,https://www.townofparkton.org/administration,,2026-12-22,NH,No public records request information found
+nc-city-micro,website,pass,https://www.townofmicro.net/,,2026-12-22,NH,Town government site
+nc-city-micro,budget,fail,https://www.townofmicro.net/_files/ugd/af3729_2f3ba0f479c44b16b7a8f91244784d28.pdf,,2026-12-22,NH,"Minutes of June 16, 2026 adopt the FY2027 budget ordinance but the ordinance and amounts are not posted"
+nc-city-micro,audit_online,fail,https://www.townofmicro.net/about-1,,2026-12-22,NH,No audited financial statements found
+nc-city-micro,minutes,pass,https://www.townofmicro.net/_files/ugd/af3729_2d4488ed43f54289bb3d3563ae2f3748.pdf,,2026-12-22,NH,"Board minutes Oct 13, 2026"
+nc-city-micro,records_contact,fail,https://www.townofmicro.net/project-1,,2026-12-22,NH,Clerk named for older minutes only; no public records request information found
+nc-city-salemburg,website,pass,https://salemburg-nc.com/,,2026-12-22,NH,Town government site
+nc-city-salemburg,budget,fail,https://salemburg-nc.com/index.php/departments/administration,,2026-12-22,NH,No adopted FY2027 budget found
+nc-city-salemburg,audit_online,fail,https://salemburg-nc.com/index.php/departments/administration,,2026-12-22,NH,No audited financial statements found
+nc-city-salemburg,minutes,fail,https://salemburg-nc.com/index.php/meetings-and-events,,2026-12-22,NH,No agendas or minutes posted
+nc-city-salemburg,records_contact,fail,https://salemburg-nc.com/index.php/contact-us,,2026-12-22,NH,No public records request information found
+nc-city-bolton,website,pass,https://townofboltonnc.com/,,2026-12-22,NH,Town government site
+nc-city-bolton,budget,pass,https://storage.googleapis.com/juniper-media-library/353/2026/08/2026-2027%20Budget%20Ordinance.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 22, 2026"
+nc-city-bolton,audit_online,fail,https://townofboltonnc.com/ordinances-resolutions/,,2026-12-22,NH,No audited financial statements found
+nc-city-bolton,records_contact,fail,https://townofboltonnc.com/staff-directory/,,2026-12-22,NH,No public records request information found
+nc-city-topsail-beach,website,pass,https://topsailbeachnc.gov/,,2026-12-22,NH,Town government site
+nc-city-topsail-beach,budget,pass,https://topsailbeachnc.gov/Portals/0/Topsail/FY26-27%20Budget%20-%20Adopted%206-30-2026.pdf?ver=OBNSD6FrRDYfCTHRN4ceaw%3d%3d,,2026-12-22,NH,"FY2027 adopted budget, June 30, 2026"
+nc-city-topsail-beach,minutes,pass,https://topsailbeachnc.gov/Government/Agenda-Minutes,,2026-12-22,NH,"Agenda list includes the Dec 9, 2026 Town Board meeting"
+nc-city-topsail-beach,records_contact,pass,https://topsailbeachnc.gov/,,2026-12-22,NH,Public Records Request form linked on home page
+nc-city-bolton,minutes,pass,https://townofboltonnc.com/agendas-minutes/,,2026-12-22,NH,"Board minutes for Oct 19, 2026 posted"
+nc-city-topsail-beach,audit_online,pass,https://topsailbeachnc.gov/Departments/Finance/Budgets-Audits,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
