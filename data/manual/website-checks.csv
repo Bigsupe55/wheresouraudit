@@ -20506,3 +20506,23 @@ nc-city-seven-springs,budget,fail,https://www.townofsevensprings.com/,,2026-12-2
 nc-city-seven-springs,audit_online,fail,https://www.townofsevensprings.com/,,2026-12-23,NH,No audits posted for FY2023 to FY2025
 nc-city-seven-springs,minutes,fail,https://www.townofsevensprings.com/eventsmaster,,2026-12-23,NH,Events listed but no agendas or minutes posted
 nc-city-seven-springs,records_contact,fail,https://www.townofsevensprings.com/,,2026-12-23,NH,General message form does not mention public records requests
+nc-city-leggett,website,fail,,,2026-12-23,NH,No official website found
+nc-city-leggett,budget,fail,,,2026-12-23,NH,No official website found
+nc-city-leggett,audit_online,fail,,,2026-12-23,NH,No official website found
+nc-city-leggett,minutes,fail,,,2026-12-23,NH,No official website found
+nc-city-leggett,records_contact,fail,,,2026-12-23,NH,No official website found
+nc-city-grandfather-village,website,fail,,,2026-12-23,NH,No official website found
+nc-city-grandfather-village,budget,fail,,,2026-12-23,NH,No official website found
+nc-city-grandfather-village,audit_online,fail,,,2026-12-23,NH,No official website found
+nc-city-grandfather-village,minutes,fail,,,2026-12-23,NH,No official website found
+nc-city-grandfather-village,records_contact,fail,,,2026-12-23,NH,No official website found
+nc-city-fontana-dam,website,fail,,,2026-12-23,NH,No official website found
+nc-city-fontana-dam,budget,fail,,,2026-12-23,NH,No official website found
+nc-city-fontana-dam,audit_online,fail,,,2026-12-23,NH,No official website found
+nc-city-fontana-dam,minutes,fail,,,2026-12-23,NH,No official website found
+nc-city-fontana-dam,records_contact,fail,,,2026-12-23,NH,No official website found
+nc-city-lake-santeetlah,website,pass,https://www.townoflakesanteetlah.org/,,2026-12-23,NH,Town's own site
+nc-city-lake-santeetlah,budget,pass,https://www.townoflakesanteetlah.org/uploads/6/9/3/2/69322769/approved_budget_ordinance_26-27.pdf,,2026-12-23,NH,"FY2027 budget ordinance with amounts, signed as adopted June 16, 2026"
+nc-city-lake-santeetlah,audit_online,partial,https://www.townoflakesanteetlah.org/uploads/6/9/3/2/69322769/town_of_lake_santeetlah_2025_audit.pdf,,2026-12-23,NH,FY2025 audit posted; FY2023 and FY2024 audits not posted
+nc-city-lake-santeetlah,minutes,pass,https://www.townoflakesanteetlah.org/uploads/6/9/3/2/69322769/approved_july_14_2026_council_meeting_minutes.pdf,,2026-12-23,NH,"Approved council minutes July 14, 2026"
+nc-city-lake-santeetlah,records_contact,fail,https://www.townoflakesanteetlah.org/contact.html,,2026-12-23,NH,Contact page lists town staff but does not mention public records requests
