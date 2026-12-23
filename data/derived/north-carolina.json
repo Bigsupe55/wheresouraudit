@@ -9999,7 +9999,7 @@
       "county": "Brunswick",
       "fips": "3701906820",
       "population": 152,
-      "website": null,
+      "website": "https://townofbolivia.org/",
       "url": "/nc/city/bolivia/",
       "status": {
         "key": "on_time",
@@ -10090,22 +10090,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-bolivia",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofbolivia.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Official town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-bolivia",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://townofbolivia.org/index.php/announcements/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Only the proposed FY2027 budget (May 31, 2026) is posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-bolivia",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofbolivia.org/index.php/announcements/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit posted for FY2023, FY2024 or FY2025"
+        },
+        "minutes": {
+          "entity_id": "nc-city-bolivia",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://townofbolivia.org/index.php/town-minutes/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Newest minutes posted are from 2022"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-bolivia",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofbolivia.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No mention of public records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -17382,22 +17427,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 40,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-cerro-gordo",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "nc-city-cerro-gordo",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-cerro-gordo",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-cerro-gordo",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-cerro-gordo",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -18433,7 +18523,7 @@
       "county": "Rutherford",
       "fips": "3716112460",
       "population": 140,
-      "website": "http://www.chimneyrockvillage.com",
+      "website": "https://www.chimneyrockvillagenc.gov/",
       "url": "/nc/city/chimney-rock/",
       "status": {
         "key": "late",
@@ -18512,22 +18602,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 42,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-chimney-rock",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.chimneyrockvillagenc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Official village website"
+        },
+        "budget": {
+          "entity_id": "nc-city-chimney-rock",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.chimneyrockvillagenc.gov/onlinedocumentportal",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "June 16, 2026 minutes approve the FY2027 budget without amounts; no FY2027 budget document posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-chimney-rock",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.chimneyrockvillagenc.gov/onlinedocumentportal",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit posted for FY2023, FY2024 or FY2025"
+        },
+        "minutes": {
+          "entity_id": "nc-city-chimney-rock",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://drive.google.com/drive/folders/1v6L8bf3AbOoC0l9b2uZEY9jg_OvMhPvs?usp=sharing",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Council minutes Oct 20, 2026, in folder linked from the village site"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-chimney-rock",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.chimneyrockvillagenc.gov/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No mention of public records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -23775,22 +23910,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 60,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-crossnore",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found; the town domain shows only a launching soon page"
+        },
+        "budget": {
+          "entity_id": "nc-city-crossnore",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found; the town domain shows only a launching soon page"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-crossnore",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found; the town domain shows only a launching soon page"
+        },
+        "minutes": {
+          "entity_id": "nc-city-crossnore",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found; the town domain shows only a launching soon page"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-crossnore",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found; the town domain shows only a launching soon page"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -24319,7 +24499,7 @@
       "county": "Stokes",
       "fips": "3716916240",
       "population": 141,
-      "website": "http://www.townofdanbury.org",
+      "website": "https://townofdanbury.org/",
       "url": "/nc/city/danbury/",
       "status": {
         "key": "on_time",
@@ -24410,22 +24590,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 78,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-danbury",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofdanbury.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Official town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-danbury",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://townofdanbury.org/wp-content/uploads/2026/06/General-Fund-2026-27-Adopted.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget ordinance, June 24, 2026"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-danbury",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofdanbury.org/docs/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit posted for FY2023, FY2024 or FY2025"
+        },
+        "minutes": {
+          "entity_id": "nc-city-danbury",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofdanbury.org/wp-content/uploads/2026/11/2026-09-23-Minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town Council minutes Sept 23, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-danbury",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofdanbury.org/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No mention of public records requests"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -30765,22 +30990,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 20,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-everetts",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "nc-city-everetts",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-everetts",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-everetts",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-everetts",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -36807,7 +37077,7 @@
       "county": "Cumberland",
       "fips": "3705126740",
       "population": 155,
-      "website": null,
+      "website": "http://godwinnc.com/",
       "url": "/nc/city/godwin/",
       "status": {
         "key": "overdue",
@@ -36898,22 +37168,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 10,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-godwin",
+          "item": "website",
+          "result": "pass",
+          "url": "http://godwinnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Official town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-godwin",
+          "item": "budget",
+          "result": "fail",
+          "url": "http://godwinnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No budget posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-godwin",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "http://godwinnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit posted for FY2023, FY2024 or FY2025; FY2025 not filed with the state"
+        },
+        "minutes": {
+          "entity_id": "nc-city-godwin",
+          "item": "minutes",
+          "result": "fail",
+          "url": "http://godwinnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "The only listed agenda and minutes (Feb 17, 2026) return a not found error"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-godwin",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "http://godwinnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No mention of public records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -49908,22 +50223,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 47,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-kittrell",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "nc-city-kittrell",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-kittrell",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-kittrell",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-kittrell",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -54769,22 +55129,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 0,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-linden",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "nc-city-linden",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-linden",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-linden",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-linden",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -57963,22 +58368,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 53,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-marietta",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "nc-city-marietta",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-marietta",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-marietta",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-marietta",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -60726,7 +61176,7 @@
       "county": "Pamlico",
       "fips": "3713742480",
       "population": 146,
-      "website": "http://www.mesictownof.com",
+      "website": null,
       "url": "/nc/city/mesic/",
       "status": {
         "key": "on_time",
@@ -60817,22 +61267,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 47,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-mesic",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found. The old address now belongs to someone else"
+        },
+        "budget": {
+          "entity_id": "nc-city-mesic",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found. The old address now belongs to someone else"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-mesic",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found. The old address now belongs to someone else"
+        },
+        "minutes": {
+          "entity_id": "nc-city-mesic",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found. The old address now belongs to someone else"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-mesic",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found. The old address now belongs to someone else"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -61889,7 +62384,7 @@
       "county": "Caswell",
       "fips": "3703343300",
       "population": 156,
-      "website": null,
+      "website": "https://www.townofmiltonnc.gov/",
       "url": "/nc/city/milton/",
       "status": {
         "key": "on_time",
@@ -61968,22 +62463,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-milton",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.townofmiltonnc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Official town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-milton",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.townofmiltonnc.gov/_files/ugd/173735_1546eeb152e4475c85903ad53c7c9a61.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance with amounts; adopted May 28, 2026, and Aug 11, 2026 minutes report the same fund totals"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-milton",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.townofmiltonnc.gov/items",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit posted for FY2023, FY2024 or FY2025"
+        },
+        "minutes": {
+          "entity_id": "nc-city-milton",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.townofmiltonnc.gov/_files/ugd/e2b79c_dd84166c82104824ab44fbb042f5592b.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Board minutes Aug 11, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-milton",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.townofmiltonnc.gov/government",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No mention of public records requests"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -76448,7 +76988,7 @@
       "county": "Robeson",
       "fips": "3715553900",
       "population": 121,
-      "website": null,
+      "website": "https://proctorvillenc.gov/",
       "url": "/nc/city/proctorville/",
       "status": {
         "key": "overdue",
@@ -76539,22 +77079,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 15,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-proctorville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://proctorvillenc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Official town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-proctorville",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://proctorvillenc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No budget posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-proctorville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://proctorvillenc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit posted for FY2023, FY2024 or FY2025; FY2025 not filed with the state"
+        },
+        "minutes": {
+          "entity_id": "nc-city-proctorville",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://proctorvillenc.gov/news/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-proctorville",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://proctorvillenc.gov/about/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Says residents may visit Town Hall for public records"
+        }
       },
       "letter": {
         "fy": "2025",
