@@ -9526,22 +9526,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 65,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-boonville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://boonvillenc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-boonville",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://boonvillenc.com/town-government/town-meetings/meetings/370-special-meeting-minutes-june-22-2026/file",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "June 22, 2026 minutes with the adopted FY2027 budget ordinance"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-boonville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://boonvillenc.com/town-government/administration-dept",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audited financial statements found on the site"
+        },
+        "minutes": {
+          "entity_id": "nc-city-boonville",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://boonvillenc.com/town-government/town-meetings/meetings/387-workshop-minutes-october-29th-2026/file",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Oct 29, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-boonville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://boonvillenc.com/town-government/administration-dept",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request information found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -10083,22 +10128,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-broadway",
+          "item": "website",
+          "result": "pass",
+          "url": "https://broadwaync.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-broadway",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://broadwaync.com/AOB/Ordinance%2026-27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance adopted June 22, 2026"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-broadway",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://broadwaync.com/financials.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-broadway",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://broadwaync.com/Minutes/2026/09-28-26.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes Sept 28, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-broadway",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://broadwaync.com/contact.html",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request information found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -31164,7 +31254,7 @@
       "county": "Randolph",
       "fips": "3715124740",
       "population": 1211,
-      "website": "http://www.townoffranklinvillenc.org",
+      "website": "https://franklinvillenc.org/",
       "url": "/nc/city/franklinville/",
       "status": {
         "key": "on_time",
@@ -31255,22 +31345,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 62,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-franklinville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://franklinvillenc.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-franklinville",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://franklinvillenc.org/wp-content/uploads/2026/07/MINUTES-Franklinville-Board-Minutes-June-8-2026-FINAL.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "June 8, 2026 minutes record adoption of the FY2027 budget ordinance, but the ordinance and amounts are not posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-franklinville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://franklinvillenc.org/documents/comprehensive-annual-financial-reports/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Annual financial reports page has no audit documents"
+        },
+        "minutes": {
+          "entity_id": "nc-city-franklinville",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://franklinvillenc.org/wp-content/uploads/2026/11/October-2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes Oct 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-franklinville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://franklinvillenc.org/documents/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request information found"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -46791,7 +46926,7 @@
       "county": "Columbus",
       "fips": "3704736640",
       "population": 1274,
-      "website": "http://WWW.LAKEWACCAMAW.COM",
+      "website": "https://www.lakewaccamawnc.gov/",
       "url": "/nc/city/lake-waccamaw/",
       "status": {
         "key": "on_time",
@@ -46882,22 +47017,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        5,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 65,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-lake-waccamaw",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.lakewaccamawnc.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-lake-waccamaw",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.lakewaccamawnc.gov/_files/ugd/393970_ba2e62d362ec40a1959e64904bbf0fe0.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Only the proposed FY2027 budget is posted; no adopted budget"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-lake-waccamaw",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://www.lakewaccamawnc.gov/town-finance-budget",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit posted; FY2023 and FY2024 audits not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-lake-waccamaw",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.lakewaccamawnc.gov/_files/ugd/393970_e01828a2cd4f422ab658aa45665f31f2.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Dec 8, 2026 agenda with Nov 10, 2026 board minutes"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-lake-waccamaw",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.lakewaccamawnc.gov/_files/ugd/393970_ee9cceca91b94a95b73ea01c2b8e79af.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -59558,22 +59738,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 75,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-mount-gilead",
+          "item": "website",
+          "result": "pass",
+          "url": "https://mtgileadnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-mount-gilead",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://mtgileadnc.com/wp-content/uploads/2026/07/FY-26-27-ADOPTED-AND-SIGNED-BUDGET-ORDINACE-v1.0.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Adopted and signed FY2027 budget ordinance"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-mount-gilead",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://mtgileadnc.com/wp-content/uploads/2026/12/2025-FINANCIAL-STATEMENTS-TOWN-OF-MOUNT-GILEAD.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-mount-gilead",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://mtgileadnc.com/wp-content/uploads/2026/11/Mount-Gilead-Commissioner-Meeting-Agenda-Packet-.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board agenda packet Dec 1, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-mount-gilead",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://mtgileadnc.com/administration/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request information found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -67741,7 +67966,7 @@
       "county": "Edgecombe",
       "fips": "3706552140",
       "population": 1184,
-      "website": "http://www.pinetopsnc.com",
+      "website": "https://townofpinetopsnc.com/",
       "url": "/nc/city/pinetops/",
       "status": {
         "key": "on_time",
@@ -67832,22 +68057,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 65,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-pinetops",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofpinetopsnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-pinetops",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://townofpinetopsnc.com/documents/288/August_4__2026_Agenda_Packet.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "June 25, 2026 minutes adopt the FY2027 budget as presented; presented ordinance with amounts is on the Annual Budget page"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-pinetops",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofpinetopsnc.com/financial-reports-audits",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Newest posted audit is FY2023; FY2025 audit not posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-pinetops",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofpinetopsnc.com/documents/288/September_1__2026_Agenda_packet.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board agenda packet Sept 1, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-pinetops",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofpinetopsnc.com/town-clerk",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request information found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -69702,7 +69972,7 @@
       "county": "Edgecombe",
       "fips": "3706553840",
       "population": 1246,
-      "website": null,
+      "website": "https://www.townofprinceville.gov/",
       "url": "/nc/city/princeville/",
       "status": {
         "key": "overdue",
@@ -69793,22 +70063,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 10,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-princeville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.townofprinceville.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-princeville",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.townofprinceville.gov/35/Resources",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No adopted FY2027 budget found on the site"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-princeville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.townofprinceville.gov/35/Resources",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audited financial statements found; FY2025 not filed with the state"
+        },
+        "minutes": {
+          "entity_id": "nc-city-princeville",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.townofprinceville.gov/AgendaCenter",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Agenda Center newest entry is from Sept 2024"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-princeville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.townofprinceville.gov/9/Contact-Us",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request information found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -73150,7 +73465,7 @@
       "county": "Martin",
       "fips": "3711757100",
       "population": 1249,
-      "website": "http://www.townofrobersonvillenc.gov/",
+      "website": "https://townofrobersonville.org/",
       "url": "/nc/city/robersonville/",
       "status": {
         "key": "overdue",
@@ -73241,22 +73556,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 25,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-robersonville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofrobersonville.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-robersonville",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://townofrobersonville.org/FY%202026-2027%20Proposed%20Budget%20Ordinance.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance certified as adopted June 9, 2026"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-robersonville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofrobersonville.org/town_services/finance_department/index.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit not posted; FY2025 not filed with the state"
+        },
+        "minutes": {
+          "entity_id": "nc-city-robersonville",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofrobersonville.org/11.10.26%20Minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes Nov 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-robersonville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofrobersonville.org/town_services/town_office_staff/townofficestaff.php",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request information found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -81811,22 +82171,67 @@
       "pts": [
         40,
         13,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 68,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-spring-hope",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.springhope.net/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-spring-hope",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.springhope.net/_files/ugd/39a162_c7f9031b8eb64366aa99feb07cf9f6b7.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "June 1, 2026 minutes record approval of the FY2027 budget, but the budget and its amounts are not posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-spring-hope",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.springhope.net/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audited financial statements found on the site"
+        },
+        "minutes": {
+          "entity_id": "nc-city-spring-hope",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.springhope.net/_files/ugd/39a162_f24a99215c9d48c3880ccc5711d18c4f.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes Oct 5, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-spring-hope",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.springhope.net/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request information found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -83383,7 +83788,7 @@
       "county": "Cumberland",
       "fips": "3705164840",
       "population": 1285,
-      "website": null,
+      "website": "https://www.townofstedman.com/",
       "url": "/nc/city/stedman/",
       "status": {
         "key": "on_time",
@@ -83474,22 +83879,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 60,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-stedman",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.townofstedman.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-stedman",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.townofstedman.com/meetings-minutes/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget ordinance not posted (hearing and later amendments only)"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-stedman",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.townofstedman.com/forms/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audited financial statements found on the site"
+        },
+        "minutes": {
+          "entity_id": "nc-city-stedman",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.townofstedman.com/wp-content/uploads/October-1-2026-Regular-Meeting.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board meeting documents Oct 1, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-stedman",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.townofstedman.com/wp-content/uploads/Public-Records-Request-form.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Public records request form"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -94525,7 +94975,7 @@
       "county": "Ashe",
       "fips": "3700972540",
       "population": 1234,
-      "website": "http://www.townofwj.com",
+      "website": "https://townofwjnc.com/",
       "url": "/nc/city/west-jefferson/",
       "status": {
         "key": "on_time",
@@ -94628,22 +95078,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        5,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 77,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-west-jefferson",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofwjnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-west-jefferson",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://townofwjnc.com/wp-content/uploads/2026/07/Budget-Ordinance-FY-2026-27.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance posted; June 1, 2026 minutes show approval"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-west-jefferson",
+          "item": "audit_online",
+          "result": "partial",
+          "url": "https://townofwjnc.com/wp-content/uploads/2026/01/West-Jefferson-Audit-2025.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2025 audit posted; FY2023 and FY2024 audits not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-west-jefferson",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofwjnc.com/wp-content/uploads/2026/12/November-2-2026-Regular-Meeting.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes Nov 2, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-west-jefferson",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofwjnc.com/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request information found"
+        }
       },
       "letter": {
         "fy": "2025",
