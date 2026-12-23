@@ -20151,3 +20151,63 @@ nc-city-beulaville,audit_online,fail,https://www.townofbeulaville.com/department
 nc-city-beulaville,records_contact,fail,https://www.townofbeulaville.com/services/contact_us.php,,2026-12-23,NH,No mention of public records requests found
 nc-city-beulaville,budget,fail,https://www.townofbeulaville.com/government/agendas_minutes.php,,2026-12-23,NH,No adopted FY2027 budget found on the site
 nc-city-beulaville,minutes,fail,https://www.townofbeulaville.com/government/agendas_minutes.php,,2026-12-23,NH,Agendas and Minutes page has no documents
+nc-city-forest-hills,website,pass,https://www.villageofforesthills.org/,,2026-12-23,NH,Official village website
+nc-city-forest-hills,budget,pass,https://www.villageofforesthills.org/vertical/sites/%7BABD134C9-B222-4639-BE85-EFA0C0549AE2%7D/uploads/Budget_Ordinance.pdf,,2026-12-23,NH,"FY2027 budget ordinance, adopted June 2, 2026"
+nc-city-forest-hills,audit_online,fail,https://www.villageofforesthills.org/index.asp?SEC=DDC8656D-3B0E-474B-819A-BE6CDA9B25CB,,2026-12-23,NH,"No FY2023, FY2024 or FY2025 audit found on budget or documents pages"
+nc-city-forest-hills,minutes,pass,https://foresthills.govoffice.com/uploads/dm/94351/11102026RMAgenda,,2026-12-23,NH,"Council agenda Nov 10, 2026"
+nc-city-forest-hills,records_contact,fail,https://www.villageofforesthills.org/personnel,,2026-12-23,NH,Staff contacts listed; no mention of public records requests found
+nc-city-bald-head-island,website,pass,https://villagebhi.org/,,2026-12-23,NH,Official village website
+nc-city-bald-head-island,budget,pass,https://villagebhi.org/wp-content/uploads/2026/07/2026-0608-Executed-FY-27-Budget-Ordinance-for-adoption-6.18.2026.pdf,,2026-12-23,NH,FY2027 executed budget ordinance
+nc-city-bald-head-island,audit_online,pass,https://villagebhi.org/departments-services/finance/,,2026-12-23,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-bald-head-island,minutes,pass,https://vbhi.granicus.com/AgendaViewer.php?view_id=1&event_id=321,,2026-12-23,NH,"Council agenda Dec 11, 2026"
+nc-city-bald-head-island,records_contact,pass,https://villagebhi.org/residents-owners/submit-a/request-a-public-record/,,2026-12-23,NH,Public records request page with request email and form
+nc-city-rennert,website,pass,https://www.townofrennertnc.org/,,2026-12-23,NH,Official town website
+nc-city-rennert,budget,pass,https://www.townofrennertnc.org/uploads/1/5/5/9/155919698/june_2026.pdf,,2026-12-23,NH,"Council minutes June 15, 2026 approve FY2027 budget with amounts"
+nc-city-rennert,audit_online,fail,https://www.townofrennertnc.org/finance.html,,2026-12-23,NH,"No FY2023, FY2024 or FY2025 audit posted"
+nc-city-rennert,minutes,pass,https://www.townofrennertnc.org/uploads/1/5/5/9/155919698/july_2026.pdf,,2026-12-23,NH,"Council minutes July 20, 2026"
+nc-city-rennert,records_contact,pass,https://www.townofrennertnc.org/public-record-request.html,,2026-12-23,NH,Public records request page with request form
+nc-city-cofield,website,pass,https://www.cofieldnc.gov/,,2026-12-23,NH,Official town website
+nc-city-cofield,budget,fail,https://www.cofieldnc.gov/calendar/2026-2027-budget-public-hearing,,2026-12-23,NH,Only a calendar notice of the FY2027 budget hearing found; no adopted budget posted
+nc-city-cofield,audit_online,fail,https://www.cofieldnc.gov/departments,,2026-12-23,NH,"No FY2023, FY2024 or FY2025 audit posted"
+nc-city-cofield,minutes,fail,https://www.cofieldnc.gov/calendar,,2026-12-23,NH,Meeting calendar entries only; no agendas or minutes posted
+nc-city-cofield,records_contact,pass,https://www.cofieldnc.gov/departments,,2026-12-23,NH,Administration department (Town Clerk) listed as handling public records
+nc-city-cedar-rock,website,pass,https://www.villageofcedarrock.org/,,2026-12-23,NH,Official village website
+nc-city-cedar-rock,budget,pass,https://www.villageofcedarrock.org/_files/ugd/1bd36c_13ae3d1b566f4fb1be46ad84564b8fdd.pdf,,2026-12-23,NH,"Council minutes June 16, 2026 approve the proposed FY2027 budget; budget document posted on ordinances page"
+nc-city-cedar-rock,audit_online,fail,https://www.villageofcedarrock.org/mayor-council,,2026-12-23,NH,"No FY2023, FY2024 or FY2025 audit posted"
+nc-city-cedar-rock,minutes,pass,https://www.villageofcedarrock.org/_files/ugd/1bd36c_ceab45b7fd63468a93fdef3ad68a5f2c.pdf,,2026-12-23,NH,"Council minutes Sep 15, 2026"
+nc-city-cedar-rock,records_contact,pass,https://www.villageofcedarrock.org/_files/ugd/1bd36c_7862668211ae40d2a68c42254428bd99.pdf,,2026-12-23,NH,Records request policy names the Village Administrator
+nc-city-sandy-creek,website,pass,https://townofsandycreek.com/,,2026-12-23,NH,Official town website
+nc-city-sandy-creek,budget,fail,https://townofsandycreek.com/,,2026-12-23,NH,No FY2027 budget posted
+nc-city-sandy-creek,audit_online,fail,https://townofsandycreek.com/,,2026-12-23,NH,"No FY2023, FY2024 or FY2025 audit posted"
+nc-city-sandy-creek,minutes,fail,https://townofsandycreek.com/,,2026-12-23,NH,No agendas or minutes posted
+nc-city-sandy-creek,records_contact,fail,https://townofsandycreek.com/,,2026-12-23,NH,No mention of public records requests found
+nc-city-momeyer,website,fail,,,2026-12-23,NH,No official website found
+nc-city-momeyer,budget,fail,,,2026-12-23,NH,No official website found
+nc-city-momeyer,audit_online,fail,,,2026-12-23,NH,No official website found
+nc-city-momeyer,minutes,fail,,,2026-12-23,NH,No official website found
+nc-city-momeyer,records_contact,fail,,,2026-12-23,NH,No official website found
+nc-city-dublin,website,fail,,,2026-12-23,NH,No official website found
+nc-city-dublin,budget,fail,,,2026-12-23,NH,No official website found
+nc-city-dublin,audit_online,fail,,,2026-12-23,NH,No official website found
+nc-city-dublin,minutes,fail,,,2026-12-23,NH,No official website found
+nc-city-dublin,records_contact,fail,,,2026-12-23,NH,No official website found
+nc-city-oak-city,website,fail,,,2026-12-23,NH,No official website found
+nc-city-oak-city,budget,fail,,,2026-12-23,NH,No official website found
+nc-city-oak-city,audit_online,fail,,,2026-12-23,NH,No official website found
+nc-city-oak-city,minutes,fail,,,2026-12-23,NH,No official website found
+nc-city-oak-city,records_contact,fail,,,2026-12-23,NH,No official website found
+nc-city-castalia,website,fail,,,2026-12-23,NH,No official website found
+nc-city-castalia,budget,fail,,,2026-12-23,NH,No official website found
+nc-city-castalia,audit_online,fail,,,2026-12-23,NH,No official website found
+nc-city-castalia,minutes,fail,,,2026-12-23,NH,No official website found
+nc-city-castalia,records_contact,fail,,,2026-12-23,NH,No official website found
+nc-city-casar,website,fail,,,2026-12-23,NH,No official website found
+nc-city-casar,budget,fail,,,2026-12-23,NH,No official website found
+nc-city-casar,audit_online,fail,,,2026-12-23,NH,No official website found
+nc-city-casar,minutes,fail,,,2026-12-23,NH,No official website found
+nc-city-casar,records_contact,fail,,,2026-12-23,NH,No official website found
+nc-city-pollocksville,website,pass,https://www.townofpollocksville.com/,,2026-12-23,NH,Official town website
+nc-city-pollocksville,audit_online,fail,https://www.townofpollocksville.com/FinancialReports,,2026-12-23,NH,"No FY2023, FY2024 or FY2025 audit posted"
+nc-city-pollocksville,records_contact,fail,https://www.townofpollocksville.com/departments/clerk,,2026-12-23,NH,Clerk named as custodian of legal documents; no mention of public records requests
+nc-city-pollocksville,budget,pass,https://www.townofpollocksville.com/meetingfiles/40761/attachments/3437f78285a349128ae60c3d0ecc8b5a.pdf,,2026-12-23,NH,"FY2027 budget posted with the June 9, 2026 meeting; minutes of that meeting approve it"
+nc-city-pollocksville,minutes,pass,https://www.townofpollocksville.com/meetings/284/,,2026-12-23,NH,Town Board agenda and minutes for Nov 2026 posted
