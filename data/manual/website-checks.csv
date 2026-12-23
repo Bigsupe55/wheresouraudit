@@ -19366,3 +19366,73 @@ nc-city-murphy,budget,pass,https://www.townofmurphync.com/AgendaCenter/ViewFile/
 nc-city-murphy,audit_online,pass,https://www.townofmurphync.com/1194/Audits,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
 nc-city-murphy,minutes,pass,https://www.townofmurphync.com/AgendaCenter/ViewFile/Minutes/_10052026-9,,2026-12-22,NH,"Town Council minutes Oct 5, 2026"
 nc-city-murphy,records_contact,fail,https://www.townofmurphync.com/1212/Administration,,2026-12-22,NH,No public records request contact found
+nc-city-tryon,website,pass,https://www.tryon-nc.com/,,2026-12-22,NH,Official town site
+nc-city-tryon,budget,pass,https://www.tryon-nc.com/wp-content/uploads/2026/10/26_27-BUDGET-ORDINANCE-FEE-SCHEDULE-1.pdf,,2026-12-22,NH,FY2027 budget ordinance
+nc-city-tryon,audit_online,pass,https://www.tryon-nc.com/town-government/agendasreports/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-tryon,minutes,pass,https://www.tryon-nc.com/town-government/agendasreports/,,2026-12-22,NH,"Town Board agenda Dec 15, 2026"
+nc-city-tryon,records_contact,pass,https://www.tryon-nc.com/government/,,2026-12-22,NH,Town Clerk manages public records requests
+nc-city-manteo,website,pass,https://www.manteonc.gov/,,2026-12-22,NH,Official town site
+nc-city-manteo,budget,pass,https://www.manteonc.gov/home/showpublisheddocument/2958/639178229013500000,,2026-12-22,NH,"FY2027 budget ordinance, listed as approved"
+nc-city-manteo,audit_online,pass,https://www.manteonc.gov/departments/finance/budget-information,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-manteo,minutes,pass,https://www.manteonc.gov/home/showpublisheddocument/3140/639319989697670000,,2026-12-22,NH,"Board agenda Dec 8, 2026"
+nc-city-manteo,records_contact,pass,https://www.manteonc.gov/departments/administration/town-clerk,,2026-12-22,NH,"Records requests go to the Town Clerk, request form"
+nc-city-stanfield,website,pass,https://www.stanfieldnc.com/,,2026-12-22,NH,Official town site
+nc-city-stanfield,budget,fail,https://www.stanfieldnc.com/administration/,,2026-12-22,NH,No FY2027 budget found on the site
+nc-city-stanfield,audit_online,fail,https://www.stanfieldnc.com/administration/,,2026-12-22,NH,No audits found on the site
+nc-city-stanfield,minutes,pass,https://drive.google.com/drive/folders/12BoJDdDdwfEZjR_sLSKW7z00MFdnOYBy?usp=drive_link,,2026-12-22,NH,"Minutes Oct 8, 2026, in folder linked from town site"
+nc-city-stanfield,records_contact,fail,https://www.stanfieldnc.com/administration/,,2026-12-22,NH,No mention of public records requests found
+nc-city-east-spencer,website,pass,https://eastspencer.gov/,,2026-12-22,NH,Official town site
+nc-city-east-spencer,budget,pass,https://eastspencer.gov/wp-content/uploads/2026/06/Approved-Budget-Public-FY26-27.pdf,,2026-12-22,NH,FY2027 approved budget ordinance
+nc-city-east-spencer,audit_online,fail,https://eastspencer.gov/government/budgets/,,2026-12-22,NH,No audits found on the site; FY2025 audit not filed with the state
+nc-city-east-spencer,minutes,pass,https://eastspencer.gov/wp-content/uploads/2026/12/ES-Board-Meeting-Dec-7-2026-Agenda-and-Info.pdf,,2026-12-22,NH,"Board agenda Dec 7, 2026"
+nc-city-east-spencer,records_contact,fail,https://eastspencer.gov/departments/administration/,,2026-12-22,NH,No mention of public records requests found
+nc-city-kenly,website,pass,https://townofkenly.com/,,2026-12-22,NH,Official town site
+nc-city-kenly,budget,fail,https://townofkenly.com/government/town-hall/annual-budget/,,2026-12-22,NH,Only a proposed FY2027 budget posted
+nc-city-kenly,audit_online,fail,https://townofkenly.com/government/town-hall/annual-budget/,,2026-12-22,NH,No audits found on the site
+nc-city-kenly,minutes,pass,https://townofkenly.com/wp-content/uploads/2026/02/February-9-2026-Condensed-Agenda.pdf,,2026-12-22,NH,"Council agenda Feb 9, 2026"
+nc-city-kenly,records_contact,fail,https://townofkenly.com/contact-us/,,2026-12-22,NH,No mention of public records requests found
+nc-city-snow-hill,website,pass,https://www.snowhillnc.com/,,2026-12-22,NH,Official town site
+nc-city-snow-hill,budget,pass,"https://www.snowhillnc.com/June%208,%202026%20Minutes.pdf?t=202608111737520",,2026-12-22,NH,"Board minutes June 8, 2026 adopt FY2027 budget, amounts shown"
+nc-city-snow-hill,audit_online,partial,https://www.snowhillnc.com/government/town_audit_budget_reports.php,,2026-12-22,NH,FY2025 and FY2024 audits posted; FY2023 audit not posted
+nc-city-snow-hill,minutes,pass,"https://www.snowhillnc.com/DECEMBER%2014,%202026%20AGENDA.pdf?t=202612091725190",,2026-12-22,NH,"Board agenda Dec 14, 2026"
+nc-city-snow-hill,records_contact,fail,https://www.snowhillnc.com/government/town_audit_budget_reports.php,,2026-12-22,NH,No mention of public records requests found
+nc-city-walnut-cove,website,pass,https://www.townofwalnutcove.org/,,2026-12-22,NH,Official town site
+nc-city-walnut-cove,budget,pass,https://www.townofwalnutcove.org/JUNE%202026%20MEETING%20MINUTES%20FOR%20WEBSITE.pdf?t=202608071101570,,2026-12-22,NH,"Board minutes June 11, 2026 adopt the posted FY2027 budget ordinance as presented"
+nc-city-walnut-cove,audit_online,partial,https://www.townofwalnutcove.org/departments/finance.php,,2026-12-22,NH,FY2025 audit posted; FY2023 and FY2024 audits not posted
+nc-city-walnut-cove,minutes,pass,https://www.townofwalnutcove.org/BOC%20Meeting%20Minutes%2011.10.26.pdf?t=202612151624270,,2026-12-22,NH,"Board minutes Nov 10, 2026"
+nc-city-walnut-cove,records_contact,fail,https://www.townofwalnutcove.org/departments/town_clerk.php,,2026-12-22,NH,No mention of public records requests found
+nc-city-glen-alpine,website,pass,https://www.townofglenalpine.org/,,2026-12-22,NH,Official town site
+nc-city-glen-alpine,budget,fail,https://www.townofglenalpine.org/361-2/,,2026-12-22,NH,No FY2027 adopted budget posted; newest budget ordinance is FY2022
+nc-city-glen-alpine,audit_online,fail,https://www.townofglenalpine.org/361-2/,,2026-12-22,NH,No audits found on the site
+nc-city-glen-alpine,minutes,pass,http://www.townofglenalpine.org/wp-content/uploads/2026/10/Sept-2026-Regular-Meeting-Minutes.pdf,,2026-12-22,NH,Board minutes Sept 2026
+nc-city-glen-alpine,records_contact,fail,https://www.townofglenalpine.org/contact-us/,,2026-12-22,NH,No mention of public records requests found
+nc-city-jefferson,website,pass,https://townofjefferson.org/,,2026-12-22,NH,Official town site
+nc-city-jefferson,budget,fail,https://townofjefferson.org/index.php,,2026-12-22,NH,No budget found on the site
+nc-city-jefferson,audit_online,fail,https://townofjefferson.org/index.php,,2026-12-22,NH,No audits found on the site
+nc-city-jefferson,minutes,fail,https://townofjefferson.org/aldermen.php,,2026-12-22,NH,No agendas or minutes posted
+nc-city-jefferson,records_contact,fail,https://townofjefferson.org/contact.php,,2026-12-22,NH,No mention of public records requests found
+nc-city-pinebluff,website,pass,https://townofpinebluffnc.org/,,2026-12-22,NH,Official town site
+nc-city-pinebluff,budget,fail,https://townofpinebluffnc.org/administration-%26-finance,,2026-12-22,NH,"No FY2027 budget document posted; June 18, 2026 minutes accept it without amounts"
+nc-city-pinebluff,audit_online,fail,https://townofpinebluffnc.org/administration-%26-finance,,2026-12-22,NH,"FY2025 file is an audit results presentation, not audited statements; FY2023 and FY2024 audits posted"
+nc-city-pinebluff,minutes,pass,https://img1.wsimg.com/blobby/go/6b36e31f-9195-45ee-b869-44ca81650be6/downloads/e0e79884-2137-45e5-9cf2-22b5dc28b988/25-26%20FY%20MINUTES.pdf?ver=1797880495701,,2026-12-22,NH,"Board minutes June 18, 2026"
+nc-city-pinebluff,records_contact,pass,https://townofpinebluffnc.org/forms,,2026-12-22,NH,Public records request form posted
+nc-city-navassa,website,pass,https://www.townofnavassa.org/,,2026-12-22,NH,Official town site
+nc-city-navassa,budget,pass,https://www.townofnavassa.org/departments/fiscal_year_budget.php,,2026-12-22,NH,"FY2027 budget ordinance adopted June 18, 2026, amended Oct 2026"
+nc-city-navassa,audit_online,fail,https://www.townofnavassa.org/departments/fiscal_year_budget.php,,2026-12-22,NH,No audits found on the site
+nc-city-navassa,minutes,pass,https://www.townofnavassa.org/7_TC_26.pdf?t=202609091813160,,2026-12-22,NH,"Council minutes July 16, 2026"
+nc-city-navassa,records_contact,fail,https://townofnavassa.org/departments/administration.php,,2026-12-22,NH,No mention of public records requests found
+nc-city-denton,website,pass,https://www.townofdenton.com/,,2026-12-22,NH,Official town site
+nc-city-denton,budget,pass,https://www.townofdenton.com/wp-content/uploads/2026/07/2026_2027BudgetOrdinance.pdf,,2026-12-22,NH,FY2027 budget ordinance
+nc-city-denton,audit_online,pass,https://www.townofdenton.com/government/documents/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-denton,minutes,pass,https://www.townofdenton.com/wp-content/uploads/2026/06/20260406BOCMinutes.pdf,,2026-12-22,NH,"Board minutes April 6, 2026"
+nc-city-denton,records_contact,pass,https://www.townofdenton.com/public-records-request/,,2026-12-22,NH,Public records request form
+nc-city-bryson-city,website,pass,https://www.brysoncitync.gov/,,2026-12-22,NH,Official town site
+nc-city-bryson-city,budget,pass,https://www.brysoncitync.gov/uploads/dm/9655/2026_2027_fiscal_budget.pdf,,2026-12-22,NH,"FY2027 budget ordinance, approved June 15, 2026 per posted minutes"
+nc-city-bryson-city,audit_online,fail,https://www.brysoncitync.gov/index.asp?SEC=5AD53EF1-1E02-4B00-B021-CB1E32EC3B3F,,2026-12-22,NH,No audits found on the site
+nc-city-bryson-city,minutes,pass,https://www.brysoncitync.gov/uploads/dm/13742/August_3_2026_Meeting_Agenda.pdf,,2026-12-22,NH,"Board agenda Aug 3, 2026"
+nc-city-bryson-city,records_contact,fail,https://www.brysoncitync.gov/contact-us,,2026-12-22,NH,No page says where to send public records requests
+nc-city-chadbourn,website,pass,https://www.townofchadbourn.com/,,2026-12-22,NH,Official town site
+nc-city-chadbourn,budget,pass,https://www.townofchadbourn.com/clerk-finance-hr,,2026-12-22,NH,Approved FY2026-27 budget ordinance posted on the Clerk-Finance-HR page
+nc-city-chadbourn,audit_online,partial,https://www.townofchadbourn.com/clerk-finance-hr,,2026-12-22,NH,FY2025 and FY2024 audits posted; FY2023 audit not posted
+nc-city-chadbourn,minutes,pass,https://www.townofchadbourn.com/agendas-minutes,,2026-12-22,NH,"Town Council agenda packet for Aug 3, 2026 posted"
+nc-city-chadbourn,records_contact,fail,https://www.townofchadbourn.com/clerk-finance-hr,,2026-12-22,NH,No mention of public records requests found
