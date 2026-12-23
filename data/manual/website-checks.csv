@@ -19756,3 +19756,63 @@ nc-city-clyde,audit_online,fail,https://www.clydenc.us/board-of-aldermen-agenda-
 nc-city-clyde,minutes,pass,https://drive.google.com/file/d/1KbwVZixu7C8A_ajdmfgHiwnzykI-B4lK/view?usp=drive_web,,2026-12-22,NH,"Board minutes Oct 21, 2026"
 nc-city-clyde,records_contact,fail,https://www.clydenc.us/contact,,2026-12-22,NH,No public records request contact found
 nc-city-clyde,budget,pass,https://drive.google.com/file/d/1R7YKthE6-YVEMU4kKeK5I9wGiih7NUEZ/view?usp=drive_web,,2026-12-22,NH,"June 4, 2026 minutes approve the FY2027 budget, with a copy attached"
+nc-city-red-cross,website,pass,https://www.townofredcross.com/,,2026-12-22,NH,Town's own site; the listed address does not resolve
+nc-city-red-cross,budget,pass,https://www.townofredcross.com/_files/ugd/88cab6_8e1e6d90b6df4a80b38b0814c93bf32f.pdf,,2026-12-22,NH,FY2027 budget ordinance with amounts
+nc-city-red-cross,audit_online,pass,https://www.townofredcross.com/budgets,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted (scanned files)"
+nc-city-red-cross,minutes,pass,https://www.townofredcross.com/minutes,,2026-12-22,NH,"Council minutes Nov 9, 2026"
+nc-city-red-cross,records_contact,fail,https://www.townofredcross.com/contact-8,,2026-12-22,NH,General town hall and clerk contact only; no mention of public records requests
+nc-city-duck,website,pass,https://ducknc.gov/,,2026-12-22,NH,Town's own site
+nc-city-duck,budget,pass,https://ducknc.gov/town-council/budget/,,2026-12-22,NH,"FY2027 budget adopted June 3, 2026"
+nc-city-duck,audit_online,pass,https://ducknc.gov/town-council/budget/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-duck,minutes,pass,https://ducknc.gov/town-council/minutes/,,2026-12-22,NH,"Council agenda Nov 4, 2026"
+nc-city-duck,records_contact,fail,https://ducknc.gov/administration/,,2026-12-22,NH,"Clerk listed, no mention of public records requests"
+nc-city-stantonsburg,website,pass,https://www.townofstantonsburg.com/,,2026-12-22,NH,Town's own site
+nc-city-stantonsburg,budget,pass,https://www.townofstantonsburg.com/wp-content/uploads/2026/08/FY-26-27Budget-Resolution.pdf,,2026-12-22,NH,"FY2027 budget resolution (scan); June 8, 2026 minutes show approval"
+nc-city-stantonsburg,audit_online,fail,https://www.townofstantonsburg.com/town-documents/,,2026-12-22,NH,"No audit reports posted, including FY2025"
+nc-city-stantonsburg,minutes,pass,https://www.townofstantonsburg.com/agenda-a-minutes/,,2026-12-22,NH,"Council minutes Aug 20, 2026"
+nc-city-stantonsburg,records_contact,fail,https://www.townofstantonsburg.com/contact-us-2/,,2026-12-22,NH,No mention of public records requests found
+nc-city-pikeville,website,pass,https://pikevillenc.gov/,,2026-12-22,NH,Town's own site; the old address now belongs to someone else
+nc-city-pikeville,budget,pass,https://pikevillenc.gov/documents/545/June_Board_Minutes_2026.pdf,,2026-12-22,NH,"June 16, 2026 minutes adopt the FY2027 budget as presented; posted budget file is labeled proposed"
+nc-city-pikeville,audit_online,partial,https://pikevillenc.gov/financial-reports-audits,,2026-12-22,NH,FY2024 and FY2025 posted; FY2023 audit not posted
+nc-city-pikeville,minutes,pass,https://pikevillenc.gov/commissioner-s-meeting-minutes,,2026-12-22,NH,"Board minutes June 16, 2026"
+nc-city-pikeville,records_contact,pass,https://pikevillenc.gov/public-information-request,,2026-12-22,NH,Public information request page says how to submit
+nc-city-conway,website,pass,https://www.townofconwaync.com/,,2026-12-22,NH,Town's own official site
+nc-city-conway,budget,fail,https://www.townofconwaync.com/about-us/resources.html,,2026-12-22,NH,No FY2027 budget posted
+nc-city-conway,audit_online,fail,https://www.townofconwaync.com/about-us/resources.html,,2026-12-22,NH,"No audit reports posted, including FY2025"
+nc-city-conway,minutes,fail,https://www.townofconwaync.com/about-us/government.html,,2026-12-22,NH,No agendas or minutes posted
+nc-city-conway,records_contact,fail,https://www.townofconwaync.com/contact-us.html,,2026-12-22,NH,No mention of public records requests found
+nc-city-chocowinity,website,pass,https://www.chocowinitync.gov/,,2026-12-22,NH,Town's own site
+nc-city-chocowinity,budget,pass,https://www.chocowinitync.gov/SKM_C450i26061011100.pdf?t=202606101218260,,2026-12-22,NH,Signed FY2027 budget ordinance with amounts (scan)
+nc-city-chocowinity,audit_online,fail,https://www.chocowinitync.gov/document_center/index.php,,2026-12-22,NH,FY2023 posted; FY2024 and FY2025 audits not posted
+nc-city-chocowinity,minutes,pass,https://www.chocowinitync.gov/document_center/index.php,,2026-12-22,NH,October 2026 board minutes (posted Nov 2026)
+nc-city-chocowinity,records_contact,fail,https://www.chocowinitync.gov/contact_us/index.php,,2026-12-22,NH,No mention of public records requests found
+nc-city-catawba,website,pass,https://www.townofcatawbanc.org/,,2026-12-22,NH,Town's own site
+nc-city-catawba,budget,fail,https://www.townofcatawbanc.org/index.asp?SEC=3A02ADB7-7F70-46AD-ADA8-94326BE96C9C,,2026-12-22,NH,Budget page's latest is the FY2023 ordinance; no FY2027 budget posted
+nc-city-catawba,audit_online,fail,https://www.townofcatawbanc.org/index.asp?SEC=3A02ADB7-7F70-46AD-ADA8-94326BE96C9C,,2026-12-22,NH,"No audit reports posted, including FY2025"
+nc-city-catawba,minutes,fail,https://www.townofcatawbanc.org/index.asp?SEC=5C4F26C5-A0B5-438A-BEA0-D5A7A920EE20,,2026-12-22,NH,Meeting schedule only; no agendas or minutes posted
+nc-city-catawba,records_contact,fail,https://www.townofcatawbanc.org/index.asp?SEC=0404E37C-C1B8-4674-823F-4AFE55C46DCE,,2026-12-22,NH,No mention of public records requests found
+nc-city-newland,website,pass,https://www.townofnewland.org/,,2026-12-22,NH,Town's own site
+nc-city-newland,budget,fail,https://www.townofnewland.org/reports-forms,,2026-12-22,NH,Latest budget posted is FY2024; no FY2027 budget
+nc-city-newland,audit_online,fail,https://www.townofnewland.org/reports-forms,,2026-12-22,NH,FY2022 and FY2023 audits posted; FY2025 audit not posted (FY2024 and FY2025 not filed with the state)
+nc-city-newland,minutes,fail,https://www.townofnewland.org/meetings,,2026-12-22,NH,"No minutes dated on or after Dec 22, 2025; the link labeled Jan 2026 opens Jan 2025 minutes"
+nc-city-newland,records_contact,pass,https://www.townofnewland.org/_files/ugd/bfd7dd_40855edb9a4748cd9be79edc6ebb048b.pdf,,2026-12-22,NH,Public information request form
+nc-city-rosman,website,pass,https://www.townofrosman.com/,,2026-12-22,NH,Town's own site
+nc-city-rosman,budget,fail,https://www.townofrosman.com/about,,2026-12-22,NH,Only a FY2027 fee schedule; no budget posted
+nc-city-rosman,audit_online,fail,https://www.townofrosman.com/about,,2026-12-22,NH,"No audit reports posted, including FY2025"
+nc-city-rosman,minutes,fail,https://www.townofrosman.com/,,2026-12-22,NH,Meeting schedule only; no agendas or minutes posted
+nc-city-rosman,records_contact,fail,https://www.townofrosman.com/,,2026-12-22,NH,No mention of public records requests found
+nc-city-bogue,website,pass,https://www.bogue-nc.org/,,2026-12-22,NH,Town's own official site
+nc-city-bogue,budget,pass,https://www.bogue-nc.org/wp-content/uploads/2026/07/061526-FY-2026-2027-BUDGET-ORDINANCE.pdf,,2026-12-22,NH,"FY2027 budget ordinance; June 15, 2026 minutes show adoption"
+nc-city-bogue,audit_online,fail,https://www.bogue-nc.org/meetings-agendas/,,2026-12-22,NH,"No audit reports posted, including FY2025"
+nc-city-bogue,minutes,pass,https://www.bogue-nc.org/wp-content/uploads/2026/12/111626-TC-MEETING-MINUTES.pdf,,2026-12-22,NH,"Council minutes Nov 16, 2026"
+nc-city-bogue,records_contact,fail,https://www.bogue-nc.org/contact-us/,,2026-12-22,NH,No mention of public records requests found
+nc-city-grantsboro,website,pass,https://www.grantsboronc.com/,,2026-12-22,NH,Town's own site
+nc-city-grantsboro,budget,pass,https://www.grantsboronc.com/uploads/7/2/2/4/72245705/adopted_budget_2026-2027.pdf,,2026-12-22,NH,FY2027 adopted budget
+nc-city-grantsboro,audit_online,fail,https://www.grantsboronc.com/finance.html,,2026-12-22,NH,"No audit reports posted, including FY2025"
+nc-city-grantsboro,minutes,pass,https://www.grantsboronc.com/uploads/7/2/2/4/72245705/october_2026_minutes.pdf,,2026-12-22,NH,"Council minutes Oct 6, 2026"
+nc-city-grantsboro,records_contact,fail,https://www.grantsboronc.com/contact-us.html,,2026-12-22,NH,No mention of public records requests found
+nc-city-aulander,website,fail,,,2026-12-22,NH,No official website found
+nc-city-aulander,budget,fail,,,2026-12-22,NH,No official website found
+nc-city-aulander,audit_online,fail,,,2026-12-22,NH,No official website found
+nc-city-aulander,minutes,fail,,,2026-12-22,NH,No official website found
+nc-city-aulander,records_contact,fail,,,2026-12-22,NH,No official website found
