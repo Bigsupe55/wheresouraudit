@@ -20211,3 +20211,68 @@ nc-city-pollocksville,audit_online,fail,https://www.townofpollocksville.com/Fina
 nc-city-pollocksville,records_contact,fail,https://www.townofpollocksville.com/departments/clerk,,2026-12-23,NH,Clerk named as custodian of legal documents; no mention of public records requests
 nc-city-pollocksville,budget,pass,https://www.townofpollocksville.com/meetingfiles/40761/attachments/3437f78285a349128ae60c3d0ecc8b5a.pdf,,2026-12-23,NH,"FY2027 budget posted with the June 9, 2026 meeting; minutes of that meeting approve it"
 nc-city-pollocksville,minutes,pass,https://www.townofpollocksville.com/meetings/284/,,2026-12-23,NH,Town Board agenda and minutes for Nov 2026 posted
+nc-city-bostic,website,pass,https://townofbostic.com/,,2026-12-23,NH,Official town site
+nc-city-bostic,budget,fail,https://townofbostic.com/news-detail?item_id=41663,,2026-12-23,NH,Only a notice of the proposed FY2027 budget; no adopted budget posted
+nc-city-bostic,audit_online,fail,https://townofbostic.com/all-forms-and-reports,,2026-12-23,NH,No audit statements posted
+nc-city-bostic,minutes,pass,https://townofbostic.com/news-detail?item_id=43425,,2026-12-23,NH,"Special board meeting notice with agenda items, Oct 14, 2026"
+nc-city-bostic,records_contact,fail,https://townofbostic.com/administration,,2026-12-23,NH,No public records request contact found
+nc-city-saratoga,website,pass,https://townofsaratoganc.org/,,2026-12-23,NH,Official town site
+nc-city-saratoga,budget,fail,https://townofsaratoganc.org/all-forms-and-reports,,2026-12-23,NH,No FY2027 budget posted
+nc-city-saratoga,audit_online,fail,https://townofsaratoganc.org/all-forms-and-reports,,2026-12-23,NH,No audit statements posted
+nc-city-saratoga,minutes,fail,https://townofsaratoganc.org/commissioners,,2026-12-23,NH,No agenda or minutes from the past year; only the meeting schedule
+nc-city-saratoga,records_contact,fail,https://townofsaratoganc.org/contact-us,,2026-12-23,NH,Only says email may be public record; no request contact
+nc-city-ruth,website,pass,https://www.townofruthnc.gov/,,2026-12-23,NH,Official town site
+nc-city-ruth,budget,pass,https://www.townofruthnc.gov/sites/default/files/fileattachments/administration/page/2364/budget_binder_2026-2027.pdf,,2026-12-23,NH,"FY2027 budget ordinance adopted June 30, 2026"
+nc-city-ruth,audit_online,fail,https://www.townofruthnc.gov/documents,,2026-12-23,NH,No audit statements posted
+nc-city-ruth,minutes,pass,https://mccmeetings.blob.core.usgovcloudapi.net/ruthnc-pubu/MEET-Minutes-9d7b5ee47613474dae47b3b132526f40.pdf,,2026-12-23,NH,"Town Council minutes Oct 27, 2026"
+nc-city-ruth,records_contact,fail,https://www.townofruthnc.gov/contact,,2026-12-23,NH,No public records request contact found
+nc-city-bethania,website,pass,https://townofbethania.org/bethania-government/,,2026-12-23,NH,Official town site
+nc-city-bethania,budget,pass,https://townofbethania.org/wp-content/uploads/2026/07/Budget-Ordinance-7-1-26-to-6-30-27.pdf,,2026-12-23,NH,"FY2027 budget ordinance; June 11, 2026 minutes show adoption"
+nc-city-bethania,audit_online,fail,https://townofbethania.org/bethania-government/budget-for-bethania/,,2026-12-23,NH,No audit statements posted
+nc-city-bethania,minutes,pass,https://townofbethania.org/wp-content/uploads/2026/11/TOWN-OF-BETHANIA-MTG-10-8-26.pdf,,2026-12-23,NH,"Board of Commissioners minutes Oct 8, 2026"
+nc-city-bethania,records_contact,fail,https://townofbethania.org/contact-us/,,2026-12-23,NH,No public records request contact found
+nc-city-bridgeton,website,pass,https://townofbridgetonnc.gov/,,2026-12-23,NH,Official town site
+nc-city-bridgeton,budget,fail,https://townofbridgetonnc.gov/annual-budget,,2026-12-23,NH,Budget page has no budget document
+nc-city-bridgeton,audit_online,fail,https://townofbridgetonnc.gov/financial-reports-audits,,2026-12-23,NH,Audit page has no documents; FY2025 not filed with the state
+nc-city-bridgeton,minutes,fail,https://townofbridgetonnc.gov/agendas,,2026-12-23,NH,Agenda folder is empty and minutes page says coming soon
+nc-city-bridgeton,records_contact,pass,https://townofbridgetonnc.gov/open-records,,2026-12-23,NH,Says to file a written request and contact Town Hall
+nc-city-dover,website,fail,,,2026-12-23,NH,No official website found
+nc-city-dover,budget,fail,,,2026-12-23,NH,No official website found
+nc-city-dover,audit_online,fail,,,2026-12-23,NH,No official website found
+nc-city-dover,minutes,fail,,,2026-12-23,NH,No official website found
+nc-city-dover,records_contact,fail,,,2026-12-23,NH,No official website found
+nc-city-bunn,website,pass,https://townofbunn.org/,,2026-12-23,NH,Official town site
+nc-city-bunn,budget,fail,https://townofbunn.org/wp-content/uploads/2025/05/Budget-Ordinance-FY-2025-2026-Rev-1.pdf,,2026-12-23,NH,Latest budget ordinance found is FY2026; no FY2027 budget posted
+nc-city-bunn,audit_online,fail,https://townofbunn.org/government/,,2026-12-23,NH,No audit statements posted
+nc-city-bunn,minutes,fail,https://townofbunn.org/government/,,2026-12-23,NH,No agenda or minutes from the past year found
+nc-city-bunn,records_contact,fail,https://townofbunn.org/contact/,,2026-12-23,NH,No public records request contact found
+nc-city-falcon,website,pass,https://town-of-falcon.com/,,2026-12-23,NH,Official town site
+nc-city-falcon,budget,fail,https://town-of-falcon.com/fee-schedule-budget/,,2026-12-23,NH,Budget page stops at FY2026; no adopted FY2027 amounts posted
+nc-city-falcon,audit_online,fail,https://town-of-falcon.com/fee-schedule-budget/,,2026-12-23,NH,No audit statements posted
+nc-city-falcon,minutes,pass,https://town-of-falcon.com/wp-content/uploads/2026/09/August-17-2026_0001.pdf,,2026-12-23,NH,"Board of Commissioners minutes Aug 17, 2026"
+nc-city-falcon,records_contact,fail,https://town-of-falcon.com/contact/,,2026-12-23,NH,No public records request contact found
+nc-city-stovall,website,pass,https://www.stovallnc.org/,,2026-12-23,NH,Official town site
+nc-city-stovall,budget,fail,https://www.stovallnc.org/post/june-2026-meeting-minutes,,2026-12-23,NH,"June 16, 2026 minutes adopt the FY2027 budget ordinance but give no amounts or copy"
+nc-city-stovall,audit_online,fail,https://www.stovallnc.org/reports,,2026-12-23,NH,No audit statements posted
+nc-city-stovall,minutes,pass,https://www.stovallnc.org/post/september-2026-meeting-minutes,,2026-12-23,NH,"Board of Commissioners minutes, September 2026"
+nc-city-stovall,records_contact,fail,https://www.stovallnc.org/local-government,,2026-12-23,NH,No public records request contact found
+nc-city-calypso,website,pass,https://www.townofcalypsonc.org/,,2026-12-23,NH,Official town site
+nc-city-calypso,budget,fail,https://www.townofcalypsonc.org/government,,2026-12-23,NH,No budget posted
+nc-city-calypso,audit_online,fail,https://www.townofcalypsonc.org/government,,2026-12-23,NH,No audit statements posted
+nc-city-calypso,minutes,fail,https://www.townofcalypsonc.org/minutes,,2026-12-23,NH,Minutes page says coming soon
+nc-city-calypso,records_contact,fail,https://www.townofcalypsonc.org/minutes,,2026-12-23,NH,Only says minutes can be inspected at the Clerk's Office; no records request contact
+nc-city-sims,website,pass,https://www.townofsimsnc.com/,,2026-12-23,NH,Official town site
+nc-city-sims,budget,fail,https://www.townofsimsnc.com/documents,,2026-12-23,NH,No FY2027 budget posted
+nc-city-sims,audit_online,fail,https://www.townofsimsnc.com/documents,,2026-12-23,NH,No audit statements posted; FY2025 not filed with the state
+nc-city-sims,minutes,fail,https://www.townofsimsnc.com/new-page-73,,2026-12-23,NH,No agenda or minutes posted; only meeting schedules
+nc-city-sims,records_contact,pass,https://www.townofsimsnc.com/public-records,,2026-12-23,NH,Public records request page
+nc-city-waco,website,pass,http://www.townofwaco.com/,,2026-12-23,NH,Official town site
+nc-city-waco,budget,fail,http://www.townofwaco.com/uploads---ordinances.html,,2026-12-23,NH,No FY2027 adopted budget posted
+nc-city-waco,audit_online,fail,http://www.townofwaco.com/uploads---ordinances.html,,2026-12-23,NH,No audit statements posted
+nc-city-waco,minutes,pass,https://nebula.wsimg.com/36ab103b8262d43f6408ebe4527716a0?AccessKeyId=70E5B1B73791973A36F3&disposition=0&alloworigin=1,,2026-12-23,NH,"Town Board meeting agenda, Nov 16, 2026"
+nc-city-waco,records_contact,fail,http://www.townofwaco.com/contact-us.html,,2026-12-23,NH,No public records request contact found
+nc-city-atkinson,website,pass,https://www.atkinsonnc.org/,,2026-12-23,NH,Official town site
+nc-city-atkinson,budget,fail,https://www.atkinsonnc.org/minutes-and-agendas/,,2026-12-23,NH,"No FY2027 adopted budget posted; June 4, 2026 minutes have no adoption"
+nc-city-atkinson,audit_online,fail,https://www.atkinsonnc.org/minutes-and-agendas/,,2026-12-23,NH,No audit statements posted
+nc-city-atkinson,minutes,pass,https://www.atkinsonnc.org/app/download/971619444/June+4+2026.pdf,,2026-12-23,NH,"Town Board minutes June 4, 2026"
+nc-city-atkinson,records_contact,fail,https://www.atkinsonnc.org/contact-us/,,2026-12-23,NH,No public records request contact found
