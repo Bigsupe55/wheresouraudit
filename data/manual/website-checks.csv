@@ -19746,3 +19746,8 @@ nc-city-cleveland,audit_online,fail,https://townofclevelandnc.gov/government/,,2
 nc-city-cleveland,records_contact,fail,https://townofclevelandnc.gov/government/,,2026-12-22,NH,Public Record Request menu item has no link or instructions
 nc-city-cleveland,minutes,pass,https://townofclevelandnc.gov/government/agendas-minutes/,,2026-12-22,NH,"Board agenda for July 17, 2026 and minutes for June 17, 2026 posted"
 nc-city-cleveland,budget,fail,https://townofclevelandnc.gov/wp-content/uploads/2026/07/BoardAgenda-June30-2026.pdf,,2026-12-22,NH,"June 30, 2026 agenda lists the FY2027 budget hearing; no adopted budget posted"
+nc-city-maysville,website,pass,https://townofmaysville.org/,,2026-12-22,NH,Official town site
+nc-city-maysville,budget,pass,https://townofmaysville.org/DocumentCenter/View/2762/FY-2026-2027-Operating-Budget-Ordinance,,2026-12-22,NH,"FY2027 budget ordinance adopted June 4, 2026"
+nc-city-maysville,audit_online,fail,https://townofmaysville.org/155/Finance,,2026-12-22,NH,FY2023 audit posted; FY2024 and FY2025 not posted
+nc-city-maysville,records_contact,fail,https://townofmaysville.org/153/Administration,,2026-12-22,NH,No public records request contact found
+nc-city-maysville,minutes,pass,https://townofmaysville.org/DocumentCenter/Index/24,,2026-12-22,NH,"Board of Commissioners minutes for Nov 19, 2026 and agenda for Dec 3, 2026 posted"

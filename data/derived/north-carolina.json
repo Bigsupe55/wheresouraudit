@@ -55739,22 +55739,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 72,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-maysville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofmaysville.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-maysville",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://townofmaysville.org/DocumentCenter/View/2762/FY-2026-2027-Operating-Budget-Ordinance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance adopted June 4, 2026"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-maysville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofmaysville.org/155/Finance",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "FY2023 audit posted; FY2024 and FY2025 not posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-maysville",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofmaysville.org/DocumentCenter/Index/24",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board of Commissioners minutes for Nov 19, 2026 and agenda for Dec 3, 2026 posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-maysville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofmaysville.org/153/Administration",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request contact found"
+        }
       },
       "letter": {
         "fy": "2026",
