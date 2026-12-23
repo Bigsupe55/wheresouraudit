@@ -5359,7 +5359,7 @@
       "county": "Beaufort",
       "fips": "3701303840",
       "population": 245,
-      "website": null,
+      "website": "https://townofbathnc.com/",
       "url": "/nc/city/bath/",
       "status": {
         "key": "on_time",
@@ -5450,22 +5450,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 57,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-bath",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofbathnc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-bath",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://townofbathnc.com/for-residents/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No adopted FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-bath",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofbathnc.com/for-residents/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit reports posted; FY2025 not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-bath",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://townofbathnc.com/town-council-recent-minutes-of-meetings/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Meeting dates only; home page notice for Jan 11, 2027 gives no real agenda; no minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-bath",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofbathnc.com/contactus/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "General contact only; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -14003,7 +14048,7 @@
       "county": "Moore",
       "fips": "3712509800",
       "population": 249,
-      "website": null,
+      "website": "https://townofcameron.com/",
       "url": "/nc/city/cameron/",
       "status": {
         "key": "on_time",
@@ -14082,22 +14127,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-cameron",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofcameron.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-cameron",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://townofcameron.com/proposed-budget/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "FY2027 adopted budget and adopted budget ordinance listed"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-cameron",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofcameron.com/reports/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit reports posted; FY2025 not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-cameron",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofcameron.com/meetings/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Agenda for the Nov 17, 2026 meeting posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-cameron",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofcameron.com/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Clerk contact only; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -20630,22 +20720,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 0,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-colerain",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "nc-city-colerain",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-colerain",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-colerain",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-colerain",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -23070,7 +23205,7 @@
       "county": "Washington",
       "fips": "3718715420",
       "population": 208,
-      "website": null,
+      "website": "https://townofcreswell.com/",
       "url": "/nc/city/creswell/",
       "status": {
         "key": "on_time",
@@ -23161,22 +23296,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 65,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-creswell",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofcreswell.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-creswell",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://townofcreswell.com/documents/215/Annual_Signed_Budget_FY_2026-2027.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "FY2027 signed budget ordinance with amounts"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-creswell",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofcreswell.com/financial-reports-audits",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit reports posted; FY2025 not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-creswell",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofcreswell.com/documents/215/October_2026_Minutes.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Board minutes, October 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-creswell",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofcreswell.com/contact-us",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Contact form; public records requests not addressed"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -24938,22 +25118,67 @@
       "pts": [
         40,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 57,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-dillsboro",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.dillsboronc.info/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-dillsboro",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.dillsboronc.info/government/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No adopted FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-dillsboro",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.dillsboronc.info/government/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit reports posted; FY2025 not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-dillsboro",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.dillsboronc.info/government/275-2/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Meeting schedule only; no agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-dillsboro",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.dillsboronc.info/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "General contact only; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -30016,22 +30241,67 @@
       "pts": [
         0,
         null,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "graded": false,
       "gradable": true,
       "score": null,
       "grade": null,
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-eureka",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "nc-city-eureka",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-eureka",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-eureka",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-eureka",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -35440,7 +35710,7 @@
       "county": "Gates",
       "fips": "3707325680",
       "population": 262,
-      "website": null,
+      "website": "https://gatesville.org/",
       "url": "/nc/city/gatesville/",
       "status": {
         "key": "on_time",
@@ -35531,22 +35801,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-gatesville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://gatesville.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town council site"
+        },
+        "budget": {
+          "entity_id": "nc-city-gatesville",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://gatesville.org/meetings-%26-town-services",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No adopted FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-gatesville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://gatesville.org/meetings-%26-town-services",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit reports posted; FY2025 not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-gatesville",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://gatesville.org/meetings-%26-town-services",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Meeting schedule only; no agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-gatesville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://gatesville.org/contact-us",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "General contact only; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -36304,7 +36619,7 @@
       "county": "Chatham",
       "fips": "3703726920",
       "population": 239,
-      "website": null,
+      "website": "https://townofgoldston.gov/",
       "url": "/nc/city/goldston/",
       "status": {
         "key": "on_time",
@@ -36383,22 +36698,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-goldston",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofgoldston.gov/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-goldston",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://files.heygov.com/townofgoldston.gov/meetings/me_01ks3c4esbs8gkn3q6kcbxvwfx/june-1-2026-minutes-apprvd-signed-with-attach.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance, adopted June 1, 2026, attached to that meeting's minutes"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-goldston",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofgoldston.gov/ordinances-and-plans/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit reports posted; FY2025 not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-goldston",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofgoldston.gov/meetings/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Agenda for Dec 7, 2026 and minutes for Oct 5, 2026 posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-goldston",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofgoldston.gov/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "General contact only; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2026",
@@ -45163,22 +45523,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        10,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 95,
+      "grade": "A",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-indian-beach",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.indianbeach.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-indian-beach",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.indianbeach.org/Budget",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance, adopted June 10, 2026"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-indian-beach",
+          "item": "audit_online",
+          "result": "pass",
+          "url": "https://www.indianbeach.org/annualaudit",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "FY2023, FY2024 and FY2025 audits posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-indian-beach",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.indianbeach.org/agendasandminutes",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Minutes for Aug 12, 2026 posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-indian-beach",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.indianbeach.org/contactus",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "General contact only; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -69850,7 +70255,7 @@
       "county": "Martin",
       "fips": "3711750540",
       "population": 239,
-      "website": null,
+      "website": "https://parmelenc.com/",
       "url": "/nc/city/parmele/",
       "status": {
         "key": "late",
@@ -69941,22 +70346,67 @@
       "pts": [
         20,
         7,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 42,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-parmele",
+          "item": "website",
+          "result": "pass",
+          "url": "https://parmelenc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-parmele",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://parmelenc.com/index.php/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No adopted FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-parmele",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://parmelenc.com/index.php/documents",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit reports posted; FY2025 not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-parmele",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.parmelenc.com/images/Documents/SpecialCalled122126.png",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Special board meeting notice with agenda items, Dec 21, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-parmele",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://parmelenc.com/index.php/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "General contact only; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -84373,7 +84823,7 @@
       "county": "Randolph",
       "fips": "3715160080",
       "population": 236,
-      "website": null,
+      "website": "https://townofseagrove.org/",
       "url": "/nc/city/seagrove/",
       "status": {
         "key": "late",
@@ -84452,22 +84902,67 @@
       "pts": [
         20,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 45,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-seagrove",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofseagrove.org/index.html",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-seagrove",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://townofseagrove.org/uploads/3/4/3/6/34366659/26-27_budget_ordinance1.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance with amounts"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-seagrove",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofseagrove.org/town-meeting-minutes.html",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Monthly financials only; no FY2025 audit posted"
+        },
+        "minutes": {
+          "entity_id": "nc-city-seagrove",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://townofseagrove.org/uploads/3/4/3/6/34366659/nov_2026.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Commissioners minutes Nov 10, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-seagrove",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofseagrove.org/contact-us.html",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Clerk email listed; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -90474,22 +90969,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 40,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-stonewall",
+          "item": "website",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "budget": {
+          "entity_id": "nc-city-stonewall",
+          "item": "budget",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-stonewall",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-stonewall",
+          "item": "minutes",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-stonewall",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No official website found"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -94003,7 +94543,7 @@
       "county": "Jones",
       "fips": "3710368320",
       "population": 234,
-      "website": "http://www.co.jones.nc.us.trenton.htm",
+      "website": "https://townoftrenton.com/",
       "url": "/nc/city/trenton/",
       "status": {
         "key": "on_time",
@@ -94094,22 +94634,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-trenton",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townoftrenton.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site linked from the county site"
+        },
+        "budget": {
+          "entity_id": "nc-city-trenton",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://djewell1.wixsite.com/townoftrenton/services",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No adopted FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-trenton",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://djewell1.wixsite.com/townoftrenton/services",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit reports posted; FY2025 not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-trenton",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://djewell1.wixsite.com/townoftrenton/commissioners",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-trenton",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://djewell1.wixsite.com/townoftrenton/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "General contact only; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -94793,7 +95378,7 @@
       "county": "Sampson",
       "fips": "3716368740",
       "population": 213,
-      "website": null,
+      "website": "https://townofturkeync.com/",
       "url": "/nc/city/turkey/",
       "status": {
         "key": "on_time",
@@ -94884,22 +95469,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 50,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-turkey",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofturkeync.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-turkey",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://townofturkeync.com/about-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No adopted FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-turkey",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofturkeync.com/about-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit reports posted; FY2025 not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-turkey",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://townofturkeync.com/events/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Meeting schedule only; no agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-turkey",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofturkeync.com/contact-us/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "General contact only; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
@@ -95911,7 +96541,7 @@
       "county": "Pamlico",
       "fips": "3713769720",
       "population": 240,
-      "website": null,
+      "website": "https://www.vandemerenc.com/",
       "url": "/nc/city/vandemere/",
       "status": {
         "key": "on_time",
@@ -96002,22 +96632,67 @@
       "pts": [
         40,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 60,
+      "grade": "D",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-vandemere",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.vandemerenc.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-vandemere",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.vandemerenc.com/_files/ugd/f75cde_8b37d2d333434236b2d6af7a38741c5e.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "FY2027 budget ordinance with amounts, adopted July 20, 2026"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-vandemere",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.vandemerenc.com/copy-of-2022",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audit reports posted; FY2025 not found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-vandemere",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.vandemerenc.com/copy-of-community",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Meeting dates listed; no 2026 board agendas or minutes found, linked archive shows 2024"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-vandemere",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.vandemerenc.com/copy-of-community",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Clerk contact only; public records requests not mentioned"
+        }
       },
       "letter": {
         "fy": "2025",
