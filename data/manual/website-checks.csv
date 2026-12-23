@@ -19816,3 +19816,68 @@ nc-city-aulander,budget,fail,,,2026-12-22,NH,No official website found
 nc-city-aulander,audit_online,fail,,,2026-12-22,NH,No official website found
 nc-city-aulander,minutes,fail,,,2026-12-22,NH,No official website found
 nc-city-aulander,records_contact,fail,,,2026-12-22,NH,No official website found
+nc-city-dobbins-heights,website,pass,https://www.dobbinsheights.com/,,2026-12-22,NH,Official town website
+nc-city-dobbins-heights,budget,fail,https://www.dobbinsheights.com/government,,2026-12-22,NH,No adopted FY2027 budget found on the site
+nc-city-dobbins-heights,audit_online,fail,https://www.dobbinsheights.com/government,,2026-12-22,NH,No audited financial statements found; FY2025 audit not posted
+nc-city-dobbins-heights,minutes,fail,https://www.dobbinsheights.com/dobbinsheightshomepage,,2026-12-22,NH,"Meeting dates listed, no agendas or minutes posted"
+nc-city-dobbins-heights,records_contact,fail,https://www.dobbinsheights.com/administration,,2026-12-22,NH,No public records request information found
+nc-city-kenansville,website,pass,https://kenansville.org/,,2026-12-22,NH,Official town website
+nc-city-kenansville,budget,fail,https://kenansville.org/recent-news,,2026-12-22,NH,"FY2027 budget hearing notice and agendas posted, adopted budget ordinance not found"
+nc-city-kenansville,audit_online,fail,https://kenansville.org/finance-officer,,2026-12-22,NH,No audited financial statements found; FY2025 audit not posted
+nc-city-kenansville,minutes,pass,https://kenansville.org/documents/627/2026_August_Agenda__1_.pdf,,2026-12-22,NH,"Board of Commissioners agenda Aug 4, 2026"
+nc-city-kenansville,records_contact,pass,https://kenansville.org/public-information-request,,2026-12-22,NH,Page says how to submit public information requests
+nc-city-beech-mountain,website,pass,https://townofbeechmountain.com/,,2026-12-22,NH,Official town website
+nc-city-beech-mountain,budget,pass,https://townofbeechmountain.com/wp-content/uploads/0000-For-website-as-of-6.10.2026-Budget-have-been-pass-by-town-council-Do-Not-Edit.pdf,,2026-12-22,NH,"FY2027 budget ordinance with amounts, ordained June 9, 2026"
+nc-city-beech-mountain,audit_online,pass,https://townofbeechmountain.com/finance/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audited financial statements posted"
+nc-city-beech-mountain,minutes,pass,https://townofbeechmountain.civicweb.net/document/105667/Regular%20Town%20Council%20-%2008%20Dec%202026.pdf?handle=D61F6746A25E48D1A65E125A57BE44F7,,2026-12-22,NH,"Town Council agenda Dec 8, 2026"
+nc-city-beech-mountain,records_contact,pass,https://townofbeechmountain.com/town-clerk/,,2026-12-22,NH,Town Clerk page has public records request form
+nc-city-sedalia,website,pass,http://www.sedalianc.org/,,2026-12-22,NH,Official town website
+nc-city-sedalia,budget,fail,https://nebula.wsimg.com/caddade8df6699d5c73038abee2f41bc?AccessKeyId=4A2F082D4EC4BCF3289B&disposition=0&alloworigin=1,,2026-12-22,NH,"Minutes show the FY2027 budget ordinance approved June 29, 2026, but no amounts are posted"
+nc-city-sedalia,audit_online,fail,http://www.sedalianc.org/agendas-minutes.html,,2026-12-22,NH,No audited financial statements found; FY2025 audit not posted
+nc-city-sedalia,minutes,pass,https://nebula.wsimg.com/600fd21adc2d29d044873f4a57f98fd3?AccessKeyId=4A2F082D4EC4BCF3289B&disposition=0&alloworigin=1,,2026-12-22,NH,"Council agenda meeting document Oct 26, 2026"
+nc-city-sedalia,records_contact,fail,http://www.sedalianc.org/council-clerk.html,,2026-12-22,NH,No public records request information found
+nc-city-kingstown,website,fail,,,2026-12-22,NH,No official website found
+nc-city-kingstown,budget,fail,,,2026-12-22,NH,No official website found
+nc-city-kingstown,audit_online,fail,,,2026-12-22,NH,No official website found
+nc-city-kingstown,minutes,fail,,,2026-12-22,NH,No official website found
+nc-city-kingstown,records_contact,fail,,,2026-12-22,NH,No official website found
+nc-city-misenheimer,website,pass,https://villageofmisenheimernc.gov/,,2026-12-22,NH,Official village site; the listed address now belongs to someone else
+nc-city-misenheimer,budget,pass,https://villageofmisenheimernc.gov/wp-content/uploads/2026/06/Budget-Ordinance-26-27-signed.pdf,,2026-12-22,NH,"FY2027 signed budget ordinance, approved June 15, 2026 per minutes"
+nc-city-misenheimer,audit_online,fail,https://villageofmisenheimernc.gov/agendas-minutes/,,2026-12-22,NH,No audited financial statements posted; FY2025 audit not posted
+nc-city-misenheimer,minutes,pass,https://villageofmisenheimernc.gov/wp-content/uploads/2026/10/Agenda-101226.pdf,,2026-12-22,NH,"Village Council agenda Oct 12, 2026"
+nc-city-misenheimer,records_contact,fail,https://villageofmisenheimernc.gov/village-council/,,2026-12-22,NH,No public records request information found
+nc-city-wade,website,pass,https://wadenc.com/index.pl,,2026-12-22,NH,Official town website
+nc-city-wade,budget,fail,https://wadenc.com/meetings.pl,,2026-12-22,NH,No adopted FY2027 budget found on the site
+nc-city-wade,audit_online,fail,https://wadenc.com/government.pl,,2026-12-22,NH,No audited financial statements found; FY2025 audit not posted
+nc-city-wade,minutes,fail,https://wadenc.com/meetings.pl,,2026-12-22,NH,"Newest posted minutes are May 13, 2025"
+nc-city-wade,records_contact,fail,https://wadenc.com/contactus.pl,,2026-12-22,NH,No public records request information found
+nc-city-east-bend,website,pass,https://eastbendnc.com/,,2026-12-22,NH,Official town website
+nc-city-east-bend,budget,pass,https://eastbendnc.com/Reports/Budgets/BUD_2026_07.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 8, 2026"
+nc-city-east-bend,audit_online,fail,https://eastbendnc.com/reports.php,,2026-12-22,NH,No audited financial statements posted; FY2025 audit not posted
+nc-city-east-bend,minutes,pass,https://eastbendnc.com/Reports/Agendas/AGA_2026_12.pdf,,2026-12-22,NH,Board agenda December 2026
+nc-city-east-bend,records_contact,fail,https://eastbendnc.com/officials.php,,2026-12-22,NH,No public records request information found
+nc-city-wagram,website,pass,https://townofwagram.net/,,2026-12-22,NH,Official town website
+nc-city-wagram,budget,fail,https://townofwagram.net/2026%20Minutes%20Regular%20Board%20Meeting%2007.docx?t=202610161218560,,2026-12-22,NH,"Minutes show the FY2027 budget ordinance adopted June 30, 2026, but no amounts are posted"
+nc-city-wagram,audit_online,fail,https://townofwagram.net/agenda_and_minutes/index.php,,2026-12-22,NH,No audited financial statements posted; FY2025 audit not posted
+nc-city-wagram,minutes,pass,https://townofwagram.net/2026%20REGULAR%20BOARD%20MEETING%2009.docx?t=202610161222430,,2026-12-22,NH,Board of Commissioners minutes September 2026
+nc-city-wagram,records_contact,fail,https://townofwagram.net/department/administration.php,,2026-12-22,NH,No public records request information found
+nc-city-fallston,website,fail,,,2026-12-22,NH,No official website found
+nc-city-fallston,budget,fail,,,2026-12-22,NH,No official website found
+nc-city-fallston,audit_online,fail,,,2026-12-22,NH,No official website found
+nc-city-fallston,minutes,fail,,,2026-12-22,NH,No official website found
+nc-city-fallston,records_contact,fail,,,2026-12-22,NH,No official website found
+nc-city-whitakers,website,pass,https://townofwhitakers.org/,,2026-12-22,NH,Official town website
+nc-city-whitakers,budget,fail,https://townofwhitakers.org/government/board_meeting_minutes/index.php,,2026-12-22,NH,No adopted FY2027 budget found on the site
+nc-city-whitakers,audit_online,fail,https://townofwhitakers.org/government/index.php,,2026-12-22,NH,No audited financial statements found; FY2025 audit not posted
+nc-city-whitakers,minutes,fail,https://townofwhitakers.org/government/board_meeting_minutes/index.php,,2026-12-22,NH,"Newest posted meeting documents are from Dec 2025, before Dec 22, 2025"
+nc-city-whitakers,records_contact,fail,https://townofwhitakers.org/departments/town_clerk.php,,2026-12-22,NH,No public records request information found
+nc-city-winton,website,pass,https://townofwinton.org/,,2026-12-22,NH,Official town website
+nc-city-winton,budget,fail,https://townofwinton.org/frequently-asked-questions/,,2026-12-22,NH,No adopted FY2027 budget found on the site
+nc-city-winton,audit_online,fail,https://townofwinton.org/ordinances/,,2026-12-22,NH,No audited financial statements found; FY2025 audit not posted
+nc-city-winton,minutes,fail,https://townofwinton.org/frequently-asked-questions/,,2026-12-22,NH,No agendas or minutes posted
+nc-city-winton,records_contact,fail,https://townofwinton.org/frequently-asked-questions/,,2026-12-22,NH,No public records request information found
+nc-city-new-london,website,pass,https://www.newlondonnc.org/,,2026-12-22,NH,Official town website
+nc-city-new-london,budget,pass,https://www.newlondonnc.org/wp-content/uploads/2026/11/Budget-Ordinance-2026-2027.pdf,,2026-12-22,NH,"FY2027 budget ordinance, approved June 2, 2026 per minutes"
+nc-city-new-london,audit_online,fail,https://www.newlondonnc.org/49022-2/,,2026-12-22,NH,No audited financial statements posted; FY2025 audit not posted
+nc-city-new-london,minutes,pass,https://www.newlondonnc.org/wp-content/uploads/2026/12/Agenda-December-1-2026.pdf,,2026-12-22,NH,"Board of Commissioners agenda Dec 1, 2026"
+nc-city-new-london,records_contact,fail,https://www.newlondonnc.org/contact-us/,,2026-12-22,NH,No public records request information found
