@@ -19611,3 +19611,73 @@ nc-city-stem,budget,pass,https://storage.googleapis.com/juniper-media-library/10
 nc-city-stem,audit_online,fail,https://stemnc.org/town-government/,,2026-12-22,NH,No audited financial statements found
 nc-city-stem,records_contact,fail,https://stemnc.org/contact-us/,,2026-12-22,NH,No mention of public records requests found
 nc-city-stem,minutes,pass,https://stemnc.org/meetings/,,2026-12-22,NH,"Town Board agenda for Dec 9, 2026 and minutes for Nov 18, 2026 posted"
+nc-city-cooleemee,website,pass,https://www.cooleemee.org/,,2026-12-22,NH,Official town site
+nc-city-cooleemee,budget,fail,https://www.cooleemee.org/budget/,,2026-12-22,NH,Latest posted budget ordinance is 2024-2025; July 2026 minutes mention the 2026-2027 adoption but it is not posted
+nc-city-cooleemee,audit_online,fail,https://www.cooleemee.org/budget/,,2026-12-22,NH,No audited financial statements found; FY2023 to FY2025 not posted
+nc-city-cooleemee,minutes,pass,https://www.cooleemee.org/wp-content/uploads/2026/12/Agenda-12-14-2026.pdf,,2026-12-22,NH,"Board agenda Dec 14, 2026"
+nc-city-cooleemee,records_contact,fail,https://www.cooleemee.org/town-hall/,,2026-12-22,NH,No public records request contact found
+nc-city-norlina,website,pass,https://townofnorlina.com/,,2026-12-22,NH,Official town site
+nc-city-norlina,budget,fail,https://townofnorlina.com/budget/,,2026-12-22,NH,"Latest posted ordinance is FY22-23; June 1, 2026 minutes note adoption of 2026-2027 budget without amounts"
+nc-city-norlina,audit_online,fail,https://townofnorlina.com/budget/,,2026-12-22,NH,No audited financial statements found; FY2023 to FY2025 not posted
+nc-city-norlina,minutes,pass,https://townofnorlina.com/wp-content/uploads/2026/12/November-2nd-2026.pdf,,2026-12-22,NH,"Board minutes Nov 2, 2026"
+nc-city-norlina,records_contact,fail,https://townofnorlina.com/contact/,,2026-12-22,NH,No public records request contact found
+nc-city-holden-beach,website,pass,https://hbtownhall.com/,,2026-12-22,NH,Official town site
+nc-city-holden-beach,budget,pass,https://img1.wsimg.com/blobby/go/33823a15-c1dd-4855-8231-e746e7f3f203/downloads/1e9db7e1-de52-468c-b7bb-8c121af9a3bf/budget26-03.pdf?ver=1797873410200,,2026-12-22,NH,"2026-2027 budget ordinance adopted June 16, 2026"
+nc-city-holden-beach,audit_online,pass,https://hbtownhall.com/administration%2Ffinance,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-holden-beach,minutes,pass,https://img1.wsimg.com/blobby/go/33823a15-c1dd-4855-8231-e746e7f3f203/downloads/48bf7a95-27d0-48d7-bd68-60d121eae1d3/BOCagenda09-04-26(s).pdf?ver=1797873412594,,2026-12-22,NH,"Board of Commissioners agenda Sept 4, 2026"
+nc-city-holden-beach,records_contact,fail,https://hbtownhall.com/planning-%26-inspections,,2026-12-22,NH,Only a planning and inspections records request form found
+nc-city-brunswick,website,pass,https://townofbrunswicknc.gov/,,2026-12-22,NH,Official town site; several menu pages are not yet built
+nc-city-brunswick,budget,fail,https://townofbrunswicknc.gov/,,2026-12-22,NH,No adopted 2026-2027 budget found
+nc-city-brunswick,audit_online,fail,https://townofbrunswicknc.gov/,,2026-12-22,NH,No audited financial statements found; FY2023 to FY2025 not posted
+nc-city-brunswick,minutes,fail,https://townofbrunswicknc.gov/meetings/,,2026-12-22,NH,Agendas and Minutes page not found; no agenda or minutes located
+nc-city-brunswick,records_contact,fail,https://townofbrunswicknc.gov/public-records/,,2026-12-22,NH,Public records page linked in the menu is not found
+nc-city-middlesex,website,pass,https://townofmiddlesexnc.com/,,2026-12-22,NH,Official town site
+nc-city-middlesex,budget,pass,https://townofmiddlesexnc.com/wp-content/uploads/2026/09/6-16-2026-Meeting-Minutes.pdf,,2026-12-22,NH,"June 16, 2026 minutes adopt the 2026-2027 budget ordinance with fund totals"
+nc-city-middlesex,audit_online,fail,https://townofmiddlesexnc.com/,,2026-12-22,NH,No audited financial statements found; FY2023 to FY2025 not posted (FY2025 not filed with the state)
+nc-city-middlesex,minutes,pass,https://townofmiddlesexnc.com/october-19-2026-regular-session-minutes,,2026-12-22,NH,"Town board minutes Oct 19, 2026"
+nc-city-middlesex,records_contact,fail,https://townofmiddlesexnc.com/contact,,2026-12-22,NH,No public records request contact found
+nc-city-mcadenville,website,pass,https://townofmcadenville.org/,,2026-12-22,NH,Official town site
+nc-city-mcadenville,budget,pass,https://townofmcadenville.org/wp-content/uploads/2026/06/06.09.2026-Minutes-Regular-Meeting.pdf,,2026-12-22,NH,"June 9, 2026 minutes adopt the 2026-2027 budget ordinance with total"
+nc-city-mcadenville,audit_online,pass,https://townofmcadenville.org/government/staff-operations/budget/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audited statements posted"
+nc-city-mcadenville,minutes,pass,https://townofmcadenville.org/wp-content/uploads/2026/11/11.10.2026-Minutes-Regular-Meeting.pdf,,2026-12-22,NH,"Town Council minutes Nov 10, 2026"
+nc-city-mcadenville,records_contact,fail,https://townofmcadenville.org/contact/,,2026-12-22,NH,No public records request contact found
+nc-city-oriental,website,pass,https://townoforiental.com/,,2026-12-22,NH,Official town site
+nc-city-oriental,budget,pass,https://townoforiental.com/vertical/sites/%7B8227B748-6F08-4124-B0ED-02789B9A2F82%7D/uploads/2026-2027_Budget_Ordinance_.pdf,,2026-12-22,NH,"2026-2027 budget ordinance adopted July 14, 2026"
+nc-city-oriental,audit_online,pass,https://townoforiental.com/index.asp?SEC=B9886F7F-E000-4A8F-9EEB-809D53A64BBF,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-oriental,minutes,pass,https://townoforiental.com/index.asp?SEC=43AC35C3-624E-4502-A487-976E46A0A14B&DE=A91A844F-8E83-4263-891E-E23EBF9D4A71,,2026-12-22,NH,"Town Board minutes Oct 13, 2026"
+nc-city-oriental,records_contact,fail,https://townoforiental.com/contact,,2026-12-22,NH,No public records request contact found
+nc-city-rowland,website,fail,,,2026-12-22,NH,No official website found
+nc-city-rowland,budget,fail,,,2026-12-22,NH,No official website found
+nc-city-rowland,audit_online,fail,,,2026-12-22,NH,No official website found
+nc-city-rowland,minutes,fail,,,2026-12-22,NH,No official website found
+nc-city-rowland,records_contact,fail,,,2026-12-22,NH,No official website found
+nc-city-garysburg,website,pass,https://www.townofgarysburgnc.org/,,2026-12-22,NH,Official town site
+nc-city-garysburg,budget,fail,https://www.townofgarysburgnc.org/news,,2026-12-22,NH,No adopted 2026-2027 budget found
+nc-city-garysburg,audit_online,fail,https://www.townofgarysburgnc.org/news,,2026-12-22,NH,No audited financial statements found; FY2023 to FY2025 not posted
+nc-city-garysburg,minutes,fail,https://www.townofgarysburgnc.org/news/categories/notices,,2026-12-22,NH,No agendas or minutes posted; only public hearing and meeting notices
+nc-city-garysburg,records_contact,fail,https://www.townofgarysburgnc.org/contact,,2026-12-22,NH,No public records request contact found
+nc-city-montreat,website,pass,https://townofmontreat.org/,,2026-12-22,NH,Official town site
+nc-city-montreat,budget,pass,https://townofmontreat.org/wp-content/uploads/2026/07/FY26-27-Budget-Ordinance.pdf,,2026-12-22,NH,"2026-2027 budget ordinance; June 29, 2026 minutes record adoption"
+nc-city-montreat,audit_online,pass,https://townofmontreat.org/budget-finance/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audited statements posted"
+nc-city-montreat,minutes,pass,https://townofmontreat.org/wp-content/uploads/2026/12/PacketA.pdf,,2026-12-22,NH,"Town Council meeting packet Dec 10, 2026"
+nc-city-montreat,records_contact,pass,https://townofmontreat.org/records-request-form/,,2026-12-22,NH,Public records request form
+nc-city-belwood,website,fail,,,2026-12-22,NH,No official website found
+nc-city-belwood,budget,fail,,,2026-12-22,NH,No official website found
+nc-city-belwood,audit_online,fail,,,2026-12-22,NH,No official website found
+nc-city-belwood,minutes,fail,,,2026-12-22,NH,No official website found
+nc-city-belwood,records_contact,fail,,,2026-12-22,NH,No official website found
+nc-city-ellerbe,website,pass,https://www.ellerbenc.com/,,2026-12-22,NH,Official town site
+nc-city-ellerbe,budget,fail,https://www.ellerbenc.com/,,2026-12-22,NH,No adopted 2026-2027 budget found
+nc-city-ellerbe,audit_online,fail,https://www.ellerbenc.com/,,2026-12-22,NH,No audited financial statements found; FY2023 to FY2025 not posted
+nc-city-ellerbe,minutes,fail,https://www.ellerbenc.com/copy-of-2024-agendas,,2026-12-22,NH,"Newest posted agenda is Dec 1, 2025"
+nc-city-ellerbe,records_contact,fail,https://www.ellerbenc.com/,,2026-12-22,NH,No public records request contact found
+nc-city-rich-square,website,pass,https://richsquarenc.org/,,2026-12-22,NH,Official town site
+nc-city-rich-square,budget,fail,https://richsquarenc.org/news/public-hearing-fy-2026-2027-budget.html,,2026-12-22,NH,"Only a June 23, 2026 budget hearing notice; no adopted 2026-2027 budget posted"
+nc-city-rich-square,audit_online,fail,https://richsquarenc.org/our-town-rich-square-nc/document-repository.html?view=form,,2026-12-22,NH,No audited financial statements found; FY2023 to FY2025 not posted (FY2024 and FY2025 not filed with the state)
+nc-city-rich-square,minutes,pass,https://www.richsquarenc.org/files/20260917191054_030526-reg-board-mtg-miutes.pdf,,2026-12-22,NH,"Board of Commissioners minutes March 5, 2026"
+nc-city-rich-square,records_contact,fail,https://richsquarenc.org/contact.html,,2026-12-22,NH,No public records request contact found
+nc-city-vanceboro,website,pass,https://www.vanceboronc.com/,,2026-12-22,NH,Official town site
+nc-city-vanceboro,budget,fail,https://www.vanceboronc.com/downloads,,2026-12-22,NH,"July 6, 2026 minutes say the 2026-2027 budget was adopted June 29; the budget itself and its amounts are not posted"
+nc-city-vanceboro,audit_online,fail,https://www.vanceboronc.com/downloads,,2026-12-22,NH,No audited financial statements found; FY2023 to FY2025 not posted
+nc-city-vanceboro,minutes,pass,https://www.vanceboronc.com/_files/ugd/d5dbe8_47b9e8a723734fe7900925102497bda8.pdf,,2026-12-22,NH,"Board of Aldermen minutes Oct 5, 2026"
+nc-city-vanceboro,records_contact,fail,https://www.vanceboronc.com/contact-us,,2026-12-22,NH,No public records request contact found
