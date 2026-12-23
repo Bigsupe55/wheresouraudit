@@ -7801,22 +7801,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 70,
+      "grade": "C",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-beulaville",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.townofbeulaville.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-beulaville",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://www.townofbeulaville.com/government/agendas_minutes.php",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No adopted FY2027 budget found on the site"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-beulaville",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.townofbeulaville.com/departments/administration.php",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audited financial statements found"
+        },
+        "minutes": {
+          "entity_id": "nc-city-beulaville",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://www.townofbeulaville.com/government/agendas_minutes.php",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Agendas and Minutes page has no documents"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-beulaville",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.townofbeulaville.com/services/contact_us.php",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No mention of public records requests found"
+        }
       },
       "letter": {
         "fy": "2025",

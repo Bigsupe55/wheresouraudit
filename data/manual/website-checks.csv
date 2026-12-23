@@ -20146,3 +20146,8 @@ nc-city-robbins,audit_online,fail,https://www.townofrobbins.com/ordinancesandpol
 nc-city-robbins,minutes,pass,https://mccmeetings.blob.core.usgovcloudapi.net/robbinsnc-pubu/MEET-Packet-52533f3d9682437989c4fe5a6a691b80.pdf,,2026-12-23,NH,"Board meeting packet for April 9, 2026"
 nc-city-robbins,records_contact,pass,https://www.townofrobbins.com/agendasandmeetings,,2026-12-23,NH,Public record request email link
 nc-city-robbins,budget,pass,https://robbinsnc.portal.civicclerk.com/event/72/files,,2026-12-23,NH,"June 11, 2026 minutes in the July 16 packet adopt the FY2027 budget ordinance; ordinance with amounts is posted in the June meeting files"
+nc-city-beulaville,website,pass,https://www.townofbeulaville.com/,,2026-12-23,NH,Official town site
+nc-city-beulaville,audit_online,fail,https://www.townofbeulaville.com/departments/administration.php,,2026-12-23,NH,No audited financial statements found
+nc-city-beulaville,records_contact,fail,https://www.townofbeulaville.com/services/contact_us.php,,2026-12-23,NH,No mention of public records requests found
+nc-city-beulaville,budget,fail,https://www.townofbeulaville.com/government/agendas_minutes.php,,2026-12-23,NH,No adopted FY2027 budget found on the site
+nc-city-beulaville,minutes,fail,https://www.townofbeulaville.com/government/agendas_minutes.php,,2026-12-23,NH,Agendas and Minutes page has no documents
