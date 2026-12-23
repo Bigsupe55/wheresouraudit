@@ -19556,3 +19556,58 @@ nc-city-elm-city,budget,pass,https://www.townofelmcity.com/_files/ugd/4760ec_486
 nc-city-elm-city,audit_online,fail,https://www.townofelmcity.com/government,,2026-12-22,NH,No audit reports found on the town site
 nc-city-elm-city,minutes,pass,https://www.townofelmcity.com/minutes,,2026-12-22,NH,"Council minutes posted through Dec 15, 2026"
 nc-city-elm-city,records_contact,pass,https://www.townofelmcity.com/notices,,2026-12-22,NH,Notices page says official copies may be requested through the Town Clerk's office
+nc-city-roseboro,website,pass,https://www.roseboronc.com/,,2026-12-22,NH,Official town site
+nc-city-roseboro,budget,pass,https://www.roseboronc.com/AgendaCenter/ViewFile/Minutes/_05122026-12,,2026-12-22,NH,"FY2027 budget ordinance with amounts in May 12, 2026 minutes; June 9, 2026 minutes show it adopted as proposed"
+nc-city-roseboro,audit_online,fail,https://www.roseboronc.com/1201/Government,,2026-12-22,NH,No audited financial statements found on the town site
+nc-city-roseboro,minutes,pass,https://www.roseboronc.com/AgendaCenter/ViewFile/Agenda/_11102026-30,,2026-12-22,NH,"Board agenda Nov 10, 2026"
+nc-city-roseboro,records_contact,fail,https://www.roseboronc.com/1295/Forms,,2026-12-22,NH,No mention of public records requests found
+nc-city-highlands,website,pass,https://www.highlandsnc.org/,,2026-12-22,NH,Official town site
+nc-city-highlands,budget,pass,https://www.highlandsnc.org/AgendaCenter/ViewFile/Agenda/_07162026-98?packet=true,,2026-12-22,NH,"June 18, 2026 minutes show FY2027 budget ordinance approved as presented; ordinance with amounts is in the June 18 packet"
+nc-city-highlands,audit_online,fail,https://www.highlandsnc.org/1201/Administration,,2026-12-22,NH,No audited financial statements found on the current town site
+nc-city-highlands,minutes,pass,https://www.highlandsnc.org/AgendaCenter/ViewFile/Agenda/_12172026-122,,2026-12-22,NH,"Board agenda Dec 17, 2026"
+nc-city-highlands,records_contact,fail,https://www.highlandsnc.org/1232/Forms-Applications,,2026-12-22,NH,No mention of public records requests found
+nc-city-bayboro,website,pass,https://www.bayboronc.gov/,,2026-12-22,NH,Official town site
+nc-city-bayboro,budget,pass,https://339da544fd.clvaw-cdnwnd.com/577d2ef3513b08729ea37a49f9d0f932/200000105-8fd9a8fd9c/2026-06-23%20Meeting%20Minutes%20-%20SIGNED.pdf?ph=339da544fd,,2026-12-22,NH,"Council minutes June 23, 2026 adopt the FY2027 budget ordinance with amounts"
+nc-city-bayboro,audit_online,fail,https://www.bayboronc.gov/agendas-minutes2/,,2026-12-22,NH,No audited financial statements found
+nc-city-bayboro,minutes,pass,https://339da544fd.clvaw-cdnwnd.com/577d2ef3513b08729ea37a49f9d0f932/200000120-b95b3b95b5/2026-11-03%20Agenda-4.pdf?ph=339da544fd,,2026-12-22,NH,"Council agenda Nov 3, 2026"
+nc-city-bayboro,records_contact,fail,https://www.bayboronc.gov/contact/,,2026-12-22,NH,No mention of public records requests found
+nc-city-banner-elk,website,pass,https://townofbannerelk.org/,,2026-12-22,NH,Official town site
+nc-city-banner-elk,budget,fail,https://townofbannerelk.org/wp-content/uploads/2026/10/20260617-TC-June-17-2026.pdf,,2026-12-22,NH,"June 17, 2026 minutes show the FY2027 ordinance adopted but give no amounts; ordinance not posted"
+nc-city-banner-elk,audit_online,fail,https://townofbannerelk.org/finance/,,2026-12-22,NH,FY2025 audit not posted; latest posted is FY2024
+nc-city-banner-elk,minutes,pass,https://townofbannerelk.org/wp-content/uploads/2026/11/INFO-Staff-Reports-TC-September-2026-Meeting-Minutes.pdf,,2026-12-22,NH,Council minutes September 2026
+nc-city-banner-elk,records_contact,fail,https://townofbannerelk.org/departments/administration/town-staff/,,2026-12-22,NH,No mention of public records requests found
+nc-city-lucama,website,fail,,,2026-12-22,NH,No working official website: town site shows an account suspended page and the old address now belongs to someone else
+nc-city-lucama,budget,fail,,,2026-12-22,NH,No working official website: town site shows an account suspended page and the old address now belongs to someone else
+nc-city-lucama,audit_online,fail,,,2026-12-22,NH,No working official website: town site shows an account suspended page and the old address now belongs to someone else
+nc-city-lucama,minutes,fail,,,2026-12-22,NH,No working official website: town site shows an account suspended page and the old address now belongs to someone else
+nc-city-lucama,records_contact,fail,,,2026-12-22,NH,No working official website: town site shows an account suspended page and the old address now belongs to someone else
+nc-city-alamance,website,pass,https://www.villageofalamance.gov/,,2026-12-22,NH,Official village site
+nc-city-alamance,budget,pass,https://www.villageofalamance.com/wp-content/uploads/2026/08/JUNE-22ND-2026-MEETING-MINUTES.pdf,,2026-12-22,NH,"June 22, 2026 minutes adopt the FY2027 budget with fund totals"
+nc-city-alamance,audit_online,pass,https://www.villageofalamance.gov/government/village-of-alamance-audits/,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-city-alamance,minutes,pass,https://www.villageofalamance.gov/minutes/november-23rd-2026-meeting-minutes/,,2026-12-22,NH,"Council minutes Nov 23, 2026"
+nc-city-alamance,records_contact,pass,https://www.villageofalamance.com/wp-content/uploads/2025/11/Freedom-of-Information-Request.pdf,,2026-12-22,NH,Public records request form on village site
+nc-city-rhodhiss,website,pass,https://townofrhodhissnc.com/,,2026-12-22,NH,Official town site
+nc-city-rhodhiss,budget,fail,https://townofrhodhissnc.com/town-council/,,2026-12-22,NH,No adopted FY2027 budget found
+nc-city-rhodhiss,audit_online,fail,https://townofrhodhissnc.com/links/,,2026-12-22,NH,No audited financial statements found
+nc-city-rhodhiss,minutes,fail,https://townofrhodhissnc.com/mc-events/board-meeting-13/,,2026-12-22,NH,Calendar entries only; no agendas or minutes posted
+nc-city-rhodhiss,records_contact,fail,https://townofrhodhissnc.com/contact-us/,,2026-12-22,NH,No mention of public records requests found
+nc-city-walnut-creek,website,pass,https://www.walnutcreeknc.com/,,2026-12-22,NH,Official village site
+nc-city-walnut-creek,budget,pass,https://www.walnutcreeknc.com/download/2026-2027-budget-ordinance/,,2026-12-22,NH,"FY2027 budget ordinance adopted June 24, 2026"
+nc-city-walnut-creek,audit_online,fail,https://www.walnutcreeknc.com/document-library/,,2026-12-22,NH,No audited financial statements found
+nc-city-walnut-creek,records_contact,fail,https://www.walnutcreeknc.com/your-government/village-committees/,,2026-12-22,NH,Clerk email listed but no mention of public records requests
+nc-city-walnut-creek,minutes,pass,https://www.walnutcreeknc.com/document-library/,,2026-12-22,NH,Village Council minutes posted through Sept 2026
+nc-city-columbus,website,pass,https://www.columbusnc.com/,,2026-12-22,NH,Official town site
+nc-city-columbus,audit_online,fail,https://www.columbusnc.com/town_services/budget___finance.php,,2026-12-22,NH,FY2025 audit not posted (not filed with the state); FY2024 also missing; FY2023 posted
+nc-city-columbus,minutes,pass,https://www.columbusnc.com/1.%201.15.2026%20Agenda.pdf?t=202601141546340,,2026-12-22,NH,"Council agenda Jan 15, 2026"
+nc-city-columbus,records_contact,fail,https://www.columbusnc.com/town_government/agendas___minutes.php,,2026-12-22,NH,Clerk email for agenda and minutes requests only; no mention of public records requests
+nc-city-columbus,budget,pass,https://www.columbusnc.com/town_services/budget___finance.php,,2026-12-22,NH,Signed FY2027 budget ordinance linked on the budget and finance page
+nc-city-north-topsail-beach,website,pass,https://northtopsailbeachnc.gov/,,2026-12-22,NH,Official town site
+nc-city-north-topsail-beach,budget,pass,https://northtopsailbeachnc.gov/DocumentCenter/View/1185/FY-2026-2027-Adopted-Budget,,2026-12-22,NH,FY2027 adopted budget ordinance
+nc-city-north-topsail-beach,audit_online,pass,https://northtopsailbeachnc.gov/236/Audit-Reports,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audit reports posted"
+nc-city-north-topsail-beach,records_contact,pass,https://northtopsailbeachnc.gov/sitemap,,2026-12-22,NH,Site has a Public Records link to an online request portal
+nc-city-north-topsail-beach,minutes,pass,https://northtopsailbeachnc.gov/350/Agenda-Minutes,,2026-12-22,NH,"Meeting portal has the Dec 2, 2026 Board of Aldermen agenda"
+nc-city-stem,website,pass,https://stemnc.org/,,2026-12-22,NH,Official town site
+nc-city-stem,budget,pass,https://storage.googleapis.com/juniper-media-library/107/2026/07/Budget%20Ordinance%202026-2027.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 24, 2026"
+nc-city-stem,audit_online,fail,https://stemnc.org/town-government/,,2026-12-22,NH,No audited financial statements found
+nc-city-stem,records_contact,fail,https://stemnc.org/contact-us/,,2026-12-22,NH,No mention of public records requests found
+nc-city-stem,minutes,pass,https://stemnc.org/meetings/,,2026-12-22,NH,"Town Board agenda for Dec 9, 2026 and minutes for Nov 18, 2026 posted"
