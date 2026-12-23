@@ -20081,3 +20081,63 @@ nc-city-jackson,budget,fail,https://historicjacksonnc.com/jackson_nc_government.
 nc-city-jackson,audit_online,fail,https://historicjacksonnc.com/jackson_nc_government.php,,2026-12-22,NH,No audit reports found on the site
 nc-city-jackson,minutes,fail,https://historicjacksonnc.com/jackson_nc_calendar.php,,2026-12-22,NH,No agendas or minutes found on the site
 nc-city-jackson,records_contact,fail,https://historicjacksonnc.com/jackson_nc_contact.php,,2026-12-22,NH,No mention of public records requests found
+nc-city-caswell-beach,website,pass,https://www.caswellbeach.org/,,2026-12-22,NH,Official town website
+nc-city-caswell-beach,budget,pass,https://www.caswellbeach.org/DocumentCenter/View/278/FY2026-27-Annual-Budget,,2026-12-22,NH,FY2027 adopted annual budget
+nc-city-caswell-beach,audit_online,pass,https://www.caswellbeach.org/DocumentCenter/View/522/2025-Audit-Report,,2026-12-22,NH,"Audit reports for 2023, 2024 and 2025 posted"
+nc-city-caswell-beach,minutes,pass,https://www.caswellbeach.org/DocumentCenter/View/294/September-10---2026-Regular-Meeting-Agenda-Packet,,2026-12-22,NH,"Board agenda packet Sep 10, 2026"
+nc-city-caswell-beach,records_contact,pass,https://www.caswellbeach.org/DocumentCenter/View/453,,2026-12-22,NH,Public Document Request Form; Town Clerk is custodian of records
+nc-city-webster,website,pass,https://townofwebster.org/,,2026-12-22,NH,Official town website
+nc-city-webster,budget,pass,https://townofwebster.org/s/Town-of-Webster-FY2026-2027-Budget-Ordinance-updateddocx-7.pdf,,2026-12-22,NH,"FY2027 budget ordinance adopted June 4, 2026"
+nc-city-webster,audit_online,fail,https://townofwebster.org/budget,,2026-12-22,NH,No audit reports posted on budget or documents pages
+nc-city-webster,minutes,pass,https://townofwebster.org/s/2026-11-05meeting-draft.pdf,,2026-12-22,NH,"Board minutes Nov 5, 2026"
+nc-city-webster,records_contact,fail,https://townofwebster.org/contact-information,,2026-12-22,NH,No mention of public records requests
+nc-city-macclesfield,website,pass,https://townofmacclesfieldnc.org/,,2026-12-22,NH,Official town website
+nc-city-macclesfield,budget,fail,https://townofmacclesfieldnc.org/annual-budget,,2026-12-22,NH,Only a draft FY2026 budget posted; no FY2027 adopted budget
+nc-city-macclesfield,audit_online,fail,https://townofmacclesfieldnc.org/financial-reports-and-budgets,,2026-12-22,NH,No audit reports posted; FY2023 to FY2025 not filed with the state
+nc-city-macclesfield,minutes,pass,https://townofmacclesfieldnc.org/documents/443/February_9th_2026.pdf,,2026-12-22,NH,"Board minutes Feb 9, 2026"
+nc-city-macclesfield,records_contact,fail,https://townofmacclesfieldnc.org/contact-us,,2026-12-22,NH,Says e-mail may be public record but not where to request records
+nc-city-peachland,website,pass,https://www.peachlandnc.gov/,,2026-12-22,NH,Official town website
+nc-city-peachland,budget,fail,https://www.peachlandnc.gov/reports.html,,2026-12-22,NH,No budget posted
+nc-city-peachland,audit_online,fail,https://www.peachlandnc.gov/reports.html,,2026-12-22,NH,"Only water reports posted; no audit, and FY2025 not filed with the state"
+nc-city-peachland,minutes,fail,https://www.peachlandnc.gov/mayor-and-council.html,,2026-12-22,NH,Meeting schedule only; no agendas or minutes posted
+nc-city-peachland,records_contact,fail,https://www.peachlandnc.gov/contact.html,,2026-12-22,NH,General contact page; no mention of public records requests
+nc-city-sugar-mountain,website,pass,https://seesugar.com/village/,,2026-12-22,NH,Official village site
+nc-city-sugar-mountain,budget,pass,https://seesugar.com/wp-content/uploads/2026/07/Fiscal-Year-2026-27-Budget-Ordinance.pdf,,2026-12-22,NH,"FY2027 budget ordinance; adopted per council minutes June 23, 2026"
+nc-city-sugar-mountain,audit_online,partial,https://seesugar.com/wp-content/uploads/2026/03/FY-2024-25-SM-Audit.pdf,,2026-12-22,NH,FY2025 audit posted; FY2023 and FY2024 village audits not posted
+nc-city-sugar-mountain,minutes,pass,https://seesugar.com/wp-content/uploads/2026/12/10-20.2026-Council-Meeting-Minutes.pdf,,2026-12-22,NH,"Council minutes Oct 20, 2026"
+nc-city-sugar-mountain,records_contact,fail,https://seesugar.com/village/administration/village-clerk-asst-zoning-admin/,,2026-12-22,NH,Clerk listed as custodian of records; no mention of public records requests
+nc-city-simpson,website,pass,https://villageofsimpsonnc.com/,,2026-12-22,NH,Official village website
+nc-city-simpson,budget,fail,https://villageofsimpsonnc.com/?page_id=159,,2026-12-22,NH,Newest budget posted is FY2024; no FY2027 budget
+nc-city-simpson,audit_online,pass,https://villageofsimpsonnc.com/?page_id=603,,2026-12-22,NH,"Audits for 2023, 2024 and 2025 posted"
+nc-city-simpson,minutes,fail,https://villageofsimpsonnc.com/?page_id=163,,2026-12-22,NH,Newest minutes are from 2024; newest agenda is Sep 2025
+nc-city-simpson,records_contact,fail,https://villageofsimpsonnc.com/?page_id=435,,2026-12-22,NH,General contact page; no mention of public records requests
+nc-city-lilesville,website,pass,https://lilesville.gov/,,2026-12-22,NH,Official town website
+nc-city-lilesville,budget,fail,https://lilesville.gov/annual-budget,,2026-12-22,NH,Budget page has no documents
+nc-city-lilesville,audit_online,fail,https://lilesville.gov/financial-reports-audits,,2026-12-22,NH,Audit page has no documents
+nc-city-lilesville,minutes,fail,https://lilesville.gov/minutes,,2026-12-22,NH,Meeting folders are empty; only a 2024 folder label
+nc-city-lilesville,records_contact,pass,https://lilesville.gov/open-records,,2026-12-22,NH,Open Records page says to contact the town by email or phone
+nc-city-lattimore,website,pass,https://lattimorenc.gov/,,2026-12-22,NH,Official town website
+nc-city-lattimore,budget,fail,https://lattimorenc.gov/news/proposed-2026-27-budget-for-the-town-of-lattimore,,2026-12-22,NH,Only the proposed FY2027 budget; no adoption posted
+nc-city-lattimore,audit_online,fail,https://lattimorenc.gov/forms,,2026-12-22,NH,No audit reports posted
+nc-city-lattimore,minutes,pass,https://lattimorenc.gov/s/IMG_1292.jpg,,2026-12-22,NH,"Town Council agenda Dec 14, 2026"
+nc-city-lattimore,records_contact,fail,https://lattimorenc.gov/contact,,2026-12-22,NH,General contact page; no mention of public records requests
+nc-city-staley,website,fail,,,2026-12-22,NH,No official website found
+nc-city-staley,budget,fail,,,2026-12-22,NH,No official website found
+nc-city-staley,audit_online,fail,,,2026-12-22,NH,No official website found
+nc-city-staley,minutes,fail,,,2026-12-22,NH,No official website found
+nc-city-staley,records_contact,fail,,,2026-12-22,NH,No official website found
+nc-city-grimesland,website,pass,https://grimesland.org/,,2026-12-22,NH,Official town website
+nc-city-grimesland,budget,fail,https://grimesland.org/meeting-information-budget,,2026-12-22,NH,Only a 2023 budget ordinance page linked; no FY2027 budget
+nc-city-grimesland,audit_online,fail,https://grimesland.org/meeting-information-budget,,2026-12-22,NH,No audit reports posted
+nc-city-grimesland,minutes,fail,https://grimesland.org/meeting-information-budget,,2026-12-22,NH,Meeting schedule only; no agendas or minutes posted
+nc-city-grimesland,records_contact,fail,https://grimesland.org/town-administration,,2026-12-22,NH,Staff contacts only; no mention of public records requests
+nc-city-fountain,website,pass,https://townoffountainnc.com/,,2026-12-22,NH,Official town website
+nc-city-fountain,budget,fail,https://townoffountainnc.com/budget-ordinance/,,2026-12-22,NH,Budget ordinance page last updated June 2020; no FY2027 budget
+nc-city-fountain,audit_online,fail,https://townoffountainnc.com/2016-2017-audit-report-2/,,2026-12-22,NH,Only a 2016-2017 audit posted
+nc-city-fountain,minutes,fail,https://townoffountainnc.com/meeting-information-agendas/,,2026-12-22,NH,Newest agendas and minutes are from 2023
+nc-city-fountain,records_contact,fail,https://townoffountainnc.com/departments/,,2026-12-22,NH,No mention of public records requests
+nc-city-cove-city,website,fail,,,2026-12-22,NH,No official website found
+nc-city-cove-city,budget,fail,,,2026-12-22,NH,No official website found
+nc-city-cove-city,audit_online,fail,,,2026-12-22,NH,No official website found
+nc-city-cove-city,minutes,fail,,,2026-12-22,NH,No official website found
+nc-city-cove-city,records_contact,fail,,,2026-12-22,NH,No official website found
