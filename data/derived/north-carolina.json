@@ -8373,7 +8373,7 @@
       "county": "Wilson",
       "fips": "3719506080",
       "population": 685,
-      "website": "http://www.townofblackcreek.org",
+      "website": "https://townofblackcreek.org/",
       "url": "/nc/city/black-creek/",
       "status": {
         "key": "overdue",
@@ -8464,22 +8464,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        0,
+        0,
+        0,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 10,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-black-creek",
+          "item": "website",
+          "result": "pass",
+          "url": "https://townofblackcreek.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Official town website"
+        },
+        "budget": {
+          "entity_id": "nc-city-black-creek",
+          "item": "budget",
+          "result": "fail",
+          "url": "https://townofblackcreek.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No FY2027 budget posted"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-black-creek",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://townofblackcreek.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No FY2023, FY2024 or FY2025 audit posted; FY2025 not filed with the state"
+        },
+        "minutes": {
+          "entity_id": "nc-city-black-creek",
+          "item": "minutes",
+          "result": "fail",
+          "url": "https://townofblackcreek.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Meeting day listed; no agendas or minutes posted"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-black-creek",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://townofblackcreek.org/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Town Hall contact only; no mention of public records requests"
+        }
       },
       "letter": {
         "fy": "2025",
