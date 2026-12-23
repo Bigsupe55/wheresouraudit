@@ -26981,7 +26981,7 @@
       "county": "Wilson",
       "fips": "3719520980",
       "population": 1201,
-      "website": "http://www.elmcity.govoffice.com",
+      "website": "https://www.townofelmcity.com/",
       "url": "/nc/city/elm-city/",
       "status": {
         "key": "overdue",
@@ -27072,22 +27072,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 30,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-elm-city",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.townofelmcity.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-elm-city",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://www.townofelmcity.com/_files/ugd/4760ec_486f2f50c24c43d6b24c4d3be8341294.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "June 23, 2026 minutes adopt the FY2027 budget ordinance and give the fund amounts"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-elm-city",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.townofelmcity.com/government",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the town site"
+        },
+        "minutes": {
+          "entity_id": "nc-city-elm-city",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://www.townofelmcity.com/minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Council minutes posted through Dec 15, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-elm-city",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.townofelmcity.com/notices",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Notices page says official copies may be requested through the Town Clerk's office"
+        }
       },
       "letter": {
         "fy": "2025",
