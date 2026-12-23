@@ -77130,7 +77130,7 @@
       "county": "Moore",
       "fips": "3712557000",
       "population": 1196,
-      "website": null,
+      "website": "https://www.townofrobbins.com/",
       "url": "/nc/city/robbins/",
       "status": {
         "key": "overdue",
@@ -77221,22 +77221,67 @@
       "pts": [
         0,
         0,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        5
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 30,
+      "grade": "F",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-robbins",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.townofrobbins.com/",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-robbins",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://robbinsnc.portal.civicclerk.com/event/72/files",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "June 11, 2026 minutes in the July 16 packet adopt the FY2027 budget ordinance; ordinance with amounts is posted in the June meeting files"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-robbins",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.townofrobbins.com/ordinancesandpolicies",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "No audited financial statements found; FY2023 to FY2025 not filed with the state"
+        },
+        "minutes": {
+          "entity_id": "nc-city-robbins",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://mccmeetings.blob.core.usgovcloudapi.net/robbinsnc-pubu/MEET-Packet-52533f3d9682437989c4fe5a6a691b80.pdf",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Board meeting packet for April 9, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-robbins",
+          "item": "records_contact",
+          "result": "pass",
+          "url": "https://www.townofrobbins.com/agendasandmeetings",
+          "archive_url": "",
+          "checked_on": "2026-12-23",
+          "checked_by": "NH",
+          "note": "Public record request email link"
+        }
       },
       "letter": {
         "fy": "2025",

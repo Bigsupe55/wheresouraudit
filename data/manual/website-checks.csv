@@ -20141,3 +20141,8 @@ nc-city-cove-city,budget,fail,,,2026-12-22,NH,No official website found
 nc-city-cove-city,audit_online,fail,,,2026-12-22,NH,No official website found
 nc-city-cove-city,minutes,fail,,,2026-12-22,NH,No official website found
 nc-city-cove-city,records_contact,fail,,,2026-12-22,NH,No official website found
+nc-city-robbins,website,pass,https://www.townofrobbins.com/,,2026-12-23,NH,Official town site
+nc-city-robbins,audit_online,fail,https://www.townofrobbins.com/ordinancesandpolicies,,2026-12-23,NH,No audited financial statements found; FY2023 to FY2025 not filed with the state
+nc-city-robbins,minutes,pass,https://mccmeetings.blob.core.usgovcloudapi.net/robbinsnc-pubu/MEET-Packet-52533f3d9682437989c4fe5a6a691b80.pdf,,2026-12-23,NH,"Board meeting packet for April 9, 2026"
+nc-city-robbins,records_contact,pass,https://www.townofrobbins.com/agendasandmeetings,,2026-12-23,NH,Public record request email link
+nc-city-robbins,budget,pass,https://robbinsnc.portal.civicclerk.com/event/72/files,,2026-12-23,NH,"June 11, 2026 minutes in the July 16 packet adopt the FY2027 budget ordinance; ordinance with amounts is posted in the June meeting files"
