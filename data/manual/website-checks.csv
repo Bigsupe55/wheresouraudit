@@ -18042,7 +18042,7 @@ nc-county-columbus,audit_online,pass,https://www.columbusco.org/columbus-county-
 nc-county-columbus,minutes,pass,https://www.columbusco.org/sites/default/files/uploads/agendas/2026/1agenda-backup-12.14.26.pdf,,2026-12-22,NH,"Board agenda Dec 14, 2026"
 nc-county-columbus,records_contact,fail,https://www.columbusco.org/clerk-board,,2026-12-22,NH,No county public records request contact found; only the elections board page mentions requests
 nc-city-wake-forest,website,pass,https://www.wakeforestnc.gov/,,2026-12-22,NH,Official town site
-nc-city-wake-forest,budget,fail,https://www.wakeforestnc.gov/budget-management/budget,,2026-12-22,NH,"Only the proposed FY2027 budget is posted; June 16, 2026 meeting notes show the ordinance approved but give no amounts"
+nc-city-wake-forest,budget,pass,https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/6-16-26_bocagenda.pdf,,2026-12-23,NH,"FY2027 budget ordinance with amounts linked from the June 16, 2026 agenda, item 8.A; meeting notes show it approved"
 nc-city-wake-forest,audit_online,pass,https://www.wakeforestnc.gov/finance/financial-management-fiscal-operations/financial-reports/annual-comprehensive-financial,,2026-12-22,NH,"FY2023, FY2024 and FY2025 annual reports posted"
 nc-city-wake-forest,minutes,pass,https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/12-15-26_bocagenda.pdf,,2026-12-22,NH,"Board agenda Dec 15, 2026"
 nc-city-wake-forest,records_contact,pass,https://www.wakeforestnc.gov/town-clerk/public-records,,2026-12-22,NH,Town Clerk handles requests; online form

@@ -100066,15 +100066,15 @@
         40,
         7,
         10,
-        0,
+        10,
         10,
         5,
         5
       ],
       "graded": true,
       "gradable": true,
-      "score": 77,
-      "grade": "C",
+      "score": 87,
+      "grade": "B",
       "evidence": {
         "website": {
           "entity_id": "nc-city-wake-forest",
@@ -100089,12 +100089,12 @@
         "budget": {
           "entity_id": "nc-city-wake-forest",
           "item": "budget",
-          "result": "fail",
-          "url": "https://www.wakeforestnc.gov/budget-management/budget",
+          "result": "pass",
+          "url": "https://www.wakeforestnc.gov/sites/default/files/uploads/agendas/6-16-26_bocagenda.pdf",
           "archive_url": "",
-          "checked_on": "2026-12-22",
+          "checked_on": "2026-12-23",
           "checked_by": "NH",
-          "note": "Only the proposed FY2027 budget is posted; June 16, 2026 meeting notes show the ordinance approved but give no amounts"
+          "note": "FY2027 budget ordinance with amounts linked from the June 16, 2026 agenda, item 8.A; meeting notes show it approved"
         },
         "audit_online": {
           "entity_id": "nc-city-wake-forest",
