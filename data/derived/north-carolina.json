@@ -18910,7 +18910,7 @@
       "county": "Haywood",
       "fips": "3708713280",
       "population": 1385,
-      "website": "http://www.townofclyde.com",
+      "website": "https://www.clydenc.us/",
       "url": "/nc/city/clyde/",
       "status": {
         "key": "on_time",
@@ -18989,22 +18989,67 @@
       "pts": [
         40,
         20,
-        null,
-        null,
-        null,
-        null,
-        null
+        10,
+        10,
+        0,
+        5,
+        0
       ],
-      "graded": false,
+      "graded": true,
       "gradable": true,
-      "score": null,
-      "grade": null,
+      "score": 85,
+      "grade": "B",
       "evidence": {
-        "website": null,
-        "budget": null,
-        "audit_online": null,
-        "minutes": null,
-        "records_contact": null
+        "website": {
+          "entity_id": "nc-city-clyde",
+          "item": "website",
+          "result": "pass",
+          "url": "https://www.clydenc.us/",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Official town site"
+        },
+        "budget": {
+          "entity_id": "nc-city-clyde",
+          "item": "budget",
+          "result": "pass",
+          "url": "https://drive.google.com/file/d/1R7YKthE6-YVEMU4kKeK5I9wGiih7NUEZ/view?usp=drive_web",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "June 4, 2026 minutes approve the FY2027 budget, with a copy attached"
+        },
+        "audit_online": {
+          "entity_id": "nc-city-clyde",
+          "item": "audit_online",
+          "result": "fail",
+          "url": "https://www.clydenc.us/board-of-aldermen-agenda-s-and-minutes",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No audit reports found on the town site"
+        },
+        "minutes": {
+          "entity_id": "nc-city-clyde",
+          "item": "minutes",
+          "result": "pass",
+          "url": "https://drive.google.com/file/d/1KbwVZixu7C8A_ajdmfgHiwnzykI-B4lK/view?usp=drive_web",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "Board minutes Oct 21, 2026"
+        },
+        "records_contact": {
+          "entity_id": "nc-city-clyde",
+          "item": "records_contact",
+          "result": "fail",
+          "url": "https://www.clydenc.us/contact",
+          "archive_url": "",
+          "checked_on": "2026-12-22",
+          "checked_by": "NH",
+          "note": "No public records request contact found"
+        }
       },
       "letter": {
         "fy": "2025",
