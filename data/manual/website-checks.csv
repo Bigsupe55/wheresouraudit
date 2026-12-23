@@ -19681,3 +19681,68 @@ nc-city-vanceboro,budget,fail,https://www.vanceboronc.com/downloads,,2026-12-22,
 nc-city-vanceboro,audit_online,fail,https://www.vanceboronc.com/downloads,,2026-12-22,NH,No audited financial statements found; FY2023 to FY2025 not posted
 nc-city-vanceboro,minutes,pass,https://www.vanceboronc.com/_files/ugd/d5dbe8_47b9e8a723734fe7900925102497bda8.pdf,,2026-12-22,NH,"Board of Aldermen minutes Oct 5, 2026"
 nc-city-vanceboro,records_contact,fail,https://www.vanceboronc.com/contact-us,,2026-12-22,NH,No public records request contact found
+nc-city-warrenton,website,pass,https://www.warrenton.nc.gov/,,2026-12-22,NH,Official town site
+nc-city-warrenton,budget,pass,https://www.warrenton.nc.gov/page/open/1108/0/BOC%20Packet%20July%202026.pdf,,2026-12-22,NH,"June 8, 2026 minutes adopt FY2027 budget ordinance as presented; amounts in budget document on budget page"
+nc-city-warrenton,audit_online,pass,https://www.warrenton.nc.gov/page/budget,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-warrenton,minutes,pass,https://www.warrenton.nc.gov/page/open/1108/0/BOC%20Packet%20Dec%202026.pdf,,2026-12-22,NH,"December 2026 board packet with Nov 9, 2026 minutes"
+nc-city-warrenton,records_contact,fail,https://www.warrenton.nc.gov/page/contact_us,,2026-12-22,NH,No public records request contact or instructions for the public
+nc-city-columbia,website,pass,https://www.townofcolumbianc.com/,,2026-12-22,NH,Official town site
+nc-city-columbia,budget,fail,https://www.townofcolumbianc.com/vertical/sites/%7B482DAAB6-1311-4B5F-962F-67FACA0918A3%7D/uploads/SKMBT_28326090913050.pdf,,2026-12-22,NH,"June 1, 2026 minutes approve FY2027 budget but give no amounts; no budget ordinance posted"
+nc-city-columbia,audit_online,fail,https://www.townofcolumbianc.com/government,,2026-12-22,NH,No audit posted
+nc-city-columbia,minutes,pass,https://www.townofcolumbianc.com/vertical/sites/%7B482DAAB6-1311-4B5F-962F-67FACA0918A3%7D/uploads/SKMBT_28326120815460.pdf,,2026-12-22,NH,"Board of Aldermen minutes Nov 2, 2026"
+nc-city-columbia,records_contact,fail,https://www.townofcolumbianc.com/government,,2026-12-22,NH,No public records request contact found
+nc-city-old-fort,website,pass,https://townofoldfort.org/,,2026-12-22,NH,Official town site
+nc-city-old-fort,budget,pass,https://townofoldfort.org/wp-content/uploads/2026/08/06152026.pdf,,2026-12-22,NH,"June 15, 2026 minutes adopt FY2027 budget of $2,015,500"
+nc-city-old-fort,audit_online,fail,https://townofoldfort.org/town-meetings/,,2026-12-22,NH,No audit posted
+nc-city-old-fort,minutes,pass,https://townofoldfort.org/wp-content/uploads/2026/11/10192026.pdf,,2026-12-22,NH,"Board minutes Oct 19, 2026"
+nc-city-old-fort,records_contact,fail,https://townofoldfort.org/about/,,2026-12-22,NH,Clerk listed but no mention of public records requests
+nc-city-grover,website,pass,https://grover.municipalimpact.com/,,2026-12-22,NH,Official town site
+nc-city-grover,budget,fail,https://grover.municipalimpact.com/annual-budget,,2026-12-22,NH,No FY2027 budget posted
+nc-city-grover,audit_online,fail,https://grover.municipalimpact.com/financial-reports-audits,,2026-12-22,NH,Audit page has no documents
+nc-city-grover,minutes,fail,https://grover.municipalimpact.com/minutes,,2026-12-22,NH,No minutes posted; only 2023-2024 agendas
+nc-city-grover,records_contact,pass,https://grover.municipalimpact.com/public-information-request,,2026-12-22,NH,Says how to submit a public information request in writing
+nc-city-peletier,website,pass,https://www.townofpeletiernc.com/,,2026-12-22,NH,Official town site
+nc-city-peletier,budget,fail,https://www.townofpeletiernc.com/agendacenter,,2026-12-22,NH,No FY2027 budget posted; June and July 2026 minutes do not show adoption
+nc-city-peletier,audit_online,fail,https://www.townofpeletiernc.com/35/Help-Center,,2026-12-22,NH,No audit posted
+nc-city-peletier,minutes,pass,https://www.townofpeletiernc.com/AgendaCenter/ViewFile/Minutes/_10052026-21,,2026-12-22,NH,"Board of Commissioners minutes Oct 5, 2026"
+nc-city-peletier,records_contact,fail,https://www.townofpeletiernc.com/35/Help-Center,,2026-12-22,NH,No public records request contact found
+nc-city-northwest,website,pass,https://www.cityofnorthwest.com/,,2026-12-22,NH,Official city site
+nc-city-northwest,budget,pass,https://www.cityofnorthwest.com/s/260526-Regular-Meeting.pdf,,2026-12-22,NH,"May 26, 2026 minutes adopt FY2027 budget ordinances; General Fund $1,024,103"
+nc-city-northwest,audit_online,fail,https://www.cityofnorthwest.com/finance,,2026-12-22,NH,No audit posted
+nc-city-northwest,minutes,pass,https://www.cityofnorthwest.com/s/260728-Regular-Meeting.pdf,,2026-12-22,NH,"City Council minutes July 28, 2026"
+nc-city-northwest,records_contact,fail,https://www.cityofnorthwest.com/contact,,2026-12-22,NH,Contacts listed but no mention of public records requests
+nc-city-white-lake,website,pass,https://www.whitelakenc.org/,,2026-12-22,NH,Official town site
+nc-city-white-lake,budget,pass,https://www.whitelakenc.org/_files/ugd/1669fd_ec355de46efd4900b4ccd5763ea5d087.pdf,,2026-12-22,NH,"June 9, 2026 minutes in July packet adopt FY2027 budget ordinance as presented"
+nc-city-white-lake,audit_online,pass,https://www.whitelakenc.org/finance,,2026-12-22,NH,"FY2023, FY2024 and FY2025 audits posted"
+nc-city-white-lake,minutes,pass,https://www.whitelakenc.org/_files/ugd/1669fd_2743239fa5e54c6a85de0e0fb0870344.pdf,,2026-12-22,NH,"Board of Commissioners packet Dec 8, 2026"
+nc-city-white-lake,records_contact,fail,https://www.whitelakenc.org/contact,,2026-12-22,NH,No public records request contact found
+nc-city-magnolia,website,pass,https://townofmagnolianc.com/,,2026-12-22,NH,Official town site
+nc-city-magnolia,budget,fail,https://townofmagnolianc.com/wp-content/uploads/2026/05/TOM-2026-2027-Budget-ORD-Town-Letterhead.pdf,,2026-12-22,NH,Only proposed FY2027 budget and unsigned ordinance posted; no adoption shown
+nc-city-magnolia,audit_online,fail,https://townofmagnolianc.com/admin/,,2026-12-22,NH,No audit posted
+nc-city-magnolia,minutes,fail,https://townofmagnolianc.com/structure-and-meetings/,,2026-12-22,NH,Minutes available on request only; no 2026 agenda or minutes posted
+nc-city-magnolia,records_contact,pass,https://townofmagnolianc.com/admin/,,2026-12-22,NH,Town Clerk provides public records on request
+nc-city-star,website,pass,https://starnc.gov/,,2026-12-22,NH,Official town site
+nc-city-star,budget,fail,https://starnc.gov/government/town-council/,,2026-12-22,NH,No budget posted
+nc-city-star,audit_online,fail,https://starnc.gov/government/departments/,,2026-12-22,NH,No audit posted; FY2025 audit not filed with the state
+nc-city-star,minutes,fail,https://starnc.gov/government/town-council/,,2026-12-22,NH,No agendas or minutes posted
+nc-city-star,records_contact,fail,https://starnc.gov/contact-us/,,2026-12-22,NH,General contacts only; no public records request contact
+nc-city-candor,website,pass,https://www.townofcandornc.com/,,2026-12-22,NH,Official town site
+nc-city-candor,budget,fail,https://www.townofcandornc.com/town-ordinances,,2026-12-22,NH,No budget posted
+nc-city-candor,audit_online,fail,https://www.townofcandornc.com/town-ordinances,,2026-12-22,NH,No audit posted; FY2023 to FY2025 audits not filed with the state
+nc-city-candor,minutes,fail,https://www.townofcandornc.com/calendar,,2026-12-22,NH,No agendas or minutes posted
+nc-city-candor,records_contact,fail,https://www.townofcandornc.com/contact,,2026-12-22,NH,General contacts only; no mention of public records requests
+nc-city-marshall,website,pass,https://townofmarshall.org/,,2026-12-22,NH,Official town site
+nc-city-marshall,budget,pass,https://townofmarshall.org/pdf_files/finance/2026-2027%20Budget%20Ordinance%20Signed.pdf?v=2034,,2026-12-22,NH,"FY2027 budget ordinance adopted June 22, 2026"
+nc-city-marshall,audit_online,fail,https://townofmarshall.org/?page=finance,,2026-12-22,NH,No audit posted
+nc-city-marshall,minutes,pass,https://townofmarshall.org/pdf_files/minutes/9-21-2026%20Signed.pdf?v=2030,,2026-12-22,NH,"Board minutes Sept 21, 2026"
+nc-city-marshall,records_contact,fail,https://townofmarshall.org/?page=contact,,2026-12-22,NH,General contacts only; no public records request contact
+nc-city-faison,website,pass,https://www.faisonnc.org/,,2026-12-22,NH,Official town site
+nc-city-faison,budget,pass,https://www.faisonnc.org/wp-content/uploads/Budget-Ordinance-2026-2027.pdf,,2026-12-22,NH,"FY2027 budget ordinance approved May 6, 2026"
+nc-city-faison,audit_online,fail,https://www.faisonnc.org/faison-town-hall/,,2026-12-22,NH,No audit posted
+nc-city-faison,minutes,pass,https://www.faisonnc.org/wp-content/uploads/November-2026-Board-Meeting-Minutes.pdf,,2026-12-22,NH,"Board minutes Nov 4, 2026"
+nc-city-faison,records_contact,fail,https://www.faisonnc.org/faison-town-hall/,,2026-12-22,NH,Clerk maintains public records; nothing about requests
+nc-city-cleveland,website,pass,https://townofclevelandnc.gov/,,2026-12-22,NH,Official town site
+nc-city-cleveland,audit_online,fail,https://townofclevelandnc.gov/government/,,2026-12-22,NH,No audit posted; Transparency menu item has no page
+nc-city-cleveland,records_contact,fail,https://townofclevelandnc.gov/government/,,2026-12-22,NH,Public Record Request menu item has no link or instructions
+nc-city-cleveland,minutes,pass,https://townofclevelandnc.gov/government/agendas-minutes/,,2026-12-22,NH,"Board agenda for July 17, 2026 and minutes for June 17, 2026 posted"
+nc-city-cleveland,budget,fail,https://townofclevelandnc.gov/wp-content/uploads/2026/07/BoardAgenda-June30-2026.pdf,,2026-12-22,NH,"June 30, 2026 agenda lists the FY2027 budget hearing; no adopted budget posted"
