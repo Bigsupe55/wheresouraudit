@@ -30163,7 +30163,7 @@
           "filed": null,
           "status": "not_due",
           "daysLate": null,
-          "exempt": "its charter was suspended by state law (S.L. 2019-19), so no audit was required",
+          "exempt": "its charter was suspended by state law (S.L. 2019-29), so no audit was required",
           "exemptSource": "https://www.nctreasurer.gov/divisions/state-and-local-government-finance/lgc/local-government-commission"
         },
         {
@@ -30175,7 +30175,7 @@
           "filed": null,
           "status": "not_due",
           "daysLate": null,
-          "exempt": "its charter was suspended by state law (S.L. 2019-19), so no audit was required",
+          "exempt": "its charter was suspended by state law (S.L. 2019-29), so no audit was required",
           "exemptSource": "https://www.nctreasurer.gov/divisions/state-and-local-government-finance/lgc/local-government-commission"
         },
         {
@@ -30187,7 +30187,7 @@
           "filed": null,
           "status": "not_due",
           "daysLate": null,
-          "exempt": "its charter was suspended by state law (S.L. 2019-19) until the last day of that year, so we don't count it",
+          "exempt": "its charter was suspended by state law (S.L. 2019-29) until the last day of that year, so we don't count it",
           "exemptSource": "https://www.nctreasurer.gov/divisions/state-and-local-government-finance/lgc/local-government-commission"
         },
         {
@@ -30229,7 +30229,7 @@
           "key": "exempt-2022-2023-2024",
           "cls": "none",
           "label": "No audit counted",
-          "sentence": "Eureka: in FY2022, its charter was suspended by state law (S.L. 2019-19), so no audit was required; in FY2023, its charter was suspended by state law (S.L. 2019-19), so no audit was required; in FY2024, its charter was suspended by state law (S.L. 2019-19) until the last day of that year, so we don't count it.",
+          "sentence": "Eureka: in FY2022, its charter was suspended by state law (S.L. 2019-29), so no audit was required; in FY2023, its charter was suspended by state law (S.L. 2019-29), so no audit was required; in FY2024, its charter was suspended by state law (S.L. 2019-29) until the last day of that year, so we don't count it.",
           "rule": "State law requires an audit every year (G.S. 159-34). The Local Government Commission sets the due date: 6 months after the fiscal year ends, or 4 months for fiscal years through 2024, plus any later date it gives.",
           "ourRule": false,
           "source": "https://www.nctreasurer.gov/divisions/state-and-local-government-finance/lgc/local-government-commission",
